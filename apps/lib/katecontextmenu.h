@@ -110,4 +110,13 @@ private:
  * Only use this for actions owned by the menu, shared actions already have a name.
  */
 KATE_PRIVATE_EXPORT QAction *setActionKey(QAction *action, const QString &key);
+
+/**
+ * Move all entries with a key contained in @p keys to the end of @p menu, after a separator.
+ * Useful for entries of plugins that shall not push the common editing actions down,
+ * XMLGUI merges the entries of plugins in front of the ones of the editor component.
+ * Like hidden entries, the original order is restored once the menu is hidden.
+ * Call this after applyHiddenActions, which restores first.
+ */
+KATE_PRIVATE_EXPORT void moveActionsToEnd(QMenu *menu, const QStringList &keys);
 }

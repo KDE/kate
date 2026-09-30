@@ -11,6 +11,7 @@
 #include "fileutil.h"
 #include "gitprocess.h"
 #include "gitwidget.h"
+#include "katecontextmenu.h"
 #include "kateproject.h"
 #include "kateprojectinfoview.h"
 #include "kateprojectinfoviewindex.h"
@@ -713,6 +714,13 @@ void KateProjectPluginView::slotViewCreated(KTextEditor::View *view)
      * add completion model if possible
      */
     view->registerCompletionModel(m_plugin->completion());
+
+    /**
+     * show Git Hosting below the common editing actions, XMLGUI puts the entries of plugins at the top
+     */
+    connect(view, &KTextEditor::View::contextMenuAboutToShow, this, [](KTextEditor::View *, QMenu *menu) {
+        KateContextMenu::moveActionsToEnd(menu, {QStringLiteral("popup_git_hosting")});
+    });
 
     /**
      * remember for this view we need to cleanup!

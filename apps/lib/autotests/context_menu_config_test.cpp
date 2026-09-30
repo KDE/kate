@@ -162,6 +162,7 @@ public:
 
 private Q_SLOTS:
     void test_contextMenuConfiguration();
+    void test_contextMenuMoveToEnd();
 
 private:
     std::unique_ptr<QTemporaryDir> m_tempdir;
@@ -246,6 +247,34 @@ void ContextMenuConfigTest::test_contextMenuConfiguration()
     QCOMPARE(configureContextMenuEntries(mainWindow, EditorMenu, keys, Qt::Checked), States({Qt::Unchecked, Qt::Unchecked, Qt::Unchecked}));
     QCOMPARE(inEditorMenu(), QList<bool>({true, true, true}));
     QCOMPARE(manager->hiddenActions(EditorMenu), QStringList({QStringLiteral("unloaded_plugin_action")}));
+}
+
+void ContextMenuConfigTest::test_contextMenuMoveToEnd()
+{
+    KConfigGroup config(KSharedConfig::openConfig(), QStringLiteral("Context Menu"));
+    config.deleteGroup();
+    const auto cleanup = qScopeGuard([config]() mutable {
+        config.deleteGroup();
+    });
+
+    app->sessionManager()->sessionNew();
+    app->activeKateMainWindow()->viewManager()->slotDocumentNew();
+    auto *view = app->activeKateMainWindow()->viewManager()->activeView();
+    QVERIFY(view);
+    KateApp::self()->contextMenuManager()->setHiddenActions(KateContextMenu::EditorMenu, {QStringLiteral("edit_copy")});
+
+    // like the project plugin does for Git Hosting, after the hidden entries got removed
+    const auto connection = connect(view, &KTextEditor::View::contextMenuAboutToShow, this, [](KTextEditor::View *, QMenu *menu) {
+        KateContextMenu::moveActionsToEnd(menu, {QStringLiteral("edit_cut"), QStringLiteral("edit_copy")});
+    });
+    const auto disconnect = qScopeGuard([connection] {
+        QObject::disconnect(connection);
+    });
+
+    const auto menu = showEditorContextMenu(view);
+    QVERIFY(menu.restored);
+    QCOMPARE(menu.keys.mid(menu.keys.size() - 2), QStringList({QString(), QStringLiteral("edit_cut")}));
+    QVERIFY(!menu.keys.contains(QStringLiteral("edit_copy")));
 }
 
 QTEST_MAIN(ContextMenuConfigTest)

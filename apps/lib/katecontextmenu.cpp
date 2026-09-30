@@ -43,8 +43,8 @@ QString hiddenActionsConfigKey(const QString &menuId)
 void restoreActions(QMenu *menu);
 
 /**
- * Remembers the original order of the actions of a menu while entries are hidden.
- * Lives as child of the menu.
+ * Remembers the original order of the actions of a menu while entries are hidden or moved.
+ * Lives as child of the menu, separators added by us are children of it.
  */
 class MenuChanges : public QObject
 {
@@ -109,7 +109,7 @@ QList<QAction *> actionsWithKeys(QMenu *menu, const QStringList &keys)
 }
 
 /**
- * Put all removed entries back to their original positions in @p menu.
+ * Put all removed or moved entries back to their original positions in @p menu.
  */
 void restoreActions(QMenu *menu)
 {
@@ -133,7 +133,7 @@ void restoreActions(QMenu *menu)
 
     const QList<QPointer<QAction>> original = changes->original;
 
-    // restoring might happen in our event filter, detach now and delete later
+    // restoring might happen in our event filter, detach now and delete later, this deletes our separators, too
     changes->setObjectName(QString());
     menu->removeEventFilter(changes);
     QObject::disconnect(menu, nullptr, changes, nullptr);
@@ -267,6 +267,29 @@ void KateContextMenu::Manager::setHiddenActions(const QString &menuId, const QSt
 void KateContextMenu::Manager::applyHiddenActions(QMenu *menu, const QString &menuId)
 {
     hideActions(menu, hiddenActions(menuId));
+}
+
+void KateContextMenu::moveActionsToEnd(QMenu *menu, const QStringList &keys)
+{
+    if (!menu) {
+        return;
+    }
+
+    const QList<QAction *> toMove = actionsWithKeys(menu, keys);
+    if (toMove.isEmpty()) {
+        return;
+    }
+
+    // the separator is owned by the changes and vanishes with them, QMenu hides it if nothing visible follows
+    MenuChanges *changes = ensureMenuChanges(menu);
+    auto *separator = new QAction(changes);
+    separator->setSeparator(true);
+    menu->addAction(separator);
+
+    for (QAction *action : toMove) {
+        menu->removeAction(action);
+        menu->addAction(action);
+    }
 }
 
 #include "katecontextmenu.moc"

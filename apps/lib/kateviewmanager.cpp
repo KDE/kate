@@ -10,6 +10,7 @@
 #include "kateviewmanager.h"
 
 #include "kateapp.h"
+#include "katecontextmenu.h"
 #include "katedocmanager.h"
 #include "katemainwindow.h"
 #include "kateupdatedisabler.h"
@@ -769,6 +770,11 @@ KTextEditor::View *KateViewManager::createView(KTextEditor::Document *doc, KateV
     connect(view, SIGNAL(dropEventPass(QDropEvent*)), mainWindow(), SLOT(slotDropEvent(QDropEvent*)));
     // clang-format on
     connect(view, &KTextEditor::View::focusIn, this, &KateViewManager::activateSpace);
+
+    // hide the context menu entries the user doesn't want to see
+    connect(view, &KTextEditor::View::contextMenuAboutToShow, this, [](KTextEditor::View *, QMenu *menu) {
+        KateApp::self()->contextMenuManager()->applyHiddenActions(menu, KateContextMenu::EditorMenu);
+    });
 
     Q_EMIT viewCreated(view);
 

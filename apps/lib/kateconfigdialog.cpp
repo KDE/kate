@@ -16,10 +16,12 @@
 
 #include "kateapp.h"
 #include "kateconfigplugindialogpage.h"
+#include "katecontextmenu.h"
 #include "katedebug.h"
 #include "katemainwindow.h"
 #include "katepluginmanager.h"
 #include "katesessionmanager.h"
+#include "kateviewspace.h"
 #include "ui_sessionconfigwidget.h"
 
 #include <KActionCollection>
@@ -28,6 +30,8 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <KSharedConfig>
+#include <KTextEditor/View>
+#include <KXMLGUIFactory>
 
 #include <QCheckBox>
 #include <QCloseEvent>
@@ -42,12 +46,15 @@
 #include <QLabel>
 #include <QLineEdit>
 #include <QListView>
+#include <QMenu>
 #include <QPainter>
 #include <QScreen>
 #include <QScrollArea>
 #include <QScrollBar>
+#include <QSet>
 #include <QSpinBox>
 #include <QTimer>
+#include <QTreeWidget>
 #include <QVBoxLayout>
 
 KateConfigDialog::KateConfigDialog(KateMainWindow *parent)
@@ -83,6 +90,7 @@ KateConfigDialog::KateConfigDialog(KateMainWindow *parent)
     // second: add out own config pages
     // this includes all plugin config pages, added to the bottom
     addBehaviorPage();
+    addContextMenuPage();
     addSessionPage();
     addFeedbackPage();
 
@@ -428,6 +436,108 @@ void KateConfigDialog::addBehaviorPage()
     layout->addStretch(1); // :-] works correct without autoadd
 }
 
+void KateConfigDialog::addContextMenuPage()
+{
+    auto *page = new QFrame(this);
+    KPageWidgetItem *item = addScrollablePage(page, i18n("Context Menus"));
+    m_allPages.insert(item);
+    item->setHeader(i18n("Context Menus"));
+    item->setIcon(QIcon::fromTheme(QStringLiteral("application-menu")));
+
+    // same layout as the plugins page: edge to edge list with a filter below
+    auto *layout = new QVBoxLayout(page);
+    layout->setSpacing(0);
+    layout->setContentsMargins(0, 0, 0, 0);
+
+    auto *label = new QLabel(i18n("Select which entries should be shown in the context menus:"), page);
+    label->setWordWrap(true);
+    const int margin = style()->pixelMetric(QStyle::PM_LayoutLeftMargin);
+    label->setContentsMargins(margin, margin, margin, margin);
+    layout->addWidget(label);
+
+    m_contextMenuActions = new QTreeWidget(page);
+    m_contextMenuActions->setObjectName(QStringLiteral("contextMenuEntries"));
+    m_contextMenuActions->setHeaderHidden(true);
+    m_contextMenuActions->setSelectionMode(QAbstractItemView::NoSelection);
+    m_contextMenuActions->setUniformRowHeights(true);
+    label->setBuddy(m_contextMenuActions);
+    layout->addWidget(m_contextMenuActions, 1);
+
+    const auto addMenu = [this](const QString &id, const QString &name, const QIcon &icon) {
+        m_hiddenContextMenuActions.insert(id, KateApp::self()->contextMenuManager()->hiddenActions(id));
+        auto *menuItem = new QTreeWidgetItem(m_contextMenuActions, {name});
+        menuItem->setIcon(0, icon);
+        menuItem->setData(0, Qt::UserRole, id);
+        menuItem->setFlags(Qt::ItemIsUserCheckable | Qt::ItemIsEnabled | Qt::ItemIsAutoTristate);
+        return menuItem;
+    };
+
+    const auto addEntry = [this](QTreeWidgetItem *menuItem, const QString &key, const QString &text, const QIcon &icon) {
+        auto *entryItem = new QTreeWidgetItem(menuItem, {text.isEmpty() ? key : text});
+        entryItem->setIcon(0, icon);
+        entryItem->setData(0, Qt::UserRole, key);
+        entryItem->setFlags(Qt::ItemIsUserCheckable | Qt::ItemIsEnabled);
+        const bool hidden = m_hiddenContextMenuActions.value(menuItem->data(0, Qt::UserRole).toString()).contains(key);
+        entryItem->setCheckState(0, hidden ? Qt::Unchecked : Qt::Checked);
+    };
+
+    // the editor context menu is assembled via XMLGUI, list the entries of the current one, this includes the ones added by plugins
+    QTreeWidgetItem *editorItem = addMenu(KateContextMenu::EditorMenu, i18n("Editor"), QIcon::fromTheme(QStringLiteral("accessories-text-editor")));
+    // the menu is shared by all views, the first client defining it creates it, e.g. a plugin before any view exists
+    KTextEditor::View *view = m_mainWindow->activeView();
+    auto *editorMenu = view ? qobject_cast<QMenu *>(m_mainWindow->guiFactory()->container(QStringLiteral("ktexteditor_popup"), nullptr)) : nullptr;
+    const QList<QAction *> actions = editorMenu ? editorMenu->actions() : QList<QAction *>();
+    QSet<QString> listedKeys;
+    for (QAction *action : actions) {
+        const QString key = KateContextMenu::actionKey(action);
+        if (!key.isEmpty() && !listedKeys.contains(key)) {
+            listedKeys.insert(key);
+            addEntry(editorItem, key, KLocalizedString::removeAcceleratorMarker(action->text()), action->icon());
+        }
+    }
+    if (editorItem->childCount() == 0) {
+        auto *hint = new QTreeWidgetItem(editorItem, {i18n("Open a document to configure the entries of this menu.")});
+        hint->setFlags(Qt::NoItemFlags);
+        editorItem->setFlags(Qt::ItemIsEnabled);
+    }
+
+    // menus built on demand describe their entries
+    auto menus = KateApp::self()->contextMenuManager()->registeredMenus();
+    menus.prepend(KateViewSpace::tabContextMenuDescription(m_mainWindow));
+    for (const auto &menu : std::as_const(menus)) {
+        QTreeWidgetItem *menuItem = addMenu(menu.id, menu.name, QIcon::fromTheme(menu.iconName));
+        for (const auto &entry : menu.entries) {
+            addEntry(menuItem, entry.key, KLocalizedString::removeAcceleratorMarker(entry.text), QIcon::fromTheme(entry.iconName));
+        }
+    }
+
+    m_contextMenuActions->expandAll();
+
+    // add filter to allow to search for entries, a matching menu shows all its entries
+    auto *filter = new QLineEdit(page);
+    layout->addWidget(filter);
+    filter->setPlaceholderText(i18n("Filter…"));
+    filter->setClearButtonEnabled(true);
+    filter->setProperty("_breeze_borders_sides", QVariant::fromValue(QFlags{Qt::TopEdge}));
+    connect(filter, &QLineEdit::textChanged, this, [this](const QString &text) {
+        const QString pattern = text.trimmed();
+        for (int i = 0; i < m_contextMenuActions->topLevelItemCount(); ++i) {
+            QTreeWidgetItem *menuItem = m_contextMenuActions->topLevelItem(i);
+            const bool menuMatches = menuItem->text(0).contains(pattern, Qt::CaseInsensitive);
+            bool anyEntryMatches = false;
+            for (int j = 0; j < menuItem->childCount(); ++j) {
+                QTreeWidgetItem *entryItem = menuItem->child(j);
+                const bool entryMatches = menuMatches || entryItem->text(0).contains(pattern, Qt::CaseInsensitive);
+                entryItem->setHidden(!entryMatches);
+                anyEntryMatches = anyEntryMatches || entryMatches;
+            }
+            menuItem->setHidden(!menuMatches && !anyEntryMatches);
+        }
+    });
+
+    connect(m_contextMenuActions, &QTreeWidget::itemChanged, this, &KateConfigDialog::slotChanged);
+}
+
 void KateConfigDialog::addSessionPage()
 {
     KSharedConfig::Ptr config = KSharedConfig::openConfig();
@@ -699,6 +809,38 @@ void KateConfigDialog::slotApply()
         cg.writeEntry("Output With Date", m_withDate->isChecked());
 
         cg.writeEntry("Enable Context ToolView", m_hintViewEnabled->isChecked());
+
+        if (m_contextMenuActions) {
+            for (int i = 0; i < m_contextMenuActions->topLevelItemCount(); ++i) {
+                const QTreeWidgetItem *menuItem = m_contextMenuActions->topLevelItem(i);
+                const QString menuId = menuItem->data(0, Qt::UserRole).toString();
+
+                QStringList hidden;
+                QSet<QString> listed;
+                for (int j = 0; j < menuItem->childCount(); ++j) {
+                    const QTreeWidgetItem *entryItem = menuItem->child(j);
+                    const QString key = entryItem->data(0, Qt::UserRole).toString();
+                    if (key.isEmpty()) {
+                        continue;
+                    }
+                    listed.insert(key);
+                    if (entryItem->checkState(0) == Qt::Unchecked) {
+                        hidden.push_back(key);
+                    }
+                }
+
+                // keep hidden entries not available right now, e.g. from currently disabled plugins
+                const QStringList previouslyHidden = m_hiddenContextMenuActions.value(menuId);
+                for (const QString &key : previouslyHidden) {
+                    if (!listed.contains(key) && !hidden.contains(key)) {
+                        hidden.push_back(key);
+                    }
+                }
+
+                KateApp::self()->contextMenuManager()->setHiddenActions(menuId, hidden);
+                m_hiddenContextMenuActions.insert(menuId, hidden);
+            }
+        }
 
         // patch document modified warn state
         const QList<KTextEditor::Document *> &docs = KateApp::self()->documentManager()->documentList();

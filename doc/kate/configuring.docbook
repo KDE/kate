@@ -233,6 +233,21 @@ when that file's view receives focus.</para>
 </variablelist>
 </sect2>
 
+<sect2 id="config-dialog-context-menu">
+<title>Context Menus</title>
+
+<para>This page lists the entries of the context menus of &kate;, grouped by
+menu: the context menu of the editor, of the tabs and, if the corresponding
+plugins are enabled, of the <guilabel>Documents</guilabel> and
+<guilabel>Projects</guilabel> tool views. Uncheck an entry to hide it from the
+context menu. Hidden entries stay available in the main menu and via their
+shortcuts.</para>
+
+<para>The entries of the editor context menu include the ones added by plugins,
+only the entries available in the current window are listed. Entries of plugins
+that are currently disabled keep their setting.</para>
+</sect2>
+
 <sect2 id="config-dialog-sessions">
 <title>Session</title>
 

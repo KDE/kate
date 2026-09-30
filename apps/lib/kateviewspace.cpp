@@ -9,6 +9,7 @@
 
 #include "diffwidget.h"
 #include "kateapp.h"
+#include "katecontextmenu.h"
 #include "katedocmanager.h"
 #include "katefileactions.h"
 #include "katemainwindow.h"
@@ -1147,6 +1148,7 @@ void KateViewSpace::showContextMenu(int idx, const QPoint &globalPos)
 {
     QMenu menu(this);
     buildContextMenu(idx, menu);
+    KateApp::self()->contextMenuManager()->applyHiddenActions(&menu, KateContextMenu::TabMenu);
     if (!menu.isEmpty()) {
         menu.exec(globalPos);
     }
@@ -1162,15 +1164,18 @@ void KateViewSpace::buildContextMenu(int tabIndex, QMenu &menu)
     auto docOrWidget = m_tabBar->tabDocument(tabIndex);
     auto activeView = KTextEditor::Editor::instance()->application()->activeMainWindow()->activeView();
     auto activeDocument = activeView ? activeView->document() : nullptr; // used for compareUsing which is used with another
+    const auto menuDescription = tabContextMenuDescription(m_viewManager->mainWindow());
 
-    auto aCloseTab = menu.addAction(QIcon::fromTheme(QStringLiteral("tab-close")), i18n("&Close Tab"));
+    auto aCloseTab = menuDescription.createAction(QStringLiteral("close_tab"), &menu);
+    menu.addAction(aCloseTab);
     connect(aCloseTab, &QAction::triggered, this, [this, tabIndex] {
         QTimer::singleShot(0, this, [this, tabIndex]() {
             closeTabRequest(tabIndex);
         });
     });
 
-    QAction *aCloseOtherTabs = menu.addAction(i18n("Close &Other Tabs"));
+    QAction *aCloseOtherTabs = menuDescription.createAction(QStringLiteral("close_other_tabs"), &menu);
+    menu.addAction(aCloseOtherTabs);
     aCloseOtherTabs->setEnabled(m_tabBar->documentList().size() > 1);
     connect(aCloseOtherTabs, &QAction::triggered, this, [this, docOrWidget] {
         QTimer::singleShot(0, this, [this, docOrWidget]() {
@@ -1184,7 +1189,8 @@ void KateViewSpace::buildContextMenu(int tabIndex, QMenu &menu)
         });
     });
 
-    auto aCloseAllTabs = menu.addAction(i18n("Close All &Tabs"));
+    auto aCloseAllTabs = menuDescription.createAction(QStringLiteral("close_all_tabs"), &menu);
+    menu.addAction(aCloseAllTabs);
     aCloseAllTabs->setEnabled(m_tabBar->documentList().size() > 1);
     connect(aCloseAllTabs, &QAction::triggered, this, [this] {
         QTimer::singleShot(0, this, [this]() {
@@ -1207,6 +1213,7 @@ void KateViewSpace::buildContextMenu(int tabIndex, QMenu &menu)
     auto addActionFromCollection = [this](QMenu *m, const char *action_name) {
         QAction *action = m_viewManager->mainWindow()->action(QLatin1StringView(action_name));
         auto newAction = m->addAction(action->icon(), action->text());
+        KateContextMenu::setActionKey(newAction, QLatin1StringView(action_name));
         return newAction;
     };
 
@@ -1215,7 +1222,8 @@ void KateViewSpace::buildContextMenu(int tabIndex, QMenu &menu)
 
     menu.addAction(KStandardAction::open(m_viewManager, &KateViewManager::slotDocumentOpen, this));
 
-    QAction *aDetachTab = menu.addAction(QIcon::fromTheme(QStringLiteral("tab-detach")), i18n("D&etach Document"));
+    QAction *aDetachTab = menuDescription.createAction(QStringLiteral("detach_document"), &menu);
+    menu.addAction(aDetachTab);
     connect(aDetachTab, &QAction::triggered, this, [this, doc] {
         detachDocument(doc);
     });
@@ -1261,14 +1269,13 @@ void KateViewSpace::buildContextMenu(int tabIndex, QMenu &menu)
         Qt::QueuedConnection);
 
     menu.addSeparator();
-    QAction *compare = menu.addAction(i18n("Compare with Active Document"));
-    compare->setIcon(QIcon::fromTheme(QStringLiteral("vcs-diff")));
+    QAction *compare = menuDescription.createAction(QStringLiteral("compare_with_active_document"), &menu);
+    menu.addAction(compare);
     connect(compare, &QAction::triggered, this, [this, activeDocument, doc] {
         DiffWidgetManager::diffDocs(activeDocument, doc, m_viewManager->mainWindow()->wrapper());
     });
 
-    auto *compareUsing = new QMenu(i18n("Compare with Active Document Using"), &menu);
-    compareUsing->setIcon(QIcon::fromTheme(QStringLiteral("vcs-diff")));
+    auto *compareUsing = menuDescription.createMenu(QStringLiteral("compare_with_active_document_using"), &menu);
     menu.addMenu(compareUsing);
 
     if (KateApp::isKate() && !doc->url().isEmpty()) {
@@ -1279,6 +1286,8 @@ void KateViewSpace::buildContextMenu(int tabIndex, QMenu &menu)
         } else {
             pinAction = menu.addAction(QIcon::fromTheme(QStringLiteral("pin")), i18n("Pin Document"));
         }
+
+        KateContextMenu::setActionKey(pinAction, QStringLiteral("pin_document"));
 
         connect(pinAction, &QAction::triggered, KateApp::self()->documentManager(), [doc] {
             KateApp::self()->documentManager()->togglePinDocument(doc);
@@ -1315,6 +1324,46 @@ void KateViewSpace::buildContextMenu(int tabIndex, QMenu &menu)
             compareAction->setEnabled(!diffTool.path.isEmpty());
         }
     }
+}
+
+KateContextMenu::MenuDescription KateViewSpace::tabContextMenuDescription(KateMainWindow *mainWindow)
+{
+    // entries backed by main window actions use their current text and icon
+    const auto fromCollection = [mainWindow](const QString &name, const QString &fallbackText) {
+        QAction *action = mainWindow ? mainWindow->action(name) : nullptr;
+        if (!action) {
+            return KateContextMenu::Entry{name, fallbackText, QString()};
+        }
+        return KateContextMenu::Entry{name, action->text(), action->icon().name()};
+    };
+
+    KateContextMenu::MenuDescription description{
+        .id = KateContextMenu::TabMenu,
+        .name = i18n("Tab"),
+        .iconName = QStringLiteral("tab-new"),
+        .entries = {},
+    };
+
+    auto &entries = description.entries;
+    entries.push_back({QStringLiteral("close_tab"), i18n("&Close Tab"), QStringLiteral("tab-close")});
+    entries.push_back({QStringLiteral("close_other_tabs"), i18n("Close &Other Tabs"), QString()});
+    entries.push_back({QStringLiteral("close_all_tabs"), i18n("Close All &Tabs"), QString()});
+    entries.push_back(fromCollection(QStringLiteral("reopen_latest_closed_document"), i18n("Reopen Latest Closed Document")));
+    entries.push_back(fromCollection(QStringLiteral("file_open"), i18n("Open…")));
+    entries.push_back({QStringLiteral("detach_document"), i18n("D&etach Document"), QStringLiteral("tab-detach")});
+    entries.push_back(fromCollection(QStringLiteral("file_copy_filepath"), i18n("Copy Location")));
+    entries.push_back(fromCollection(QStringLiteral("file_copy_filename"), i18n("Copy File Name")));
+    entries.push_back(fromCollection(QStringLiteral("file_open_containing_folder"), i18n("Open Containing Folder")));
+    entries.push_back(fromCollection(QStringLiteral("file_properties"), i18n("Properties")));
+    entries.push_back(fromCollection(QStringLiteral("file_rename"), i18n("Rename…")));
+    entries.push_back(fromCollection(QStringLiteral("file_delete"), i18n("Delete")));
+    entries.push_back({QStringLiteral("compare_with_active_document"), i18n("Compare with Active Document"), QStringLiteral("vcs-diff")});
+    entries.push_back({QStringLiteral("compare_with_active_document_using"), i18n("Compare with Active Document Using"), QStringLiteral("vcs-diff")});
+    if (KateApp::isKate()) {
+        entries.push_back({QStringLiteral("pin_document"), i18n("Pin/Unpin Document"), QStringLiteral("pin")});
+    }
+
+    return description;
 }
 
 void KateViewSpace::saveConfig(KConfig *config, int myIndex, const QString &viewConfGrp)

@@ -26,6 +26,7 @@ class QComboBox;
 class QSpinBox;
 class KateMainWindow;
 class QLineEdit;
+class QTreeWidget;
 
 namespace Ui
 {
@@ -69,6 +70,7 @@ protected:
 
 private:
     void addBehaviorPage();
+    void addContextMenuPage();
     void addSessionPage();
     void addPluginsPage();
     void addFeedbackPage();
@@ -110,6 +112,8 @@ private:
     QCheckBox *m_diagnosticsInlineMessages = nullptr;
     QCheckBox *m_hintViewEnabled = nullptr;
     QLineEdit *m_pathEdit = nullptr;
+    QTreeWidget *m_contextMenuActions = nullptr;
+    QHash<QString, QStringList> m_hiddenContextMenuActions;
 
     std::unique_ptr<Ui::SessionConfigWidget> sessionConfigUi;
 

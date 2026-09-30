@@ -849,6 +849,22 @@ void KateViewManagementTests::testTabbarContextMenu()
 
         rightVS->buildContextMenu(0, menu);
         QVERIFY(!menu.isEmpty());
+
+        // A document menu must expose exactly the entries offered by settings.
+        QStringList describedKeys;
+        for (const auto &entry : KateViewSpace::tabContextMenuDescription(mw).entries) {
+            describedKeys.push_back(entry.key);
+        }
+        QStringList constructedKeys;
+        for (auto *action : menu.actions()) {
+            if (!action->isSeparator()) {
+                constructedKeys.push_back(KateContextMenu::actionKey(action));
+            }
+        }
+        describedKeys.sort();
+        constructedKeys.sort();
+        QCOMPARE(constructedKeys, describedKeys);
+
         QVERIFY(getAction(menu, "Copy Location")->isEnabled());
         QVERIFY(getAction(menu, "Copy Filename")->isEnabled());
         QVERIFY(getAction(menu, "Rename...")->isEnabled());
@@ -892,6 +908,13 @@ void KateViewManagementTests::testTabbarContextMenu()
         QMenu menu;
         leftVS->buildContextMenu(1, menu);
         QVERIFY(!menu.isEmpty());
+        QStringList widgetKeys;
+        for (auto *action : menu.actions()) {
+            if (!action->isSeparator()) {
+                widgetKeys.push_back(KateContextMenu::actionKey(action));
+            }
+        }
+        QCOMPARE(widgetKeys, QStringList({QStringLiteral("close_tab"), QStringLiteral("close_other_tabs"), QStringLiteral("close_all_tabs")}));
         auto closeTab = getAction(menu, "Close Tab");
         QVERIFY(closeTab && closeTab->isEnabled());
         closeTab->trigger();

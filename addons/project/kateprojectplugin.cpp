@@ -10,9 +10,11 @@
 #include "kateproject.h"
 #include "kateprojectconfigpage.h"
 #include "kateprojectpluginview.h"
+#include "kateprojecttreeviewcontextmenu.h"
 #include "ktexteditor_utils.h"
 
 #include <kateapp.h>
+#include <katecontextmenu.h>
 
 #include <ktexteditor/application.h>
 #include <ktexteditor/editor.h>
@@ -138,6 +140,11 @@ KateProjectPlugin::KateProjectPlugin(QObject *parent)
     // make project plugin variables known to KTextEditor::Editor
     registerVariables();
 
+    // allow to configure the entries of the project tree context menu
+    if (auto *app = KateApp::self()) {
+        app->contextMenuManager()->registerMenu(KateProjectTreeViewContextMenu::description());
+    }
+
     // forward to meta-object system friendly version
     connect(this, &KateProjectPlugin::projectCreated, this, &KateProjectPlugin::projectAdded);
     connect(this, &KateProjectPlugin::pluginViewProjectClosing, this, &KateProjectPlugin::projectRemoved);
@@ -154,6 +161,9 @@ KateProjectPlugin::KateProjectPlugin(QObject *parent)
 KateProjectPlugin::~KateProjectPlugin()
 {
     unregisterVariables();
+    if (auto *app = KateApp::self()) {
+        app->contextMenuManager()->unregisterMenu(KateContextMenu::ProjectsMenu);
+    }
 
     for (KateProject *project : std::as_const(m_projects)) {
         delete project;

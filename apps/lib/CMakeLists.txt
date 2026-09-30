@@ -143,6 +143,7 @@ target_sources(
     kateapp.cpp
     kateconfigdialog.cpp
     kateconfigplugindialogpage.cpp
+    katecontextmenu.cpp
     katedocmanager.cpp
     katefileactions.cpp
     katemainwindow.cpp

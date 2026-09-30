@@ -354,6 +354,11 @@ KateApp *KateApp::self()
     return appSelf;
 }
 
+KateContextMenu::Manager *KateApp::contextMenuManager()
+{
+    return &m_contextMenuManager;
+}
+
 void KateApp::initPostApplicationCreation(KAboutData &aboutData)
 {
 #ifdef WITH_DBUS

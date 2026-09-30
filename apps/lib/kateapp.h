@@ -9,6 +9,7 @@
 
 #include <ktexteditor/application.h>
 
+#include "katecontextmenu.h"
 #include "katedocmanager.h"
 #include "katepluginmanager.h"
 #include "kateprivate_export.h"
@@ -198,6 +199,9 @@ public:
      *
      */
     KateStashManager *stashManager();
+
+    /** Context menu configuration, owned for the lifetime of the application. */
+    KateContextMenu::Manager *contextMenuManager();
 
     /**
      * window management
@@ -497,6 +501,9 @@ private:
      * document manager
      */
     KateDocManager m_docManager;
+
+    // Construct before the plugin manager so plugin registration remains valid during teardown.
+    KateContextMenu::Manager m_contextMenuManager;
 
     /**
      * plugin manager

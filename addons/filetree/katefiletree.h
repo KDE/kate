@@ -6,6 +6,8 @@
 
 #pragma once
 
+#include <katecontextmenu.h>
+
 #include <QIcon>
 #include <QTreeView>
 #include <QUrl>
@@ -32,6 +34,14 @@ public:
     void setModel(QAbstractItemModel *model) override;
     void setShowCloseButton(bool show);
     void setMiddleClickToClose(bool value);
+
+    /**
+     * Configurable entries of the context menu.
+     */
+    static KateContextMenu::MenuDescription contextMenuDescription();
+
+    /** Populate a context menu for the given index without showing it. */
+    void buildContextMenu(const QModelIndex &index, QMenu &menu);
 
 public Q_SLOTS:
     void slotDocumentClose();

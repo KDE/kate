@@ -12,6 +12,7 @@
 #include <ktexteditor/view.h>
 
 #include "doc_or_widget.h"
+#include "katecontextmenu.h"
 #include "kateprivate_export.h"
 #include "katetabbar.h"
 
@@ -242,6 +243,11 @@ public:
     void setScrollSyncToolButtonVisible(bool visible);
 
     void detachDocument(KTextEditor::Document *doc);
+
+    /**
+     * Configurable entries of the tab context menu, see buildContextMenu.
+     */
+    static KateContextMenu::MenuDescription tabContextMenuDescription(class KateMainWindow *mainWindow);
 
 protected:
     // DND

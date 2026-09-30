@@ -42,6 +42,8 @@ private Q_SLOTS:
     void rename_data();
     void rename();
 
+    void contextMenuEntriesDescribed();
+
 private:
     void walkTree(KateFileTreeModel &model, const QModelIndex &i, ResultNode &node);
 };

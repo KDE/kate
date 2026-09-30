@@ -11,6 +11,7 @@
 #include "katefiletreeconfigpage.h"
 #include "katefiletreemodel.h"
 #include "katefiletreeproxymodel.h"
+#include <kateapp.h>
 
 #include <ktexteditor/application.h>
 #include <ktexteditor/view.h>
@@ -40,10 +41,17 @@ Q_LOGGING_CATEGORY(FILETREE, "kate-filetree", QtWarningMsg)
 KateFileTreePlugin::KateFileTreePlugin(QObject *parent)
     : KTextEditor::Plugin(parent)
 {
+    // allow to configure the entries of the context menu
+    if (auto *app = KateApp::self()) {
+        app->contextMenuManager()->registerMenu(KateFileTree::contextMenuDescription());
+    }
 }
 
 KateFileTreePlugin::~KateFileTreePlugin()
 {
+    if (auto *app = KateApp::self()) {
+        app->contextMenuManager()->unregisterMenu(KateContextMenu::DocumentsMenu);
+    }
     m_settings.save();
 }
 

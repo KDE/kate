@@ -16,6 +16,7 @@
 #include "kateprojectplugin.h"
 #include "kateprojectpluginview.h"
 #include "kateprojectviewtree.h"
+#include <kateapp.h>
 
 #include <KAuthorized>
 #include <KIO/OpenFileManagerWindowJob>
@@ -34,8 +35,8 @@
 #include <QDesktopServices>
 #include <QDir>
 #include <QFileInfo>
-#include <QIcon>
 #include <QFutureWatcher>
+#include <QIcon>
 #include <QInputDialog>
 #include <QMenu>
 #include <QMessageBox>
@@ -112,41 +113,49 @@ void KateProjectTreeViewContextMenu::exec(const QString &filename, const QModelI
      * Create context menu
      */
     QMenu menu(parent);
+    const auto menuDescription = description();
 
     /**
      * Copy Path, always available, put that to the top
      */
-    QAction *copyAction = menu.addAction(QIcon::fromTheme(QStringLiteral("edit-copy-path")), i18n("Copy Location"));
+    QAction *copyAction = menuDescription.createAction(QStringLiteral("copy_location"), &menu);
+    menu.addAction(copyAction);
 
     const bool isRootDirectory = !index.isValid();
 
     QAction *addFile = nullptr;
     QAction *addFolder = nullptr;
     if (isRootDirectory || index.data(KateProjectItem::TypeRole).toInt() == KateProjectItem::Directory) {
-        addFile = menu.addAction(QIcon::fromTheme(QStringLiteral("document-new")), i18n("New File…"));
-        addFolder = menu.addAction(QIcon::fromTheme(QStringLiteral("folder-new")), i18n("New Folder…"));
+        addFile = menuDescription.createAction(QStringLiteral("new_file"), &menu);
+        addFolder = menuDescription.createAction(QStringLiteral("new_folder"), &menu);
+        menu.addAction(addFile);
+        menu.addAction(addFolder);
     }
 
     // we can ATM only handle file renames
     QAction *rename = nullptr;
     QAction *fileDelete = nullptr;
     if (index.data(KateProjectItem::TypeRole).toInt() == KateProjectItem::File) {
-        rename = menu.addAction(QIcon::fromTheme(QStringLiteral("edit-rename")), i18n("&Rename"));
+        rename = menuDescription.createAction(QStringLiteral("rename"), &menu);
+        menu.addAction(rename);
     }
 
     // allowing to delete the entire project root seems stupid :)
     if (filename != parent->project()->baseDir()) {
-        fileDelete = menu.addAction(QIcon::fromTheme(QStringLiteral("delete")), i18n("Delete"));
+        fileDelete = menuDescription.createAction(QStringLiteral("delete"), &menu);
+        menu.addAction(fileDelete);
     }
 
     /**
      * File Properties Dialog
      */
-    auto filePropertiesAction = menu.addAction(QIcon::fromTheme(QStringLiteral("dialog-object-properties")), i18n("Properties"));
+    auto filePropertiesAction = menuDescription.createAction(QStringLiteral("properties"), &menu);
+    menu.addAction(filePropertiesAction);
 
     QUrl url = QUrl::fromLocalFile(filename);
     menu.addSeparator();
-    QMenu *openWithMenu = menu.addMenu(QIcon::fromTheme(QStringLiteral("system-run")), i18n("Open With"));
+    QMenu *openWithMenu = menuDescription.createMenu(QStringLiteral("open_with"), &menu);
+    menu.addMenu(openWithMenu);
     KateFileActions::prepareOpenWithMenu(url, openWithMenu);
     openWithMenu->setEnabled(!openWithMenu->isEmpty());
 
@@ -154,7 +163,9 @@ void KateProjectTreeViewContextMenu::exec(const QString &filename, const QModelI
      * Open external terminal here
      */
     if (KateProjectInfoViewTerminal::isLoadable() && KAuthorized::authorize(QStringLiteral("shell_access"))) {
-        menu.addAction(QIcon::fromTheme(QStringLiteral("terminal")), i18n("Open Internal Terminal Here"), parent, [parent, &filename]() {
+        QAction *internalTerminal = menuDescription.createAction(QStringLiteral("open_internal_terminal"), &menu);
+        menu.addAction(internalTerminal);
+        QObject::connect(internalTerminal, &QAction::triggered, parent, [parent, &filename]() {
             QFileInfo checkFile(filename);
             if (checkFile.isFile()) {
                 parent->openTerminal(checkFile.absolutePath());
@@ -166,13 +177,15 @@ void KateProjectTreeViewContextMenu::exec(const QString &filename, const QModelI
 
     QAction *terminal = nullptr;
     if (KAuthorized::authorize(QStringLiteral("shell_access"))) {
-        terminal = menu.addAction(QIcon::fromTheme(QStringLiteral("utilities-terminal")), i18n("Open External Terminal Here"));
+        terminal = menuDescription.createAction(QStringLiteral("open_external_terminal"), &menu);
+        menu.addAction(terminal);
     }
 
     /**
      * Open Containing folder
      */
-    auto openContaingFolderAction = menu.addAction(QIcon::fromTheme(QStringLiteral("document-open-folder")), i18n("&Open Containing Folder"));
+    auto openContaingFolderAction = menuDescription.createAction(QStringLiteral("open_containing_folder"), &menu);
+    menu.addAction(openContaingFolderAction);
 
     /**
      * Git history
@@ -181,12 +194,13 @@ void KateProjectTreeViewContextMenu::exec(const QString &filename, const QModelI
     QMenu gitMenu; // must live as long as the maybe filled menu items should live
     if (GitUtils::isGitRepo(QFileInfo(filename).absolutePath())) {
         menu.addSeparator();
-        fileHistory = menu.addAction(i18n("Show Git History"));
-        fileHistory->setIcon(QIcon::fromTheme(QStringLiteral("view-history")));
+        fileHistory = menuDescription.createAction(QStringLiteral("show_git_history"), &menu);
+        menu.addAction(fileHistory);
     }
 
     if (QFileInfo(filename).isFile()) {
-        QMenu *hostingMenu = menu.addMenu(QIcon::fromTheme(QStringLiteral("vcs-branch")), i18n("Git Hosting"));
+        QMenu *hostingMenu = menuDescription.createMenu(QStringLiteral("git_hosting"), &menu);
+        menu.addMenu(hostingMenu);
         QAction *detectingAction = hostingMenu->addAction(i18n("Detecting Git hosting service…"));
         detectingAction->setEnabled(false);
 
@@ -221,13 +235,15 @@ void KateProjectTreeViewContextMenu::exec(const QString &filename, const QModelI
         QMetaObject::invokeMethod(externaltoolsplugin, "externalToolsForDocumentAction", Q_RETURN_ARG(QAction *, a), doc);
         if (a) {
             a->setParent(&menu);
+            KateContextMenu::setActionKey(a, QStringLiteral("external_tools"));
             menu.addAction(a);
         }
     }
 
     const int itemType = isRootDirectory ? KateProjectItem::Project : index.data(KateProjectItem::TypeRole).toInt();
-    Q_EMIT parent->m_pluginView->projectTreeContextMenuAboutToShow(
-        &menu, QFileInfo(filename).absoluteFilePath(), parent->project()->baseDir(), itemType);
+    Q_EMIT parent->m_pluginView->projectTreeContextMenuAboutToShow(&menu, QFileInfo(filename).absoluteFilePath(), parent->project()->baseDir(), itemType);
+
+    KateContextMenu::Manager::applyHiddenActions(&menu, KateContextMenu::ProjectsMenu);
 
     /**
      * run menu and handle the triggered action
@@ -290,4 +306,29 @@ void KateProjectTreeViewContextMenu::exec(const QString &filename, const QModelI
             // One of the git actions was triggered
         }
     }
+}
+
+KateContextMenu::MenuDescription KateProjectTreeViewContextMenu::description()
+{
+    return {
+        .id = KateContextMenu::ProjectsMenu,
+        .name = i18n("Projects"),
+        .iconName = QStringLiteral("project-open"),
+        .entries =
+            {
+                {QStringLiteral("copy_location"), i18n("Copy Location"), QStringLiteral("edit-copy-path")},
+                {QStringLiteral("new_file"), i18n("New File…"), QStringLiteral("document-new")},
+                {QStringLiteral("new_folder"), i18n("New Folder…"), QStringLiteral("folder-new")},
+                {QStringLiteral("rename"), i18n("&Rename"), QStringLiteral("edit-rename")},
+                {QStringLiteral("delete"), i18n("Delete"), QStringLiteral("delete")},
+                {QStringLiteral("properties"), i18n("Properties"), QStringLiteral("dialog-object-properties")},
+                {QStringLiteral("open_with"), i18n("Open With"), QStringLiteral("system-run")},
+                {QStringLiteral("open_internal_terminal"), i18n("Open Internal Terminal Here"), QStringLiteral("terminal")},
+                {QStringLiteral("open_external_terminal"), i18n("Open External Terminal Here"), QStringLiteral("utilities-terminal")},
+                {QStringLiteral("open_containing_folder"), i18n("&Open Containing Folder"), QStringLiteral("document-open-folder")},
+                {QStringLiteral("show_git_history"), i18n("Show Git History"), QStringLiteral("view-history")},
+                {QStringLiteral("git_hosting"), i18n("Git Hosting"), QStringLiteral("vcs-branch")},
+                {QStringLiteral("external_tools"), i18n("External Tools"), QStringLiteral("system-run")},
+            },
+    };
 }

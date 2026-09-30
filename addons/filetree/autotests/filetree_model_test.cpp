@@ -4,11 +4,18 @@
  */
 #include "filetree_model_test.h"
 
+#include "katefiletree.h"
 #include "katefiletreemodel.h"
+#include "katefiletreeproxymodel.h"
 
 #include "document_dummy.h"
 
+#include <KTextEditor/MainWindow>
+
 #include <QAbstractItemModelTester>
+#include <QAction>
+#include <QMenu>
+#include <QSet>
 #include <QTest>
 
 QTEST_MAIN(FileTreeModelTest)
@@ -595,4 +602,56 @@ void FileTreeModelTest::rename()
     qDeleteAll(documents);
 }
 
+/**
+ * Stands in for the Kate main window, with an External Tools plugin offering an action for documents.
+ */
+class FakeMainWindow : public QObject
+{
+    Q_OBJECT
+
+public Q_SLOTS:
+    QObject *pluginView(const QString &name)
+    {
+        return name == QStringLiteral("externaltoolsplugin") ? this : nullptr;
+    }
+
+    QAction *externalToolsForDocumentAction(KTextEditor::Document *)
+    {
+        return new QAction(QStringLiteral("External Tools"));
+    }
+};
+
+void FileTreeModelTest::contextMenuEntriesDescribed()
+{
+    FakeMainWindow fakeMainWindow;
+    KTextEditor::MainWindow mainWindow(&fakeMainWindow);
+    DummyDocument document("file:///context-menu-test/document.txt");
+    KateFileTreeModel model(nullptr, nullptr);
+    model.documentOpened(&document);
+    KateFileTreeProxyModel proxy;
+    proxy.setSourceModel(&model);
+    KateFileTree tree(&mainWindow, nullptr);
+    tree.setModel(&proxy);
+
+    // a local document and its folder show all entries, each one must be configurable
+    QSet<QString> shown;
+    const QModelIndex documentIndex = proxy.mapFromSource(model.docIndex(&document));
+    for (const auto &index : {documentIndex, documentIndex.parent()}) {
+        QMenu menu;
+        tree.buildContextMenu(index, menu);
+        for (const auto *action : menu.actions()) {
+            if (!action->isSeparator()) {
+                shown.insert(KateContextMenu::actionKey(action));
+            }
+        }
+    }
+
+    QSet<QString> described;
+    for (const auto &entry : KateFileTree::contextMenuDescription().entries) {
+        described.insert(entry.key);
+    }
+    QCOMPARE(shown, described);
+}
+
+#include "filetree_model_test.moc"
 #include "moc_filetree_model_test.cpp"

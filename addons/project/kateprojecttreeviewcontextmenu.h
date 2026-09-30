@@ -7,6 +7,8 @@
 
 #pragma once
 
+#include <katecontextmenu.h>
+
 #include <QPoint>
 #include <QString>
 
@@ -21,4 +23,9 @@ public:
      * @return project
      */
     static void exec(const QString &filename, const QModelIndex &index, const QPoint &pos, KateProjectViewTree *parent);
+
+    /**
+     * Configurable entries of the context menu.
+     */
+    static KateContextMenu::MenuDescription description();
 };

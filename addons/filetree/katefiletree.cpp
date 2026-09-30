@@ -206,7 +206,7 @@ QAction *KateFileTree::setupOption(QActionGroup *group,
                                    const Func &slot,
                                    Qt::CheckState checked /* = Qt::Unchecked */)
 {
-    auto *new_action = new QAction(icon, text, this);
+    auto *new_action = new QAction(icon, text, group);
     new_action->setWhatsThis(whatsThis);
     new_action->setActionGroup(group);
     new_action->setCheckable(true);
@@ -294,9 +294,54 @@ void KateFileTree::mouseClicked(const QModelIndex &index)
     }
 }
 
+KateContextMenu::MenuDescription KateFileTree::contextMenuDescription()
+{
+    return {
+        .id = KateContextMenu::DocumentsMenu,
+        .name = i18n("Documents"),
+        .iconName = QStringLiteral("folder-documents-symbolic"),
+        .entries =
+            {
+                {QStringLiteral("open_with"), i18nc("@action:inmenu", "Open With"), QStringLiteral("system-run")},
+                {QStringLiteral("open"), i18n("Open..."), {}},
+                {QStringLiteral("copy_location"), i18nc("@action:inmenu", "Copy Location"), QStringLiteral("edit-copy-path")},
+                {QStringLiteral("rename"), i18nc("@action:inmenu", "Rename..."), QStringLiteral("edit-rename")},
+                {QStringLiteral("delete"), i18nc("@action:inmenu", "Delete"), QStringLiteral("edit-delete")},
+                {QStringLiteral("reload"), i18nc("@action:inmenu", "Reloa&d"), QStringLiteral("view-refresh")},
+                {QStringLiteral("show_git_history"), i18n("Show Git History"), QStringLiteral("view-history")},
+                {QStringLiteral("pin_document"), i18n("Pin/Unpin Document"), QStringLiteral("pin")},
+                {QStringLiteral("external_tools"), i18n("External Tools"), QStringLiteral("system-run")},
+                {QStringLiteral("open_containing_folder"), i18nc("@action:inmenu", "Open Containing Folder"), QStringLiteral("document-open-folder")},
+                {QStringLiteral("close"), i18nc("@action:inmenu", "Close"), QStringLiteral("document-close")},
+                {QStringLiteral("close_other"), i18nc("@action:inmenu", "Close Other"), QStringLiteral("document-close")},
+                {QStringLiteral("print"), i18n("Print"), QStringLiteral("document-print")},
+                {QStringLiteral("print_preview"), i18n("Print Preview"), QStringLiteral("document-print-preview")},
+                {QStringLiteral("expand_recursively"), i18nc("@action:inmenu", "Expand Recursively"), QStringLiteral("view-list-tree")},
+                {QStringLiteral("collapse_recursively"), i18nc("@action:inmenu", "Collapse Recursively"), QStringLiteral("view-list-tree")},
+                {QStringLiteral("view_mode"), i18nc("@action:inmenu", "View Mode"), {}},
+                {QStringLiteral("sort_by"), i18nc("@action:inmenu", "Sort By"), QStringLiteral("view-sort")},
+                {QStringLiteral("clear_history"), i18nc("@action:inmenu", "Clear History"), QStringLiteral("edit-clear-history")},
+            },
+    };
+}
+
 void KateFileTree::contextMenuEvent(QContextMenuEvent *event)
 {
-    m_indexContextMenu = indexAt(event->pos());
+    QMenu menu(this);
+    buildContextMenu(indexAt(event->pos()), menu);
+    KateContextMenu::Manager::applyHiddenActions(&menu, KateContextMenu::DocumentsMenu);
+    menu.exec(viewport()->mapToGlobal(event->pos()));
+
+    if (m_previouslySelected.isValid()) {
+        selectionModel()->setCurrentIndex(m_previouslySelected, QItemSelectionModel::ClearAndSelect | QItemSelectionModel::Rows);
+    }
+
+    event->accept();
+}
+
+void KateFileTree::buildContextMenu(const QModelIndex &index, QMenu &menu)
+{
+    m_indexContextMenu = index;
     if (m_indexContextMenu.isValid()) {
         selectionModel()->setCurrentIndex(m_indexContextMenu, QItemSelectionModel::ClearAndSelect | QItemSelectionModel::Rows);
     }
@@ -307,12 +352,20 @@ void KateFileTree::contextMenuEvent(QContextMenuEvent *event)
     bool isWidgetDir = m_proxyModel->isWidgetDir(m_indexContextMenu);
     bool isWidget = m_indexContextMenu.data(KateFileTreeModel::WidgetRole).value<QWidget *>() != nullptr;
 
+    const auto description = contextMenuDescription();
+    const auto addAction = [this, &description, &menu](const QString &key, Func slot, const QString &whatsThis) {
+        QAction *action = description.createAction(key, &menu);
+        connect(action, &QAction::triggered, this, slot);
+        action->setWhatsThis(whatsThis);
+        return action;
+    };
+
     // File open action
     // shown only if the current index is a directory or a doc
     // opens the file dialog in the parent directory of the doc or the selected dir
     QAction *fileOpen = nullptr;
     if (isDir || doc) {
-        fileOpen = new QAction(i18n("Open..."));
+        fileOpen = description.createAction(QStringLiteral("open"), &menu);
         auto path = m_indexContextMenu.data(KateFileTreeModel::PathRole).value<QString>();
         connect(fileOpen, &QAction::triggered, this, [this, path, isDir, doc] {
             const auto startUrl = isDir ? QUrl::fromLocalFile(QDir(path).absolutePath()) : doc->url();
@@ -323,52 +376,31 @@ void KateFileTree::contextMenuEvent(QContextMenuEvent *event)
         });
     }
 
-    auto filelistReloadDocument = new QAction(QIcon::fromTheme(QStringLiteral("view-refresh")), i18nc("@action:inmenu", "Reloa&d"), this);
-    connect(filelistReloadDocument, &QAction::triggered, this, &KateFileTree::slotDocumentReload);
-    filelistReloadDocument->setWhatsThis(i18n("Reload selected document(s) from disk."));
-
-    auto filelistCloseDocument = new QAction(QIcon::fromTheme(QStringLiteral("document-close")), i18nc("@action:inmenu", "Close"), this);
-    connect(filelistCloseDocument, &QAction::triggered, this, &KateFileTree::slotDocumentClose);
-    filelistCloseDocument->setWhatsThis(i18n("Close the current document."));
-
-    auto filelistExpandRecursive = new QAction(QIcon::fromTheme(QStringLiteral("view-list-tree")), i18nc("@action:inmenu", "Expand Recursively"), this);
-    connect(filelistExpandRecursive, &QAction::triggered, this, &KateFileTree::slotExpandRecursive);
-    filelistExpandRecursive->setWhatsThis(i18n("Expand the file list sub tree recursively."));
-
-    auto filelistCollapseRecursive = new QAction(QIcon::fromTheme(QStringLiteral("view-list-tree")), i18nc("@action:inmenu", "Collapse Recursively"), this);
-    connect(filelistCollapseRecursive, &QAction::triggered, this, &KateFileTree::slotCollapseRecursive);
-    filelistCollapseRecursive->setWhatsThis(i18n("Collapse the file list sub tree recursively."));
-
-    auto filelistCloseOtherDocument = new QAction(QIcon::fromTheme(QStringLiteral("document-close")), i18nc("@action:inmenu", "Close Other"), this);
-    connect(filelistCloseOtherDocument, &QAction::triggered, this, &KateFileTree::slotDocumentCloseOther);
-    filelistCloseOtherDocument->setWhatsThis(i18n("Close other documents in this folder."));
-
+    auto filelistReloadDocument = addAction(QStringLiteral("reload"), &KateFileTree::slotDocumentReload, i18n("Reload selected document(s) from disk."));
+    auto filelistCloseDocument = addAction(QStringLiteral("close"), &KateFileTree::slotDocumentClose, i18n("Close the current document."));
+    auto filelistExpandRecursive =
+        addAction(QStringLiteral("expand_recursively"), &KateFileTree::slotExpandRecursive, i18n("Expand the file list sub tree recursively."));
+    auto filelistCollapseRecursive =
+        addAction(QStringLiteral("collapse_recursively"), &KateFileTree::slotCollapseRecursive, i18n("Collapse the file list sub tree recursively."));
+    auto filelistCloseOtherDocument =
+        addAction(QStringLiteral("close_other"), &KateFileTree::slotDocumentCloseOther, i18n("Close other documents in this folder."));
     auto filelistOpenContainingFolder =
-        new QAction(QIcon::fromTheme(QStringLiteral("document-open-folder")), i18nc("@action:inmenu", "Open Containing Folder"), this);
-    connect(filelistOpenContainingFolder, &QAction::triggered, this, &KateFileTree::slotOpenContainingFolder);
-    filelistOpenContainingFolder->setWhatsThis(i18n("Open the folder this file is located in."));
+        addAction(QStringLiteral("open_containing_folder"), &KateFileTree::slotOpenContainingFolder, i18n("Open the folder this file is located in."));
+    auto filelistCopyFilename = addAction(QStringLiteral("copy_location"), &KateFileTree::slotCopyFilename, i18n("Copy path and filename to the clipboard."));
+    auto filelistRenameFile = addAction(QStringLiteral("rename"), &KateFileTree::slotRenameFile, i18n("Rename the selected file."));
+    auto filelistDeleteDocument = addAction(QStringLiteral("delete"), &KateFileTree::slotDocumentDelete, i18n("Close and delete selected file from storage."));
 
-    auto filelistCopyFilename = new QAction(QIcon::fromTheme(QStringLiteral("edit-copy-path")), i18nc("@action:inmenu", "Copy Location"), this);
-    connect(filelistCopyFilename, &QAction::triggered, this, &KateFileTree::slotCopyFilename);
-    filelistCopyFilename->setWhatsThis(i18n("Copy path and filename to the clipboard."));
-
-    auto filelistRenameFile = new QAction(QIcon::fromTheme(QStringLiteral("edit-rename")), i18nc("@action:inmenu", "Rename..."), this);
-    connect(filelistRenameFile, &QAction::triggered, this, &KateFileTree::slotRenameFile);
-    filelistRenameFile->setWhatsThis(i18n("Rename the selected file."));
-
-    auto filelistPrintDocument = KStandardAction::print(this, &KateFileTree::slotPrintDocument, this);
+    // the standard actions keep their own text and icon
+    auto filelistPrintDocument = KateContextMenu::setActionKey(KStandardAction::print(this, &KateFileTree::slotPrintDocument, &menu), QStringLiteral("print"));
     filelistPrintDocument->setWhatsThis(i18n("Print selected document."));
 
-    auto filelistPrintDocumentPreview = KStandardAction::printPreview(this, &KateFileTree::slotPrintDocumentPreview, this);
+    auto filelistPrintDocumentPreview =
+        KateContextMenu::setActionKey(KStandardAction::printPreview(this, &KateFileTree::slotPrintDocumentPreview, &menu), QStringLiteral("print_preview"));
     filelistPrintDocumentPreview->setWhatsThis(i18n("Show print preview of current document"));
-
-    auto filelistDeleteDocument = new QAction(QIcon::fromTheme(QStringLiteral("edit-delete")), i18nc("@action:inmenu", "Delete"), this);
-    connect(filelistDeleteDocument, &QAction::triggered, this, &KateFileTree::slotDocumentDelete);
-    filelistDeleteDocument->setWhatsThis(i18n("Close and delete selected file from storage."));
 
     // setup context menu action groups
 
-    auto *modeGroup = new QActionGroup(this);
+    auto *modeGroup = new QActionGroup(&menu);
 
     auto treeModeAction = setupOption(modeGroup,
                                       QIcon::fromTheme(QStringLiteral("view-list-tree")),
@@ -383,7 +415,7 @@ void KateFileTree::contextMenuEvent(QContextMenuEvent *event)
                                       i18n("Set view style to List Mode"),
                                       &KateFileTree::slotListMode);
 
-    auto *sortGroup = new QActionGroup(this);
+    auto *sortGroup = new QActionGroup(&menu);
 
     auto sortByFile = setupOption(sortGroup,
                                   QIcon(),
@@ -401,7 +433,7 @@ void KateFileTree::contextMenuEvent(QContextMenuEvent *event)
                                           i18n("Sort by Opening Order"),
                                           &KateFileTree::slotSortOpeningOrder);
 
-    auto customSorting = new QAction(QIcon(), i18n("Custom Sorting"), this);
+    auto customSorting = new QAction(QIcon(), i18n("Custom Sorting"), sortGroup);
     customSorting->setCheckable(true);
     customSorting->setActionGroup(sortGroup);
     connect(customSorting, &QAction::triggered, this, [this] {
@@ -418,15 +450,12 @@ void KateFileTree::contextMenuEvent(QContextMenuEvent *event)
     sortByOpeningOrder->setChecked(sortRole == KateFileTreeModel::OpeningOrderRole);
     customSorting->setChecked(sortRole == CustomSorting);
 
-    auto resetHistory = new QAction(QIcon::fromTheme(QStringLiteral("edit-clear-history")), i18nc("@action:inmenu", "Clear History"), this);
-    connect(resetHistory, &QAction::triggered, this, &KateFileTree::slotResetHistory);
-    resetHistory->setWhatsThis(i18n("Clear edit/view history."));
+    auto resetHistory = addAction(QStringLiteral("clear_history"), &KateFileTree::slotResetHistory, i18n("Clear edit/view history."));
 
-    QMenu menu(this);
     if (doc) {
         if (doc->url().isValid()) {
-            QMenu *openWithMenu = menu.addMenu(i18nc("@action:inmenu", "Open With"));
-            openWithMenu->setIcon(QIcon::fromTheme(QStringLiteral("system-run")));
+            QMenu *openWithMenu = description.createMenu(QStringLiteral("open_with"), &menu);
+            menu.addMenu(openWithMenu);
             connect(openWithMenu, &QMenu::aboutToShow, this, [this, openWithMenu]() {
                 slotFixOpenWithMenu(openWithMenu);
             });
@@ -442,8 +471,8 @@ void KateFileTree::contextMenuEvent(QContextMenuEvent *event)
 
             if (doc->url().isLocalFile()) {
                 {
-                    auto a = menu.addAction(i18n("Show Git History"));
-                    a->setIcon(QIcon::fromTheme(QStringLiteral("view-history")));
+                    auto a = description.createAction(QStringLiteral("show_git_history"), &menu);
+                    menu.addAction(a);
                     connect(a, &QAction::triggered, this, [doc] {
                         auto url = doc->url();
                         if (url.isValid() && url.isLocalFile()) {
@@ -452,12 +481,14 @@ void KateFileTree::contextMenuEvent(QContextMenuEvent *event)
                     });
                 }
 
-                QAction *pinAction;
+                QAction *pinAction = description.createAction(QStringLiteral("pin_document"), &menu);
                 if (Utils::isDocumentPinned(doc)) {
-                    pinAction = menu.addAction(QIcon::fromTheme(QStringLiteral("window-unpin")), i18n("Unpin Document"));
+                    pinAction->setIcon(QIcon::fromTheme(QStringLiteral("window-unpin")));
+                    pinAction->setText(i18n("Unpin Document"));
                 } else {
-                    pinAction = menu.addAction(QIcon::fromTheme(QStringLiteral("pin")), i18n("Pin Document"));
+                    pinAction->setText(i18n("Pin Document"));
                 }
+                menu.addAction(pinAction);
                 connect(pinAction, &QAction::triggered, this, [doc] {
                     Utils::togglePinDocument(doc);
                 });
@@ -468,6 +499,7 @@ void KateFileTree::contextMenuEvent(QContextMenuEvent *event)
                     QMetaObject::invokeMethod(externaltoolsplugin, "externalToolsForDocumentAction", Q_RETURN_ARG(QAction *, a), doc);
                     if (a) {
                         a->setParent(&menu);
+                        KateContextMenu::setActionKey(a, QStringLiteral("external_tools"));
                         menu.addAction(a);
                     }
                 }
@@ -504,11 +536,13 @@ void KateFileTree::contextMenuEvent(QContextMenuEvent *event)
     }
 
     menu.addSeparator();
-    QMenu *view_menu = menu.addMenu(i18nc("@action:inmenu", "View Mode"));
+    QMenu *view_menu = description.createMenu(QStringLiteral("view_mode"), &menu);
+    menu.addMenu(view_menu);
     view_menu->addAction(treeModeAction);
     view_menu->addAction(listModeAction);
 
-    QMenu *sort_menu = menu.addMenu(QIcon::fromTheme(QStringLiteral("view-sort")), i18nc("@action:inmenu", "Sort By"));
+    QMenu *sort_menu = description.createMenu(QStringLiteral("sort_by"), &menu);
+    menu.addMenu(sort_menu);
     sort_menu->addAction(sortByFile);
     sort_menu->addAction(sortByPath);
     sort_menu->addAction(sortByOpeningOrder);
@@ -519,14 +553,6 @@ void KateFileTree::contextMenuEvent(QContextMenuEvent *event)
     if (m_sourceModel->shadingEnabled()) {
         menu.addAction(resetHistory);
     }
-
-    menu.exec(viewport()->mapToGlobal(event->pos()));
-
-    if (m_previouslySelected.isValid()) {
-        selectionModel()->setCurrentIndex(m_previouslySelected, QItemSelectionModel::ClearAndSelect | QItemSelectionModel::Rows);
-    }
-
-    event->accept();
 }
 
 bool KateFileTree::eventFilter(QObject *o, QEvent *e)

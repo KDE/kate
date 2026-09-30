@@ -38,6 +38,7 @@ kate_executable_tests(
     file_history_tests
     exec_tests
     diagnostic_inline_notes_test
+    context_menu_config_test
 )
 
 # expects some Linux specific idioms

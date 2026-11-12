@@ -57,13 +57,16 @@ enum class LSPDocumentSyncKind {
     Incremental = 2
 };
 
+Q_DECLARE_FLAGS(LSPDocumentSyncKinds, LSPDocumentSyncKind)
+Q_DECLARE_OPERATORS_FOR_FLAGS(LSPDocumentSyncKinds)
+
 struct LSPSaveOptions {
     bool includeText = false;
 };
 
 // only used parts for now
 struct LSPTextDocumentSyncOptions {
-    LSPDocumentSyncKind change = LSPDocumentSyncKind::None;
+    LSPDocumentSyncKinds change = LSPDocumentSyncKind::None;
     std::optional<LSPSaveOptions> save;
 };
 
@@ -96,6 +99,15 @@ struct LSPWorkspaceFoldersServerCapabilities {
     bool changeNotifications = false;
 };
 
+enum class LSPExtension {
+    None = 0x0,
+    Clangd = 0x1,
+    RustAnalyzer = 0x2
+};
+
+Q_DECLARE_FLAGS(LSPExtensions, LSPExtension)
+Q_DECLARE_OPERATORS_FOR_FLAGS(LSPExtensions)
+
 struct LSPServerCapabilities {
     LSPTextDocumentSyncOptions textDocumentSync;
     bool hoverProvider = false;
@@ -122,6 +134,8 @@ struct LSPServerCapabilities {
     bool selectionRangeProvider = false;
     bool inlayHintProvider = false;
     bool diagnosticProvider = false;
+    bool workspaceSymbolProvider = false;
+    LSPExtensions extensions = LSPExtension::None;
 };
 
 enum class LSPMarkupKind {
@@ -241,6 +255,11 @@ struct LSPSelectionRange {
     std::shared_ptr<LSPSelectionRange> parent;
 };
 
+struct Parcel {
+    int providerId = 0;
+    int batch = 0;
+};
+
 enum class LSPCompletionItemKind {
     Text = 1,
     Method = 2,
@@ -283,6 +302,9 @@ struct LSPCompletionItem {
     // We still read it so that it can be used with completionItem/resolve
     LSPTextEdit textEdit;
     QByteArray data;
+
+    // kate
+    mutable Parcel _parcel;
 };
 
 struct LSPParameterInformation {
@@ -317,7 +339,9 @@ using LSPDiagnosticRelatedInformation = DiagnosticRelatedInformation;
 
 using LSPDiagnostic = Diagnostic;
 
-using LSPPublishDiagnosticsParams = FileDiagnostics;
+struct LSPPublishDiagnosticsParams : FileDiagnostics {
+    int version;
+};
 
 enum class LSPPullDiagnosticKind {
     Full,
@@ -328,6 +352,8 @@ struct LSPPullDiagnosticParams {
     LSPPullDiagnosticKind kind;
     QString resultId;
     QList<Diagnostic> items;
+
+    mutable int _batch = 0;
 };
 
 enum class LSPMessageType {
@@ -399,6 +425,9 @@ struct LSPCommand {
     QString command;
     // pretty opaque
     QByteArray arguments;
+
+    // kate
+    mutable Parcel _parcel;
 };
 
 struct LSPTextDocumentEdit {
@@ -445,6 +474,9 @@ struct LSPSemanticTokensDelta {
     QString resultId;
     std::vector<LSPSemanticTokensEdit> edits;
     std::vector<uint32_t> data;
+
+    // kate
+    mutable Parcel _parcel;
 };
 
 struct LSPExpandedMacro {

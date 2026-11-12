@@ -4,7 +4,7 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 #include "gotosymboldialog.h"
-#include "lspclientserver.h"
+#include "lspproxyserver.h"
 
 #include <KLocalizedString>
 #include <KSyntaxHighlighting/Theme>
@@ -148,7 +148,7 @@ private:
     QFont monoFont;
 };
 
-GotoSymbolHUDDialog::GotoSymbolHUDDialog(KTextEditor::MainWindow *mainWindow, std::shared_ptr<LSPClientServer> server)
+GotoSymbolHUDDialog::GotoSymbolHUDDialog(KTextEditor::MainWindow *mainWindow, std::shared_ptr<LSPProxyServer> server)
     : HUDDialog(mainWindow->window())
     , m_model(new QStandardItemModel(this))
     , m_mainWindow(mainWindow)

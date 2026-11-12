@@ -951,7 +951,8 @@ void DiagnosticsView::onDiagnosticsAdded(const FileDiagnostics &diagnostics)
         }
 
         // Remove old diagnostics of this provider
-        if (!provider->m_persistentDiagnostics) {
+        // If it is a new batch from the same provider, do not clear
+        if (!provider->m_persistentDiagnostics && (diagnostics.batch == 0)) {
             int removedCount = topItem->removeItemsForProvider(provider);
             m_diagnosticsCount -= removedCount;
         }

@@ -6,7 +6,6 @@
 
 #pragma once
 
-#include "lspclientserver.h"
 #include "lspclientservermanager.h"
 
 #include <KTextEditor/CodeCompletionModel>
@@ -27,7 +26,7 @@ public:
     {
     }
 
-    virtual void setServer(std::shared_ptr<LSPClientServer> server) = 0;
+    virtual void setServer(std::shared_ptr<LSPProxyServer> server) = 0;
     virtual void setSelectedDocumentation(bool) = 0;
     virtual void setSignatureHelp(bool) = 0;
     virtual void setCompleteParens(bool) = 0;

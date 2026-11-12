@@ -8,7 +8,7 @@
 #pragma once
 
 class LSPClientServerManager;
-class LSPClientServer;
+class LSPProxyServer;
 
 #include <QObject>
 #include <memory>
@@ -29,7 +29,7 @@ public:
     {
     }
 
-    virtual void setServer(std::shared_ptr<LSPClientServer> server) = 0;
+    virtual void setServer(std::shared_ptr<LSPProxyServer> server) = 0;
 
     // support additional parameters besides the usual interface signature
     virtual QString showTextHint(KTextEditor::View *view, const KTextEditor::Cursor &position, bool manual) = 0;

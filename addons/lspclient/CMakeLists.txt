@@ -26,6 +26,7 @@ target_sources(
     lspclientplugin.cpp
     lspclientpluginview.cpp
     lspclientserver.cpp
+    lspproxyserver.cpp
     lspclientservermanager.cpp
     lspclientsymbolhighlighter.cpp
     lspclientsymbolview.cpp

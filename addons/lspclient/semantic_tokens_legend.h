@@ -60,7 +60,7 @@ public:
 
 private:
     Q_SLOT void themeChange(KTextEditor::Editor *e);
-    void refresh(const std::vector<TokenType> &m_tokenTypes);
+    void refresh(const std::vector<TokenType> &tokenTypes);
 
     std::vector<KTextEditor::Attribute::Ptr> sharedAttrs;
     KTextEditor::Attribute::Ptr fixedAttrs[7];

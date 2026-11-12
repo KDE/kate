@@ -6,7 +6,7 @@
 
 #pragma once
 
-#include "lspclientserver.h"
+#include "lspproxyserver.h"
 
 #include <KTextEditor/Attribute>
 
@@ -26,7 +26,7 @@ class LSPClientSymbolHighlighter : public QObject
 public:
     explicit LSPClientSymbolHighlighter(std::shared_ptr<LSPClientServerManager> serverManager, KActionCollection *actions);
 
-    void attach(KTextEditor::View *view, std::shared_ptr<LSPClientServer> server);
+    void attach(KTextEditor::View *view, std::shared_ptr<LSPProxyServer> server);
 
 private:
     using MovingRangeList = std::vector<std::unique_ptr<KTextEditor::MovingRange>>;
@@ -51,7 +51,7 @@ private:
     QAction *m_prevSymbolHighlight;
 
     QPointer<KTextEditor::View> m_currentView;
-    std::shared_ptr<LSPClientServer> m_currentServer;
+    std::shared_ptr<LSPProxyServer> m_currentServer;
 
     KTextEditor::Range m_currentWord;
     MovingRangeList m_ranges;

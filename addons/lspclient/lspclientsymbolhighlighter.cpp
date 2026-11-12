@@ -38,7 +38,7 @@ LSPClientSymbolHighlighter::LSPClientSymbolHighlighter(std::shared_ptr<LSPClient
     themeChange(KTextEditor::Editor::instance());
 }
 
-void LSPClientSymbolHighlighter::attach(KTextEditor::View *view, std::shared_ptr<LSPClientServer> server)
+void LSPClientSymbolHighlighter::attach(KTextEditor::View *view, std::shared_ptr<LSPProxyServer> server)
 {
     bool actionsEnabled = false;
     if (!view || !server || !server->capabilities().documentHighlightProvider) {

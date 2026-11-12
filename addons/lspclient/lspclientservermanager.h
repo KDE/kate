@@ -8,7 +8,7 @@
 
 #include "lspclientplugin.h"
 #include "lspclientprotocol.h"
-#include "lspclientserver.h"
+#include "lspproxyserver.h"
 
 #include <KTextEditor/Message>
 
@@ -41,13 +41,13 @@ public:
     // factory method; private implementation by interface
     static std::shared_ptr<LSPClientServerManager> new_(LSPClientPlugin *plugin);
 
-    virtual std::shared_ptr<LSPClientServer> findServer(KTextEditor::View *view, bool updatedoc = true) = 0;
+    virtual std::shared_ptr<LSPProxyServer> findServer(KTextEditor::View *view, bool updatedoc = true) = 0;
 
-    virtual QJsonValue findServerConfig(KTextEditor::Document *document) = 0;
+    virtual std::shared_ptr<LSPProxyServer> findServerGroup(KTextEditor::Document *document) = 0;
 
     virtual void update(KTextEditor::Document *doc, bool force) = 0;
 
-    virtual void restart(LSPClientServer *server) = 0;
+    virtual void restart(LSPProxyServer *server) = 0;
 
     virtual void setIncrementalSync(bool inc) = 0;
 
@@ -58,7 +58,7 @@ public:
 
     // lock all relevant documents' current revision and sync that to server
     // locks are released when returned snapshot is delete'd
-    virtual LSPClientRevisionSnapshot *snapshot(LSPClientServer *server) = 0;
+    virtual LSPClientRevisionSnapshot *snapshot(LSPProxyServer *server) = 0;
 
     virtual void setSuspendEnabled(bool enabled) = 0;
 
@@ -67,7 +67,7 @@ public:
     {
         if (server) {
             auto root = server->root().toLocalFile();
-            return QStringLiteral("%1@%2").arg(server->langId(), root);
+            return QStringLiteral("%1/%2@%3").arg(server->langId(), server->toolId(), root);
         } else {
             return {};
         }

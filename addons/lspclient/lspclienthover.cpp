@@ -33,7 +33,7 @@ class LSPClientHoverImpl : public LSPClientHover
     typedef LSPClientHoverImpl self_type;
 
     std::shared_ptr<LSPClientServerManager> m_manager;
-    std::shared_ptr<LSPClientServer> m_server;
+    std::shared_ptr<LSPProxyServer> m_server;
 
     LSPClientServer::RequestHandle m_handle;
     KateTextHintProvider *m_textHintProvider;
@@ -46,7 +46,7 @@ public:
     {
     }
 
-    void setServer(std::shared_ptr<LSPClientServer> server) override
+    void setServer(std::shared_ptr<LSPProxyServer> server) override
     {
         m_server = server;
     }

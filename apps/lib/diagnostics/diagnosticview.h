@@ -13,6 +13,7 @@
 #include <QPointer>
 #include <QStandardItemModel>
 #include <QUrl>
+#include <QVariant>
 #include <QWidget>
 
 #include <KXMLGUIClient>

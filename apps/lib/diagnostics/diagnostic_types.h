@@ -35,11 +35,18 @@ struct Diagnostic {
     QString source;
     QString message;
     QList<DiagnosticRelatedInformation> relatedInformation;
+
+    mutable QVariantMap metadata;
 };
 
 struct FileDiagnostics {
     QUrl uri;
     QList<Diagnostic> diagnostics;
+
+    /**
+     * If a provider generates diagnostics in batches, this field will store the order of delivery
+     */
+    mutable int batch = 0;
 };
 
 struct DiagnosticFix {

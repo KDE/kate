@@ -10,7 +10,7 @@
 #include "lspclientprotocol.h"
 
 class QStandardItemModel;
-class LSPClientServer;
+class LSPProxyServer;
 
 namespace KTextEditor
 {
@@ -20,7 +20,7 @@ class MainWindow;
 class GotoSymbolHUDDialog : public HUDDialog
 {
 public:
-    GotoSymbolHUDDialog(KTextEditor::MainWindow *mainWindow, std::shared_ptr<LSPClientServer> server);
+    GotoSymbolHUDDialog(KTextEditor::MainWindow *mainWindow, std::shared_ptr<LSPProxyServer> server);
 
 protected Q_SLOTS:
     void slotReturnPressed(const QModelIndex &index) override final;
@@ -32,7 +32,7 @@ private:
 
     QStandardItemModel *m_model = nullptr;
     KTextEditor::MainWindow *m_mainWindow;
-    std::shared_ptr<LSPClientServer> m_server;
+    std::shared_ptr<LSPProxyServer> m_server;
 
     const QIcon m_icon_pkg = QIcon::fromTheme(QStringLiteral("code-block"));
     const QIcon m_icon_class = QIcon::fromTheme(QStringLiteral("code-class"));

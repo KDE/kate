@@ -138,15 +138,6 @@ static TriggerCharactersOverride parseTriggerOverride(const QJsonValue &json)
     return adjust;
 }
 
-static qsizetype docLastLineLen(const KTextEditor::Document *doc)
-{
-    qsizetype ret = 0;
-    if (doc->lines() > 0) {
-        ret = doc->line(doc->lines() - 1).length();
-    }
-    return ret;
-}
-
 #include <utility>
 
 // helper guard to handle revision (un)lock
@@ -255,27 +246,13 @@ class LSPClientServerManagerImpl : public LSPClientServerManager
         QStringList execPrefix;
     };
 
-    struct DocumentInfo {
-        std::shared_ptr<LSPClientServer> server;
-        // merged server config as obtain from various sources
-        QJsonObject config;
-        KTextEditor::Document *doc;
-        QUrl url;
-        qint64 version;
-        qsizetype lastLineLen;
-        bool open : 1;
-        bool modified : 1;
-        // used for incremental update (if non-empty)
-        QList<LSPTextDocumentContentChangeEvent> changes;
-    };
-
     LSPClientPlugin *m_plugin;
     QPointer<QObject> m_projectPlugin;
     // merged default and user config
     QJsonObject m_serverConfig;
     // root -> (server id -> server)
     QMap<QUrl, QMap<QString, ServerInfo>> m_servers;
-    QHash<KTextEditor::Document *, DocumentInfo> m_docs;
+    QHash<KTextEditor::Document *, std::shared_ptr<LSPProxyServer>> m_docs;
     bool m_incrementalSync = false;
     LSPClientCapabilities m_clientCapabilities;
 
@@ -448,7 +425,12 @@ public:
         return m_clientCapabilities;
     }
 
-    std::shared_ptr<LSPClientServer> findServer(KTextEditor::View *view, bool updatedoc = true) override
+    /**
+     * Find servers for a view's document.
+     *
+     * If the document is not tracked yet, it will create a server group and it will track the document.
+     */
+    std::shared_ptr<LSPProxyServer> findServer(KTextEditor::View *view, bool updatedoc = true) override
     {
         if (m_suspendEnabled) {
             return nullptr;
@@ -463,12 +445,13 @@ public:
             return nullptr;
         }
 
-        auto it = m_docs.find(document);
-        auto server = it != m_docs.end() ? it->server : nullptr;
+        auto server = findServerGroup(document);
+
         if (!server) {
-            QJsonObject serverConfig;
-            if ((server = _findServer(view, document, serverConfig))) {
-                trackDocument(document, server, serverConfig);
+            if ((server = _findServer(view, document))) {
+                trackDocument(document, server);
+            } else {
+                _close(document, true);
             }
         }
 
@@ -478,22 +461,38 @@ public:
         return server;
     }
 
-    QJsonValue findServerConfig(KTextEditor::Document *document) override
+    /**
+     * Find a document's server group or return nullptr
+     */
+    std::shared_ptr<LSPProxyServer> findServerGroup(KTextEditor::Document *document) override
     {
         // check if document has been seen/processed by now
         auto it = m_docs.find(document);
-        auto config = it != m_docs.end() ? QJsonValue(it->config) : QJsonValue::Null;
-        return config;
+        if (it == m_docs.end()) {
+            return nullptr;
+        }
+        return *it;
     }
 
     // restart a specific server or all servers if server == nullptr
-    void restart(LSPClientServer *server) override
+    void restart(LSPProxyServer *group) override
     {
         ServerList servers;
+        // avoid repetitions
+        std::unordered_set<LSPClientServer *> parallel;
+        if (group) {
+            group->forEach([&parallel](const auto &info) {
+                if (info.server) {
+                    parallel.insert(info.server.get());
+                }
+                return true;
+            });
+        }
         // find entry for server(s) and move out
         for (auto &m : m_servers) {
             for (auto it = m.begin(); it != m.end();) {
-                if (!server || it->server.get() == server) {
+                if (!group || parallel.contains(it->server.get())) {
+                    parallel.erase(it->server.get());
                     servers.push_back(it->server);
                     it = m.erase(it);
                 } else {
@@ -501,20 +500,20 @@ public:
                 }
             }
         }
-        restart(servers, server == nullptr);
+        restart(servers, group == nullptr);
     }
 
     qint64 revision(KTextEditor::Document *doc) override
     {
-        auto it = m_docs.find(doc);
-        return it != m_docs.end() ? it->version : -1;
+        auto group = findServerGroup(doc);
+        return group ? group->version : -1;
     }
 
-    LSPClientRevisionSnapshot *snapshot(LSPClientServer *server) override
+    LSPClientRevisionSnapshot *snapshot(LSPProxyServer *server) override
     {
         auto result = new LSPClientRevisionSnapshotImpl;
         for (auto it = m_docs.begin(); it != m_docs.end(); ++it) {
-            if (it->server.get() == server) {
+            if (it->get() == server) {
                 // sync server to latest revision that will be recorded
                 update(it.key(), false);
                 result->add(it.key());
@@ -546,11 +545,11 @@ private:
             // controlling server here, so disable usual state tracking response
             disconnect(server.get(), nullptr, this, nullptr);
             for (auto it = m_docs.begin(); it != m_docs.end();) {
-                auto &item = it.value();
-                if (item.server == server) {
+                auto &group = it.value();
+                if (auto gid = group ? group->find(server.get()) : std::nullopt; gid) {
                     // no need to close if server not in proper state
                     if (server->state() != LSPClientServer::State::Running) {
-                        item.open = false;
+                        group->setDocumentOpen(*gid, false);
                     }
                     it = _close(it, true);
                 } else {
@@ -676,12 +675,9 @@ private:
         qCInfo(LSPCLIENT) << "map updated" << ok << "now;\n" << *mapping;
     }
 
-    // try to start the matching lsp sever for the given view/document
-    std::shared_ptr<LSPClientServer> _findServer(KTextEditor::View *view, KTextEditor::Document *document, QJsonObject &mergedConfig)
+    // try to start the matching lsp server for the given view/document
+    std::shared_ptr<LSPProxyServer> _findServer(KTextEditor::View *view, KTextEditor::Document *document)
     {
-        // default merged config out argument
-        mergedConfig = {};
-
         // compute the LSP standardized language id, none found => no change
         auto langId = languageId(document);
         if (langId.isEmpty()) {
@@ -741,7 +737,11 @@ private:
                                                                                                                             KTextEditor::Document *document,
                                                                                                                             const QString &serverKey,
                                                                                                                             QJsonObject config,
-                                                                                                                            QJsonObject &mergedConfig) {
+                                                                                                                            QJsonObject &mergedConfig,
+                                                                                                                            bool &pending) {
+            // default merged config out argument
+            mergedConfig = {};
+
             // use language id & server key as server id inside m_servers
             const QString serverId = QStringLiteral("%1/%2").arg(langId, serverKey);
 
@@ -1024,6 +1024,7 @@ private:
                 server.reset(new LSPClientServer(cmdline,
                                                  root,
                                                  realLangId,
+                                                 serverKey,
                                                  serverConfig.value(QStringLiteral("initializationOptions")),
                                                  {.folders = folders,
                                                   .caps = caps,
@@ -1062,9 +1063,11 @@ private:
                     connect(server.get(), &LSPClientServer::showMessageRequest, this, &self_type::showMessageRequest);
                 }
             }
-            // set out param value
+
             mergedConfig = serverConfig;
-            return (server && server->state() == LSPClientServer::State::Running) ? server : nullptr;
+            const auto state = server ? server->state() : LSPClientServer::State::None;
+            pending = state == LSPClientServer::State::Started;
+            return state == LSPClientServer::State::Running ? server : nullptr;
         };
 
         // collect all servers that are specified and enabled
@@ -1089,17 +1092,28 @@ private:
         // sort by priority (is inverted to have highest first), then name
         std::stable_sort(serversWithPriority.begin(), serversWithPriority.end());
 
+        auto serverGroup = findServerGroup(document);
+        if (!serverGroup) {
+            serverGroup.reset(LSPProxyServer::make(document));
+        }
+
         // try to start servers in order of priority, highest first
         for (const auto &serverIt : serversWithPriority) {
+            bool pending = false;
+            QJsonObject mergedConfig;
             // try to start server, use it if success
-            if (auto server = _findOneServer(view, document, serverIt.second, serversObject.value(serverIt.second).toObject(), mergedConfig); server) {
-                return server;
+            if (auto server = _findOneServer(view, document, serverIt.second, serversObject.value(serverIt.second).toObject(), mergedConfig, pending)) {
+                serverGroup->attach(server, std::move(mergedConfig));
+            } else if (pending) {
+                return nullptr;
             }
         }
 
-        // no server found, be safe, reset mergedConfig
-        mergedConfig = {};
-        return {};
+        if (!serverGroup->empty()) {
+            return serverGroup;
+        }
+
+        return nullptr;
     }
 
     void updateServerConfig()
@@ -1162,23 +1176,24 @@ private:
         Q_EMIT serverChanged();
     }
 
-    void trackDocument(KTextEditor::Document *doc, const std::shared_ptr<LSPClientServer> &server, QJsonObject serverConfig)
+    /**
+     * bind a server to a document
+     *
+     * A null server will untrack the document
+     */
+    void trackDocument(KTextEditor::Document *doc, const std::shared_ptr<LSPProxyServer> &server)
     {
+        bool isValid = server && !server->empty();
+
         auto it = m_docs.find(doc);
         if (it == m_docs.end()) {
+            if (!isValid) {
+                return;
+            }
             // TODO: Further simplify once we are Qt6
             // track document
             connect(doc, &KTextEditor::Document::documentUrlChanged, this, &self_type::untrack, Qt::UniqueConnection);
-            it = m_docs.insert(doc,
-                               {.server = server,
-                                .config = std::move(serverConfig),
-                                .doc = doc,
-                                .url = doc->url(),
-                                .version = 0,
-                                .lastLineLen = docLastLineLen(doc),
-                                .open = false,
-                                .modified = false,
-                                .changes = {}});
+            it = m_docs.insert(doc, server);
             connect(doc, &KTextEditor::Document::highlightingModeChanged, this, &self_type::untrack, Qt::UniqueConnection);
             connect(doc, &KTextEditor::Document::aboutToClose, this, &self_type::untrack, Qt::UniqueConnection);
             connect(doc, &KTextEditor::Document::destroyed, this, &self_type::untrack, Qt::UniqueConnection);
@@ -1189,18 +1204,19 @@ private:
             connect(doc, &KTextEditor::Document::textRemoved, this, &self_type::onTextRemoved, Qt::UniqueConnection);
             connect(doc, &KTextEditor::Document::lineWrapped, this, &self_type::onLineWrapped, Qt::UniqueConnection);
             connect(doc, &KTextEditor::Document::lineUnwrapped, this, &self_type::onLineUnwrapped, Qt::UniqueConnection);
+        } else if (isValid) {
+            it.value() = server;
         } else {
-            it->server = server;
+            m_docs.erase(it);
         }
     }
 
     decltype(m_docs)::iterator _close(decltype(m_docs)::iterator it, bool remove)
     {
         if (it != m_docs.end()) {
-            if (it->open) {
+            if (it.value()) {
                 // release server side (use url as registered with)
-                (it->server)->didClose(it->url);
-                it->open = false;
+                it.value()->didClose();
             }
             if (remove) {
                 disconnect(it.key(), nullptr, this, nullptr);
@@ -1229,64 +1245,53 @@ private:
         _close(doc, false);
     }
 
-    void update(const decltype(m_docs)::iterator &it, bool force)
+    void update(LSPProxyServer &group, bool force)
     {
-        if (it != m_docs.end() && it->server) {
-            auto doc = it.key();
-            it->version = it->doc->revision();
-
-            if (!m_incrementalSync) {
-                it->changes.clear();
-            }
-            if (it->open) {
-                if (it->modified || force) {
-                    (it->server)->didChange(it->url, it->version, (it->changes.empty()) ? doc->text() : QString(), it->changes);
-                    it->modified = false;
-                    it->changes.clear();
-                }
-            } else {
-                (it->server)->didOpen(it->url, it->version, documentLanguageId(doc), doc->text());
-                it->open = true;
-                it->modified = false;
-                it->changes.clear();
-            }
-        }
+        group.updateSync(m_incrementalSync, documentLanguageId(group.doc), force);
     }
 
     void update(KTextEditor::Document *doc, bool force) override
     {
-        update(m_docs.find(doc), force);
+        auto group = findServerGroup(doc);
+        if (group) {
+            group->updateSync(m_incrementalSync, documentLanguageId(doc), force);
+        }
     }
 
-    void update(LSPClientServer *server, bool force)
+    void update(LSPProxyServer *server, bool force)
     {
+        if (!server) {
+            return;
+        }
         for (auto it = m_docs.begin(); it != m_docs.end(); ++it) {
-            if (it->server.get() == server) {
-                update(it, force);
+            if (it->get() == server) {
+                update(*(it->get()), force);
             }
         }
     }
 
     void onTextChanged(KTextEditor::Document *doc)
     {
-        auto it = m_docs.find(doc);
-        if (it != m_docs.end()) {
-            it->modified = true;
-            it->lastLineLen = docLastLineLen(doc);
+        auto group = findServerGroup(doc);
+        if (group) {
+            group->setTextChanged();
         }
     }
 
-    DocumentInfo *getDocumentInfo(KTextEditor::Document *doc)
+    /**
+     * Return document info if any associated server supports incremental sync mode
+     */
+    std::shared_ptr<LSPProxyServer> getDocumentInfo(KTextEditor::Document *doc)
     {
         if (!m_incrementalSync) {
             return nullptr;
         }
 
         auto it = m_docs.find(doc);
-        if (it != m_docs.end() && it->server) {
-            const auto &caps = it->server->capabilities();
-            if (caps.textDocumentSync.change == LSPDocumentSyncKind::Incremental) {
-                return &(*it);
+        if (it != m_docs.end() && it.value()) {
+            const auto &caps = it.value()->capabilities();
+            if (caps.textDocumentSync.change.testFlag(LSPDocumentSyncKind::Incremental)) {
+                return *it;
             }
         }
         return nullptr;
@@ -1344,13 +1349,10 @@ private:
     void onDocumentSaved(KTextEditor::Document *doc, bool saveAs)
     {
         if (!saveAs) {
-            auto it = m_docs.find(doc);
-            if (it != m_docs.end() && it->server) {
-                auto server = it->server;
-                const auto &saveOptions = server->capabilities().textDocumentSync.save;
-                if (saveOptions) {
-                    server->didSave(doc->url(), saveOptions->includeText ? doc->text() : QString());
-                }
+            auto group = findServerGroup(doc);
+            if (group) {
+                const auto &saveOptions = group->capabilities().textDocumentSync.save;
+                group->didSave(doc->url(), saveOptions->includeText ? doc->text() : QString());
             }
         }
     }

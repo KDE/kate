@@ -389,7 +389,7 @@ class LSPClientPluginViewImpl : public QObject, public KXMLGUIClient
     QList<KTextEditor::View *> m_completionViews;
 
     // outstanding request
-    LSPClientServer::RequestHandle m_handle;
+    ILSPClientServer::RequestHandle m_handle;
     // timeout on request
     bool m_req_timeout = false;
 
@@ -424,12 +424,25 @@ class LSPClientPluginViewImpl : public QObject, public KXMLGUIClient
 
         QJsonObject suppressions(KTextEditor::Document *doc) const override
         {
-            auto config = m_lsp->m_serverManager->findServerConfig(doc);
-            if (config.isObject()) {
-                auto config_o = config.toObject();
-                return config_o.value(QStringLiteral("suppressions")).toObject();
+            const auto group = m_lsp->m_serverManager->findServerGroup(doc);
+
+            if (!group) {
+                return {};
             }
-            return {};
+
+            QJsonObject output;
+
+            group->forEach([&output](const auto &member) {
+                const auto supps = member.config.value(QStringLiteral("suppressions")).toObject();
+                for (auto it = supps.begin(); it != supps.end(); ++it) {
+                    if (!output.contains(it.key())) {
+                        // keep suppressions from the server with higher priority
+                        output[it.key()] = it.value();
+                    }
+                }
+                return true;
+            });
+            return output;
         }
 
         void onViewState(KTextEditor::View *view, LSPClientViewTracker::State state)
@@ -447,10 +460,7 @@ class LSPClientPluginViewImpl : public QObject, public KXMLGUIClient
                     if (params.kind == LSPPullDiagnosticKind::Unchanged)
                         return;
 
-                    FileDiagnostics diagnostics{
-                        .uri = url,
-                        .diagnostics = params.items,
-                    };
+                    FileDiagnostics diagnostics{.uri = url, .diagnostics = params.items, .batch = params._batch};
                     Q_EMIT diagnosticsAdded(diagnostics);
                 });
             }
@@ -1456,7 +1466,7 @@ public:
 
     template<typename Handler>
     using LocationRequest = std::function<
-        LSPClientServer::RequestHandle(LSPClientServer &, const QUrl &document, const LSPPosition &pos, const QObject *context, const Handler &h)>;
+        ILSPClientServer::RequestHandle(ILSPClientServer &, const QUrl &document, const LSPPosition &pos, const QObject *context, const Handler &h)>;
 
     template<typename Handler>
     void positionRequest(const LocationRequest<Handler> &req,
@@ -1568,7 +1578,7 @@ public:
         };
 
         using Handler = std::function<void(const QList<LSPLocation> &)>;
-        auto request = &LSPClientServer::documentDefinition;
+        auto request = &ILSPClientServer::documentDefinition;
         positionRequest<Handler>(request, h, nullptr, cursor);
     }
 
@@ -1580,19 +1590,19 @@ public:
     void goToDefinition()
     {
         auto title = i18nc("@title:tab", "Definition: %1", currentWord());
-        processLocations<LSPLocation>(title, &LSPClientServer::documentDefinition, false, &self_type::locationToRangeItem, &m_defTree);
+        processLocations<LSPLocation>(title, &ILSPClientServer::documentDefinition, false, &self_type::locationToRangeItem, &m_defTree);
     }
 
     void goToDeclaration()
     {
         auto title = i18nc("@title:tab", "Declaration: %1", currentWord());
-        processLocations<LSPLocation>(title, &LSPClientServer::documentDeclaration, false, &self_type::locationToRangeItem, &m_declTree);
+        processLocations<LSPLocation>(title, &ILSPClientServer::documentDeclaration, false, &self_type::locationToRangeItem, &m_declTree);
     }
 
     void goToTypeDefinition()
     {
         auto title = i18nc("@title:tab", "Type Definition: %1", currentWord());
-        processLocations<LSPLocation>(title, &LSPClientServer::documentTypeDefinition, false, &self_type::locationToRangeItem, &m_typeDefTree);
+        processLocations<LSPLocation>(title, &ILSPClientServer::documentTypeDefinition, false, &self_type::locationToRangeItem, &m_typeDefTree);
     }
 
     void findReferences()
@@ -1600,7 +1610,7 @@ public:
         auto title = i18nc("@title:tab", "References: %1", currentWord());
         bool decl = m_refDeclaration->isChecked();
         // clang-format off
-        auto req = [decl](LSPClientServer &server, const QUrl &document, const LSPPosition &pos, const QObject *context, const DocumentDefinitionReplyHandler &h)
+        auto req = [decl](ILSPClientServer &server, const QUrl &document, const LSPPosition &pos, const QObject *context, const DocumentDefinitionReplyHandler &h)
         { return server.documentReferences(document, pos, decl, context, h); };
         // clang-format on
 
@@ -1610,7 +1620,7 @@ public:
     void findImplementation()
     {
         auto title = i18nc("@title:tab", "Implementation: %1", currentWord());
-        processLocations<LSPLocation>(title, &LSPClientServer::documentImplementation, true, &self_type::locationToRangeItem);
+        processLocations<LSPLocation>(title, &ILSPClientServer::documentImplementation, true, &self_type::locationToRangeItem);
     }
 
     void highlight()
@@ -1627,7 +1637,7 @@ public:
             return RangeItem{.uri = url, .range = hl.range, .kind = hl.kind};
         };
 
-        processLocations<LSPDocumentHighlight, false>(title, &LSPClientServer::documentHighlight, true, converter);
+        processLocations<LSPDocumentHighlight, false>(title, &ILSPClientServer::documentHighlight, true, converter);
     }
 
     void symbolInfo()
@@ -1686,7 +1696,7 @@ public:
         server->documentCodeAction(document->url(), range, {}, {}, this, h);
     }
 
-    void executeServerCommand(std::shared_ptr<LSPClientServer> server, const LSPCommand &command)
+    void executeServerCommand(std::shared_ptr<ILSPClientServer> server, const LSPCommand &command)
     {
         if (!command.command.isEmpty()) {
             // accept edit requests that may be sent to execute command
@@ -1757,7 +1767,7 @@ public:
         }
     }
 
-    void delayCancelRequest(LSPClientServer::RequestHandle &&h, int timeout_ms = 4000)
+    void delayCancelRequest(ILSPClientServer::RequestHandle &&h, int timeout_ms = 4000)
     {
         QTimer::singleShot(timeout_ms, this, [h]() mutable {
             h.cancel();
@@ -2145,7 +2155,7 @@ public:
         addMessage(params.type, i18nc("@info", "LSP Server"), message);
     }
 
-    void onWorkDoneProgress(LSPClientServer *server, const LSPWorkDoneProgressParams &params)
+    void onWorkDoneProgress(ILSPClientServer *server, const LSPWorkDoneProgressParams &params)
     {
         // provided token is/should be unique (from server perspective)
         // but we are dealing with multiple servers, so let's make a combined token
@@ -2258,6 +2268,7 @@ public:
         bool isClangd = false;
         bool isRustAnalyzer = false;
         bool formatOnSave = false;
+
         QObject::disconnect(m_formatOnSaveConnection);
 
         if (server) {
@@ -2275,8 +2286,8 @@ public:
             selectionRangeEnabled = caps.selectionRangeProvider;
             formatOnSave = formatEnabled && m_fmtOnSave && m_fmtOnSave->isChecked();
 
-            connect(server.get(), &LSPClientServer::publishDiagnostics, this, &self_type::onDiagnostics, Qt::UniqueConnection);
-            connect(server.get(), &LSPClientServer::applyEdit, this, &self_type::onApplyEdit, Qt::UniqueConnection);
+            connect(server.get(), &LSPProxyServer::publishDiagnostics, this, &self_type::onDiagnostics, Qt::UniqueConnection);
+            connect(server.get(), &LSPProxyServer::applyEdit, this, &self_type::onApplyEdit, Qt::UniqueConnection);
 
             // update format trigger characters
             const auto &fmt = caps.documentOnTypeFormattingProvider;
@@ -2291,9 +2302,8 @@ public:
                 connect(doc, &KTextEditor::Document::reloaded, this, &self_type::updateState, Qt::UniqueConnection);
             }
             // only consider basename (full path may have been custom specified)
-            auto lspServer = QFileInfo(server->cmdline().front()).fileName();
-            isClangd = lspServer == QLatin1String("clangd");
-            isRustAnalyzer = lspServer == QLatin1String("rust-analyzer");
+            isClangd = caps.extensions.testFlag(LSPExtension::Clangd);
+            isRustAnalyzer = caps.extensions.testFlag(LSPExtension::RustAnalyzer);
 
             const bool semHighlightingEnabled = m_plugin->m_semanticHighlighting;
             if (semHighlightingEnabled) {
@@ -2420,7 +2430,7 @@ public:
         m_completionViews.removeAll(view);
     }
 
-    void updateCompletion(KTextEditor::View *view, LSPClientServer *server)
+    void updateCompletion(KTextEditor::View *view, ILSPClientServer *server)
     {
         if (!view) {
             return;

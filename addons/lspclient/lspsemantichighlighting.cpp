@@ -89,10 +89,13 @@ void SemanticHighlighter::doSemanticHighlighting_impl(KTextEditor::View *view)
     //  m_semHighlightingManager.setTypes(server->capabilities().semanticTokenProvider.types);
 
     QPointer<KTextEditor::View> v = view;
-    auto h = [this, v, server](const LSPSemanticTokensDelta &st) {
-        if (v && server) {
-            const auto legend = &server->capabilities().semanticTokenProvider.legend;
-            processTokens(st, v, legend);
+    auto h = [this, v, group = server](const LSPSemanticTokensDelta &st) {
+        if (v && group) {
+            const auto &server = group->findRunning(st._parcel.providerId);
+            if (server) {
+                const auto legend = &server->capabilities().semanticTokenProvider.legend;
+                processTokens(st, v, legend);
+            }
         }
     };
 
@@ -123,7 +126,7 @@ void SemanticHighlighter::highlightVisibleRange()
             doSemanticHighlighting(view, false);
         } else {
             // highlight the newly visible portion
-            highlight(view, &server->capabilities().semanticTokenProvider.legend);
+            highlight(view, &server->semanticTokenLegend());
         }
     }
 }

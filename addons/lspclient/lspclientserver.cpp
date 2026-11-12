@@ -540,6 +540,7 @@ static void from_json(LSPServerCapabilities &caps, const rapidjson::Value &json)
     caps.selectionRangeProvider = json.HasMember("selectionRangeProvider");
     caps.inlayHintProvider = json.HasMember("inlayHintProvider");
     caps.diagnosticProvider = json.HasMember("diagnosticProvider");
+    caps.workspaceSymbolProvider = json.HasMember("workspaceSymbolProvider");
 }
 
 static QUrl urlFromRemote(const QString &s)
@@ -905,7 +906,8 @@ static LSPCompletionItem parseCompletionItem(const rapidjson::Value &item)
             .insertText = insertText,
             .additionalTextEdits = additionalTextEdits,
             .textEdit = lspTextEdit,
-            .data = data};
+            .data = data,
+            ._parcel = {}};
 }
 
 static QList<LSPCompletionItem> parseDocumentCompletion(const rapidjson::Value &result)
@@ -1051,11 +1053,10 @@ static LSPWorkspaceEdit parseWorkSpaceEdit(const rapidjson::Value &result)
 
 static LSPCommand parseCommand(const rapidjson::Value &result)
 {
-    return {
-        .title = GetStringValue(result, MEMBER_TITLE),
-        .command = GetStringValue(result, MEMBER_COMMAND),
-        .arguments = rapidJsonStringify(GetJsonArrayForKey(result, MEMBER_ARGUMENTS)),
-    };
+    return {.title = GetStringValue(result, MEMBER_TITLE),
+            .command = GetStringValue(result, MEMBER_COMMAND),
+            .arguments = rapidJsonStringify(GetJsonArrayForKey(result, MEMBER_ARGUMENTS)),
+            ._parcel = {}};
 }
 
 static QList<LSPDiagnostic> parseDiagnosticsArray(const rapidjson::Value &result)
@@ -1106,7 +1107,8 @@ static QList<LSPDiagnostic> parseDiagnosticsArray(const rapidjson::Value &result
             relatedInfoList.push_back({.location = relLocation, .message = relMessage});
         }
 
-        ret.push_back({.range = range, .severity = severity, .code = code, .source = source, .message = message, .relatedInformation = relatedInfoList});
+        ret.push_back(
+            {.range = range, .severity = severity, .code = code, .source = source, .message = message, .relatedInformation = relatedInfoList, .metadata = {}});
     }
     return ret;
 }
@@ -1249,10 +1251,11 @@ static std::vector<LSPInlayHint> parseInlayHints(const rapidjson::Value &result)
 
 static LSPPublishDiagnosticsParams parseDiagnostics(const rapidjson::Value &result)
 {
-    return {
-        .uri = urlFromRemote(GetStringValue(result, MEMBER_URI)),
-        .diagnostics = parseDiagnosticsArray(GetJsonArrayForKey(result, MEMBER_DIAGNOSTICS)),
-    };
+    return {{
+                urlFromRemote(GetStringValue(result, MEMBER_URI)),
+                parseDiagnosticsArray(GetJsonArrayForKey(result, MEMBER_DIAGNOSTICS)),
+            },
+            GetIntValue(result, MEMBER_VERSION, -1)};
 }
 
 static LSPPullDiagnosticParams parsePullDiagnostics(const rapidjson::Value &result)
@@ -1410,6 +1413,8 @@ class LSPClientServer::LSPClientServerPrivate
     QUrl m_root;
     // language id
     QString m_langId;
+    // tool id
+    QString m_toolId;
     // user provided init
     QJsonValue m_init;
     // additional tweaks
@@ -1439,12 +1444,14 @@ public:
                            const QStringList &server,
                            const QUrl &root,
                            const QString &langId,
+                           const QString &toolId,
                            const QJsonValue &init,
                            ExtraServerConfig config)
         : q(_q)
         , m_server(server)
         , m_root(root)
         , m_langId(langId)
+        , m_toolId(toolId)
         , m_init(init)
         , m_config(std::move(config))
     {
@@ -1478,6 +1485,11 @@ public:
     const QString &langId() const
     {
         return m_langId;
+    }
+
+    const QString &toolId() const
+    {
+        return m_toolId;
     }
 
     State state()
@@ -1533,7 +1545,7 @@ private:
     RequestHandle write(const QJsonObject &msg, const GenericReplyHandler &h = nullptr, const GenericReplyHandler &eh = nullptr, const QVariant &id = {})
     {
         RequestHandle ret;
-        ret.m_server = q;
+        setRequestHandleServer(ret, q);
 
         if (!running()) {
             return ret;
@@ -1544,7 +1556,7 @@ private:
         // notification == no handler
         if (h) {
             ob.insert(QLatin1String(MEMBER_ID), ++m_id);
-            ret.m_id = m_id;
+            setRequestHandleId(ret, m_id);
             m_handlers[m_id] = {h, eh};
         } else if (!id.isNull()) {
             ob.insert(QLatin1String(MEMBER_ID), QJsonValue::fromVariant(id));
@@ -1769,6 +1781,33 @@ private:
         characters.append(adjust.include);
     }
 
+    /*
+     * Detect LSP extensions provided by the server.
+     */
+    LSPExtensions findLSPExtensions(const rapidjson::Value &value)
+    {
+        const auto findByName = [](const QString &name) -> LSPExtension {
+            if (name == QStringLiteral("clangd")) {
+                return LSPExtension::Clangd;
+            }
+            if (name == QStringLiteral("rust-analyzer")) {
+                return LSPExtension::RustAnalyzer;
+            }
+            return LSPExtension::None;
+        };
+
+        // LSP server provided id
+        auto extensions = findByName(GetStringValue(GetJsonObjectForKey(value, "serverInfo"), "name"));
+
+        // fallback to command line
+        if (extensions == LSPExtension::None) {
+            // only consider basename (full path may have been custom specified)
+            extensions = findByName(QFileInfo(cmdline().front()).fileName());
+        }
+
+        return extensions;
+    }
+
     void onInitializeReply(const rapidjson::Value &value)
     {
         // only parse parts that we use later on
@@ -1797,6 +1836,8 @@ private:
         // tweak triggers as specified
         applyTriggerOverride(m_capabilities.completionProvider.triggerCharacters, m_config.completion);
         applyTriggerOverride(m_capabilities.signatureHelpProvider.triggerCharacters, m_config.signature);
+        // detect available extensions
+        m_capabilities.extensions = findLSPExtensions(value);
         // finish init
         initialized();
     }
@@ -2020,11 +2061,11 @@ public:
         return send(init_request(QStringLiteral("textDocument/references"), params), h);
     }
 
-    RequestHandle documentCompletion(const QUrl &document, const LSPPosition &pos, const GenericReplyHandler &h)
+    RequestHandle documentCompletion(const QUrl &document, const LSPPosition &pos, const GenericReplyHandler &h, const GenericReplyHandler &eh)
     {
         PushCurrentServer g(q);
         auto params = textDocumentPositionParams(document, pos);
-        return send(init_request(QStringLiteral("textDocument/completion"), params), h);
+        return send(init_request(QStringLiteral("textDocument/completion"), params), h, eh);
     }
 
     RequestHandle documentCompletionResolve(const LSPCompletionItem &c, const GenericReplyHandler &h)
@@ -2112,11 +2153,12 @@ public:
                                      const LSPRange &range,
                                      const QList<QString> &kinds,
                                      const QList<LSPDiagnostic> &diagnostics,
-                                     const GenericReplyHandler &h)
+                                     const GenericReplyHandler &h,
+                                     const GenericReplyHandler &eh)
     {
         PushCurrentServer g(q);
         auto params = codeActionParams(document, range, kinds, diagnostics);
-        return send(init_request(QStringLiteral("textDocument/codeAction"), params), h);
+        return send(init_request(QStringLiteral("textDocument/codeAction"), params), h, eh);
     }
 
     RequestHandle documentSemanticTokensFull(const QUrl &document, bool delta, const QString &requestId, const LSPRange &range, const GenericReplyHandler &h)
@@ -2137,19 +2179,19 @@ public:
         return send(init_request(QStringLiteral("textDocument/semanticTokens/full"), params), h);
     }
 
-    RequestHandle documentInlayHint(const QUrl &document, const LSPRange &range, const GenericReplyHandler &h)
+    RequestHandle documentInlayHint(const QUrl &document, const LSPRange &range, const GenericReplyHandler &h, const GenericReplyHandler &eh)
     {
         PushCurrentServer g(q);
         auto params = textDocumentParams(document);
         params[QLatin1String(MEMBER_RANGE)] = to_json(range);
-        return send(init_request(QStringLiteral("textDocument/inlayHint"), params), h);
+        return send(init_request(QStringLiteral("textDocument/inlayHint"), params), h, eh);
     }
 
-    RequestHandle documentDiagnostic(const QUrl &document, const GenericReplyHandler &h)
+    RequestHandle documentDiagnostic(const QUrl &document, const GenericReplyHandler &h, const GenericReplyHandler &eh)
     {
         PushCurrentServer g(q);
         auto params = textDocumentParams(document);
-        return send(init_request(QStringLiteral("textDocument/diagnostic"), params), h);
+        return send(init_request(QStringLiteral("textDocument/diagnostic"), params), h, eh);
     }
 
     void executeCommand(const LSPCommand &command)
@@ -2157,7 +2199,7 @@ public:
         PushCurrentServer g(q);
         auto params = executeCommandParams(command);
         // Pass an empty lambda as reply handler because executeCommand is a Request, but we ignore the result
-        send(init_request(QStringLiteral("workspace/executeCommand"), params), [](const auto &) { });
+        send(init_request(QStringLiteral("workspace/executeCommand"), params), [](const auto &) {});
     }
 
     void didOpen(const QUrl &document, int version, const QString &langId, const QString &text)
@@ -2207,10 +2249,10 @@ public:
         send(init_request(QStringLiteral("workspace/didChangeWorkspaceFolders"), params));
     }
 
-    void workspaceSymbol(const QString &symbol, const GenericReplyHandler &h)
+    LSPClientServer::RequestHandle workspaceSymbol(const QString &symbol, const GenericReplyHandler &h)
     {
         auto params = QJsonObject{{QLatin1String(MEMBER_QUERY), symbol}};
-        send(init_request(QStringLiteral("workspace/symbol"), params), h);
+        return send(init_request(QStringLiteral("workspace/symbol"), params), h);
     }
 
     void processNotification(const rapidjson::Value &msg)
@@ -2378,8 +2420,13 @@ make_handler(const ReplyHandler<ReplyType> &h, const QObject *context, typename 
     };
 }
 
-LSPClientServer::LSPClientServer(const QStringList &server, const QUrl &root, const QString &langId, const QJsonValue &init, ExtraServerConfig config)
-    : d(new LSPClientServerPrivate(this, server, root, langId, init, std::move(config)))
+LSPClientServer::LSPClientServer(const QStringList &server,
+                                 const QUrl &root,
+                                 const QString &langId,
+                                 const QString &toolId,
+                                 const QJsonValue &init,
+                                 ExtraServerConfig config)
+    : d(new LSPClientServerPrivate(this, server, root, langId, toolId, init, std::move(config)))
 {
 }
 
@@ -2401,6 +2448,11 @@ const QUrl &LSPClientServer::root() const
 const QString &LSPClientServer::langId() const
 {
     return d->langId();
+}
+
+const QString &LSPClientServer::toolId() const
+{
+    return d->toolId();
 }
 
 LSPClientServer::State LSPClientServer::state() const
@@ -2486,10 +2538,16 @@ LSPClientServer::documentReferences(const QUrl &document, const LSPPosition &pos
     return d->documentReferences(document, pos, decl, make_handler(h, context, parseDocumentLocation));
 }
 
-LSPClientServer::RequestHandle
-LSPClientServer::documentCompletion(const QUrl &document, const LSPPosition &pos, const QObject *context, const DocumentCompletionReplyHandler &h)
+LSPClientServer::RequestHandle LSPClientServer::documentCompletion(const QUrl &document,
+                                                                   const LSPPosition &pos,
+                                                                   const QObject *context,
+                                                                   const DocumentCompletionReplyHandler &h,
+                                                                   const ErrorReplyHandler &eh)
 {
-    return d->documentCompletion(document, pos, make_handler(h, context, parseDocumentCompletion));
+    const auto parse = [](const GenericReplyType &response) {
+        return std::make_pair(parseDocumentCompletion(response), -1);
+    };
+    return d->documentCompletion(document, pos, make_handler(h, context, parse), make_handler(eh, context, parseResponseError));
 }
 
 LSPClientServer::RequestHandle
@@ -2571,9 +2629,15 @@ LSPClientServer::RequestHandle LSPClientServer::documentCodeAction(const QUrl &d
                                                                    const QList<QString> &kinds,
                                                                    QList<LSPDiagnostic> diagnostics,
                                                                    const QObject *context,
-                                                                   const CodeActionReplyHandler &h)
+                                                                   const CodeActionReplyHandler &h,
+                                                                   const ErrorReplyHandler &eh)
 {
-    return d->documentCodeAction(document, range, kinds, std::move(diagnostics), make_handler(h, context, parseCodeAction));
+    return d->documentCodeAction(document,
+                                 range,
+                                 kinds,
+                                 std::move(diagnostics),
+                                 make_handler(h, context, parseCodeAction),
+                                 make_handler(eh, context, parseResponseError));
 }
 
 LSPClientServer::RequestHandle
@@ -2598,15 +2662,19 @@ LSPClientServer::documentSemanticTokensRange(const QUrl &document, const LSPRang
     return d->documentSemanticTokensFull(document, /* delta = */ false, QString(), range, make_handler(h, context, parseSemanticTokensDelta));
 }
 
-LSPClientServer::RequestHandle
-LSPClientServer::documentInlayHint(const QUrl &document, const LSPRange &range, const QObject *context, const InlayHintsReplyHandler &h)
+LSPClientServer::RequestHandle LSPClientServer::documentInlayHint(const QUrl &document,
+                                                                  const LSPRange &range,
+                                                                  const QObject *context,
+                                                                  const InlayHintsReplyHandler &h,
+                                                                  const ErrorReplyHandler &eh)
 {
-    return d->documentInlayHint(document, range, make_handler(h, context, parseInlayHints));
+    return d->documentInlayHint(document, range, make_handler(h, context, parseInlayHints), make_handler(eh, context, parseResponseError));
 }
 
-LSPClientServer::RequestHandle LSPClientServer::documentDiagnostic(const QUrl &document, const QObject *context, const DiagnosticReplayHandler &h)
+LSPClientServer::RequestHandle
+LSPClientServer::documentDiagnostic(const QUrl &document, const QObject *context, const DiagnosticReplayHandler &h, const ErrorReplyHandler &eh)
 {
-    return d->documentDiagnostic(document, make_handler(h, context, parsePullDiagnostics));
+    return d->documentDiagnostic(document, make_handler(h, context, parsePullDiagnostics), make_handler(eh, context, parseResponseError));
 }
 
 void LSPClientServer::executeCommand(const LSPCommand &command)
@@ -2644,9 +2712,9 @@ void LSPClientServer::didChangeWorkspaceFolders(const QList<LSPWorkspaceFolder> 
     d->didChangeWorkspaceFolders(added, removed);
 }
 
-void LSPClientServer::workspaceSymbol(const QString &symbol, const QObject *context, const WorkspaceSymbolsReplyHandler &h)
+LSPClientServer::RequestHandle LSPClientServer::workspaceSymbol(const QString &symbol, const QObject *context, const WorkspaceSymbolsReplyHandler &h)
 {
-    d->workspaceSymbol(symbol, make_handler(h, context, parseWorkspaceSymbols));
+    return d->workspaceSymbol(symbol, make_handler(h, context, parseWorkspaceSymbols));
 }
 
 #include "moc_lspclientserver.cpp"

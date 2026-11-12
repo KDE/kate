@@ -25,6 +25,8 @@
 
 #include <QTextDocument>
 
+const int MAX_ADDENDA = 200;
+
 static KTextEditor::CodeCompletionModel::CompletionProperty kind_property(LSPCompletionItemKind kind)
 {
     using CompletionProperty = KTextEditor::CodeCompletionModel::CompletionProperty;
@@ -198,7 +200,7 @@ class LSPClientCompletionImpl : public LSPClientCompletion
     typedef LSPClientCompletionImpl self_type;
 
     std::shared_ptr<LSPClientServerManager> m_manager;
-    std::shared_ptr<LSPClientServer> m_server;
+    std::shared_ptr<LSPProxyServer> m_server;
     bool m_selectedDocumentation = false;
     bool m_signatureHelp = true;
     bool m_complParens = true;
@@ -212,6 +214,8 @@ class LSPClientCompletionImpl : public LSPClientCompletion
 
     QList<LSPClientCompletionItem> m_matches;
     LSPClientServer::RequestHandle m_handle, m_handleSig;
+    int m_reqId = -1;
+    int m_completions_size = 0;
 
 public:
     LSPClientCompletionImpl(std::shared_ptr<LSPClientServerManager> manager)
@@ -221,8 +225,9 @@ public:
     {
     }
 
-    void setServer(std::shared_ptr<LSPClientServer> server) override
+    void setServer(std::shared_ptr<LSPProxyServer> server) override
     {
+        m_reqId = -1;
         m_server = server;
         if (m_server) {
             const auto &caps = m_server->capabilities();
@@ -393,18 +398,38 @@ public:
 
         // maybe use WaitForReset ??
         // but more complex and already looks good anyway
-        auto handler = [this](const QList<LSPCompletionItem> &completion) {
+        auto handler = [this](const std::pair<QList<LSPCompletionItem>, int> &data) {
+            const auto &[completion, req] = data;
+            const int order = !completion.empty() ? completion.first()._parcel.batch : 0;
+            const bool addenda = (order > 0) && (req == m_reqId);
+            if (addenda && (m_completions_size >= MAX_ADDENDA)) {
+                return;
+            }
+            m_reqId = req;
             beginResetModel();
-            qCInfo(LSPCLIENT) << "adding completions " << completion.size();
+            qCInfo(LSPCLIENT) << "adding completions " << completion.size() << " addenda " << addenda;
             // purge all existing completion items
-            m_matches.erase(std::remove_if(m_matches.begin(),
-                                           m_matches.end(),
-                                           [](const LSPClientCompletionItem &ci) {
-                                               return ci.argumentHintDepth == 0;
-                                           }),
-                            m_matches.end());
-            for (const auto &item : completion) {
-                m_matches.push_back(item);
+            if (!addenda) {
+                m_matches.erase(std::remove_if(m_matches.begin(),
+                                               m_matches.end(),
+                                               [](const LSPClientCompletionItem &ci) {
+                                                   return ci.argumentHintDepth == 0;
+                                               }),
+                                m_matches.end());
+                for (const auto &item : completion) {
+                    m_matches.push_back(item);
+                }
+                m_completions_size = completion.size();
+            } else {
+                // insert only new
+                for (const auto &item : completion) {
+                    if (std::all_of(m_matches.begin(), m_matches.end(), [&item](const auto &x) {
+                            return (x.argumentHintDepth != 0) || (x.insertText != item.insertText);
+                        })) {
+                        m_matches.push_back(item);
+                        ++m_completions_size;
+                    }
+                }
             }
             std::stable_sort(m_matches.begin(), m_matches.end(), compare_match);
             setRowCount(m_matches.size());
@@ -438,7 +463,7 @@ public:
         };
 
         beginResetModel();
-        m_matches.clear();
+        clearMatches();
         auto document = view->document();
         if (m_server && document) {
             // the default range is determined based on a reasonable identifier (word)
@@ -599,11 +624,18 @@ public:
     {
         Q_UNUSED(view);
         beginResetModel();
-        m_matches.clear();
+        clearMatches();
         m_handle.cancel();
         m_handleSig.cancel();
         m_triggerSignature = false;
         endResetModel();
+    }
+
+private:
+    void clearMatches()
+    {
+        m_matches.clear();
+        m_completions_size = 0;
     }
 };
 

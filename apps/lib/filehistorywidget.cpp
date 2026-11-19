@@ -54,22 +54,33 @@ struct Commit {
     QStringView fileName;
 };
 
+// Number of commits fetched by one git log call, more are fetched on demand via fetchMore()
+static constexpr int CommitBatchSize = 500;
+
+struct CompleteRecords {
+    // length of the start of the data that contains only complete records
+    qsizetype length = 0;
+    // number of complete records in it
+    int count = 0;
+};
+
 /**
- * Length of the start of @p data that contains only complete records.
+ * The complete records at the start of @p data.
  * git log -z ends every record with a '\0', with file names a record consists of
  * two such parts: the commit and the file name.
  */
-static qsizetype completeRecordsLength(QByteArrayView data, bool hasFiles)
+static CompleteRecords completeRecords(QByteArrayView data, bool hasFiles)
 {
-    qsizetype length = 0;
+    CompleteRecords records;
     int parts = 0;
     for (qsizetype i = data.indexOf('\0'); i != -1; i = data.indexOf('\0', i + 1)) {
         ++parts;
         if (!hasFiles || parts % 2 == 0) {
-            length = i + 1;
+            records.length = i + 1;
+            ++records.count;
         }
     }
-    return length;
+    return records;
 }
 
 static std::vector<Commit> parseCommits(const QString &raw, bool hasFiles)
@@ -184,6 +195,30 @@ public:
         return m_rows[row];
     }
 
+    bool canFetchMore(const QModelIndex &parent) const override
+    {
+        return !parent.isValid() && m_canFetchMore && m_fetchMoreHandler;
+    }
+
+    void fetchMore(const QModelIndex &parent) override
+    {
+        if (canFetchMore(parent)) {
+            // the handler fetches asynchronously, it calls setCanFetchMore() when done
+            m_canFetchMore = false;
+            m_fetchMoreHandler();
+        }
+    }
+
+    void setCanFetchMore(bool canFetchMore)
+    {
+        m_canFetchMore = canFetchMore;
+    }
+
+    void setFetchMoreHandler(std::function<void()> handler)
+    {
+        m_fetchMoreHandler = std::move(handler);
+    }
+
     QString &appendData(const QString &newData)
     {
         m_data.push_back(newData);
@@ -193,6 +228,8 @@ public:
 private:
     std::vector<Commit> m_rows;
     std::vector<QString> m_data;
+    std::function<void()> m_fetchMoreHandler;
+    bool m_canFetchMore = false;
 };
 
 struct Filter {
@@ -529,7 +566,9 @@ public:
     void onContextMenu(QPoint pos);
     void onFilterReturnPressed(CommitProxyModel *proxy);
 
-    void getFileHistory(const QString &file);
+    void getFileHistory();
+    void fetchNextBatch();
+    CommitListModel *commitModel() const;
     explicit FileHistoryWidget(const QString &labelText, const QString &gitDir, const QString &file, KTextEditor::MainWindow *mw, QWidget *parent = nullptr);
     ~FileHistoryWidget() override;
 
@@ -543,7 +582,11 @@ public:
     QProcess m_git;
     // git log output received but not parsed yet: an incomplete record
     QByteArray m_pendingLogData;
+    // commits received from git: in total and in the current batch
+    int m_receivedCommits = 0;
+    int m_receivedBatchCommits = 0;
     const QString m_file;
+    const bool m_isDir;
     const QString m_gitDir;
     const QPointer<QWidget> m_toolView;
     const QPointer<KTextEditor::MainWindow> m_mainWindow;
@@ -556,6 +599,7 @@ Q_SIGNALS:
 FileHistoryWidget::FileHistoryWidget(const QString &labelText, const QString &gitDir, const QString &file, KTextEditor::MainWindow *mw, QWidget *parent)
     : QWidget(parent)
     , m_file(file)
+    , m_isDir(QFileInfo(file).isDir())
     , m_gitDir(gitDir)
     , m_toolView(parent)
     , m_mainWindow(mw)
@@ -567,7 +611,7 @@ FileHistoryWidget::FileHistoryWidget(const QString &labelText, const QString &gi
 
     m_listView.setModel(proxy);
     m_listView.setProperty("_breeze_borders_sides", QVariant::fromValue(QFlags{Qt::TopEdge}));
-    getFileHistory(file);
+    getFileHistory();
 
     m_filtersListWidget.setFlow(QListView::LeftToRight);
     m_filtersListWidget.setWrapping(true);
@@ -650,23 +694,77 @@ FileHistoryWidget::~FileHistoryWidget()
     m_git.waitForFinished();
 }
 
-// git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B --author-date-order
-void FileHistoryWidget::getFileHistory(const QString &file)
+CommitListModel *FileHistoryWidget::commitModel() const
 {
-    const auto isDir = QFileInfo(file).isDir();
+    auto proxy = static_cast<CommitProxyModel *>(m_listView.model());
+    return static_cast<CommitListModel *>(proxy->sourceModel());
+}
+
+void FileHistoryWidget::getFileHistory()
+{
+    connect(&m_git, &QProcess::readyReadStandardOutput, this, [this] {
+        // the output arrives in chunks, a record (or UTF-8 character) can be split
+        // between them: only parse complete records, keep the rest for the next chunk
+        m_pendingLogData += m_git.readAllStandardOutput();
+        const CompleteRecords records = completeRecords(m_pendingLogData, !m_isDir);
+        if (records.length == 0) {
+            return;
+        }
+        m_receivedBatchCommits += records.count;
+        QString rawLogData = QString::fromUtf8(m_pendingLogData.constData(), records.length);
+        m_pendingLogData.remove(0, records.length);
+
+        auto model = commitModel();
+        std::vector<Commit> commits = parseCommits(model->appendData(rawLogData), !m_isDir);
+        if (!commits.empty()) {
+            model->addCommits(std::move(commits));
+        }
+    });
+
+    connect(&m_git, &QProcess::finished, this, [this](int exitCode, QProcess::ExitStatus s) {
+        const bool ok = exitCode == 0 && s == QProcess::NormalExit;
+        if (!ok) {
+            Utils::showMessage(i18n("Failed to get file history: %1", QString::fromUtf8(m_git.readAllStandardError())),
+                               gitIcon(),
+                               QStringLiteral("FileHistory"),
+                               MessageType::Error);
+        }
+        m_receivedCommits += m_receivedBatchCommits;
+        // a full batch means there are probably more commits
+        commitModel()->setCanFetchMore(ok && m_receivedBatchCommits == CommitBatchSize);
+        // let the view fetch the next batch if the end of the list is visible, e.g., because filters hide most commits
+        QMetaObject::invokeMethod(&m_listView, "updateGeometries", Qt::QueuedConnection);
+        Q_EMIT gitLogDone();
+    });
+
+    commitModel()->setFetchMoreHandler([this] {
+        fetchNextBatch();
+    });
+
+    fetchNextBatch();
+}
+
+// git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B --author-date-order
+void FileHistoryWidget::fetchNextBatch()
+{
+    if (m_git.state() != QProcess::NotRunning) {
+        return;
+    }
 
     auto args = QStringList{
         QStringLiteral("log"),
         QStringLiteral("--follow"), // get history across renames
+        QStringLiteral("--max-count=%1").arg(CommitBatchSize),
+        QStringLiteral("--skip=%1").arg(m_receivedCommits),
     };
 
-    if (!isDir) {
+    if (!m_isDir) {
         args << QStringLiteral("--name-only"); // get file name also, it could be different if renamed
     }
     args << QStringLiteral("--format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B");
     args << QStringLiteral("--decorate=full"); // Also print refs prefixes
     args << QStringLiteral("-z");
-    args << file;
+    args << m_file;
 
     if (!setupGitProcess(m_git, m_gitDir, args)) {
         Utils::showMessage(i18n("Failed to get file history: git executable not found in PATH"), gitIcon(), QStringLiteral("FileHistory"), MessageType::Error);
@@ -674,35 +772,7 @@ void FileHistoryWidget::getFileHistory(const QString &file)
     }
 
     m_pendingLogData.clear();
-    connect(&m_git, &QProcess::readyReadStandardOutput, this, [this, isDir] {
-        // the output arrives in chunks, a record (or UTF-8 character) can be split
-        // between them: only parse complete records, keep the rest for the next chunk
-        m_pendingLogData += m_git.readAllStandardOutput();
-        const qsizetype length = completeRecordsLength(m_pendingLogData, !isDir);
-        if (length == 0) {
-            return;
-        }
-        QString rawLogData = QString::fromUtf8(m_pendingLogData.constData(), length);
-        m_pendingLogData.remove(0, length);
-
-        auto proxy = static_cast<CommitProxyModel *>(m_listView.model());
-        auto model = static_cast<CommitListModel *>(proxy->sourceModel());
-        std::vector<Commit> commits = parseCommits(model->appendData(rawLogData), !isDir);
-        if (!commits.empty()) {
-            model->addCommits(std::move(commits));
-        }
-    });
-
-    connect(&m_git, &QProcess::finished, this, [this](int exitCode, QProcess::ExitStatus s) {
-        if (exitCode != 0 || s != QProcess::NormalExit) {
-            Utils::showMessage(i18n("Failed to get file history: %1", QString::fromUtf8(m_git.readAllStandardError())),
-                               gitIcon(),
-                               QStringLiteral("FileHistory"),
-                               MessageType::Error);
-        }
-        Q_EMIT gitLogDone();
-    });
-
+    m_receivedBatchCommits = 0;
     startHostProcess(m_git, QProcess::ReadOnly);
 }
 

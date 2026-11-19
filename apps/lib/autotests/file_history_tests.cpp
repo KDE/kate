@@ -306,6 +306,20 @@ void FileHistoryTest::testLargeHistoryParsedCompletely()
 
     auto commitModel = toolview->findChild<QAbstractListModel *>();
     QVERIFY(commitModel);
+    // the history is fetched in batches, the first batch doesn't contain everything
+    QVERIFY(commitModel->rowCount() > 0);
+    QVERIFY(commitModel->rowCount() < commitCount);
+    QVERIFY(commitModel->canFetchMore({}));
+
+    // fetch the remaining batches, a fetch is only possible after the previous one finished
+    QTRY_VERIFY_WITH_TIMEOUT(
+        [commitModel] {
+            if (commitModel->canFetchMore({})) {
+                commitModel->fetchMore({});
+            }
+            return commitModel->rowCount() == commitCount && !commitModel->canFetchMore({});
+        }(),
+        60000);
     QCOMPARE(commitModel->rowCount(), commitCount);
 
     QSet<QString> tooltips;

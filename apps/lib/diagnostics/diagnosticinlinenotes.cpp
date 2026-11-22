@@ -11,6 +11,7 @@
 #include <KTextEditor/InlineNote>
 #include <KTextEditor/MovingRange>
 #include <KTextEditor/View>
+#include <ktexteditor_version.h>
 
 #include <QFontMetricsF>
 #include <QPaintDevice>
@@ -61,6 +62,9 @@ QFont noteFont(const KTextEditor::InlineNote &note)
 DiagnosticInlineNoteProvider::DiagnosticInlineNoteProvider(KTextEditor::Document *doc)
     : m_doc(doc)
 {
+#if KTEXTEDITOR_VERSION >= QT_VERSION_CHECK(6, 34, 0)
+    setClickable(false);
+#endif
     const auto views = m_doc->views();
     for (auto view : views) {
         view->registerInlineNoteProvider(this);
@@ -183,3 +187,4 @@ void DiagnosticInlineNoteProvider::paintInlineNote(const KTextEditor::InlineNote
     painter.setPen(color);
     painter.drawText(bg.adjusted(padding, 0., -padding, 0.), Qt::AlignLeft | Qt::AlignVCenter, text);
 }
+

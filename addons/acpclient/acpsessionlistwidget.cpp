@@ -126,12 +126,16 @@ void ACPSessionListWidget::updateSessionList(const QJsonArray &sessions)
         }
     }
 
-    // Sort by updatedAt descending (newest first)
+    // Sort by updatedAt descending (newest first); sessions without a valid
+    // date go last. The comparator must be a strict weak ordering.
     std::sort(sessionList.begin(), sessionList.end(), [](const QJsonObject &a, const QJsonObject &b) {
-        QString aDate = a[u"updatedAt"].toString();
-        QString bDate = b[u"updatedAt"].toString();
-        if (!aDate.isEmpty() && !bDate.isEmpty()) {
-            return QDateTime::fromString(aDate, Qt::ISODate) > QDateTime::fromString(bDate, Qt::ISODate);
+        const QDateTime aDate = QDateTime::fromString(a[u"updatedAt"].toString(), Qt::ISODate);
+        const QDateTime bDate = QDateTime::fromString(b[u"updatedAt"].toString(), Qt::ISODate);
+        if (aDate.isValid() != bDate.isValid()) {
+            return aDate.isValid(); // valid dates first
+        }
+        if (aDate.isValid() && bDate.isValid()) {
+            return aDate > bDate;
         }
         return false;
     });

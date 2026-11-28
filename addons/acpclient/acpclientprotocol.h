@@ -470,6 +470,7 @@ struct AgentCapabilities {
         bool resume = false; ///< Can resume paused sessions (session/resume)
         bool close = false; ///< Can close sessions (session/close)
         bool deleteSession = false; ///< Can delete sessions (session/delete)
+        bool listSessions = false; ///< Can list sessions (session/list)
         bool additionalDirectories = false; ///< Supports additionalDirectories in session requests
         bool systemPrompt = false; ///< Supports systemPrompt parameter
         bool systemPromptOverrideMode = false; ///< Supports override mode for systemPrompt
@@ -683,7 +684,7 @@ inline QString contentTypeAudio()
 /** @brief Resource link (URI reference) */
 inline QString contentTypeResourceLink()
 {
-    return QStringLiteral("resourceLink");
+    return QStringLiteral("resource_link");
 }
 
 // ============================================================================

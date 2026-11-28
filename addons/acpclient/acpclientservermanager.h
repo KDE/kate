@@ -146,6 +146,12 @@ public:
     bool supportsDeleteSession() const;
 
     /**
+     * @brief Check if the active server supports listing sessions
+     * @return true if the agent supports sessionCapabilities.list
+     */
+    bool supportsListSessions() const;
+
+    /**
      * @brief Check if the active server supports session mode setting
      * @return true if the agent supports session/set_mode
      */

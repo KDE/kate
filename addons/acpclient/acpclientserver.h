@@ -114,11 +114,14 @@ public:
     /**
      * @brief Send a JSON-RPC message to the server
      * @param message JSON document to send (will be serialized with newline)
+     * @return true if the message was written to the server
      *
      * Messages are written to the server's stdin with a trailing newline.
      * If a request ID is set in the message, it will be tracked for response matching.
+     * Nothing is sent, and @c messageSent is not emitted, if the process is
+     * not running or not writable; callers must not then wait for a response.
      */
-    void sendMessage(const QJsonDocument &message);
+    [[nodiscard]] bool sendMessage(const QJsonDocument &message);
 
     // ========================================================================
     // ACCESSORS
@@ -213,6 +216,14 @@ private:
      * Reads line by line from stdout and parses each as JSON-RPC.
      */
     void readFromProcess();
+
+    /**
+     * @brief Read any output left in the process when it has finished
+     *
+     * A final JSON-RPC message is delivered even if it is not followed by a
+     * newline, since no more data can arrive.
+     */
+    void drainRemainingOutput();
 
     /**
      * @brief Handle an incoming message from the server

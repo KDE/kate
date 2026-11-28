@@ -14,6 +14,8 @@
 #include <QJsonParseError>
 #include <QProcess>
 
+#include <utility>
+
 ACPClientServer::ACPClientServer(const ServerInfo &info, ACPClientServerManager *manager, QObject *parent)
     : QObject(parent)
     , m_info(info)
@@ -51,8 +53,12 @@ void ACPClientServer::stop()
         if (!m_process->waitForFinished(1000)) {
             Q_EMIT logMessage(tr("Agent process did not terminate, killing it"), true);
             m_process->kill();
+            m_process->waitForFinished(1000);
         }
     }
+
+    // No response will arrive anymore, so nothing can stay pending
+    m_pendingRequests.clear();
 
     // Whatever the agent complained about on its way out is still interesting
     reportErrorOutput(true);
@@ -60,15 +66,26 @@ void ACPClientServer::stop()
     setState(ServerState::Disconnected);
 }
 
-void ACPClientServer::sendMessage(const QJsonDocument &message)
+bool ACPClientServer::sendMessage(const QJsonDocument &message)
 {
     QByteArray data = message.toJson(QJsonDocument::Compact);
     qCDebug(ACPCLIENT) << "Sending message:" << data;
 
-    if (m_process && m_process->isWritable()) {
-        m_process->write(data + "\n");
-        Q_EMIT messageSent(message);
+    // A request registered as pending must actually have been sent, otherwise
+    // no response would ever come back for it
+    if (!m_process || m_process->state() != QProcess::Running || !m_process->isWritable()) {
+        qCWarning(ACPCLIENT) << "Cannot send message, server process is not running:" << m_info.name;
+        return false;
     }
+
+    const QByteArray payload = data + "\n";
+    if (m_process->write(payload) < 0) {
+        qCWarning(ACPCLIENT) << "Failed to write message to server:" << m_info.name;
+        return false;
+    }
+
+    Q_EMIT messageSent(message);
+    return true;
 }
 
 void ACPClientServer::setupProcessConnection()
@@ -140,7 +157,12 @@ void ACPClientServer::initializeServer()
         }
     };
 
-    sendMessage(request);
+    // If nothing was sent, no response will arrive; do not wait for it
+    if (!sendMessage(request)) {
+        m_pendingRequests.erase(requestId);
+        setState(ServerState::Error);
+        Q_EMIT errorOccurred(tr("Failed to send initialize request"));
+    }
 }
 
 void ACPClientServer::onProcessReadyRead()
@@ -164,6 +186,33 @@ void ACPClientServer::readFromProcess()
             handleMessage(doc);
         } else {
             qCWarning(ACPCLIENT) << "JSON parse error:" << parseError.errorString();
+        }
+    }
+}
+
+void ACPClientServer::drainRemainingOutput()
+{
+    if (!m_process) {
+        return;
+    }
+
+    // A message that is not followed by a newline is still a message once no
+    // more data can arrive
+    QByteArray rest = m_process->readAllStandardOutput();
+    if (rest.isEmpty()) {
+        return;
+    }
+
+    for (const QByteArray &line : rest.split('\n')) {
+        if (line.trimmed().isEmpty()) {
+            continue;
+        }
+        QJsonParseError parseError;
+        const QJsonDocument doc = QJsonDocument::fromJson(line, &parseError);
+        if (parseError.error == QJsonParseError::NoError) {
+            handleMessage(doc);
+        } else {
+            qCWarning(ACPCLIENT) << "JSON parse error in trailing output:" << parseError.errorString();
         }
     }
 }
@@ -229,8 +278,15 @@ void ACPClientServer::onProcessFinished(int exitCode, QProcess::ExitStatus exitS
 {
     qCDebug(ACPCLIENT) << "Process finished with exit code:" << exitCode;
 
+    // Deliver output that arrived without a trailing line break
+    readFromProcess();
+    drainRemainingOutput();
+
     // Anything the agent said before exiting usually explains why
     reportErrorOutput(true);
+
+    // No response will arrive anymore, so nothing can stay pending
+    m_pendingRequests.clear();
 
     if (exitStatus == QProcess::CrashExit) {
         Q_EMIT logMessage(tr("Agent process crashed"), true);
@@ -252,8 +308,12 @@ void ACPClientServer::handleMessage(const QJsonDocument &doc)
         if (message.isResponse && message.id != 0) {
             auto it = m_pendingRequests.find(message.id);
             if (it != m_pendingRequests.end()) {
-                it->second(doc);
+                // Take the callback out first: invoking it may emit signals
+                // that send more requests or stop the server, which would
+                // invalidate the iterator and modify the map
+                auto callback = std::move(it->second);
                 m_pendingRequests.erase(it);
+                callback(doc);
                 return;
             }
         }

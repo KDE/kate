@@ -180,8 +180,12 @@ void ACPClientPluginView::showChatToolView()
 
         qCDebug(ACPCLIENT) << "Deleting session:" << sessionId;
         m_serverManager->deleteSession(sessionId);
+    });
 
-        // Reload session list after deletion
+    // Reload the session list once the agent confirmed the deletion;
+    // reloading right after sending the request could read the session
+    // before it is gone
+    connect(m_serverManager, &ACPClientServerManager::sessionDeleted, this, [this]() {
         m_serverManager->listSessions();
     });
 

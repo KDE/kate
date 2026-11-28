@@ -175,7 +175,10 @@ void ACPServerListWidget::updateServerList(const QList<ACPClientServer *> &serve
             }
         });
 
-        // Connect to server state changes
+        // Connect to server state changes. updateServerList() runs from this
+        // signal as well and rebuilds the tree, so drop any connection added
+        // for a previous build first to avoid accumulating duplicates.
+        disconnect(server, &ACPClientServer::stateChanged, this, nullptr);
         connect(server, &ACPClientServer::stateChanged, this, [this, serverName]() {
             ACPClientServer *s = m_serverManager->server(serverName);
             if (s) {

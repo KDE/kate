@@ -109,6 +109,7 @@ ACPClientChatWidget::ACPClientChatWidget(ACPClientPlugin *plugin, KTextEditor::M
     connect(m_ui->sendButton, &QPushButton::clicked, this, &ACPClientChatWidget::sendMessage);
     connect(m_ui->newSessionButton, &QPushButton::clicked, this, &ACPClientChatWidget::startNewSession);
     connect(m_ui->endSessionButton, &QPushButton::clicked, this, &ACPClientChatWidget::endSession);
+    connect(m_ui->clearChatButton, &QPushButton::clicked, this, &ACPClientChatWidget::clearChat);
     connect(m_ui->commandsButton, &QToolButton::clicked, this, &ACPClientChatWidget::showCommandsMenu);
     connect(m_ui->cancelPromptButton, &QPushButton::clicked, this, &ACPClientChatWidget::cancelPrompt);
     connect(m_ui->loadEarlierButton, &QPushButton::clicked, this, &ACPClientChatWidget::loadEarlierMessages);
@@ -221,6 +222,10 @@ void ACPClientChatWidget::startNewSession()
     setServer(server);
     setupServerConnections();
 
+    // A new session replaces any current one; the guard below would otherwise
+    // reject the sessionCreated for it
+    setSessionId(QString());
+
     // Disconnect any existing sessionCreated connection to avoid duplicates
     disconnect(m_serverManager, &ACPClientServerManager::sessionCreated, this, nullptr);
 
@@ -260,6 +265,8 @@ void ACPClientChatWidget::setSessionId(const QString &sessionId)
         m_promptRunning = false;
         m_cancelRequested = false;
         m_cancellingForQueue = false;
+        // Streamed chunks of the previous conversation must not extend it
+        m_lastMessageId.clear();
         removePendingMessage();
         // Messages were queued for the previous session
         clearQueuedMessages();
@@ -1151,8 +1158,10 @@ void ACPClientChatWidget::clearChat()
         m_historyModel->setStringList(m_messageHistory);
     }
     m_toolCalls.clear();
+    m_runningToolCalls.clear();
     m_locallyShownUserMessage = nullptr;
     m_echoedUserMessageIds.clear();
+    m_lastMessageId.clear();
     updateStatus(QString());
 
     // The agent keeps working on the prompt even if its conversation is gone,
@@ -1204,7 +1213,7 @@ void ACPClientChatWidget::setServer(ACPClientServer *server)
             connect(this, &ACPClientChatWidget::permissionResponse, this, [server](const QJsonValue &requestId, const QString &optionId) {
                 if (server->state() == ACPClientServer::ServerState::Initialized) {
                     QJsonDocument response = ACP::ACPProtocol::createPermissionResponse(requestId, optionId);
-                    server->sendMessage(response);
+                    (void)server->sendMessage(response);
                 }
             });
         }
@@ -1427,8 +1436,10 @@ void ACPClientChatWidget::endSession()
         return;
     }
 
-    // Close the current session via server manager
-    m_serverManager->closeSession(m_sessionId);
+    // Close the current session via server manager, if the agent supports it
+    if (m_serverManager->supportsCloseSession()) {
+        m_serverManager->closeSession(m_sessionId);
+    }
 
     // Clear the session and update UI
     setSessionId(QString());
@@ -1966,8 +1977,8 @@ void ACPClientChatWidget::handleToolCallStatusUpdate(const QJsonObject &update)
 
 void ACPClientChatWidget::handleUsageUpdate(const QJsonObject &update)
 {
-    qint64 used = update[u"used"].toInt();
-    qint64 size = update[u"size"].toInt();
+    qint64 used = update[u"used"].toInteger();
+    qint64 size = update[u"size"].toInteger();
     double cost = 0.0;
     QString currency;
 
@@ -2365,6 +2376,7 @@ void ACPClientChatWidget::updateActionStates()
     m_ui->newSessionButton->setEnabled(hasActiveServer);
     m_ui->endSessionButton->setEnabled(sessionActive);
     m_ui->messageInput->setEnabled(sessionActive);
+    m_ui->clearChatButton->setEnabled(!m_messageWidgets.isEmpty());
     for (const SessionSelector &selector : std::as_const(m_sessionSelectors)) {
         selector.combo->setEnabled(sessionActive);
     }

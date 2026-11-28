@@ -90,7 +90,8 @@ QJsonDocument ACPProtocol::createAuthenticateRequest(const AuthLoginParams &para
     request[jsonrpcMethod()] = methodAuthenticate();
 
     QJsonObject paramsObj;
-    paramsObj[u"providerId"] = params.providerId;
+    // The authentication method to use, one of the ids in authMethods
+    paramsObj[u"methodId"] = params.providerId;
     paramsObj[u"providerData"] = params.providerData;
 
     request[jsonrpcParams()] = paramsObj;
@@ -224,7 +225,7 @@ QJsonDocument ACPProtocol::createSessionSetModeRequest(const QString &sessionId,
 
     QJsonObject paramsObj;
     paramsObj[u"sessionId"] = sessionId;
-    paramsObj[u"mode"] = mode;
+    paramsObj[u"modeId"] = mode;
 
     request[jsonrpcParams()] = paramsObj;
 
@@ -559,6 +560,27 @@ bool ACPProtocol::parseMessage(const QJsonDocument &doc, ACPMessage &message)
     return !message.method.isEmpty() || message.isResponse;
 }
 
+/**
+ * @brief Whether a capability key is advertised
+ *
+ * Capabilities are an object (usually empty) when supported and null or
+ * absent when not; a plain boolean is accepted as well.
+ */
+static bool capabilitySet(const QJsonObject &obj, const QString &key)
+{
+    if (!obj.contains(key)) {
+        return false;
+    }
+    const QJsonValue value = obj.value(key);
+    if (value.isNull() || value.isUndefined()) {
+        return false;
+    }
+    if (value.isBool()) {
+        return value.toBool();
+    }
+    return true;
+}
+
 bool ACPProtocol::parseInitializeResponse(const QJsonDocument &doc, InitializeResult &result)
 {
     if (!doc.isObject()) {
@@ -632,10 +654,14 @@ bool ACPProtocol::parseInitializeResponse(const QJsonDocument &doc, InitializeRe
         // Session capabilities
         if (agentCaps.contains(u"sessionCapabilities") && agentCaps[u"sessionCapabilities"].isObject()) {
             QJsonObject sessionCaps = agentCaps[u"sessionCapabilities"].toObject();
-            result.capabilities.sessionCapabilities.resume = sessionCaps[u"resume"].toBool();
-            result.capabilities.sessionCapabilities.close = sessionCaps[u"close"].toBool();
-            result.capabilities.sessionCapabilities.deleteSession = sessionCaps.contains(u"delete");
-            result.capabilities.sessionCapabilities.additionalDirectories = sessionCaps[u"additionalDirectories"].toBool();
+            // These capabilities are an object (usually {}) when supported and
+            // null or absent when not; a plain boolean is accepted as well
+            result.capabilities.sessionCapabilities.resume = capabilitySet(sessionCaps, QStringLiteral("resume"));
+            result.capabilities.sessionCapabilities.close = capabilitySet(sessionCaps, QStringLiteral("close"));
+            result.capabilities.sessionCapabilities.deleteSession = capabilitySet(sessionCaps, QStringLiteral("delete"));
+            result.capabilities.sessionCapabilities.listSessions = capabilitySet(sessionCaps, QStringLiteral("list"));
+            result.capabilities.sessionCapabilities.additionalDirectories = capabilitySet(sessionCaps, QStringLiteral("additionalDirectories"));
+            result.capabilities.sessionCapabilities.systemPrompt = capabilitySet(sessionCaps, QStringLiteral("systemPrompt"));
         }
 
         // Protocol version

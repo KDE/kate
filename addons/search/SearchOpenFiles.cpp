@@ -97,7 +97,6 @@ int SearchOpenFiles::searchOpenFile(KTextEditor::Document *doc, const QRegularEx
 
 int SearchOpenFiles::searchSingleLineRegExp(KTextEditor::Document *doc, const QRegularExpression &regExp, int startLine)
 {
-    int column;
     QElapsedTimer time;
 
     time.start();
@@ -110,11 +109,14 @@ int SearchOpenFiles::searchSingleLineRegExp(KTextEditor::Document *doc, const QR
             break;
         }
         const auto lineStr = doc->line(line);
-        QRegularExpressionMatch match = regExp.match(lineStr);
-        column = match.capturedStart();
-
-        while (column != -1 && !match.captured().isEmpty()) {
-            int endColumn = column + match.capturedLength();
+        auto it = regExp.globalMatch(lineStr);
+        while (it.hasNext()) {
+            const QRegularExpressionMatch match = it.next();
+            if (match.capturedLength() == 0) {
+                continue;
+            }
+            const int column = match.capturedStart();
+            const int endColumn = column + match.capturedLength();
             const auto [preContextStart, postContextLen] = MatchModel::contextLengths(lineStr.size(), column, endColumn);
             QString preContext = lineStr.mid(preContextStart, column - preContextStart);
             QString postContext = lineStr.mid(endColumn, postContextLen);
@@ -123,11 +125,9 @@ int SearchOpenFiles::searchSingleLineRegExp(KTextEditor::Document *doc, const QR
                                               .matchStr = match.captured(),
                                               .postMatchStr = postContext,
                                               .replaceText = QString(),
-                                              .range = KTextEditor::Range{line, column, line, int(column + match.capturedLength())},
+                                              .range = KTextEditor::Range{line, column, line, endColumn},
                                               .checked = true,
                                               .matchesFilter = true});
-            match = regExp.match(lineStr, column + match.capturedLength());
-            column = match.capturedStart();
         }
     }
 
@@ -174,12 +174,15 @@ int SearchOpenFiles::searchMultiLineRegExp(KTextEditor::Document *doc, const QRe
         tmpRegExp.setPattern(newPatern);
     }
 
-    QRegularExpressionMatch match;
-    match = tmpRegExp.match(m_fullDoc, column);
-    column = match.capturedStart();
     int resultLine = 0;
     QList<KateSearchMatch> matches;
-    while (column != -1 && !match.captured().isEmpty()) {
+    auto it = tmpRegExp.globalMatch(m_fullDoc, column);
+    while (it.hasNext()) {
+        const QRegularExpressionMatch match = it.next();
+        if (match.capturedLength() == 0) {
+            continue;
+        }
+        column = match.capturedStart();
         // search for the line number of the match
         int i;
         startLine = -1;
@@ -209,8 +212,6 @@ int SearchOpenFiles::searchMultiLineRegExp(KTextEditor::Document *doc, const QRe
                                           .range = KTextEditor::Range{startLine, startColumn, endLine, endColumn},
                                           .checked = true,
                                           .matchesFilter = true});
-        match = tmpRegExp.match(m_fullDoc, column + match.capturedLength());
-        column = match.capturedStart();
 
         if (time.elapsed() > 100) {
             // qDebug() << "Search time exceeded" << time.elapsed() << line;

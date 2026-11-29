@@ -45,6 +45,7 @@ private Q_SLOTS:
     void testReplaceChecked();
     void testReplaceInFolder();
     void testReplaceSingleMatch();
+    void testZeroLengthRegExp();
 
 private:
     // write text into the file fileName in the temp dir and open it
@@ -388,6 +389,53 @@ void SearchPluginTest::testReplaceSingleMatch()
     replaceButton->click();
     QCOMPARE(view->document()->text(), u"one bar\ntwo bar\nthree foo\n"_s);
     QCOMPARE(view->cursorPosition(), KTextEditor::Cursor(2, 6));
+}
+
+void SearchPluginTest::testZeroLengthRegExp()
+{
+    auto useRegExp = m_toolView->findChild<QToolButton *>(u"useRegExp"_s);
+    QVERIFY(useRegExp);
+    useRegExp->setChecked(true);
+
+    QVERIFY(openText(u"-1\n-1-1\n\U0001F6001\n"_s, u"a.txt"_s));
+    QVERIFY(search(u"1*"_s, MatchModel::OpenFiles));
+    QCOMPARE(results(),
+             u"a.txt\n"
+             u"  1:2: -[1]\n"
+             u"  2:2: -[1]-1\n"
+             u"  2:4: -1-[1]\n"
+             u"  3:3: \U0001F600[1]\n"_s);
+
+    QVERIFY(search(u"(?:x\\n)?1*"_s, MatchModel::OpenFiles));
+    QCOMPARE(results(),
+             u"a.txt\n"
+             u"  1:2: -[1]\n"
+             u"  2:2: -[1]-1\n"
+             u"  2:4: -1-[1]\n"
+             u"  3:3: \U0001F600[1]\n"_s);
+
+    QVERIFY(m_app->closeAllDocuments());
+    QVERIFY(!m_app->writeFile(u"regex/b.txt"_s, u"-1\n-1-1\n\U0001F6001\n"_s).isEmpty());
+    auto folderRequester = m_toolView->findChild<QWidget *>(u"folderRequester"_s);
+    QVERIFY(folderRequester);
+    QVERIFY(folderRequester->setProperty("url", QUrl::fromLocalFile(m_app->tempDir() + u"/regex"_s)));
+
+    QVERIFY(search(u"1*"_s, MatchModel::Folder));
+    QCOMPARE(results(),
+             u"regex/b.txt\n"
+             u"  1:2: -[1]\n"
+             u"  2:2: -[1]-1\n"
+             u"  2:4: -1-[1]\n"
+             u"  3:3: \U0001F600[1]\n"_s);
+
+    QVERIFY(!m_app->writeFile(u"regex_ml/c.txt"_s, u"-1\ny"_s).isEmpty());
+    QVERIFY(folderRequester->setProperty("url", QUrl::fromLocalFile(m_app->tempDir() + u"/regex_ml"_s)));
+    QVERIFY(search(u"(?:x\\n)?1*"_s, MatchModel::Folder));
+    QCOMPARE(results(),
+             u"regex_ml/c.txt\n"
+             u"  1:2: -[1]\ny\n"_s);
+
+    useRegExp->setChecked(false);
 }
 
 QTEST_MAIN(SearchPluginTest)

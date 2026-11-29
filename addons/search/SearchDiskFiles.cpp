@@ -84,23 +84,23 @@ QList<KateSearchMatch> SearchDiskFiles::searchSingleLineRegExp(QFile &file)
         }
 
         // match all occurrences in the current line
-        int columnToStartMatch = 0;
         bool canceled = false;
-        while (true) {
+        auto it = m_regExp.globalMatch(line);
+        while (it.hasNext()) {
             // handle canceling
             if (m_worklist.isCanceled()) {
                 canceled = true;
                 break;
             }
 
-            // try match at the current interesting column, abort search loop if nothing found!
-            const QRegularExpressionMatch match = m_regExp.match(line, columnToStartMatch);
-            const int column = match.capturedStart();
-            if (column == -1 || match.capturedLength() == 0) {
-                break;
+            // skip zero-length matches so search continues across the rest of the line
+            const QRegularExpressionMatch match = it.next();
+            if (match.capturedLength() == 0) {
+                continue;
             }
 
             // remember match
+            const int column = match.capturedStart();
             const int endColumn = column + match.capturedLength();
             const auto [preContextStart, postContextLen] = MatchModel::contextLengths(line.size(), column, endColumn);
             const QString preContext = line.mid(preContextStart, column - preContextStart);
@@ -109,12 +109,9 @@ QList<KateSearchMatch> SearchDiskFiles::searchSingleLineRegExp(QFile &file)
                                               .matchStr = match.captured(),
                                               .postMatchStr = postContext,
                                               .replaceText = QString(),
-                                              .range = KTextEditor::Range{currentLineNumber, column, currentLineNumber, int(column + match.capturedLength())},
+                                              .range = KTextEditor::Range{currentLineNumber, column, currentLineNumber, endColumn},
                                               .checked = true,
                                               .matchesFilter = true});
-
-            // advance match column
-            columnToStartMatch = column + match.capturedLength();
         }
 
         // handle canceling => above we only did break out of the matching loop!
@@ -130,7 +127,6 @@ QList<KateSearchMatch> SearchDiskFiles::searchSingleLineRegExp(QFile &file)
 
 QList<KateSearchMatch> SearchDiskFiles::searchMultiLineRegExp(QFile &file)
 {
-    int column = 0;
     int line = 0;
     QString fullDoc;
     QList<int> lineStart;
@@ -164,13 +160,16 @@ QList<KateSearchMatch> SearchDiskFiles::searchMultiLineRegExp(QFile &file)
         tmpRegExp.setPattern(newPatern);
     }
 
-    QRegularExpressionMatch match;
-    match = tmpRegExp.match(fullDoc);
-    column = match.capturedStart();
-    while (column != -1 && !match.captured().isEmpty()) {
+    auto it = tmpRegExp.globalMatch(fullDoc);
+    while (it.hasNext()) {
         if (m_worklist.isCanceled()) {
             break;
         }
+        const QRegularExpressionMatch match = it.next();
+        if (match.capturedLength() == 0) {
+            continue;
+        }
+        const int column = match.capturedStart();
         // search for the line number of the match
         int i;
         line = -1;
@@ -199,9 +198,6 @@ QList<KateSearchMatch> SearchDiskFiles::searchMultiLineRegExp(QFile &file)
                                           .range = KTextEditor::Range{line, startColumn, endLine, endColumn},
                                           .checked = true,
                                           .matchesFilter = true});
-
-        match = tmpRegExp.match(fullDoc, column + match.capturedLength());
-        column = match.capturedStart();
     }
     return matches;
 }

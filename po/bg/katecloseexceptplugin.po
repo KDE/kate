@@ -1,21 +1,21 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the kate package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
+# SPDX-FileCopyrightText: 2026 Mincho Kondarev <mkondarev@yahoo.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:08+0000\n"
-"PO-Revision-Date: 2022-01-03 20:53+0100\n"
-"Last-Translator: mkkDr2010 <mkondarev@yahoo.de>\n"
+"PO-Revision-Date: 2026-11-28 11:07+0100\n"
+"Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -61,20 +61,20 @@ msgstr "Изключване на въпроса"
 #: close_confirm_dialog.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr ""
+msgstr "Диалог"
 
 #. i18n: ectx: property (text), widget (QLabel, icon)
 #. i18n: ectx: property (text), widget (QLabel, text)
 #: close_confirm_dialog.ui:25 close_confirm_dialog.ui:38
 #, kde-format
 msgid "TextLabel"
-msgstr ""
+msgstr "Текстов етикет"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_dont_ask_again)
 #: close_confirm_dialog.ui:56
 #, kde-format
 msgid "CheckBox"
-msgstr ""
+msgstr "Поле за отметка"
 
 #: close_except_plugin.cpp:74
 #, kde-format

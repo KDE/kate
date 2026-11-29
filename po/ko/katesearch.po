@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-14 01:07+0000\n"
+"POT-Creation-Date: 2026-11-29 01:11+0000\n"
 "PO-Revision-Date: 2026-11-21 23:53+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -173,10 +173,25 @@ msgid "One match (%3) found in all open projects (common parent: %2)"
 msgid_plural "%1 matches (%3) found in all open projects (common parent: %2)"
 msgstr[0] "모든 열린 프로젝트에서 %1개(%3) 일치함(공통 부모: %2)"
 
-#: Results.cpp:32
+#: Results.cpp:43
 #, kde-format
 msgid "Filter…"
 msgstr "필터…"
+
+#: ResultsTreeView.cpp:45
+#, kde-format
+msgid "Detach"
+msgstr ""
+
+#: ResultsTreeView.cpp:57
+#, kde-format
+msgid "Filter results"
+msgstr ""
+
+#: ResultsTreeView.cpp:63
+#, kde-format
+msgid "Expand results"
+msgstr "결과 확장"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, searchButton)
 #: search.ui:37
@@ -185,7 +200,7 @@ msgid "Search in current tab; press and hold Ctrl to search in a new tab."
 msgstr "현재 탭에서 검색합니다. Ctrl 키를 누르고 있으면 새 탭에서 검색합니다."
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1203
+#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1192
 #, kde-format
 msgid "Search"
 msgstr "찾기"
@@ -238,124 +253,117 @@ msgstr ""
 "<html><head/><body><p>정규 표현식을 활성화합니다. 찾기와 찾아 바꾸기 입력란"
 "의 단추를 누르면 정규 표현식 도움말을 볼 수 있습니다.</p></body></html>"
 
-#. i18n: ectx: property (toolTip), widget (QToolButton, expandResults)
-#: search.ui:179
-#, kde-format
-msgid "Expand results"
-msgstr "결과 확장"
-
-#. i18n: ectx: property (text), widget (QToolButton, filterBtn)
-#. i18n: ectx: property (text), widget (QToolButton, displayOptions)
-#. i18n: ectx: property (text), widget (QToolButton, newTabButton)
-#: search.ui:195 search.ui:265 search.ui:278
-#, kde-format
-msgid "..."
-msgstr "..."
-
 #. i18n: ectx: property (text), widget (QPushButton, replaceButton)
-#: search.ui:211 SearchPlugin.cpp:520
+#: search.ui:185 SearchPlugin.cpp:508
 #, kde-format
 msgid "Replace"
 msgstr "바꾸기"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:234
+#: search.ui:208
 #, kde-format
 msgid "In Current File"
 msgstr "현재 파일에서"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:239
+#: search.ui:213
 #, kde-format
 msgid "In Open Files"
 msgstr "열린 파일에서"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:244
+#: search.ui:218
 #, kde-format
 msgid "In Folder"
 msgstr "폴더에서"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, currentFolderButton)
-#: search.ui:252
+#: search.ui:226
 #, kde-format
 msgid "Use the current document's path."
 msgstr "현재 문서 경로를 사용합니다."
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, displayOptions)
-#: search.ui:262
+#: search.ui:236
 #, kde-format
 msgid "Show more search options"
 msgstr "더 많은 검색 옵션 표시"
 
+#. i18n: ectx: property (text), widget (QToolButton, displayOptions)
+#. i18n: ectx: property (text), widget (QToolButton, newTabButton)
+#: search.ui:239 search.ui:252
+#, kde-format
+msgid "..."
+msgstr "..."
+
 #. i18n: ectx: property (toolTip), widget (QToolButton, newTabButton)
-#: search.ui:275
+#: search.ui:249
 #, kde-format
 msgid "Add new search tab"
 msgstr "새 검색 탭 추가"
 
 #. i18n: ectx: property (text), widget (QLabel, folderLabel)
-#: search.ui:366
+#: search.ui:340
 #, kde-format
 msgid "Folder:"
 msgstr "폴더:"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, folderUpButton)
-#: search.ui:384
+#: search.ui:358
 #, kde-format
 msgid "Go one folder up."
 msgstr "한 폴더 위로 갑니다."
 
 #. i18n: ectx: property (text), widget (QLabel, filterLabel)
-#: search.ui:393
+#: search.ui:367
 #, kde-format
 msgid "Filter:"
 msgstr "필터:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, filterCombo)
-#: search.ui:415
+#: search.ui:389
 #, kde-format
 msgid "*"
 msgstr "*"
 
 #. i18n: ectx: property (text), widget (QLabel, excludeLabel)
-#: search.ui:423
+#: search.ui:397
 #, kde-format
 msgid "Exclude:"
 msgstr "제외:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, recursiveCheckBox)
-#: search.ui:444
+#: search.ui:418
 #, kde-format
 msgid "Recursive"
 msgstr "재귀적으로 찾기"
 
 #. i18n: ectx: property (text), widget (QCheckBox, hiddenCheckBox)
-#: search.ui:454
+#: search.ui:428
 #, kde-format
 msgid "Include hidden"
 msgstr "숨김 파일 포함하기"
 
 #. i18n: ectx: property (text), widget (QCheckBox, symLinkCheckBox)
-#: search.ui:461
+#: search.ui:435
 #, kde-format
 msgid "Follow symbolic links"
 msgstr "심볼릭 링크 따라가기"
 
 #. i18n: ectx: property (text), widget (QCheckBox, binaryCheckBox)
-#: search.ui:468
+#: search.ui:442
 #, kde-format
 msgid "Include binary files"
 msgstr "바이너리 파일 포함"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, sizeLimitSpinBox)
-#: search.ui:475
+#: search.ui:449
 #, kde-format
 msgid "MB"
 msgstr "MB"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: search.ui:488
+#: search.ui:462
 #, kde-format
 msgid "Size limit"
 msgstr "크기 제한"
@@ -571,12 +579,12 @@ msgid ""
 msgstr ""
 "모든 강조된 검색 항목과 일치하는 줄을 현재 문서에서 클립보드로 복사합니다"
 
-#: SearchPlugin.cpp:397
+#: SearchPlugin.cpp:394
 #, kde-format
 msgid "Comma separated list of file types to search in. Example: \"*.cpp,*.h\""
 msgstr "검색할 파일 형식을 쉼표로 구분하십시오. 예: \"*.cpp,*.h\""
 
-#: SearchPlugin.cpp:399
+#: SearchPlugin.cpp:396
 #, kde-format
 msgid ""
 "Comma separated list of wildcard patterns to match files or directory names "
@@ -589,77 +597,72 @@ msgstr ""
 "예: \"build*\"\n"
 "패턴에 '/'가 포함되어 있으면 전체 경로에서 일치 여부를 검색합니다."
 
-#: SearchPlugin.cpp:404
-#, kde-format
-msgid "Click to filter through results"
-msgstr "클릭하여 검색 결과에서 필터"
-
-#: SearchPlugin.cpp:500
+#: SearchPlugin.cpp:488
 #, kde-format
 msgid "Find"
 msgstr "찾기"
 
-#: SearchPlugin.cpp:1196
+#: SearchPlugin.cpp:1185
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr "검색할 디렉터리 '%1'이(가) 없어서 검색이 시작되지 않았습니다."
 
-#: SearchPlugin.cpp:1379
+#: SearchPlugin.cpp:1368
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr "증분 검색 처리 시간이 길어져 비활성화되었습니다."
 
-#: SearchPlugin.cpp:1715
+#: SearchPlugin.cpp:1712
 #, kde-format
 msgid "Search Match"
 msgstr "일치하는 것 찾기"
 
-#: SearchPlugin.cpp:1892 SearchPlugin.cpp:1968
+#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
 #, kde-format
 msgid "Next from cursor"
 msgstr "커서 위치 이후"
 
-#: SearchPlugin.cpp:1909
+#: SearchPlugin.cpp:1893
 #, kde-format
 msgid "Starting from first match"
 msgstr "첫 일치부터 다시 시작"
 
-#: SearchPlugin.cpp:1929
+#: SearchPlugin.cpp:1913
 #, kde-format
 msgid "Continuing from first match"
 msgstr "첫 일치부터 다시 시작"
 
-#: SearchPlugin.cpp:1985
+#: SearchPlugin.cpp:1969
 #, kde-format
 msgid "Starting from last match"
 msgstr "마지막 일치부터 다시 시작"
 
-#: SearchPlugin.cpp:2005
+#: SearchPlugin.cpp:1989
 #, kde-format
 msgid "Continuing from last match"
 msgstr "마지막 일치부터 계속 진행"
 
-#: SearchPlugin.cpp:2170
+#: SearchPlugin.cpp:2166
 #, kde-format
 msgid "Search: %1"
 msgstr "찾기: %1"
 
-#: SearchPlugin.cpp:2317
+#: SearchPlugin.cpp:2313
 #, kde-format
 msgid "Copy all"
 msgstr "모두 복사"
 
-#: SearchPlugin.cpp:2322
+#: SearchPlugin.cpp:2318
 #, kde-format
 msgid "Copy expanded"
 msgstr "확장된 것 복사"
 
-#: SearchPlugin.cpp:2325
+#: SearchPlugin.cpp:2321
 #, kde-format
 msgid "Export matches"
 msgstr "일치 내보내기"
 
-#: SearchPlugin.cpp:2327
+#: SearchPlugin.cpp:2323
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
@@ -670,37 +673,37 @@ msgstr ""
 "려면 \\0을 사용하십시오. 정규 표현식 캡처를 내보내려면 \\1, \\2 등을 사용하십"
 "시오. 패턴의 다른 문자열은 내보내기 결과로 반환됩니다."
 
-#: SearchPlugin.cpp:2333
+#: SearchPlugin.cpp:2329
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr "편집기 탭으로 열기"
 
-#: SearchPlugin.cpp:2341
+#: SearchPlugin.cpp:2337
 #, kde-format
 msgid "Clear"
 msgstr "지우기"
 
-#: SearchPlugin.cpp:2450 SearchPlugin.cpp:2492
+#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
 #, kde-format
 msgid "Clear history"
 msgstr "과거 기록 비우기"
 
-#: SearchPlugin.cpp:2458 SearchPlugin.cpp:2499
+#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Add..."
 msgstr "추가..."
 
-#: SearchPlugin.cpp:2470
+#: SearchPlugin.cpp:2466
 #, kde-format
 msgid "Search As You Type"
 msgstr "입력하는 대로 찾기"
 
-#: SearchPlugin.cpp:2548
+#: SearchPlugin.cpp:2544
 #, kde-format
 msgid "In Current Project"
 msgstr "현재 프로젝트에서"
 
-#: SearchPlugin.cpp:2550
+#: SearchPlugin.cpp:2546
 #, kde-format
 msgid "In All Open Projects"
 msgstr "모든 열린 프로젝트에서"
@@ -716,6 +719,9 @@ msgstr "편집(&E)"
 #, kde-format
 msgid "Find in Files Variants"
 msgstr "파일에서 파생형 찾기"
+
+#~ msgid "Click to filter through results"
+#~ msgstr "클릭하여 검색 결과에서 필터"
 
 #~ msgid "Export Pattern"
 #~ msgstr "패턴 내보내기"

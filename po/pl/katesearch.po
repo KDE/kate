@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-14 01:07+0000\n"
+"POT-Creation-Date: 2026-11-29 01:11+0000\n"
 "PO-Revision-Date: 2026-11-22 08:44+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -228,10 +228,25 @@ msgstr[2] ""
 "Znaleziono %1 pasujących wyrażeń (%3) we wszystkich projektach (wspólny "
 "nadrzędny: %2)"
 
-#: Results.cpp:32
+#: Results.cpp:43
 #, kde-format
 msgid "Filter…"
 msgstr "Odfiltruj…"
+
+#: ResultsTreeView.cpp:45
+#, kde-format
+msgid "Detach"
+msgstr ""
+
+#: ResultsTreeView.cpp:57
+#, kde-format
+msgid "Filter results"
+msgstr ""
+
+#: ResultsTreeView.cpp:63
+#, kde-format
+msgid "Expand results"
+msgstr "Rozwiń wyniki"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, searchButton)
 #: search.ui:37
@@ -242,7 +257,7 @@ msgstr ""
 "wyszukać w nowej karcie."
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1203
+#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1192
 #, kde-format
 msgid "Search"
 msgstr "Szukanie"
@@ -298,124 +313,117 @@ msgstr ""
 "wyrażeń regularnych można znaleźć w polach tekstowych wyszukiwania i "
 "zastępowania.</p></body></html>"
 
-#. i18n: ectx: property (toolTip), widget (QToolButton, expandResults)
-#: search.ui:179
-#, kde-format
-msgid "Expand results"
-msgstr "Rozwiń wyniki"
-
-#. i18n: ectx: property (text), widget (QToolButton, filterBtn)
-#. i18n: ectx: property (text), widget (QToolButton, displayOptions)
-#. i18n: ectx: property (text), widget (QToolButton, newTabButton)
-#: search.ui:195 search.ui:265 search.ui:278
-#, kde-format
-msgid "..."
-msgstr "..."
-
 #. i18n: ectx: property (text), widget (QPushButton, replaceButton)
-#: search.ui:211 SearchPlugin.cpp:520
+#: search.ui:185 SearchPlugin.cpp:508
 #, kde-format
 msgid "Replace"
 msgstr "Zastąp"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:234
+#: search.ui:208
 #, kde-format
 msgid "In Current File"
 msgstr "W bieżącym pliku"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:239
+#: search.ui:213
 #, kde-format
 msgid "In Open Files"
 msgstr "W otwartych plikach"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:244
+#: search.ui:218
 #, kde-format
 msgid "In Folder"
 msgstr "W katalogu"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, currentFolderButton)
-#: search.ui:252
+#: search.ui:226
 #, kde-format
 msgid "Use the current document's path."
 msgstr "Użyj bieżącej ścieżki dokumentu."
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, displayOptions)
-#: search.ui:262
+#: search.ui:236
 #, kde-format
 msgid "Show more search options"
 msgstr "Pokaż więcej możliwości wyszukiwania"
 
+#. i18n: ectx: property (text), widget (QToolButton, displayOptions)
+#. i18n: ectx: property (text), widget (QToolButton, newTabButton)
+#: search.ui:239 search.ui:252
+#, kde-format
+msgid "..."
+msgstr "..."
+
 #. i18n: ectx: property (toolTip), widget (QToolButton, newTabButton)
-#: search.ui:275
+#: search.ui:249
 #, kde-format
 msgid "Add new search tab"
 msgstr "Dodaj nową kartę wyszukiwania"
 
 #. i18n: ectx: property (text), widget (QLabel, folderLabel)
-#: search.ui:366
+#: search.ui:340
 #, kde-format
 msgid "Folder:"
 msgstr "Katalog:"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, folderUpButton)
-#: search.ui:384
+#: search.ui:358
 #, kde-format
 msgid "Go one folder up."
 msgstr "Przejdź jeden katalog do góry."
 
 #. i18n: ectx: property (text), widget (QLabel, filterLabel)
-#: search.ui:393
+#: search.ui:367
 #, kde-format
 msgid "Filter:"
 msgstr "Filtr:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, filterCombo)
-#: search.ui:415
+#: search.ui:389
 #, kde-format
 msgid "*"
 msgstr "*"
 
 #. i18n: ectx: property (text), widget (QLabel, excludeLabel)
-#: search.ui:423
+#: search.ui:397
 #, kde-format
 msgid "Exclude:"
 msgstr "Wyklucz:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, recursiveCheckBox)
-#: search.ui:444
+#: search.ui:418
 #, kde-format
 msgid "Recursive"
 msgstr "Rekursywnie"
 
 #. i18n: ectx: property (text), widget (QCheckBox, hiddenCheckBox)
-#: search.ui:454
+#: search.ui:428
 #, kde-format
 msgid "Include hidden"
 msgstr "Uwzględnij pliki ukryte"
 
 #. i18n: ectx: property (text), widget (QCheckBox, symLinkCheckBox)
-#: search.ui:461
+#: search.ui:435
 #, kde-format
 msgid "Follow symbolic links"
 msgstr "Podążaj za dowiązaniami symbolicznymi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, binaryCheckBox)
-#: search.ui:468
+#: search.ui:442
 #, kde-format
 msgid "Include binary files"
 msgstr "Uwzględnij pliki binarne"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, sizeLimitSpinBox)
-#: search.ui:475
+#: search.ui:449
 #, kde-format
 msgid "MB"
 msgstr "MB"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: search.ui:488
+#: search.ui:462
 #, kde-format
 msgid "Size limit"
 msgstr "Ograniczenie rozmiaru"
@@ -634,14 +642,14 @@ msgstr ""
 "Skopiuje to wszystkie podświetlone wiersze szukania z dopasowaniem w "
 "bieżącym dokumencie do schowka"
 
-#: SearchPlugin.cpp:397
+#: SearchPlugin.cpp:394
 #, kde-format
 msgid "Comma separated list of file types to search in. Example: \"*.cpp,*.h\""
 msgstr ""
 "Rozszerzenia plików oddzielone przecinkami, wewnątrz których szukać. "
 "Przykład: \"*.cpp,*.h\""
 
-#: SearchPlugin.cpp:399
+#: SearchPlugin.cpp:396
 #, kde-format
 msgid ""
 "Comma separated list of wildcard patterns to match files or directory names "
@@ -655,80 +663,75 @@ msgstr ""
 "Jeśli wzorzec zawiera '/', to podejmowana jest próba dopasowania całej "
 "ścieżki."
 
-#: SearchPlugin.cpp:404
-#, kde-format
-msgid "Click to filter through results"
-msgstr "Naciśnij, aby przefiltrować przez wyniki"
-
-#: SearchPlugin.cpp:500
+#: SearchPlugin.cpp:488
 #, kde-format
 msgid "Find"
 msgstr "Poszukaj"
 
-#: SearchPlugin.cpp:1196
+#: SearchPlugin.cpp:1185
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr ""
 "Nie rozpoczęto wyszukiwania, bo katalog '%1' do wyszukiwania nie istnieje."
 
-#: SearchPlugin.cpp:1379
+#: SearchPlugin.cpp:1368
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr ""
 "Szukanie podczas twojego wpisywania zostało przerwane. Zajęłoby ono zbyt "
 "dużo czasu."
 
-#: SearchPlugin.cpp:1715
+#: SearchPlugin.cpp:1712
 #, kde-format
 msgid "Search Match"
 msgstr "Szukaj pasującego"
 
-#: SearchPlugin.cpp:1892 SearchPlugin.cpp:1968
+#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
 #, kde-format
 msgid "Next from cursor"
 msgstr "Następny od kursora"
 
-#: SearchPlugin.cpp:1909
+#: SearchPlugin.cpp:1893
 #, kde-format
 msgid "Starting from first match"
 msgstr "Rozpoczynanie od pierwszego pasującego"
 
-#: SearchPlugin.cpp:1929
+#: SearchPlugin.cpp:1913
 #, kde-format
 msgid "Continuing from first match"
 msgstr "Kontynuowanie od pierwszego pasującego"
 
-#: SearchPlugin.cpp:1985
+#: SearchPlugin.cpp:1969
 #, kde-format
 msgid "Starting from last match"
 msgstr "Zaczynając od ostatniego pasującego wyrażenia"
 
-#: SearchPlugin.cpp:2005
+#: SearchPlugin.cpp:1989
 #, kde-format
 msgid "Continuing from last match"
 msgstr "Kontynuowanie od ostatniego pasującego"
 
-#: SearchPlugin.cpp:2170
+#: SearchPlugin.cpp:2166
 #, kde-format
 msgid "Search: %1"
 msgstr "Szukaj: %1"
 
-#: SearchPlugin.cpp:2317
+#: SearchPlugin.cpp:2313
 #, kde-format
 msgid "Copy all"
 msgstr "Skopiuj wszystko"
 
-#: SearchPlugin.cpp:2322
+#: SearchPlugin.cpp:2318
 #, kde-format
 msgid "Copy expanded"
 msgstr "Skopiuj rozwinięte"
 
-#: SearchPlugin.cpp:2325
+#: SearchPlugin.cpp:2321
 #, kde-format
 msgid "Export matches"
 msgstr "Wyeksportuj pasujące wyrażenia"
 
-#: SearchPlugin.cpp:2327
+#: SearchPlugin.cpp:2323
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
@@ -740,37 +743,37 @@ msgstr ""
 "części znalezionych ciągów, użyj \\1,\\2,… Pozostały tekst we wzorcu jest "
 "zwracany w wynikach eksportu."
 
-#: SearchPlugin.cpp:2333
+#: SearchPlugin.cpp:2329
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr "Otwórz w karcie edytora"
 
-#: SearchPlugin.cpp:2341
+#: SearchPlugin.cpp:2337
 #, kde-format
 msgid "Clear"
 msgstr "Wyczyść"
 
-#: SearchPlugin.cpp:2450 SearchPlugin.cpp:2492
+#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
 #, kde-format
 msgid "Clear history"
 msgstr "Wyczyść historię"
 
-#: SearchPlugin.cpp:2458 SearchPlugin.cpp:2499
+#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Add..."
 msgstr "Dodaj..."
 
-#: SearchPlugin.cpp:2470
+#: SearchPlugin.cpp:2466
 #, kde-format
 msgid "Search As You Type"
 msgstr "Wyszukiwanie podczas wpisywania"
 
-#: SearchPlugin.cpp:2548
+#: SearchPlugin.cpp:2544
 #, kde-format
 msgid "In Current Project"
 msgstr "W bieżącym projekcie"
 
-#: SearchPlugin.cpp:2550
+#: SearchPlugin.cpp:2546
 #, kde-format
 msgid "In All Open Projects"
 msgstr "We wszystkich otwartych projektach"
@@ -786,6 +789,9 @@ msgstr "&Edytuj"
 #, kde-format
 msgid "Find in Files Variants"
 msgstr "Warianty szukania w plikach"
+
+#~ msgid "Click to filter through results"
+#~ msgstr "Naciśnij, aby przefiltrować przez wyniki"
 
 #~ msgid "Export Pattern"
 #~ msgstr "Wyeksportuj wzorzec"

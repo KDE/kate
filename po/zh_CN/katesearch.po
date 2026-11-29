@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-14 01:07+0000\n"
+"POT-Creation-Date: 2026-11-29 01:11+0000\n"
 "PO-Revision-Date: 2024-04-23 19:24\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -174,10 +174,25 @@ msgid "One match (%3) found in all open projects (common parent: %2)"
 msgid_plural "%1 matches (%3) found in all open projects (common parent: %2)"
 msgstr[0] "在所有打开的项目中找到 %1 个匹配项 (%3) (共同父目录：%2)"
 
-#: Results.cpp:32
+#: Results.cpp:43
 #, kde-format
 msgid "Filter…"
 msgstr "过滤…"
+
+#: ResultsTreeView.cpp:45
+#, kde-format
+msgid "Detach"
+msgstr ""
+
+#: ResultsTreeView.cpp:57
+#, kde-format
+msgid "Filter results"
+msgstr ""
+
+#: ResultsTreeView.cpp:63
+#, kde-format
+msgid "Expand results"
+msgstr "展开结果"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, searchButton)
 #: search.ui:37
@@ -186,7 +201,7 @@ msgid "Search in current tab; press and hold Ctrl to search in a new tab."
 msgstr "在当前标签页中查找；按住 Ctrl 键点击以在新建标签页中查找。"
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1203
+#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1192
 #, kde-format
 msgid "Search"
 msgstr "搜索"
@@ -239,124 +254,117 @@ msgstr ""
 "<html><head/><body><p>启用正则表达式。通过搜索和替换文本字段的按钮，找到帮助"
 "正则表达式。</p></body></html>"
 
-#. i18n: ectx: property (toolTip), widget (QToolButton, expandResults)
-#: search.ui:179
-#, kde-format
-msgid "Expand results"
-msgstr "展开结果"
-
-#. i18n: ectx: property (text), widget (QToolButton, filterBtn)
-#. i18n: ectx: property (text), widget (QToolButton, displayOptions)
-#. i18n: ectx: property (text), widget (QToolButton, newTabButton)
-#: search.ui:195 search.ui:265 search.ui:278
-#, kde-format
-msgid "..."
-msgstr "..."
-
 #. i18n: ectx: property (text), widget (QPushButton, replaceButton)
-#: search.ui:211 SearchPlugin.cpp:520
+#: search.ui:185 SearchPlugin.cpp:508
 #, kde-format
 msgid "Replace"
 msgstr "替换"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:234
+#: search.ui:208
 #, kde-format
 msgid "In Current File"
 msgstr "当前文件"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:239
+#: search.ui:213
 #, kde-format
 msgid "In Open Files"
 msgstr "在打开的文件中"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:244
+#: search.ui:218
 #, kde-format
 msgid "In Folder"
 msgstr "在文件夹中"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, currentFolderButton)
-#: search.ui:252
+#: search.ui:226
 #, kde-format
 msgid "Use the current document's path."
 msgstr "使用当前文档的路径。"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, displayOptions)
-#: search.ui:262
+#: search.ui:236
 #, kde-format
 msgid "Show more search options"
 msgstr "显示更多搜索选项"
 
+#. i18n: ectx: property (text), widget (QToolButton, displayOptions)
+#. i18n: ectx: property (text), widget (QToolButton, newTabButton)
+#: search.ui:239 search.ui:252
+#, kde-format
+msgid "..."
+msgstr "..."
+
 #. i18n: ectx: property (toolTip), widget (QToolButton, newTabButton)
-#: search.ui:275
+#: search.ui:249
 #, kde-format
 msgid "Add new search tab"
 msgstr "添加新搜索标签页"
 
 #. i18n: ectx: property (text), widget (QLabel, folderLabel)
-#: search.ui:366
+#: search.ui:340
 #, kde-format
 msgid "Folder:"
 msgstr "文件夹："
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, folderUpButton)
-#: search.ui:384
+#: search.ui:358
 #, kde-format
 msgid "Go one folder up."
 msgstr "进入上层目录。"
 
 #. i18n: ectx: property (text), widget (QLabel, filterLabel)
-#: search.ui:393
+#: search.ui:367
 #, kde-format
 msgid "Filter:"
 msgstr "过滤："
 
 #. i18n: ectx: property (text), item, widget (KComboBox, filterCombo)
-#: search.ui:415
+#: search.ui:389
 #, kde-format
 msgid "*"
 msgstr "*"
 
 #. i18n: ectx: property (text), widget (QLabel, excludeLabel)
-#: search.ui:423
+#: search.ui:397
 #, kde-format
 msgid "Exclude:"
 msgstr "排除："
 
 #. i18n: ectx: property (text), widget (QCheckBox, recursiveCheckBox)
-#: search.ui:444
+#: search.ui:418
 #, kde-format
 msgid "Recursive"
 msgstr "递归"
 
 #. i18n: ectx: property (text), widget (QCheckBox, hiddenCheckBox)
-#: search.ui:454
+#: search.ui:428
 #, kde-format
 msgid "Include hidden"
 msgstr "包含隐藏文件"
 
 #. i18n: ectx: property (text), widget (QCheckBox, symLinkCheckBox)
-#: search.ui:461
+#: search.ui:435
 #, kde-format
 msgid "Follow symbolic links"
 msgstr "跟随符号链接"
 
 #. i18n: ectx: property (text), widget (QCheckBox, binaryCheckBox)
-#: search.ui:468
+#: search.ui:442
 #, kde-format
 msgid "Include binary files"
 msgstr "包含二进制文件"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, sizeLimitSpinBox)
-#: search.ui:475
+#: search.ui:449
 #, kde-format
 msgid "MB"
 msgstr "MB"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: search.ui:488
+#: search.ui:462
 #, kde-format
 msgid "Size limit"
 msgstr "大小限制"
@@ -570,12 +578,12 @@ msgid ""
 "the clipboard"
 msgstr "这将复制所有高亮的搜索匹配行，从当前文档到剪贴板"
 
-#: SearchPlugin.cpp:397
+#: SearchPlugin.cpp:394
 #, kde-format
 msgid "Comma separated list of file types to search in. Example: \"*.cpp,*.h\""
 msgstr "以逗号分隔的列表，用于指定要搜索的文件类型。例如：“*.cpp,*.h”"
 
-#: SearchPlugin.cpp:399
+#: SearchPlugin.cpp:396
 #, kde-format
 msgid ""
 "Comma separated list of wildcard patterns to match files or directory names "
@@ -587,77 +595,72 @@ msgstr ""
 "示例：“build*”\n"
 "如果模式包含“/”，则会检查整个路径以查找匹配项。"
 
-#: SearchPlugin.cpp:404
-#, kde-format
-msgid "Click to filter through results"
-msgstr "点击过滤结果"
-
-#: SearchPlugin.cpp:500
+#: SearchPlugin.cpp:488
 #, kde-format
 msgid "Find"
 msgstr "查找"
 
-#: SearchPlugin.cpp:1196
+#: SearchPlugin.cpp:1185
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr "搜索没有开始，因为要搜索的目录“%1”不存在。"
 
-#: SearchPlugin.cpp:1379
+#: SearchPlugin.cpp:1368
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr "输入时搜索已中断。因为耗时过长。"
 
-#: SearchPlugin.cpp:1715
+#: SearchPlugin.cpp:1712
 #, kde-format
 msgid "Search Match"
 msgstr "选择匹配"
 
-#: SearchPlugin.cpp:1892 SearchPlugin.cpp:1968
+#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
 #, kde-format
 msgid "Next from cursor"
 msgstr "从光标处的下一个"
 
-#: SearchPlugin.cpp:1909
+#: SearchPlugin.cpp:1893
 #, kde-format
 msgid "Starting from first match"
 msgstr "从第一个匹配开始"
 
-#: SearchPlugin.cpp:1929
+#: SearchPlugin.cpp:1913
 #, kde-format
 msgid "Continuing from first match"
 msgstr "从第一个匹配继续"
 
-#: SearchPlugin.cpp:1985
+#: SearchPlugin.cpp:1969
 #, kde-format
 msgid "Starting from last match"
 msgstr "从最后一个匹配开始"
 
-#: SearchPlugin.cpp:2005
+#: SearchPlugin.cpp:1989
 #, kde-format
 msgid "Continuing from last match"
 msgstr "从最后一个匹配继续"
 
-#: SearchPlugin.cpp:2170
+#: SearchPlugin.cpp:2166
 #, kde-format
 msgid "Search: %1"
 msgstr "搜索：%1"
 
-#: SearchPlugin.cpp:2317
+#: SearchPlugin.cpp:2313
 #, kde-format
 msgid "Copy all"
 msgstr "复制全部"
 
-#: SearchPlugin.cpp:2322
+#: SearchPlugin.cpp:2318
 #, kde-format
 msgid "Copy expanded"
 msgstr "复制展开内容"
 
-#: SearchPlugin.cpp:2325
+#: SearchPlugin.cpp:2321
 #, kde-format
 msgid "Export matches"
 msgstr "导出匹配项"
 
-#: SearchPlugin.cpp:2327
+#: SearchPlugin.cpp:2323
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
@@ -667,37 +670,37 @@ msgstr ""
 "使用替换模式变换和导出搜索匹配项。要导出完全匹配项，请使用 \\0。 要导出正则表"
 "达式捕获项，请使用 \\1、\\2 等。替换模式中的其他文本将返回到导出结果中。"
 
-#: SearchPlugin.cpp:2333
+#: SearchPlugin.cpp:2329
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr "打开为编辑器标签页"
 
-#: SearchPlugin.cpp:2341
+#: SearchPlugin.cpp:2337
 #, kde-format
 msgid "Clear"
 msgstr "清除"
 
-#: SearchPlugin.cpp:2450 SearchPlugin.cpp:2492
+#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
 #, kde-format
 msgid "Clear history"
 msgstr "清除历史记录"
 
-#: SearchPlugin.cpp:2458 SearchPlugin.cpp:2499
+#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Add..."
 msgstr "添加..."
 
-#: SearchPlugin.cpp:2470
+#: SearchPlugin.cpp:2466
 #, kde-format
 msgid "Search As You Type"
 msgstr "即输即搜"
 
-#: SearchPlugin.cpp:2548
+#: SearchPlugin.cpp:2544
 #, kde-format
 msgid "In Current Project"
 msgstr "当前项目"
 
-#: SearchPlugin.cpp:2550
+#: SearchPlugin.cpp:2546
 #, kde-format
 msgid "In All Open Projects"
 msgstr "所有打开的项目"
@@ -713,3 +716,6 @@ msgstr "编辑(&E)"
 #, kde-format
 msgid "Find in Files Variants"
 msgstr "在文件变体中查找"
+
+#~ msgid "Click to filter through results"
+#~ msgstr "点击过滤结果"

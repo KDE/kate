@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-14 01:07+0000\n"
+"POT-Creation-Date: 2026-11-29 01:11+0000\n"
 "PO-Revision-Date: 2024-09-10 14:52+0630\n"
 "Last-Translator: \n"
 "Language-Team: Burmese <kde-i18n-doc@kde.org>\n"
@@ -174,11 +174,26 @@ msgid "One match (%3) found in all open projects (common parent: %2)"
 msgid_plural "%1 matches (%3) found in all open projects (common parent: %2)"
 msgstr[0] ""
 
-#: Results.cpp:32
+#: Results.cpp:43
 #, fuzzy, kde-format
 #| msgid "Filter:"
 msgid "Filter…"
 msgstr "စစ်ထုတ်ချက် -"
+
+#: ResultsTreeView.cpp:45
+#, kde-format
+msgid "Detach"
+msgstr ""
+
+#: ResultsTreeView.cpp:57
+#, kde-format
+msgid "Filter results"
+msgstr ""
+
+#: ResultsTreeView.cpp:63
+#, kde-format
+msgid "Expand results"
+msgstr "ရလဒ်များဖြန့်ကြည့်မည်"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, searchButton)
 #: search.ui:37
@@ -187,7 +202,7 @@ msgid "Search in current tab; press and hold Ctrl to search in a new tab."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1203
+#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1192
 #, kde-format
 msgid "Search"
 msgstr "ရှာမည်"
@@ -238,124 +253,117 @@ msgid ""
 "by using the buttons in the search and replace text fields.</p></body></html>"
 msgstr ""
 
-#. i18n: ectx: property (toolTip), widget (QToolButton, expandResults)
-#: search.ui:179
-#, kde-format
-msgid "Expand results"
-msgstr "ရလဒ်များဖြန့်ကြည့်မည်"
-
-#. i18n: ectx: property (text), widget (QToolButton, filterBtn)
-#. i18n: ectx: property (text), widget (QToolButton, displayOptions)
-#. i18n: ectx: property (text), widget (QToolButton, newTabButton)
-#: search.ui:195 search.ui:265 search.ui:278
-#, kde-format
-msgid "..."
-msgstr "…"
-
 #. i18n: ectx: property (text), widget (QPushButton, replaceButton)
-#: search.ui:211 SearchPlugin.cpp:520
+#: search.ui:185 SearchPlugin.cpp:508
 #, kde-format
 msgid "Replace"
 msgstr "အစားထိုး"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:234
+#: search.ui:208
 #, kde-format
 msgid "In Current File"
 msgstr "လက်ရှိဖိုင်တွင်"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:239
+#: search.ui:213
 #, kde-format
 msgid "In Open Files"
 msgstr "ဖွင့်ထားသောဖိုင်များတွင်"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:244
+#: search.ui:218
 #, kde-format
 msgid "In Folder"
 msgstr "ဖိုင်တွဲထဲတွင်"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, currentFolderButton)
-#: search.ui:252
+#: search.ui:226
 #, kde-format
 msgid "Use the current document's path."
 msgstr "လက်ရှိမှတ်တမ်းပုံနှိပ်မူ၏ လမ်းကြောင်းသုံးမည်"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, displayOptions)
-#: search.ui:262
+#: search.ui:236
 #, kde-format
 msgid "Show more search options"
 msgstr "နောက်ထပ်ရှာဖွေမှုဆိုင်ရာရွေးချယ်စရာများပြ"
 
+#. i18n: ectx: property (text), widget (QToolButton, displayOptions)
+#. i18n: ectx: property (text), widget (QToolButton, newTabButton)
+#: search.ui:239 search.ui:252
+#, kde-format
+msgid "..."
+msgstr "…"
+
 #. i18n: ectx: property (toolTip), widget (QToolButton, newTabButton)
-#: search.ui:275
+#: search.ui:249
 #, kde-format
 msgid "Add new search tab"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, folderLabel)
-#: search.ui:366
+#: search.ui:340
 #, kde-format
 msgid "Folder:"
 msgstr "ဖိုင်တွဲ -"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, folderUpButton)
-#: search.ui:384
+#: search.ui:358
 #, kde-format
 msgid "Go one folder up."
 msgstr "ဖိုင်တွဲအပေါ်တစ်ခု တက်မည်။"
 
 #. i18n: ectx: property (text), widget (QLabel, filterLabel)
-#: search.ui:393
+#: search.ui:367
 #, kde-format
 msgid "Filter:"
 msgstr "စစ်ထုတ်ချက် -"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, filterCombo)
-#: search.ui:415
+#: search.ui:389
 #, kde-format
 msgid "*"
 msgstr "*"
 
 #. i18n: ectx: property (text), widget (QLabel, excludeLabel)
-#: search.ui:423
+#: search.ui:397
 #, kde-format
 msgid "Exclude:"
 msgstr "ထုတ်ထား -"
 
 #. i18n: ectx: property (text), widget (QCheckBox, recursiveCheckBox)
-#: search.ui:444
+#: search.ui:418
 #, kde-format
 msgid "Recursive"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, hiddenCheckBox)
-#: search.ui:454
+#: search.ui:428
 #, kde-format
 msgid "Include hidden"
 msgstr "ဖွက်ထားသည်များအပါအဝင်"
 
 #. i18n: ectx: property (text), widget (QCheckBox, symLinkCheckBox)
-#: search.ui:461
+#: search.ui:435
 #, kde-format
 msgid "Follow symbolic links"
 msgstr "အထိမ်းအမှတ်လင့်ခ်များနောက်လိုက်မည်"
 
 #. i18n: ectx: property (text), widget (QCheckBox, binaryCheckBox)
-#: search.ui:468
+#: search.ui:442
 #, kde-format
 msgid "Include binary files"
 msgstr "ဘိုင်နရီဖိုင်များအပါအဝင်"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, sizeLimitSpinBox)
-#: search.ui:475
+#: search.ui:449
 #, kde-format
 msgid "MB"
 msgstr "MB"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: search.ui:488
+#: search.ui:462
 #, kde-format
 msgid "Size limit"
 msgstr "အရွယ်အစားကန့်သတ်ချက်"
@@ -569,12 +577,12 @@ msgid ""
 "the clipboard"
 msgstr ""
 
-#: SearchPlugin.cpp:397
+#: SearchPlugin.cpp:394
 #, kde-format
 msgid "Comma separated list of file types to search in. Example: \"*.cpp,*.h\""
 msgstr ""
 
-#: SearchPlugin.cpp:399
+#: SearchPlugin.cpp:396
 #, kde-format
 msgid ""
 "Comma separated list of wildcard patterns to match files or directory names "
@@ -583,77 +591,72 @@ msgid ""
 "If the pattern contains a '/', the whole path is checked for a match."
 msgstr ""
 
-#: SearchPlugin.cpp:404
-#, kde-format
-msgid "Click to filter through results"
-msgstr ""
-
-#: SearchPlugin.cpp:500
+#: SearchPlugin.cpp:488
 #, kde-format
 msgid "Find"
 msgstr "ရှာဖွေမည်"
 
-#: SearchPlugin.cpp:1196
+#: SearchPlugin.cpp:1185
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr ""
 
-#: SearchPlugin.cpp:1379
+#: SearchPlugin.cpp:1368
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr ""
 
-#: SearchPlugin.cpp:1715
+#: SearchPlugin.cpp:1712
 #, kde-format
 msgid "Search Match"
 msgstr "ရှာဖွေမှုကိုက်ညီချက်များ"
 
-#: SearchPlugin.cpp:1892 SearchPlugin.cpp:1968
+#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
 #, kde-format
 msgid "Next from cursor"
 msgstr "ကာဆာမှ"
 
-#: SearchPlugin.cpp:1909
+#: SearchPlugin.cpp:1893
 #, kde-format
 msgid "Starting from first match"
 msgstr "ပထမဆုံးကိုက်ညီမှုမှစတင်မည်"
 
-#: SearchPlugin.cpp:1929
+#: SearchPlugin.cpp:1913
 #, kde-format
 msgid "Continuing from first match"
 msgstr "ပထမဆုံးကိုက်ညီမှုမှဆက်လုပ်မည်"
 
-#: SearchPlugin.cpp:1985
+#: SearchPlugin.cpp:1969
 #, kde-format
 msgid "Starting from last match"
 msgstr "နောက်ဆုံးကိုက်ညီမှုမှစတင်မည်"
 
-#: SearchPlugin.cpp:2005
+#: SearchPlugin.cpp:1989
 #, kde-format
 msgid "Continuing from last match"
 msgstr "နောက်ဆုံးကိုက်ညီမှုမှဆက်လုပ်မည်"
 
-#: SearchPlugin.cpp:2170
+#: SearchPlugin.cpp:2166
 #, kde-format
 msgid "Search: %1"
 msgstr "ရှာဖွေမှု- %1"
 
-#: SearchPlugin.cpp:2317
+#: SearchPlugin.cpp:2313
 #, kde-format
 msgid "Copy all"
 msgstr "အားလုံးကူးယူမည်"
 
-#: SearchPlugin.cpp:2322
+#: SearchPlugin.cpp:2318
 #, kde-format
 msgid "Copy expanded"
 msgstr ""
 
-#: SearchPlugin.cpp:2325
+#: SearchPlugin.cpp:2321
 #, kde-format
 msgid "Export matches"
 msgstr "ကိုက်ညီမှုရလဒ်များတင်ပို့မည်"
 
-#: SearchPlugin.cpp:2327
+#: SearchPlugin.cpp:2323
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
@@ -661,37 +664,37 @@ msgid ""
 "\\2,... The other text in the pattern is returned in the export results."
 msgstr ""
 
-#: SearchPlugin.cpp:2333
+#: SearchPlugin.cpp:2329
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr "တည်းဖြတ်မှုတပ်ဘ်အဖြင့်ဖွင့်မည်"
 
-#: SearchPlugin.cpp:2341
+#: SearchPlugin.cpp:2337
 #, kde-format
 msgid "Clear"
 msgstr "ရှင်း"
 
-#: SearchPlugin.cpp:2450 SearchPlugin.cpp:2492
+#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
 #, kde-format
 msgid "Clear history"
 msgstr ""
 
-#: SearchPlugin.cpp:2458 SearchPlugin.cpp:2499
+#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Add..."
 msgstr "ထည့်သွင်းမည်..."
 
-#: SearchPlugin.cpp:2470
+#: SearchPlugin.cpp:2466
 #, kde-format
 msgid "Search As You Type"
 msgstr "စာလုံးရိုက်သည်နှင့်တန်းရှာမည်"
 
-#: SearchPlugin.cpp:2548
+#: SearchPlugin.cpp:2544
 #, kde-format
 msgid "In Current Project"
 msgstr "လက်ရှိပရောဂျက်တွင်"
 
-#: SearchPlugin.cpp:2550
+#: SearchPlugin.cpp:2546
 #, kde-format
 msgid "In All Open Projects"
 msgstr "ဖွင့်ထားသောပရောဂျက်အားလုံးတွင်"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katesearch\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-14 01:07+0000\n"
+"POT-Creation-Date: 2026-11-29 01:11+0000\n"
 "PO-Revision-Date: 2026-11-19 22:47+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -195,10 +195,25 @@ msgstr[0] ""
 msgstr[1] ""
 "Намерени са %1 съвпадения (%3) във всички отворени проекти (общ родител: %2)"
 
-#: Results.cpp:32
+#: Results.cpp:43
 #, kde-format
 msgid "Filter…"
 msgstr "Филтър…"
+
+#: ResultsTreeView.cpp:45
+#, kde-format
+msgid "Detach"
+msgstr ""
+
+#: ResultsTreeView.cpp:57
+#, kde-format
+msgid "Filter results"
+msgstr ""
+
+#: ResultsTreeView.cpp:63
+#, kde-format
+msgid "Expand results"
+msgstr "Разширяване на резултатите"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, searchButton)
 #: search.ui:37
@@ -209,7 +224,7 @@ msgstr ""
 "раздел."
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1203
+#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1192
 #, kde-format
 msgid "Search"
 msgstr "Търсене"
@@ -265,124 +280,117 @@ msgstr ""
 "синтаксиса на регулярни изрази, като използвате бутоните в полетата за "
 "търсене и замяна.</p></body></html>"
 
-#. i18n: ectx: property (toolTip), widget (QToolButton, expandResults)
-#: search.ui:179
-#, kde-format
-msgid "Expand results"
-msgstr "Разширяване на резултатите"
-
-#. i18n: ectx: property (text), widget (QToolButton, filterBtn)
-#. i18n: ectx: property (text), widget (QToolButton, displayOptions)
-#. i18n: ectx: property (text), widget (QToolButton, newTabButton)
-#: search.ui:195 search.ui:265 search.ui:278
-#, kde-format
-msgid "..."
-msgstr "..."
-
 #. i18n: ectx: property (text), widget (QPushButton, replaceButton)
-#: search.ui:211 SearchPlugin.cpp:520
+#: search.ui:185 SearchPlugin.cpp:508
 #, kde-format
 msgid "Replace"
 msgstr "Замяна"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:234
+#: search.ui:208
 #, kde-format
 msgid "In Current File"
 msgstr "В текущия файл"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:239
+#: search.ui:213
 #, kde-format
 msgid "In Open Files"
 msgstr "В отворените файлове"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, searchPlaceCombo)
-#: search.ui:244
+#: search.ui:218
 #, kde-format
 msgid "In Folder"
 msgstr "В папка"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, currentFolderButton)
-#: search.ui:252
+#: search.ui:226
 #, kde-format
 msgid "Use the current document's path."
 msgstr "Използване на пътя до текущия документ"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, displayOptions)
-#: search.ui:262
+#: search.ui:236
 #, kde-format
 msgid "Show more search options"
 msgstr "Показване на опциите за търсене"
 
+#. i18n: ectx: property (text), widget (QToolButton, displayOptions)
+#. i18n: ectx: property (text), widget (QToolButton, newTabButton)
+#: search.ui:239 search.ui:252
+#, kde-format
+msgid "..."
+msgstr "..."
+
 #. i18n: ectx: property (toolTip), widget (QToolButton, newTabButton)
-#: search.ui:275
+#: search.ui:249
 #, kde-format
 msgid "Add new search tab"
 msgstr "Добавяне на нов раздел за търсене"
 
 #. i18n: ectx: property (text), widget (QLabel, folderLabel)
-#: search.ui:366
+#: search.ui:340
 #, kde-format
 msgid "Folder:"
 msgstr "Папка:"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, folderUpButton)
-#: search.ui:384
+#: search.ui:358
 #, kde-format
 msgid "Go one folder up."
 msgstr "Една папка нагоре"
 
 #. i18n: ectx: property (text), widget (QLabel, filterLabel)
-#: search.ui:393
+#: search.ui:367
 #, kde-format
 msgid "Filter:"
 msgstr "Филтър:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, filterCombo)
-#: search.ui:415
+#: search.ui:389
 #, kde-format
 msgid "*"
 msgstr "*"
 
 #. i18n: ectx: property (text), widget (QLabel, excludeLabel)
-#: search.ui:423
+#: search.ui:397
 #, kde-format
 msgid "Exclude:"
 msgstr "Изключване на:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, recursiveCheckBox)
-#: search.ui:444
+#: search.ui:418
 #, kde-format
 msgid "Recursive"
 msgstr "Рекурсивно"
 
 #. i18n: ectx: property (text), widget (QCheckBox, hiddenCheckBox)
-#: search.ui:454
+#: search.ui:428
 #, kde-format
 msgid "Include hidden"
 msgstr "Включително скритите"
 
 #. i18n: ectx: property (text), widget (QCheckBox, symLinkCheckBox)
-#: search.ui:461
+#: search.ui:435
 #, kde-format
 msgid "Follow symbolic links"
 msgstr "Проследяване на символни връзки"
 
 #. i18n: ectx: property (text), widget (QCheckBox, binaryCheckBox)
-#: search.ui:468
+#: search.ui:442
 #, kde-format
 msgid "Include binary files"
 msgstr "Включване на двоични файлове"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, sizeLimitSpinBox)
-#: search.ui:475
+#: search.ui:449
 #, kde-format
 msgid "MB"
 msgstr "MB"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: search.ui:488
+#: search.ui:462
 #, kde-format
 msgid "Size limit"
 msgstr "Ограничение на размера"
@@ -600,14 +608,14 @@ msgstr ""
 "Това ще копира всички маркирани редове за търсене от текущия документ. в "
 "клипборда"
 
-#: SearchPlugin.cpp:397
+#: SearchPlugin.cpp:394
 #, kde-format
 msgid "Comma separated list of file types to search in. Example: \"*.cpp,*.h\""
 msgstr ""
 "Видове файлове, сред които да се търси, разделени със запетая. Пример: \"*."
 "cpp,*.h\""
 
-#: SearchPlugin.cpp:399
+#: SearchPlugin.cpp:396
 #, kde-format
 msgid ""
 "Comma separated list of wildcard patterns to match files or directory names "
@@ -621,80 +629,75 @@ msgstr ""
 "Пример: „build*“\n"
 "Ако шаблонът съдържа „/“, целият път се проверява за съвпадение."
 
-#: SearchPlugin.cpp:404
-#, kde-format
-msgid "Click to filter through results"
-msgstr "Кликнете за филтриране на резултатите"
-
-#: SearchPlugin.cpp:500
+#: SearchPlugin.cpp:488
 #, kde-format
 msgid "Find"
 msgstr "Търсене"
 
-#: SearchPlugin.cpp:1196
+#: SearchPlugin.cpp:1185
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr ""
 "Търсенето не беше започнато, тъй като директорията „%1“, в която да се "
 "търси, не съществува."
 
-#: SearchPlugin.cpp:1379
+#: SearchPlugin.cpp:1368
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr ""
 "Търсенето, докато пишете, бе прекъснато. Щеше да отнеме твърде много време."
 
-#: SearchPlugin.cpp:1715
+#: SearchPlugin.cpp:1712
 #, kde-format
 msgid "Search Match"
 msgstr "Търсене на съвпадение"
 
-#: SearchPlugin.cpp:1892 SearchPlugin.cpp:1968
+#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
 #, kde-format
 msgid "Next from cursor"
 msgstr "Следващото след курсора"
 
-#: SearchPlugin.cpp:1909
+#: SearchPlugin.cpp:1893
 #, kde-format
 msgid "Starting from first match"
 msgstr "Низ от първото съвпадение"
 
-#: SearchPlugin.cpp:1929
+#: SearchPlugin.cpp:1913
 #, kde-format
 msgid "Continuing from first match"
 msgstr "Продължаване от първото съвпадение"
 
-#: SearchPlugin.cpp:1985
+#: SearchPlugin.cpp:1969
 #, kde-format
 msgid "Starting from last match"
 msgstr "Низ от първото съвпадение"
 
-#: SearchPlugin.cpp:2005
+#: SearchPlugin.cpp:1989
 #, kde-format
 msgid "Continuing from last match"
 msgstr "Продължаване от последното съвпадение"
 
-#: SearchPlugin.cpp:2170
+#: SearchPlugin.cpp:2166
 #, kde-format
 msgid "Search: %1"
 msgstr "Търсене: %1"
 
-#: SearchPlugin.cpp:2317
+#: SearchPlugin.cpp:2313
 #, kde-format
 msgid "Copy all"
 msgstr "Копиране всички"
 
-#: SearchPlugin.cpp:2322
+#: SearchPlugin.cpp:2318
 #, kde-format
 msgid "Copy expanded"
 msgstr "Копиране разширените"
 
-#: SearchPlugin.cpp:2325
+#: SearchPlugin.cpp:2321
 #, kde-format
 msgid "Export matches"
 msgstr "Експортиране на съвпаденията"
 
-#: SearchPlugin.cpp:2327
+#: SearchPlugin.cpp:2323
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
@@ -706,37 +709,37 @@ msgstr ""
 "За да експортирате записи на регулярни изрази, използвайте \\1,\\2,... "
 "Останалият текст в шаблона се връща в резултатите от експортирането."
 
-#: SearchPlugin.cpp:2333
+#: SearchPlugin.cpp:2329
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr "Отваряне като раздел на редактора"
 
-#: SearchPlugin.cpp:2341
+#: SearchPlugin.cpp:2337
 #, kde-format
 msgid "Clear"
 msgstr "Изчистване"
 
-#: SearchPlugin.cpp:2450 SearchPlugin.cpp:2492
+#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
 #, kde-format
 msgid "Clear history"
 msgstr "Изчистване на историята"
 
-#: SearchPlugin.cpp:2458 SearchPlugin.cpp:2499
+#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Add..."
 msgstr "Добавяне..."
 
-#: SearchPlugin.cpp:2470
+#: SearchPlugin.cpp:2466
 #, kde-format
 msgid "Search As You Type"
 msgstr "Търсене при въвеждане"
 
-#: SearchPlugin.cpp:2548
+#: SearchPlugin.cpp:2544
 #, kde-format
 msgid "In Current Project"
 msgstr "В текущия проект"
 
-#: SearchPlugin.cpp:2550
+#: SearchPlugin.cpp:2546
 #, kde-format
 msgid "In All Open Projects"
 msgstr "Във всички отворени проекти"
@@ -752,3 +755,6 @@ msgstr "&Редактиране"
 #, kde-format
 msgid "Find in Files Variants"
 msgstr "Търсене във файлове на варианти"
+
+#~ msgid "Click to filter through results"
+#~ msgstr "Кликнете за филтриране на резултатите"

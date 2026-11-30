@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-04 01:07+0000\n"
-"PO-Revision-Date: 2026-10-19 15:55+0200\n"
+"PO-Revision-Date: 2026-11-29 12:18+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1643,12 +1643,12 @@ msgstr "Списък с последно използвани документи
 #: lib/katemainwindow.cpp:451
 #, kde-format
 msgid "Sa&ve All"
-msgstr "Запис на вси&чко"
+msgstr "Запазване на вси&чко"
 
 #: lib/katemainwindow.cpp:454
 #, kde-format
 msgid "Save all open, modified documents to disk."
-msgstr "Запис на всички отворени и променени документи на диска."
+msgstr "Запазване на всички отворени и променени документи на диска."
 
 #: lib/katemainwindow.cpp:457
 #, kde-format
@@ -1871,12 +1871,12 @@ msgstr "&Управление на сесиите..."
 #: lib/katemainwindow.cpp:652
 #, kde-format
 msgid "&Save Session"
-msgstr "За&писване на сесията"
+msgstr "За&пазване на сесията"
 
 #: lib/katemainwindow.cpp:658
 #, kde-format
 msgid "Save Session &As..."
-msgstr "Запис на сесията &като..."
+msgstr "Запазване на сесията &като..."
 
 #: lib/katemainwindow.cpp:666
 #, kde-format
@@ -2279,12 +2279,12 @@ msgstr "Журнал"
 #: lib/katesavemodifieddialog.cpp:80
 #, kde-format
 msgid "Save As (%1)"
-msgstr "Запис като (%1)"
+msgstr "Запазване като (%1)"
 
 #: lib/katesavemodifieddialog.cpp:132
 #, kde-format
 msgid "Save Documents"
-msgstr "Запис на документи"
+msgstr "Запазване на документи"
 
 #: lib/katesavemodifieddialog.cpp:132
 #, kde-format
@@ -3224,7 +3224,7 @@ msgstr "Прочетете наръчника"
 #: lib/welcomeview/welcomeview.ui:353
 #, kde-format
 msgid "Saved Sessions"
-msgstr "Записани сесии"
+msgstr "Запазени сесии"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonManageSessions)
 #: lib/welcomeview/welcomeview.ui:389

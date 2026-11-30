@@ -4610,7 +4610,7 @@ Projects Replicode run / stop-->
 </screen>
 
 <para
->É possível desativar um servidor definindo o atributo "disabled" como true. Isso permite desativar servidores que já vêm configurados por padrão. Caso múltiplos servidores sejam especificados, eles serão iniciados com base em sua prioridade e nome. A maior prioridade tem precedência; se a propriedade numérica "priority" não for definida, o valor padrão é 0. O campo "command" deve ser um array, no qual o primeiro elemento é considerado o binário a ser executado. Além disso, existe uma entrada de nível superior chamada "global" (ao lado de "server"), que também é levada em consideração (veja mais detalhes abaixo). O binário especificado é buscado da maneira habitual — por exemplo, utilizando a variável <literal
+>É possível desativar um servidor definindo o atributo "disabled" como true. Isso permite desativar servidores que já vêm configurados por padrão. Caso múltiplos servidores sejam especificados, eles serão iniciados com base em sua prioridade e nome. A maior prioridade tem precedência; se a propriedade numérica "priority" não for definida, o valor padrão é 0. O campo "command" deve ser um array, no qual o primeiro elemento é considerado o binário a ser executado. Também é possível especificar arrays de comandos opcionais, denominados "fallbackCommands" (e "fallbackCommandsDebug"); cada alternativa de reserva (fallback) é testada, na ordem, caso o binário principal não seja encontrado. Além disso, existe uma entrada de nível superior chamada "global" (ao lado de "server"), que também é levada em consideração (veja mais detalhes abaixo). O binário especificado é buscado da maneira habitual — por exemplo, utilizando a variável <literal
 >PATH</literal
 >. Se ele estiver instalado em um local personalizado, pode ser necessário estender o <literal
 >PATH</literal
@@ -7749,6 +7749,12 @@ VALUES ("<replaceable
 ><para
 >Perl - <command
 >perltidy</command
+></para
+></listitem>
+<listitem
+><para
+>Markdown - <command
+>prettier</command
 ></para
 ></listitem>
 

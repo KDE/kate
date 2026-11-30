@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-03 00:46+0000\n"
+"POT-Creation-Date: 2026-11-30 01:05+0000\n"
 "PO-Revision-Date: 2025-03-04 09:21+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
@@ -14,22 +14,22 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Lokalize 24.12.2\n"
 
-#: AsmView.cpp:303
+#: AsmView.cpp:308
 #, kde-format
 msgid "Scroll to source"
 msgstr "Faire défiler jusqu'à la source"
 
-#: AsmView.cpp:313
+#: AsmView.cpp:318
 #, kde-format
 msgid "Jump to label"
 msgstr "Se positionner à l'étiquette"
 
-#: AsmView.cpp:334
+#: AsmView.cpp:339
 #, kde-format
 msgid "Copy"
 msgstr "Copier"
 
-#: AsmView.cpp:346
+#: AsmView.cpp:351
 #, kde-format
 msgid "Select All"
 msgstr "Tout sélectionner"
@@ -55,75 +55,75 @@ msgctxt "error category title"
 msgid "CompilerExplorer"
 msgstr "CompilerExplorer"
 
-#: ce_widget.cpp:145
+#: ce_widget.cpp:150
 #, kde-format
 msgid "Do you really want to close %1?"
 msgstr "Voulez-vous vraiment fermer %1 ?"
 
-#: ce_widget.cpp:196
+#: ce_widget.cpp:201
 #, kde-format
 msgctxt "@info:tooltip Languages like C, C++, Rust"
 msgid "Languages"
 msgstr "Langues"
 
-#: ce_widget.cpp:197
+#: ce_widget.cpp:202
 #, kde-format
 msgctxt "@info:tooltip Compilers like GCC, Clang"
 msgid "Compilers"
 msgstr "Compilateurs"
 
-#: ce_widget.cpp:198
+#: ce_widget.cpp:203
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Compiler options…"
 msgstr "Options de compilateur..."
 
-#: ce_widget.cpp:215
+#: ce_widget.cpp:220
 #, kde-format
 msgid "Compile"
 msgstr "Compiler"
 
-#: ce_widget.cpp:312
+#: ce_widget.cpp:317
 #, kde-format
 msgid "Options"
 msgstr "Options"
 
-#: ce_widget.cpp:329
+#: ce_widget.cpp:334
 #, kde-format
 msgid "Demangle Identifiers"
 msgstr "Décoder les identifiants"
 
-#: ce_widget.cpp:330
+#: ce_widget.cpp:335
 #, kde-format
 msgid "Filter Library Functions"
 msgstr "Filtrer les fonctions de bibliothèques"
 
-#: ce_widget.cpp:331
+#: ce_widget.cpp:336
 #, kde-format
 msgid "Filter Unused Labels"
 msgstr "Filtrer les étiquettes inutilisées"
 
-#: ce_widget.cpp:332
+#: ce_widget.cpp:337
 #, kde-format
 msgid "Filter Comments"
 msgstr "Filtrer les commentaires"
 
-#: ce_widget.cpp:333
+#: ce_widget.cpp:338
 #, kde-format
 msgid "Intel Syntax"
 msgstr "Syntaxe Intel"
 
-#: ce_widget.cpp:337
+#: ce_widget.cpp:342
 #, kde-format
 msgid "Change URL…"
 msgstr "Modifier l'URL..."
 
-#: ce_widget.cpp:343
+#: ce_widget.cpp:348
 #, kde-format
 msgid "Enter URL"
 msgstr "Saisir une URL"
 
-#: ce_widget.cpp:344
+#: ce_widget.cpp:349
 #, kde-format
 msgid ""
 "Enter URL for the CompilerExplorer instance, e.g. “http://localhost:10240”"
@@ -131,22 +131,22 @@ msgstr ""
 "Saisir l'URL de l'instance de CompilerExplorer, par exemple « http ://"
 "localhost :10240 »"
 
-#: ce_widget.cpp:404
+#: ce_widget.cpp:409
 #, kde-format
 msgid "Compiler returned: %1"
 msgstr "Le compilateur a renvoyé : %1"
 
-#: ce_widget.cpp:554
+#: ce_widget.cpp:559
 #, kde-format
 msgid "Reveal linked code"
 msgstr "Révéler le code lié"
 
-#: ce_widget.cpp:576
+#: ce_widget.cpp:581
 #, kde-format
 msgid "CompilerExplorer"
 msgstr "CompilerExplorer"
 
-#: ce_widget.cpp:592
+#: ce_widget.cpp:597
 #, kde-format
 msgid "'%1' compiler flags were found. Output may not be useful."
 msgstr ""

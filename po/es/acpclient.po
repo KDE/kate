@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: acpclient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:11+0000\n"
-"PO-Revision-Date: 2026-11-25 01:03+0100\n"
+"PO-Revision-Date: 2026-11-29 02:06+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -33,37 +33,37 @@ msgstr "ecuadra@eloihr.net"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Selection"
-msgstr ""
+msgstr "Copiar selección"
 
 #: acpchatmessagewidget.cpp:295
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Message Text"
-msgstr ""
+msgstr "Copiar texto del mensaje"
 
 #: acpchatmessagewidget.cpp:300
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Message Markdown"
-msgstr ""
+msgstr "Copiar markdown del mensaje"
 
 #: acpchatmessagewidget.cpp:312
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Cancel Queued Message"
-msgstr ""
+msgstr "Cancelar mensaje en cola"
 
 #: acpchatmessagewidget.cpp:377
 #, kde-format
 msgctxt "@title the file a tool created"
 msgid "New file: %1"
-msgstr ""
+msgstr "Nuevo archivo: %1"
 
 #: acpchatmessagewidget.cpp:378
 #, kde-format
 msgctxt "@title the file a tool changed"
 msgid "Changes to %1"
-msgstr ""
+msgstr "Cambios en %1"
 
 #: acpchatmessagewidget.cpp:450 acpchatmessagewidget.cpp:1395
 #, kde-format
@@ -78,22 +78,22 @@ msgstr "Rechazar"
 #: acpchatmessagewidget.cpp:1080
 #, kde-format
 msgid "Waiting for the agent…"
-msgstr ""
+msgstr "Esperando al agente…"
 
 #: acpchatmessagewidget.cpp:1093
 #, kde-format
 msgid "Reasoning"
-msgstr ""
+msgstr "Razonamiento"
 
 #: acpchatmessagewidget.cpp:1202
 #, kde-format
 msgid "Input"
-msgstr ""
+msgstr "Entrada"
 
 #: acpchatmessagewidget.cpp:1223 acpchatmessagewidget.cpp:1248
 #, kde-format
 msgid "Output"
-msgstr ""
+msgstr "Salida"
 
 #: acpchatmessagewidget.cpp:1269
 #, kde-format
@@ -117,22 +117,22 @@ msgstr "Agente"
 #: acpchatmessagewidget.cpp:1469 acpclientchat.ui:86
 #, kde-format
 msgid "Thinking"
-msgstr ""
+msgstr "Pensando"
 
 #: acpchatmessagewidget.cpp:1471
 #, kde-format
 msgid "Working"
-msgstr ""
+msgstr "Trabajando"
 
 #: acpchatmessagewidget.cpp:1473
 #, kde-format
 msgid "Cancelled"
-msgstr ""
+msgstr "Cancelado"
 
 #: acpchatmessagewidget.cpp:1473
 #, kde-format
 msgid "Queued"
-msgstr ""
+msgstr "En cola"
 
 #: acpchatmessagewidget.cpp:1475
 #, kde-format
@@ -209,7 +209,7 @@ msgstr "Terminar la sesión ACP actual"
 #: acpclientchat.ui:92
 #, kde-format
 msgid "Show the reasoning of the agent expanded instead of collapsed"
-msgstr ""
+msgstr "Mostrar el razonamiento del agente expandido en lugar de contraído"
 
 #. i18n: ectx: property (text), widget (QPushButton, clearChatButton)
 #: acpclientchat.ui:108
@@ -227,7 +227,7 @@ msgstr "Borrar el historial de conversación"
 #: acpclientchat.ui:150
 #, kde-format
 msgid "Load earlier messages"
-msgstr ""
+msgstr "Cargar mensajes anteriores"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, loadEarlierButton)
 #: acpclientchat.ui:156
@@ -262,7 +262,7 @@ msgstr ""
 #: acpclientchat.ui:258
 #, kde-format
 msgid "Send"
-msgstr ""
+msgstr "Enviar"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, sendButton)
 #: acpclientchat.ui:264
@@ -383,11 +383,10 @@ msgstr "Tókenes: %1 / %2"
 #, kde-format
 msgctxt "@label:listbox name of a session setting"
 msgid "%1:"
-msgstr ""
+msgstr "%1:"
 
 #: acpclientchatwidget.cpp:2130
-#, fuzzy, kde-format
-#| msgid "Agent"
+#, kde-format
 msgctxt "@label:listbox the mode the agent operates in"
 msgid "Agent"
 msgstr "Agente"
@@ -402,7 +401,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label:listbox the model the agent uses"
 msgid "Model"
-msgstr ""
+msgstr "Modelo"
 
 #: acpclientchatwidget.cpp:2146
 #, kde-format
@@ -413,7 +412,7 @@ msgstr ""
 #: acpclientchatwidget.cpp:2260
 #, kde-format
 msgid "Input: %1"
-msgstr ""
+msgstr "Entrada: %1"
 
 #: acpclientchatwidget.cpp:2360
 #, kde-format
@@ -424,13 +423,13 @@ msgstr "Conversación ACP: Sesión %1"
 #, kde-format
 msgctxt "@action:button add the message to the queue"
 msgid "Queue"
-msgstr ""
+msgstr "Poner en cola"
 
 #: acpclientchatwidget.cpp:2403
 #, kde-format
 msgctxt "@action:button send the message to the agent"
 msgid "Send"
-msgstr ""
+msgstr "Enviar"
 
 #: acpclientchatwidget.cpp:2404
 #, kde-format
@@ -439,8 +438,7 @@ msgid "Queue message, it is sent when the agent is done (Ctrl+Enter)"
 msgstr ""
 
 #: acpclientchatwidget.cpp:2405
-#, fuzzy, kde-format
-#| msgid "Send message (Ctrl+Enter)"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Send message (Ctrl+Enter)"
 msgstr "Enviar mensaje (Ctrl+Intro)"
@@ -449,19 +447,19 @@ msgstr "Enviar mensaje (Ctrl+Intro)"
 #, kde-format
 msgctxt "@info the agent was asked to stop"
 msgid "⏳ Stopping…"
-msgstr ""
+msgstr "⏳ Deteniendo…"
 
 #: acpclientchatwidget.cpp:2416
 #, kde-format
 msgctxt "@info the agent is working on a prompt"
 msgid "⏳ Working…"
-msgstr ""
+msgstr "⏳ Trabajando…"
 
 #: acpclientchatwidget.cpp:2418
 #, kde-format
 msgctxt "@info the agent is idle and waits for a prompt"
 msgid "✓ Ready"
-msgstr ""
+msgstr "✓ Preparado"
 
 #: acpclientchatwidget.cpp:2423
 #, kde-format
@@ -470,8 +468,8 @@ msgctxt ""
 "2 messages queued'"
 msgid "%1, %2 message queued"
 msgid_plural "%1, %2 messages queued"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1, %2 mensaje en cola"
+msgstr[1] "%1, %2 mensajes en cola"
 
 #: acpclientchatwidget.cpp:2438
 #, kde-format
@@ -508,11 +506,10 @@ msgstr "Protocolo agente-cliente"
 #, kde-format
 msgctxt "@info"
 msgid "ACP: %1"
-msgstr ""
+msgstr "ACP: %1"
 
 #: acpclientpluginview.cpp:84
-#, fuzzy, kde-format
-#| msgid "ACP Client"
+#, kde-format
 msgctxt "@info"
 msgid "ACP Client"
 msgstr "Cliente ACP"
@@ -578,36 +575,36 @@ msgstr "No se ha podido leer la configuración del servidor: %1"
 msgctxt "@action:button size of a text block"
 msgid "%1 line"
 msgid_plural "%1 lines"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 línea"
+msgstr[1] "%1 líneas"
 
 #: acpcollapsibletextwidget.cpp:237
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click to collapse the text"
-msgstr ""
+msgstr "Clic para contraer el texto"
 
 #: acpcollapsibletextwidget.cpp:237
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click to show the whole text"
-msgstr ""
+msgstr "Clic para mostrar todo el texto"
 
 #: acpcollapsibletextwidget.cpp:264
 #, kde-format
 msgctxt "@action:button"
 msgid "… %1 more line …"
 msgid_plural "… %1 more lines …"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "… %1 línea más…"
+msgstr[1] "… %1 líneas más…"
 
 #: acpcollapsibletextwidget.cpp:269
 #, kde-format
 msgctxt "@action:button"
 msgid "… %1 more character …"
 msgid_plural "… %1 more characters …"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "… %1 carácter más…"
+msgstr[1] "… %1 caracteres más…"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, ACPConfigWidget)
 #: acpconfigwidget.ui:14
@@ -766,9 +763,3 @@ msgstr "Reanudar la sesión"
 #, kde-format
 msgid "Delete Session"
 msgstr "Borrar la sesión"
-
-#~ msgid "Tool Update:"
-#~ msgstr "Actualización de la herramienta:"
-
-#~ msgid "Keyboard Macros"
-#~ msgstr "Macros de teclado"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-03 00:46+0000\n"
+"POT-Creation-Date: 2026-11-30 01:05+0000\n"
 "PO-Revision-Date: 2024-12-13 19:09+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -17,22 +17,22 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n>2);\n"
 
-#: AsmView.cpp:303
+#: AsmView.cpp:308
 #, kde-format
 msgid "Scroll to source"
 msgstr "स्रोतं प्रति स्क्रॉलं कुर्वन्तु"
 
-#: AsmView.cpp:313
+#: AsmView.cpp:318
 #, kde-format
 msgid "Jump to label"
 msgstr "लेबलं प्रति कूदन्तु"
 
-#: AsmView.cpp:334
+#: AsmView.cpp:339
 #, kde-format
 msgid "Copy"
 msgstr "प्रतिलिपि"
 
-#: AsmView.cpp:346
+#: AsmView.cpp:351
 #, kde-format
 msgid "Select All"
 msgstr "सर्वं चिनोतु"
@@ -58,79 +58,79 @@ msgctxt "error category title"
 msgid "CompilerExplorer"
 msgstr "संकलकएक्सप्लोरर"
 
-#: ce_widget.cpp:145
+#: ce_widget.cpp:150
 #, kde-format
 msgid "Do you really want to close %1?"
 msgstr "किं भवान् वास्तवमेव %1 पिधातुम् इच्छति?"
 
-#: ce_widget.cpp:196
+#: ce_widget.cpp:201
 #, kde-format
 msgctxt "@info:tooltip Languages like C, C++, Rust"
 msgid "Languages"
 msgstr ""
 
-#: ce_widget.cpp:197
+#: ce_widget.cpp:202
 #, fuzzy, kde-format
 #| msgid "Compile"
 msgctxt "@info:tooltip Compilers like GCC, Clang"
 msgid "Compilers"
 msgstr "संकलनम्"
 
-#: ce_widget.cpp:198
+#: ce_widget.cpp:203
 #, fuzzy, kde-format
 #| msgid "Compiler Explorer"
 msgctxt "@info:placeholder"
 msgid "Compiler options…"
 msgstr "संकलक एक्स्प्लोरर"
 
-#: ce_widget.cpp:215
+#: ce_widget.cpp:220
 #, kde-format
 msgid "Compile"
 msgstr "संकलनम्"
 
-#: ce_widget.cpp:312
+#: ce_widget.cpp:317
 #, kde-format
 msgid "Options"
 msgstr "विकल्पाः"
 
-#: ce_widget.cpp:329
+#: ce_widget.cpp:334
 #, kde-format
 msgid "Demangle Identifiers"
 msgstr "Demangle Identifiers"
 
-#: ce_widget.cpp:330
+#: ce_widget.cpp:335
 #, kde-format
 msgid "Filter Library Functions"
 msgstr "पुस्तकालयस्य कार्याणि फ़िल्टर कुर्वन्तु"
 
-#: ce_widget.cpp:331
+#: ce_widget.cpp:336
 #, kde-format
 msgid "Filter Unused Labels"
 msgstr "अप्रयुक्तानि लेबलानि छानयन्तु"
 
-#: ce_widget.cpp:332
+#: ce_widget.cpp:337
 #, kde-format
 msgid "Filter Comments"
 msgstr "टिप्पण्यानि छानयन्तु"
 
-#: ce_widget.cpp:333
+#: ce_widget.cpp:338
 #, kde-format
 msgid "Intel Syntax"
 msgstr "Intel Syntax"
 
-#: ce_widget.cpp:337
+#: ce_widget.cpp:342
 #, fuzzy, kde-format
 #| msgid "Change Url..."
 msgid "Change URL…"
 msgstr "Url परिवर्तनं कुर्वन्तु..."
 
-#: ce_widget.cpp:343
+#: ce_widget.cpp:348
 #, fuzzy, kde-format
 #| msgid "Enter Url"
 msgid "Enter URL"
 msgstr "Url इति प्रविष्टं कुर्वन्तु"
 
-#: ce_widget.cpp:344
+#: ce_widget.cpp:349
 #, fuzzy, kde-format
 #| msgid ""
 #| "Enter Url to CompilerExplorer instance. For e.g., http://localhost:10240"
@@ -140,22 +140,22 @@ msgstr ""
 "CompilerExplorer दृष्टान्तं प्रति Url प्रविष्टं कुर्वन्तु । यथा, http://localhost:10240 "
 "इति"
 
-#: ce_widget.cpp:404
+#: ce_widget.cpp:409
 #, kde-format
 msgid "Compiler returned: %1"
 msgstr "संकलकः प्रत्यागतवान्: %1"
 
-#: ce_widget.cpp:554
+#: ce_widget.cpp:559
 #, kde-format
 msgid "Reveal linked code"
 msgstr "लिङ्क्ड् कोड् प्रकाशयन्तु"
 
-#: ce_widget.cpp:576
+#: ce_widget.cpp:581
 #, kde-format
 msgid "CompilerExplorer"
 msgstr "संकलकएक्सप्लोरर"
 
-#: ce_widget.cpp:592
+#: ce_widget.cpp:597
 #, kde-format
 msgid "'%1' compiler flags were found. Output may not be useful."
 msgstr "'%1' संकलकध्वजाः प्राप्ताः । आउटपुट् उपयोगी न भवेत्।"

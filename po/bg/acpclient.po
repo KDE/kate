@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:11+0000\n"
-"PO-Revision-Date: 2026-11-28 11:46+0100\n"
+"PO-Revision-Date: 2026-11-29 11:56+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -546,28 +546,24 @@ msgid "Failed to read server configuration: %1"
 msgstr "Неуспешно четене на конфигурацията на сървъра: %1"
 
 #: acpclientservermanager.cpp:695
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to create session: %1"
-msgstr "Неуспешно четене на конфигурацията на сървъра: %1"
+msgstr "Невъзможно създаване на сесия: %1"
 
 #: acpclientservermanager.cpp:710
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to load session: %1"
-msgstr "Неуспешно четене на конфигурацията на сървъра: %1"
+msgstr "Неуспешно зареждане на сесия: %1"
 
 #: acpclientservermanager.cpp:729
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to close session: %1"
-msgstr "Неуспешно четене на конфигурацията на сървъра: %1"
+msgstr "Неуспешно затваряне на сесия: %1"
 
 #: acpclientservermanager.cpp:737
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to delete session: %1"
-msgstr "Неуспешно четене на конфигурацията на сървъра: %1"
+msgstr "Неуспешно изтриване на сесия: %1"
 
 #: acpcollapsibletextwidget.cpp:236
 #, kde-format

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-03 00:46+0000\n"
+"POT-Creation-Date: 2026-11-30 01:05+0000\n"
 "PO-Revision-Date: 2025-03-05 19:38+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -17,22 +17,22 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 25.03.70\n"
 
-#: AsmView.cpp:303
+#: AsmView.cpp:308
 #, kde-format
 msgid "Scroll to source"
 msgstr "捲動至來源"
 
-#: AsmView.cpp:313
+#: AsmView.cpp:318
 #, kde-format
 msgid "Jump to label"
 msgstr "跳至旗標"
 
-#: AsmView.cpp:334
+#: AsmView.cpp:339
 #, kde-format
 msgid "Copy"
 msgstr "複製"
 
-#: AsmView.cpp:346
+#: AsmView.cpp:351
 #, kde-format
 msgid "Select All"
 msgstr "全部選取"
@@ -58,96 +58,96 @@ msgctxt "error category title"
 msgid "CompilerExplorer"
 msgstr "CompilerExplorer"
 
-#: ce_widget.cpp:145
+#: ce_widget.cpp:150
 #, kde-format
 msgid "Do you really want to close %1?"
 msgstr "您確定要關閉 %1 嗎？"
 
-#: ce_widget.cpp:196
+#: ce_widget.cpp:201
 #, kde-format
 msgctxt "@info:tooltip Languages like C, C++, Rust"
 msgid "Languages"
 msgstr "語言"
 
-#: ce_widget.cpp:197
+#: ce_widget.cpp:202
 #, kde-format
 msgctxt "@info:tooltip Compilers like GCC, Clang"
 msgid "Compilers"
 msgstr "編譯器"
 
-#: ce_widget.cpp:198
+#: ce_widget.cpp:203
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Compiler options…"
 msgstr "編譯器選項"
 
-#: ce_widget.cpp:215
+#: ce_widget.cpp:220
 #, kde-format
 msgid "Compile"
 msgstr "編譯"
 
-#: ce_widget.cpp:312
+#: ce_widget.cpp:317
 #, kde-format
 msgid "Options"
 msgstr "選項"
 
-#: ce_widget.cpp:329
+#: ce_widget.cpp:334
 #, kde-format
 msgid "Demangle Identifiers"
 msgstr "顯示未被改變過的識別子"
 
-#: ce_widget.cpp:330
+#: ce_widget.cpp:335
 #, kde-format
 msgid "Filter Library Functions"
 msgstr "過濾函式庫函數"
 
-#: ce_widget.cpp:331
+#: ce_widget.cpp:336
 #, kde-format
 msgid "Filter Unused Labels"
 msgstr "過濾未使用的旗標"
 
-#: ce_widget.cpp:332
+#: ce_widget.cpp:337
 #, kde-format
 msgid "Filter Comments"
 msgstr "過濾註解"
 
-#: ce_widget.cpp:333
+#: ce_widget.cpp:338
 #, kde-format
 msgid "Intel Syntax"
 msgstr "Intel 語法"
 
-#: ce_widget.cpp:337
+#: ce_widget.cpp:342
 #, kde-format
 msgid "Change URL…"
 msgstr "變更 URL…"
 
-#: ce_widget.cpp:343
+#: ce_widget.cpp:348
 #, kde-format
 msgid "Enter URL"
 msgstr "輸入 URL"
 
-#: ce_widget.cpp:344
+#: ce_widget.cpp:349
 #, kde-format
 msgid ""
 "Enter URL for the CompilerExplorer instance, e.g. “http://localhost:10240”"
 msgstr "輸入 CompilerExplorer 實體的網址，例如 http://localhost:10240"
 
-#: ce_widget.cpp:404
+#: ce_widget.cpp:409
 #, kde-format
 msgid "Compiler returned: %1"
 msgstr "編譯器回傳：%1"
 
-#: ce_widget.cpp:554
+#: ce_widget.cpp:559
 #, kde-format
 msgid "Reveal linked code"
 msgstr "顯示已連結的程式碼"
 
-#: ce_widget.cpp:576
+#: ce_widget.cpp:581
 #, kde-format
 msgid "CompilerExplorer"
 msgstr "CompilerExplorer"
 
-#: ce_widget.cpp:592
+#: ce_widget.cpp:597
 #, kde-format
 msgid "'%1' compiler flags were found. Output may not be useful."
 msgstr "找到了編譯旗標「%1」。輸出可能不是很有用。"

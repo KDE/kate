@@ -4550,7 +4550,7 @@ Projects Replicode run / stop-->
 </screen>
 
 <para
->Een server kan actief worden uitgeschakeld door het attribuut "disabled" in te stellen op `true`. Hiermee kunnen servers die in de standaardinstellingen zijn opgenomen, worden uitgeschakeld. Als er meerdere servers zijn opgegeven, worden deze gestart op basis van hun prioriteit en naam. De server met de hoogste prioriteit krijgt voorrang; als de eigenschap "priority" (een geheel getal) niet is ingesteld, geldt een standaardprioriteit van 0. Het veld "command" moet een array zijn, waarbij het eerste element wordt beschouwd als het uit te voeren binaire bestand. Daarnaast wordt er gekeken naar een "global"-item op het hoogste niveau (naast "server") – zie hiervoor verderop. Het opgegeven binaire bestand wordt op de gebruikelijke wijze gezocht, bijvoorbeeld via de omgevingsvariabele <literal
+>Een server kan actief worden uitgeschakeld door het attribuut "disabled" in te stellen op `true`. Hiermee kunnen servers die in de standaardinstellingen zijn opgenomen, worden uitgeschakeld. Als er meerdere servers zijn opgegeven, worden deze gestart op basis van hun prioriteit en naam. De server met de hoogste prioriteit krijgt voorrang; als de eigenschap "priority" (een geheel getal) niet is ingesteld, geldt een standaardprioriteit van 0. Het veld "command" moet een array zijn, waarbij het eerste element wordt beschouwd als het uit te voeren binaire bestand. Er kunnen ook optionele "fallbackCommands'- (en 'fallbackCommandsDebug'-) arrays worden opgegeven, die elk een reeks commando's bevatten; deze alternatieven worden in volgorde uitgeprobeerd als het primaire binaire bestand niet wordt gevonden.Daarnaast wordt er gekeken naar een "global"-item op het hoogste niveau (naast "server") – zie hiervoor verderop. Het opgegeven binaire bestand wordt op de gebruikelijke wijze gezocht, bijvoorbeeld via de omgevingsvariabele <literal
 >PATH</literal
 >. Als het bestand op een afwijkende locatie is geïnstalleerd, moet <literal
 >PATH</literal
@@ -7687,6 +7687,12 @@ VALUES ("<replaceable
 ><para
 >Perl - <command
 >perltidy</command
+></para
+></listitem>
+<listitem
+><para
+>Markdown - <command
+>prettier</command
 ></para
 ></listitem>
 

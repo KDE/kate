@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:11+0000\n"
-"PO-Revision-Date: 2026-11-28 06:46-0300\n"
-"Last-Translator: Marcus Gama <marcus.gama@gmail.com>\n"
+"PO-Revision-Date: 2026-11-29 05:45-0300\n"
+"Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
@@ -533,43 +533,37 @@ msgstr "Chat"
 #: acpclientservermanager.cpp:53
 #, kde-format
 msgid "Failed to parse server configuration '%1': no JSON object"
-msgstr ""
-"Não foi possível processar a configuração do servidor '%1': nenhum objeto "
-"JSON"
+msgstr "Falha ao processar a configuração do servidor '%1': nenhum objeto JSON"
 
 #: acpclientservermanager.cpp:56
 #, kde-format
 msgid "Failed to parse server configuration '%1': %2"
-msgstr "Não foi possível processar a configuração do servidor '%1': %2"
+msgstr "Falha ao processar a configuração do servidor '%1': %2"
 
 #: acpclientservermanager.cpp:60
 #, kde-format
 msgid "Failed to read server configuration: %1"
-msgstr "Não foi possível ler a configuração do servidor: %1"
+msgstr "Falha ao ler a configuração do servidor: %1"
 
 #: acpclientservermanager.cpp:695
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to create session: %1"
-msgstr "Não foi possível ler a configuração do servidor: %1"
+msgstr "Falha ao criar sessão: %1"
 
 #: acpclientservermanager.cpp:710
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to load session: %1"
-msgstr "Não foi possível ler a configuração do servidor: %1"
+msgstr "Falha ao carregar sessão: %1"
 
 #: acpclientservermanager.cpp:729
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to close session: %1"
-msgstr "Não foi possível ler a configuração do servidor: %1"
+msgstr "Falha ao fechar sessão: %1"
 
 #: acpclientservermanager.cpp:737
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to delete session: %1"
-msgstr "Não foi possível ler a configuração do servidor: %1"
+msgstr "Falha ao excluir sessão: %1"
 
 #: acpcollapsibletextwidget.cpp:236
 #, kde-format

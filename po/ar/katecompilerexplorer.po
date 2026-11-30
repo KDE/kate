@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-03 00:46+0000\n"
+"POT-Creation-Date: 2026-11-30 01:05+0000\n"
 "PO-Revision-Date: 2025-03-03 22:32+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -18,22 +18,22 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Lokalize 23.08.5\n"
 
-#: AsmView.cpp:303
+#: AsmView.cpp:308
 #, kde-format
 msgid "Scroll to source"
 msgstr "مرّر نحوه المصدر"
 
-#: AsmView.cpp:313
+#: AsmView.cpp:318
 #, kde-format
 msgid "Jump to label"
 msgstr "اقفز إلى اللصاقة"
 
-#: AsmView.cpp:334
+#: AsmView.cpp:339
 #, kde-format
 msgid "Copy"
 msgstr "انسخ"
 
-#: AsmView.cpp:346
+#: AsmView.cpp:351
 #, kde-format
 msgid "Select All"
 msgstr "حدّد الكلّ"
@@ -59,96 +59,96 @@ msgctxt "error category title"
 msgid "CompilerExplorer"
 msgstr "مستعرض المُصرّف"
 
-#: ce_widget.cpp:145
+#: ce_widget.cpp:150
 #, kde-format
 msgid "Do you really want to close %1?"
 msgstr "هل تريد حقًا إغلاق %1؟"
 
-#: ce_widget.cpp:196
+#: ce_widget.cpp:201
 #, kde-format
 msgctxt "@info:tooltip Languages like C, C++, Rust"
 msgid "Languages"
 msgstr "اللغات"
 
-#: ce_widget.cpp:197
+#: ce_widget.cpp:202
 #, kde-format
 msgctxt "@info:tooltip Compilers like GCC, Clang"
 msgid "Compilers"
 msgstr "المصرفات"
 
-#: ce_widget.cpp:198
+#: ce_widget.cpp:203
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Compiler options…"
 msgstr "خيارات المُصرّف…"
 
-#: ce_widget.cpp:215
+#: ce_widget.cpp:220
 #, kde-format
 msgid "Compile"
 msgstr "صرّف"
 
-#: ce_widget.cpp:312
+#: ce_widget.cpp:317
 #, kde-format
 msgid "Options"
 msgstr "خيارات"
 
-#: ce_widget.cpp:329
+#: ce_widget.cpp:334
 #, kde-format
 msgid "Demangle Identifiers"
 msgstr "فك رموز المعرفات"
 
-#: ce_widget.cpp:330
+#: ce_widget.cpp:335
 #, kde-format
 msgid "Filter Library Functions"
 msgstr "رشّح وظائف مكتبة"
 
-#: ce_widget.cpp:331
+#: ce_widget.cpp:336
 #, kde-format
 msgid "Filter Unused Labels"
 msgstr "رشّح اللصائق غير المستخدمة"
 
-#: ce_widget.cpp:332
+#: ce_widget.cpp:337
 #, kde-format
 msgid "Filter Comments"
 msgstr "رشح التعليقات"
 
-#: ce_widget.cpp:333
+#: ce_widget.cpp:338
 #, kde-format
 msgid "Intel Syntax"
 msgstr "بناء جملة إنتل"
 
-#: ce_widget.cpp:337
+#: ce_widget.cpp:342
 #, kde-format
 msgid "Change URL…"
 msgstr "غيّر المسار…"
 
-#: ce_widget.cpp:343
+#: ce_widget.cpp:348
 #, kde-format
 msgid "Enter URL"
 msgstr "أدخل مسار"
 
-#: ce_widget.cpp:344
+#: ce_widget.cpp:349
 #, kde-format
 msgid ""
 "Enter URL for the CompilerExplorer instance, e.g. “http://localhost:10240”"
 msgstr "أدخل عنوان لمستعرض المُصرّف. على سبيل المثال، “http://localhost:10240”"
 
-#: ce_widget.cpp:404
+#: ce_widget.cpp:409
 #, kde-format
 msgid "Compiler returned: %1"
 msgstr "أرجع المُصرّف: %1"
 
-#: ce_widget.cpp:554
+#: ce_widget.cpp:559
 #, kde-format
 msgid "Reveal linked code"
 msgstr "اكشف الرمز المرتبط"
 
-#: ce_widget.cpp:576
+#: ce_widget.cpp:581
 #, kde-format
 msgid "CompilerExplorer"
 msgstr "مستعرض المُصرّف"
 
-#: ce_widget.cpp:592
+#: ce_widget.cpp:597
 #, kde-format
 msgid "'%1' compiler flags were found. Output may not be useful."
 msgstr "عثر على علامات المُصرّف '%1'. قد لا يكون الناتج مفيدًا."

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-03 00:46+0000\n"
+"POT-Creation-Date: 2026-11-30 01:05+0000\n"
 "PO-Revision-Date: 2026-11-16 09:41+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -17,22 +17,22 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
 
-#: AsmView.cpp:303
+#: AsmView.cpp:308
 #, kde-format
 msgid "Scroll to source"
 msgstr "Иди на извор"
 
-#: AsmView.cpp:313
+#: AsmView.cpp:318
 #, kde-format
 msgid "Jump to label"
 msgstr "Скочи на етикету"
 
-#: AsmView.cpp:334
+#: AsmView.cpp:339
 #, kde-format
 msgid "Copy"
 msgstr "Копирај"
 
-#: AsmView.cpp:346
+#: AsmView.cpp:351
 #, kde-format
 msgid "Select All"
 msgstr "Изабери све"
@@ -58,97 +58,97 @@ msgctxt "error category title"
 msgid "CompilerExplorer"
 msgstr "Истраживач компилатора"
 
-#: ce_widget.cpp:145
+#: ce_widget.cpp:150
 #, kde-format
 msgid "Do you really want to close %1?"
 msgstr "Желите ли заиста да затворите %1?"
 
-#: ce_widget.cpp:196
+#: ce_widget.cpp:201
 #, kde-format
 msgctxt "@info:tooltip Languages like C, C++, Rust"
 msgid "Languages"
 msgstr "Језици"
 
-#: ce_widget.cpp:197
+#: ce_widget.cpp:202
 #, kde-format
 msgctxt "@info:tooltip Compilers like GCC, Clang"
 msgid "Compilers"
 msgstr "Компилатори"
 
-#: ce_widget.cpp:198
+#: ce_widget.cpp:203
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Compiler options…"
 msgstr "Опције компилатора…"
 
-#: ce_widget.cpp:215
+#: ce_widget.cpp:220
 #, kde-format
 msgid "Compile"
 msgstr "Компилуј"
 
-#: ce_widget.cpp:312
+#: ce_widget.cpp:317
 #, kde-format
 msgid "Options"
 msgstr "Опције"
 
-#: ce_widget.cpp:329
+#: ce_widget.cpp:334
 #, kde-format
 msgid "Demangle Identifiers"
 msgstr "Размрси идентификаторе"
 
-#: ce_widget.cpp:330
+#: ce_widget.cpp:335
 #, kde-format
 msgid "Filter Library Functions"
 msgstr "Филтрирај библиотечке функције"
 
-#: ce_widget.cpp:331
+#: ce_widget.cpp:336
 #, kde-format
 msgid "Filter Unused Labels"
 msgstr "Филтрирај некоришћене етикете"
 
-#: ce_widget.cpp:332
+#: ce_widget.cpp:337
 #, kde-format
 msgid "Filter Comments"
 msgstr "Филтрирај коментаре"
 
-#: ce_widget.cpp:333
+#: ce_widget.cpp:338
 #, kde-format
 msgid "Intel Syntax"
 msgstr "Интелова синтакса"
 
-#: ce_widget.cpp:337
+#: ce_widget.cpp:342
 #, kde-format
 msgid "Change URL…"
 msgstr "Промијени УРЛ…"
 
-#: ce_widget.cpp:343
+#: ce_widget.cpp:348
 #, kde-format
 msgid "Enter URL"
 msgstr "Унос УРЛ‑а"
 
-#: ce_widget.cpp:344
+#: ce_widget.cpp:349
 #, kde-format
 msgid ""
 "Enter URL for the CompilerExplorer instance, e.g. “http://localhost:10240”"
 msgstr ""
 "Унесите УРЛ примјерка истраживача компилатора, нпр. „http://localhost:10240“"
 
-#: ce_widget.cpp:404
+#: ce_widget.cpp:409
 #, kde-format
 msgid "Compiler returned: %1"
 msgstr "Компилатор је вратио: %1"
 
-#: ce_widget.cpp:554
+#: ce_widget.cpp:559
 #, kde-format
 msgid "Reveal linked code"
 msgstr "Откриј повезани код"
 
-#: ce_widget.cpp:576
+#: ce_widget.cpp:581
 #, kde-format
 msgid "CompilerExplorer"
 msgstr "Истраживач компилатора"
 
-#: ce_widget.cpp:592
+#: ce_widget.cpp:597
 #, kde-format
 msgid "'%1' compiler flags were found. Output may not be useful."
 msgstr ""

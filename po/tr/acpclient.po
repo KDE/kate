@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:11+0000\n"
-"PO-Revision-Date: 2026-11-24 17:29+0300\n"
+"PO-Revision-Date: 2026-11-30 21:03+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -31,37 +31,37 @@ msgstr "emir_sari@îcloud.com"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Selection"
-msgstr ""
+msgstr "Seçimi Kopyala"
 
 #: acpchatmessagewidget.cpp:295
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Message Text"
-msgstr ""
+msgstr "İleti Metnini Kopyala"
 
 #: acpchatmessagewidget.cpp:300
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Message Markdown"
-msgstr ""
+msgstr "İletiyi Markdown Olarak Kopyala"
 
 #: acpchatmessagewidget.cpp:312
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Cancel Queued Message"
-msgstr ""
+msgstr "Sıradaki İletiyi İptal Et"
 
 #: acpchatmessagewidget.cpp:377
 #, kde-format
 msgctxt "@title the file a tool created"
 msgid "New file: %1"
-msgstr ""
+msgstr "Yeni dosya: %1"
 
 #: acpchatmessagewidget.cpp:378
 #, kde-format
 msgctxt "@title the file a tool changed"
 msgid "Changes to %1"
-msgstr ""
+msgstr "%1 değişiklikleri"
 
 #: acpchatmessagewidget.cpp:450 acpchatmessagewidget.cpp:1395
 #, kde-format
@@ -76,22 +76,22 @@ msgstr "Reddet"
 #: acpchatmessagewidget.cpp:1080
 #, kde-format
 msgid "Waiting for the agent…"
-msgstr ""
+msgstr "Aracı bekleniyor…"
 
 #: acpchatmessagewidget.cpp:1093
 #, kde-format
 msgid "Reasoning"
-msgstr ""
+msgstr "Akıl yürütülüyor…"
 
 #: acpchatmessagewidget.cpp:1202
 #, kde-format
 msgid "Input"
-msgstr ""
+msgstr "Girdi"
 
 #: acpchatmessagewidget.cpp:1223 acpchatmessagewidget.cpp:1248
 #, kde-format
 msgid "Output"
-msgstr ""
+msgstr "Çıktı"
 
 #: acpchatmessagewidget.cpp:1269
 #, kde-format
@@ -115,22 +115,22 @@ msgstr "Aracı"
 #: acpchatmessagewidget.cpp:1469 acpclientchat.ui:86
 #, kde-format
 msgid "Thinking"
-msgstr ""
+msgstr "Düşünüyor…"
 
 #: acpchatmessagewidget.cpp:1471
 #, kde-format
 msgid "Working"
-msgstr ""
+msgstr "Çalışıyor…"
 
 #: acpchatmessagewidget.cpp:1473
 #, kde-format
 msgid "Cancelled"
-msgstr ""
+msgstr "İptal edildi"
 
 #: acpchatmessagewidget.cpp:1473
 #, kde-format
 msgid "Queued"
-msgstr ""
+msgstr "Sıraya alındı"
 
 #: acpchatmessagewidget.cpp:1475
 #, kde-format
@@ -207,7 +207,7 @@ msgstr "Geçerli ACP oturumunu sonlandır"
 #: acpclientchat.ui:92
 #, kde-format
 msgid "Show the reasoning of the agent expanded instead of collapsed"
-msgstr ""
+msgstr "Aracının akıl yürütme sürecini daraltmak yerine göster"
 
 #. i18n: ectx: property (text), widget (QPushButton, clearChatButton)
 #: acpclientchat.ui:108
@@ -225,7 +225,7 @@ msgstr "Sohbet geçmişini temizle"
 #: acpclientchat.ui:150
 #, kde-format
 msgid "Load earlier messages"
-msgstr ""
+msgstr "Önceki İletileri Yükle"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, loadEarlierButton)
 #: acpclientchat.ui:156
@@ -233,6 +233,7 @@ msgstr ""
 msgid ""
 "Display more of the conversation, which is only built as far back as needed"
 msgstr ""
+"Sohbetin geçmişteki kısmını da görüntüle, ne kadar istenirse o kadar gider"
 
 #. i18n: ectx: property (placeholderText), widget (QTextEdit, messageInput)
 #: acpclientchat.ui:202 acpclientchatwidget.cpp:157
@@ -245,22 +246,21 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QToolButton, commandsButton)
 #: acpclientchat.ui:230
-#, fuzzy, kde-format
-#| msgid "Command"
+#, kde-format
 msgid "/ Commands"
-msgstr "Komut"
+msgstr "/ Komutları"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, commandsButton)
 #: acpclientchat.ui:233
 #, kde-format
 msgid "Insert a slash command"
-msgstr ""
+msgstr "Bir eğik çizgi komutu gir"
 
 #. i18n: ectx: property (text), widget (QPushButton, sendButton)
 #: acpclientchat.ui:258
 #, kde-format
 msgid "Send"
-msgstr ""
+msgstr "Gönder"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, sendButton)
 #: acpclientchat.ui:264
@@ -278,7 +278,7 @@ msgstr "Durdur"
 #: acpclientchat.ui:289
 #, kde-format
 msgid "Stop the agent working on the current prompt"
-msgstr ""
+msgstr "Aracının geçerli istemde çalışmasını durdur"
 
 #: acpclientchatwidget.cpp:211 acpclientchatwidget.cpp:288
 #: acpclientchatwidget.cpp:1430
@@ -317,8 +317,8 @@ msgstr "Siz"
 msgctxt "@action:button"
 msgid "Load earlier message (%1 hidden)"
 msgid_plural "Load earlier messages (%1 hidden)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Önceki iletiyi yükle (%1 gizli)"
+msgstr[1] "Önceki iletileri yükle (%1 gizli)"
 
 #: acpclientchatwidget.cpp:1139 acpclientchatwidget.cpp:1513
 #: acpclientchatwidget.cpp:1515 acpclientchatwidget.cpp:1518
@@ -345,12 +345,12 @@ msgstr "Sürdürülen oturum: %1"
 #: acpclientchatwidget.cpp:1322
 #, kde-format
 msgid "The agent rejected the prompt"
-msgstr ""
+msgstr "Aracı, istemi reddetti."
 
 #: acpclientchatwidget.cpp:1322
 #, kde-format
 msgid "The agent rejected the prompt: %1"
-msgstr ""
+msgstr "Aracı, istemi reddetti: %1"
 
 #: acpclientchatwidget.cpp:1404
 #, kde-format
@@ -381,11 +381,10 @@ msgstr "Jetonlar: %1/%2"
 #, kde-format
 msgctxt "@label:listbox name of a session setting"
 msgid "%1:"
-msgstr ""
+msgstr "%1:"
 
 #: acpclientchatwidget.cpp:2130
-#, fuzzy, kde-format
-#| msgid "Agent"
+#, kde-format
 msgctxt "@label:listbox the mode the agent operates in"
 msgid "Agent"
 msgstr "Aracı"
@@ -394,24 +393,24 @@ msgstr "Aracı"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the agent mode, for example build or plan"
-msgstr ""
+msgstr "Bir şeyler yapmak veya planlamak için aracı kipini seç"
 
 #: acpclientchatwidget.cpp:2145
 #, kde-format
 msgctxt "@label:listbox the model the agent uses"
 msgid "Model"
-msgstr ""
+msgstr "Model"
 
 #: acpclientchatwidget.cpp:2146
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the model used by the agent"
-msgstr ""
+msgstr "Aracının kullanacağı modeli seç"
 
 #: acpclientchatwidget.cpp:2260
 #, kde-format
 msgid "Input: %1"
-msgstr ""
+msgstr "Girdi: %1"
 
 #: acpclientchatwidget.cpp:2360
 #, kde-format
@@ -422,23 +421,22 @@ msgstr "ACP sohbeti: Oturum %1"
 #, kde-format
 msgctxt "@action:button add the message to the queue"
 msgid "Queue"
-msgstr ""
+msgstr "Sıraya Al"
 
 #: acpclientchatwidget.cpp:2403
 #, kde-format
 msgctxt "@action:button send the message to the agent"
 msgid "Send"
-msgstr ""
+msgstr "Gönder"
 
 #: acpclientchatwidget.cpp:2404
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Queue message, it is sent when the agent is done (Ctrl+Enter)"
-msgstr ""
+msgstr "İletiyi sıraya al; aracının işi bitince gönderilir (Kontrol+Giriş)"
 
 #: acpclientchatwidget.cpp:2405
-#, fuzzy, kde-format
-#| msgid "Send message (Ctrl+Enter)"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Send message (Ctrl+Enter)"
 msgstr "İletiyi gönder (Kontrol+Giriş)"
@@ -447,19 +445,19 @@ msgstr "İletiyi gönder (Kontrol+Giriş)"
 #, kde-format
 msgctxt "@info the agent was asked to stop"
 msgid "⏳ Stopping…"
-msgstr ""
+msgstr "⏳ Durduruluyor…"
 
 #: acpclientchatwidget.cpp:2416
 #, kde-format
 msgctxt "@info the agent is working on a prompt"
 msgid "⏳ Working…"
-msgstr ""
+msgstr "⏳ Çalışıyor…"
 
 #: acpclientchatwidget.cpp:2418
 #, kde-format
 msgctxt "@info the agent is idle and waits for a prompt"
 msgid "✓ Ready"
-msgstr ""
+msgstr "✓ Hazır"
 
 #: acpclientchatwidget.cpp:2423
 #, kde-format
@@ -468,8 +466,8 @@ msgctxt ""
 "2 messages queued'"
 msgid "%1, %2 message queued"
 msgid_plural "%1, %2 messages queued"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1, %2 ileti sıraya alındı"
+msgstr[1] "%1, %2 ileti sıraya alındı"
 
 #: acpclientchatwidget.cpp:2438
 #, kde-format
@@ -506,11 +504,10 @@ msgstr "Aracı İstemci Protokolü"
 #, kde-format
 msgctxt "@info"
 msgid "ACP: %1"
-msgstr ""
+msgstr "ACP: %1"
 
 #: acpclientpluginview.cpp:84
-#, fuzzy, kde-format
-#| msgid "ACP Client"
+#, kde-format
 msgctxt "@info"
 msgid "ACP Client"
 msgstr "ACP İstemcisi"
@@ -546,64 +543,60 @@ msgid "Failed to read server configuration: %1"
 msgstr "Sunucu yapılandırması okunamadı: %1"
 
 #: acpclientservermanager.cpp:695
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to create session: %1"
-msgstr "Sunucu yapılandırması okunamadı: %1"
+msgstr "Oturum oluşturulamadı: %1"
 
 #: acpclientservermanager.cpp:710
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to load session: %1"
-msgstr "Sunucu yapılandırması okunamadı: %1"
+msgstr "Oturum yüklenemedi: %1"
 
 #: acpclientservermanager.cpp:729
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to close session: %1"
-msgstr "Sunucu yapılandırması okunamadı: %1"
+msgstr "Oturum kapatılamadı: %1"
 
 #: acpclientservermanager.cpp:737
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to delete session: %1"
-msgstr "Sunucu yapılandırması okunamadı: %1"
+msgstr "Oturum silinemedi: %1"
 
 #: acpcollapsibletextwidget.cpp:236
 #, kde-format
 msgctxt "@action:button size of a text block"
 msgid "%1 line"
 msgid_plural "%1 lines"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 satır"
+msgstr[1] "%1 satır"
 
 #: acpcollapsibletextwidget.cpp:237
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click to collapse the text"
-msgstr ""
+msgstr "Metin daraltmak için tıkla"
 
 #: acpcollapsibletextwidget.cpp:237
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click to show the whole text"
-msgstr ""
+msgstr "Bütün metni göstermek için tıkla"
 
 #: acpcollapsibletextwidget.cpp:264
 #, kde-format
 msgctxt "@action:button"
 msgid "… %1 more line …"
 msgid_plural "… %1 more lines …"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "… %1 satır daha …"
+msgstr[1] "… %1 satır daha …"
 
 #: acpcollapsibletextwidget.cpp:269
 #, kde-format
 msgctxt "@action:button"
 msgid "… %1 more character …"
 msgid_plural "… %1 more characters …"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "… %1 karakter daha …"
+msgstr[1] "… %1 karakter daha …"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, ACPConfigWidget)
 #: acpconfigwidget.ui:14
@@ -651,7 +644,7 @@ msgstr "Tümünü reddet"
 #: acpconfigwidget.ui:107
 #, kde-format
 msgid "Log ACP messages to the output view"
-msgstr ""
+msgstr "ACP iletilerini çıktı görünümüne günlükle"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, logMessagesCheckBox)
 #: acpconfigwidget.ui:110
@@ -660,18 +653,22 @@ msgid ""
 "Write every message exchanged with an agent, and the startup, exit and error "
 "output of the agent process, to Kate's output view."
 msgstr ""
+"Bir aracıyla gönderilen her iletiyi ve aracı işleminin başlangıç, çıkış ve "
+"hata çıktılarını Kate’in çıktı görünümüne yazın."
 
 #. i18n: ectx: property (text), widget (QCheckBox, prettyPrintLogCheckBox)
 #: acpconfigwidget.ui:117
 #, kde-format
 msgid "Pretty print the logged JSON"
-msgstr ""
+msgstr "Günlüklenen JSON’u güzel çıktıla"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, prettyPrintLogCheckBox)
 #: acpconfigwidget.ui:120
 #, kde-format
 msgid "Log messages indented over several lines instead of on a single line."
 msgstr ""
+"Günlük iletileri, tek bir satıra dizilmek yerine düzgünce JSON olarak "
+"biçimlendirilir."
 
 #: acpserverlistwidget.cpp:39
 #, kde-format

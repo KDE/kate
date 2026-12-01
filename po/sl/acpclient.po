@@ -1,0 +1,802 @@
+# SPDX-FileCopyrightText: 2026 Matjaž Jeran <matjaz.jeran@amis.net>
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-29 01:11+0000\n"
+"PO-Revision-Date: 2026-11-30 22:37+0100\n"
+"Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
+"Language-Team: Slovenian <lugos-slo@lugos.si>\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100>=3 && n"
+"%100<=4 ? 2 : 3);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Matjaž Jeran"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "matjaz.jeran@amis.net"
+
+#: acpchatmessagewidget.cpp:288
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Selection"
+msgstr "Kopiraj izbor"
+
+#: acpchatmessagewidget.cpp:295
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Message Text"
+msgstr "Kopiraj besedilo sporočila"
+
+#: acpchatmessagewidget.cpp:300
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Message Markdown"
+msgstr "Kopiraj sporočilo v formatu Markdown"
+
+#: acpchatmessagewidget.cpp:312
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Cancel Queued Message"
+msgstr "Prekliči sporočilo v čakalni vrsti"
+
+#: acpchatmessagewidget.cpp:377
+#, kde-format
+msgctxt "@title the file a tool created"
+msgid "New file: %1"
+msgstr "Nova datoteka: %1"
+
+#: acpchatmessagewidget.cpp:378
+#, kde-format
+msgctxt "@title the file a tool changed"
+msgid "Changes to %1"
+msgstr "Spremembe v %1"
+
+#: acpchatmessagewidget.cpp:450 acpchatmessagewidget.cpp:1395
+#, kde-format
+msgid "Allow"
+msgstr "Dovoli"
+
+#: acpchatmessagewidget.cpp:453 acpchatmessagewidget.cpp:1403
+#, kde-format
+msgid "Reject"
+msgstr "Zavrni"
+
+#: acpchatmessagewidget.cpp:1080
+#, kde-format
+msgid "Waiting for the agent…"
+msgstr "Čakanje na agenta …"
+
+#: acpchatmessagewidget.cpp:1093
+#, kde-format
+msgid "Reasoning"
+msgstr "Razmišljanje"
+
+#: acpchatmessagewidget.cpp:1202
+#, kde-format
+msgid "Input"
+msgstr "Vhod"
+
+#: acpchatmessagewidget.cpp:1223 acpchatmessagewidget.cpp:1248
+#, kde-format
+msgid "Output"
+msgstr "Izhod"
+
+#: acpchatmessagewidget.cpp:1269
+#, kde-format
+msgid "Usage:"
+msgstr "Uporaba:"
+
+#: acpchatmessagewidget.cpp:1465
+#, kde-format
+msgid "User"
+msgstr "Uporabnik"
+
+#: acpchatmessagewidget.cpp:1467 acpclientchatwidget.cpp:694
+#: acpclientchatwidget.cpp:1595 acpclientchatwidget.cpp:1617
+#: acpclientchatwidget.cpp:1648 acpclientchatwidget.cpp:1688
+#: acpclientchatwidget.cpp:1767 acpclientchatwidget.cpp:1865
+#, kde-format
+msgid "Agent"
+msgstr "Agent"
+
+#. i18n: ectx: property (text), widget (QToolButton, showThinkingButton)
+#: acpchatmessagewidget.cpp:1469 acpclientchat.ui:86
+#, kde-format
+msgid "Thinking"
+msgstr "Razmišljanje"
+
+#: acpchatmessagewidget.cpp:1471
+#, kde-format
+msgid "Working"
+msgstr "Delo"
+
+#: acpchatmessagewidget.cpp:1473
+#, kde-format
+msgid "Cancelled"
+msgstr "Preklicano"
+
+#: acpchatmessagewidget.cpp:1473
+#, kde-format
+msgid "Queued"
+msgstr "V čakalni vrsti"
+
+#: acpchatmessagewidget.cpp:1475
+#, kde-format
+msgid "System"
+msgstr "Sistem"
+
+#: acpchatmessagewidget.cpp:1477
+#, kde-format
+msgid "Plan"
+msgstr "Načrt"
+
+#: acpchatmessagewidget.cpp:1479
+#, kde-format
+msgid "Tool Call"
+msgstr "Klic orodja"
+
+#: acpchatmessagewidget.cpp:1481
+#, kde-format
+msgid "Tool Update"
+msgstr "Posodobitev orodja"
+
+#: acpchatmessagewidget.cpp:1483
+#, kde-format
+msgid "Usage"
+msgstr "Uporaba"
+
+#: acpchatmessagewidget.cpp:1485
+#, kde-format
+msgid "Permission Request"
+msgstr "Prošnja za dovoljenje"
+
+#: acpchatmessagewidget.cpp:1487 acpserverlistwidget.cpp:141
+#, kde-format
+msgid "Error"
+msgstr "Napaka"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ACPChatWidget)
+#: acpclientchat.ui:14 acpclientpluginview.cpp:109
+#, kde-format
+msgid "ACP Chat"
+msgstr "Klepet ACP"
+
+#. i18n: ectx: property (text), widget (QLabel, sessionLabel)
+#: acpclientchat.ui:31 acpclientchatwidget.cpp:2357
+#, kde-format
+msgid "ACP Chat: No active session"
+msgstr "Klepet ACP: Ni aktivne seje"
+
+#. i18n: ectx: property (text), widget (QPushButton, newSessionButton)
+#: acpclientchat.ui:57 acpsessionlistwidget.cpp:46
+#, kde-format
+msgid "New Session"
+msgstr "Nova seja"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, newSessionButton)
+#: acpclientchat.ui:63
+#, kde-format
+msgid "Start a new ACP chat session"
+msgstr "Začni novo sejo klepeta ACP"
+
+#. i18n: ectx: property (text), widget (QPushButton, endSessionButton)
+#: acpclientchat.ui:70
+#, kde-format
+msgid "End Session"
+msgstr "Končaj sejo"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, endSessionButton)
+#: acpclientchat.ui:76
+#, kde-format
+msgid "End the current ACP session"
+msgstr "Končaj trenutno sejo ACP"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, showThinkingButton)
+#: acpclientchat.ui:92
+#, kde-format
+msgid "Show the reasoning of the agent expanded instead of collapsed"
+msgstr "Prikaži razmišljanje agenta razširjeno, namesto skrčeno"
+
+#. i18n: ectx: property (text), widget (QPushButton, clearChatButton)
+#: acpclientchat.ui:108
+#, kde-format
+msgid "Clear"
+msgstr "Počisti"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, clearChatButton)
+#: acpclientchat.ui:114
+#, kde-format
+msgid "Clear the chat history"
+msgstr "Počisti zgodovino klepeta"
+
+#. i18n: ectx: property (text), widget (QPushButton, loadEarlierButton)
+#: acpclientchat.ui:150
+#, kde-format
+msgid "Load earlier messages"
+msgstr "Naloži starejša sporočila"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, loadEarlierButton)
+#: acpclientchat.ui:156
+#, kde-format
+msgid ""
+"Display more of the conversation, which is only built as far back as needed"
+msgstr ""
+"Prikaži večji del pogovora (pogovor se generira le do točke, ki je potrebna)"
+
+#. i18n: ectx: property (placeholderText), widget (QTextEdit, messageInput)
+#: acpclientchat.ui:202 acpclientchatwidget.cpp:157
+#, kde-format
+msgid ""
+"Type your message here... (Ctrl+Enter to send, Shift+Enter for new line)"
+msgstr ""
+"Tukaj vnesite sporočilo ... (Ctrl+Enter za pošiljanje, Shift+Enter za novo "
+"vrstico)"
+
+#. i18n: ectx: property (text), widget (QToolButton, commandsButton)
+#: acpclientchat.ui:230
+#, kde-format
+msgid "/ Commands"
+msgstr "/ Ukazi"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, commandsButton)
+#: acpclientchat.ui:233
+#, kde-format
+msgid "Insert a slash command"
+msgstr "Vstavi ukaz s poševnico"
+
+#. i18n: ectx: property (text), widget (QPushButton, sendButton)
+#: acpclientchat.ui:258
+#, kde-format
+msgid "Send"
+msgstr "Pošlji"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, sendButton)
+#: acpclientchat.ui:264
+#, kde-format
+msgid "Send message (Ctrl+Enter)"
+msgstr "Pošlji sporočilo (Ctrl+Enter)"
+
+#. i18n: ectx: property (text), widget (QPushButton, cancelPromptButton)
+#: acpclientchat.ui:283 acpserverlistwidget.cpp:113
+#, kde-format
+msgid "Stop"
+msgstr "Ustavi"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, cancelPromptButton)
+#: acpclientchat.ui:289
+#, kde-format
+msgid "Stop the agent working on the current prompt"
+msgstr "Ustavi delo agenta na trenutnem pozivu"
+
+#: acpclientchatwidget.cpp:211 acpclientchatwidget.cpp:288
+#: acpclientchatwidget.cpp:1430
+#, kde-format
+msgid "No ACP server manager available"
+msgstr "Upravljalnika strežnika ACP ni na voljo"
+
+#: acpclientchatwidget.cpp:217 acpclientchatwidget.cpp:294
+#, kde-format
+msgid "No active ACP server. Please connect to an agent first."
+msgstr "Ni aktivnega strežnika ACP. Najprej se povežite z agentom."
+
+#: acpclientchatwidget.cpp:239
+#, kde-format
+msgid "New ACP session started: %1"
+msgstr "Začeta je nova seja ACP: %1"
+
+#: acpclientchatwidget.cpp:245
+#, kde-format
+msgid "Creating new ACP session..."
+msgstr "Ustvarjanje nove seje ACP ..."
+
+#: acpclientchatwidget.cpp:308
+#, kde-format
+msgid "Using session: %1"
+msgstr "Uporaba seje: %1"
+
+#: acpclientchatwidget.cpp:321 acpclientchatwidget.cpp:431
+#: acpclientchatwidget.cpp:1391 acpclientchatwidget.cpp:1754
+#, kde-format
+msgid "You"
+msgstr "Vi"
+
+#: acpclientchatwidget.cpp:614
+#, kde-format
+msgctxt "@action:button"
+msgid "Load earlier message (%1 hidden)"
+msgid_plural "Load earlier messages (%1 hidden)"
+msgstr[0] "Naloži prejšnje sporočilo (%1 skrito)"
+msgstr[1] "Naloži prejšnji sporočili (%1 skrita)"
+msgstr[2] "Naloži prejšnja sporočila (%1 skrita)"
+msgstr[3] "Naloži prejšnja sporočila (%1 skritih)"
+
+#: acpclientchatwidget.cpp:1139 acpclientchatwidget.cpp:1513
+#: acpclientchatwidget.cpp:1515 acpclientchatwidget.cpp:1518
+#: acpclientchatwidget.cpp:1520 acpclientchatwidget.cpp:1533
+#, kde-format
+msgid "ACP Agent"
+msgstr "Agent ACP"
+
+#: acpclientchatwidget.cpp:1192
+#, kde-format
+msgid "Server disconnected"
+msgstr "Povezava s strežnikom je prekinjena"
+
+#: acpclientchatwidget.cpp:1254
+#, kde-format
+msgid "Session loaded: %1"
+msgstr "Seja naložena: %1"
+
+#: acpclientchatwidget.cpp:1265
+#, kde-format
+msgid "Session resumed: %1"
+msgstr "Seja nadaljevana: %1"
+
+#: acpclientchatwidget.cpp:1322
+#, kde-format
+msgid "The agent rejected the prompt"
+msgstr "Agent je zavrnil zahtevo"
+
+#: acpclientchatwidget.cpp:1322
+#, kde-format
+msgid "The agent rejected the prompt: %1"
+msgstr "Agent je zavrnil zahtevo: %1"
+
+#: acpclientchatwidget.cpp:1404
+#, kde-format
+msgid "No active session. Please start a new session first."
+msgstr "Ni aktivne seje. Najprej začnite novo sejo."
+
+#: acpclientchatwidget.cpp:1435
+#, kde-format
+msgid "No active session to end"
+msgstr "Ni aktivne seje, ki bi jo bilo mogoče končati"
+
+#: acpclientchatwidget.cpp:1463
+#, kde-format
+msgid "Error [%1]: %2"
+msgstr "Napaka [%1]: %2"
+
+#: acpclientchatwidget.cpp:1520
+#, kde-format
+msgid "Error: %1"
+msgstr "Napaka: %1"
+
+#: acpclientchatwidget.cpp:1997
+#, kde-format
+msgid "Tokens: %1 / %2"
+msgstr "Žetoni: %1 / %2"
+
+#: acpclientchatwidget.cpp:2042
+#, kde-format
+msgctxt "@label:listbox name of a session setting"
+msgid "%1:"
+msgstr "%1:"
+
+#: acpclientchatwidget.cpp:2130
+#, kde-format
+msgctxt "@label:listbox the mode the agent operates in"
+msgid "Agent"
+msgstr "Agent"
+
+#: acpclientchatwidget.cpp:2131
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the agent mode, for example build or plan"
+msgstr ""
+"Izberite način delovanja agenta, na primer »gradnja« (build) ali "
+"»načrtovanje« (plan)"
+
+#: acpclientchatwidget.cpp:2145
+#, kde-format
+msgctxt "@label:listbox the model the agent uses"
+msgid "Model"
+msgstr "Model"
+
+#: acpclientchatwidget.cpp:2146
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the model used by the agent"
+msgstr "Izberite model, ki ga uporablja agent"
+
+#: acpclientchatwidget.cpp:2260
+#, kde-format
+msgid "Input: %1"
+msgstr "Vnos: %1"
+
+#: acpclientchatwidget.cpp:2360
+#, kde-format
+msgid "ACP Chat: Session %1"
+msgstr "Klepet ACP: Seja %1"
+
+#: acpclientchatwidget.cpp:2402
+#, kde-format
+msgctxt "@action:button add the message to the queue"
+msgid "Queue"
+msgstr "Čakalna vrsta"
+
+#: acpclientchatwidget.cpp:2403
+#, kde-format
+msgctxt "@action:button send the message to the agent"
+msgid "Send"
+msgstr "Pošlji"
+
+#: acpclientchatwidget.cpp:2404
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Queue message, it is sent when the agent is done (Ctrl+Enter)"
+msgstr ""
+"Postavi sporočilo v čakalno vrsto; poslano bo, ko bo agent končal z delom "
+"(Ctrl+Enter)"
+
+#: acpclientchatwidget.cpp:2405
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Send message (Ctrl+Enter)"
+msgstr "Pošlji sporočilo (Ctrl+Enter)"
+
+#: acpclientchatwidget.cpp:2414
+#, kde-format
+msgctxt "@info the agent was asked to stop"
+msgid "⏳ Stopping…"
+msgstr "⏳ Ustavljanje…"
+
+#: acpclientchatwidget.cpp:2416
+#, kde-format
+msgctxt "@info the agent is working on a prompt"
+msgid "⏳ Working…"
+msgstr "⏳ Delovanje…"
+
+#: acpclientchatwidget.cpp:2418
+#, kde-format
+msgctxt "@info the agent is idle and waits for a prompt"
+msgid "✓ Ready"
+msgstr "✓ Pripravljeno"
+
+#: acpclientchatwidget.cpp:2423
+#, kde-format
+msgctxt ""
+"@info the state of the agent and how much is waiting for it, e.g. 'Working…, "
+"2 messages queued'"
+msgid "%1, %2 message queued"
+msgid_plural "%1, %2 messages queued"
+msgstr[0] "%1, %2 sporočilo v čakalni vrsti"
+msgstr[1] "%1, %2 sporočili v čakalni vrsti"
+msgstr[2] "%1, %2 sporočila v čakalni vrsti"
+msgstr[3] "%1, %2 sporočil v čakalni vrsti"
+
+#: acpclientchatwidget.cpp:2438
+#, kde-format
+msgid "Copy All"
+msgstr "Kopiraj vse"
+
+#: acpclientconfigpage.cpp:33
+#, kde-format
+msgid "User Server Settings"
+msgstr "Uporabniške nastavitve strežnika"
+
+#: acpclientconfigpage.cpp:34
+#, kde-format
+msgid "Default Server Settings"
+msgstr "Privzete nastavitve strežnika"
+
+#. i18n: ectx: Menu (acp_client)
+#: acpclientconfigpage.cpp:53 acpclientplugin.cpp:87 ui.rc:7
+#, kde-format
+msgid "ACP Client"
+msgstr "Odjemalec ACP"
+
+#: acpclientconfigpage.cpp:58
+#, kde-format
+msgid "Agent Client Protocol Client Configuration"
+msgstr "Konfiguracija odjemalca protokola Agent Client Protocol (ACP)"
+
+#: acpclientpluginview.cpp:34
+#, kde-format
+msgid "Agent Client Protocol"
+msgstr "Agent Client Protocol (ACP)"
+
+#: acpclientpluginview.cpp:84
+#, kde-format
+msgctxt "@info"
+msgid "ACP: %1"
+msgstr "ACP: %1"
+
+#: acpclientpluginview.cpp:84
+#, kde-format
+msgctxt "@info"
+msgid "ACP Client"
+msgstr "Odjemalec ACP"
+
+#: acpclientpluginview.cpp:118
+#, kde-format
+msgid "Servers"
+msgstr "Strežniki"
+
+#: acpclientpluginview.cpp:123 acpsessionlistwidget.cpp:37
+#, kde-format
+msgid "Sessions"
+msgstr "Seje"
+
+#: acpclientpluginview.cpp:128
+#, kde-format
+msgid "Chat"
+msgstr "Klepet"
+
+#: acpclientservermanager.cpp:53
+#, kde-format
+msgid "Failed to parse server configuration '%1': no JSON object"
+msgstr "Razčlenjevanje konfiguracije strežnika »%1« ni uspelo: ni objekta JSON"
+
+#: acpclientservermanager.cpp:56
+#, kde-format
+msgid "Failed to parse server configuration '%1': %2"
+msgstr "Razčlenjevanje konfiguracije strežnika »%1« ni uspelo: %2"
+
+#: acpclientservermanager.cpp:60
+#, kde-format
+msgid "Failed to read server configuration: %1"
+msgstr "Branje konfiguracije strežnika ni uspelo: %1"
+
+#: acpclientservermanager.cpp:695
+#, kde-format
+msgid "Failed to create session: %1"
+msgstr "Ustvarjanje seje ni uspelo: %1"
+
+#: acpclientservermanager.cpp:710
+#, kde-format
+msgid "Failed to load session: %1"
+msgstr "Nalaganje seje ni uspelo: %1"
+
+#: acpclientservermanager.cpp:729
+#, kde-format
+msgid "Failed to close session: %1"
+msgstr "Zapiranje seje ni uspelo: %1"
+
+#: acpclientservermanager.cpp:737
+#, kde-format
+msgid "Failed to delete session: %1"
+msgstr "Brisanje seje ni uspelo: %1"
+
+#: acpcollapsibletextwidget.cpp:236
+#, kde-format
+msgctxt "@action:button size of a text block"
+msgid "%1 line"
+msgid_plural "%1 lines"
+msgstr[0] "%1 vrstica"
+msgstr[1] "%1 vrstici"
+msgstr[2] "%1 vrstice"
+msgstr[3] "%1 vrstic"
+
+#: acpcollapsibletextwidget.cpp:237
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Click to collapse the text"
+msgstr "Kliknite za strnitev besedila"
+
+#: acpcollapsibletextwidget.cpp:237
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Click to show the whole text"
+msgstr "Kliknite za prikaz celotnega besedila"
+
+#: acpcollapsibletextwidget.cpp:264
+#, kde-format
+msgctxt "@action:button"
+msgid "… %1 more line …"
+msgid_plural "… %1 more lines …"
+msgstr[0] "… še %1 vrstica …"
+msgstr[1] "… še %1 vrstici …"
+msgstr[2] "… še %1 vrstice …"
+msgstr[3] "… še %1 vrstic …"
+
+#: acpcollapsibletextwidget.cpp:269
+#, kde-format
+msgctxt "@action:button"
+msgid "… %1 more character …"
+msgid_plural "… %1 more characters …"
+msgstr[0] "… še %1 znak …"
+msgstr[1] "… še %1 znaka …"
+msgstr[2] "… še %1 znaki …"
+msgstr[3] "… še %1 znakov …"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ACPConfigWidget)
+#: acpconfigwidget.ui:14
+#, kde-format
+msgid "ACP Client Configuration"
+msgstr "Konfiguracija odjemalca ACP"
+
+#. i18n: ectx: attribute (title), widget (QWidget, clientSettingsTab)
+#: acpconfigwidget.ui:36
+#, kde-format
+msgid "Client Settings"
+msgstr "Nastavitve odjemalca"
+
+#. i18n: ectx: property (text), widget (QLabel, descriptionLabel)
+#: acpconfigwidget.ui:54
+#, kde-format
+msgid "Configure Agent Client Protocol (ACP) agents for Kate."
+msgstr "Konfigurirajte agente protokola ACP (Agent Client Protocol) za Kate."
+
+#. i18n: ectx: property (text), widget (QLabel, toolCallPermissionLabel)
+#: acpconfigwidget.ui:66
+#, kde-format
+msgid "Tool call permission:"
+msgstr "Dovoljenje za klic orodij:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, toolCallPermissionComboBox)
+#: acpconfigwidget.ui:74
+#, kde-format
+msgid "Ask each time"
+msgstr "Vprašaj vsakič"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, toolCallPermissionComboBox)
+#: acpconfigwidget.ui:79
+#, kde-format
+msgid "Allow all"
+msgstr "Dovoli vse"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, toolCallPermissionComboBox)
+#: acpconfigwidget.ui:84
+#, kde-format
+msgid "Deny all"
+msgstr "Zavrni vse"
+
+#. i18n: ectx: property (text), widget (QCheckBox, logMessagesCheckBox)
+#: acpconfigwidget.ui:107
+#, kde-format
+msgid "Log ACP messages to the output view"
+msgstr "Beleži sporočila ACP v pogled izhoda"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, logMessagesCheckBox)
+#: acpconfigwidget.ui:110
+#, kde-format
+msgid ""
+"Write every message exchanged with an agent, and the startup, exit and error "
+"output of the agent process, to Kate's output view."
+msgstr ""
+"Vsa sporočila, izmenjana z agentom, ter izpis ob zagonu, izhodu in napakah "
+"procesa agenta, zapiši v pogled izhoda v programu Kate."
+
+#. i18n: ectx: property (text), widget (QCheckBox, prettyPrintLogCheckBox)
+#: acpconfigwidget.ui:117
+#, kde-format
+msgid "Pretty print the logged JSON"
+msgstr "Lep izpis (pretty print) zabeleženih podatkov JSON"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, prettyPrintLogCheckBox)
+#: acpconfigwidget.ui:120
+#, kde-format
+msgid "Log messages indented over several lines instead of on a single line."
+msgstr "Sporočila zapiši z zamikom v več vrsticah namesto v eni sami vrstici."
+
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Actions"
+msgstr "Dejanja"
+
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Status"
+msgstr "Stanje"
+
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Name"
+msgstr "Ime"
+
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Command"
+msgstr "Ukaz"
+
+#: acpserverlistwidget.cpp:83
+#, kde-format
+msgid "No servers available"
+msgstr "Na voljo ni nobenih strežnikov"
+
+#: acpserverlistwidget.cpp:111
+#, kde-format
+msgid "Start"
+msgstr "Zaženi"
+
+#: acpserverlistwidget.cpp:129
+#, kde-format
+msgid "Disconnected"
+msgstr "Povezava prekinjena"
+
+#: acpserverlistwidget.cpp:132
+#, kde-format
+msgid "Connecting..."
+msgstr "Vzpostavljanje povezave ..."
+
+#: acpserverlistwidget.cpp:135
+#, kde-format
+msgid "Initializing..."
+msgstr "Inicializacija ..."
+
+#: acpserverlistwidget.cpp:138
+#, kde-format
+msgid "Connected"
+msgstr "Povezano"
+
+#: acpserverlistwidget.cpp:144
+#, kde-format
+msgid "Unknown"
+msgstr "Neznano"
+
+#: acpsessionlistwidget.cpp:52
+#, kde-format
+msgid "Reload session list"
+msgstr "Osveži seznam sej"
+
+#: acpsessionlistwidget.cpp:69
+#, kde-format
+msgid "Updated"
+msgstr "Posodobljeno"
+
+#: acpsessionlistwidget.cpp:69
+#, kde-format
+msgid "Title"
+msgstr "Naslov"
+
+#: acpsessionlistwidget.cpp:69
+#, kde-format
+msgid "Working Directory"
+msgstr "Delovni imenik"
+
+#: acpsessionlistwidget.cpp:112
+#, kde-format
+msgid "No sessions available"
+msgstr "Na voljo ni nobenih sej"
+
+#: acpsessionlistwidget.cpp:227
+#, kde-format
+msgid "Resume Session"
+msgstr "Nadaljuj sejo"
+
+#: acpsessionlistwidget.cpp:232
+#, kde-format
+msgid "Delete Session"
+msgstr "Izbriši sejo"
+
+#~ msgid "Load earlier messages (%1 hidden)"
+#~ msgstr "Naloži prejšnja sporočila (%1 skritih)"
+
+#~ msgctxt "acpclientchatwidget.cpp:2130"
+#~ msgid "Agent"
+#~ msgstr "Agent"
+
+#~ msgctxt "acpclientchatwidget.cpp:2403"
+#~ msgid "Send"
+#~ msgstr "Pošlji"
+
+#~ msgctxt "acpclientchatwidget.cpp:2405"
+#~ msgid "Send message (Ctrl+Enter)"
+#~ msgstr "Pošlji sporočilo (Ctrl+Enter)"
+
+#~ msgid "%1, %2 messages queued"
+#~ msgstr "%1, %2 sporočil v čakalni vrsti"
+
+#~ msgctxt "acpclientpluginview.cpp:84"
+#~ msgid "ACP Client"
+#~ msgstr "Odjemalec ACP"
+
+#~ msgid "%1 lines"
+#~ msgstr "%1 vrstic"
+
+#~ msgid "… %1 more lines …"
+#~ msgstr "… še %1 vrstic …"
+
+#~ msgid "… %1 more characters …"
+#~ msgstr "… še %1 znakov …"

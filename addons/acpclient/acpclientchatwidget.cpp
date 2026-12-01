@@ -1623,6 +1623,12 @@ void ACPClientChatWidget::handleAgentMessageChunk(const QJsonObject &update)
                     // Find the last Agent message widget
                     ACPChatMessageWidget *lastAgentWidget = nullptr;
                     for (auto it = m_messageWidgets.rbegin(); it != m_messageWidgets.rend(); ++it) {
+                        // step not over the last user message
+                        // otherwise we might update a very old output after a new prompt
+                        if ((*it)->type() == ACPChatMessageWidget::MessageType::User) {
+                            break;
+                        }
+
                         if ((*it)->type() == ACPChatMessageWidget::MessageType::Agent) {
                             lastAgentWidget = *it;
                             break;

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:11+0000\n"
+"POT-Creation-Date: 2026-12-02 01:12+0000\n"
 "PO-Revision-Date: 2026-11-24 09:26+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -106,8 +106,8 @@ msgstr "משתמש"
 
 #: acpchatmessagewidget.cpp:1467 acpclientchatwidget.cpp:694
 #: acpclientchatwidget.cpp:1595 acpclientchatwidget.cpp:1617
-#: acpclientchatwidget.cpp:1648 acpclientchatwidget.cpp:1688
-#: acpclientchatwidget.cpp:1767 acpclientchatwidget.cpp:1865
+#: acpclientchatwidget.cpp:1654 acpclientchatwidget.cpp:1694
+#: acpclientchatwidget.cpp:1773 acpclientchatwidget.cpp:1871
 #, kde-format
 msgid "Agent"
 msgstr "סוכן"
@@ -175,7 +175,7 @@ msgid "ACP Chat"
 msgstr "שיחת ACP"
 
 #. i18n: ectx: property (text), widget (QLabel, sessionLabel)
-#: acpclientchat.ui:31 acpclientchatwidget.cpp:2357
+#: acpclientchat.ui:31 acpclientchatwidget.cpp:2363
 #, kde-format
 msgid "ACP Chat: No active session"
 msgstr "שיחת ACP: אין הפעלה פעילה"
@@ -307,7 +307,7 @@ msgid "Using session: %1"
 msgstr "שימוש בהפעלה: %1"
 
 #: acpclientchatwidget.cpp:321 acpclientchatwidget.cpp:431
-#: acpclientchatwidget.cpp:1391 acpclientchatwidget.cpp:1754
+#: acpclientchatwidget.cpp:1391 acpclientchatwidget.cpp:1760
 #, kde-format
 msgid "You"
 msgstr "אני"
@@ -374,96 +374,96 @@ msgstr "שגיאה [%1]: %2"
 msgid "Error: %1"
 msgstr "שגיאה: %1"
 
-#: acpclientchatwidget.cpp:1997
+#: acpclientchatwidget.cpp:2003
 #, kde-format
 msgid "Tokens: %1 / %2"
 msgstr "אסימונים: %1 / %2"
 
-#: acpclientchatwidget.cpp:2042
+#: acpclientchatwidget.cpp:2048
 #, kde-format
 msgctxt "@label:listbox name of a session setting"
 msgid "%1:"
 msgstr ""
 
-#: acpclientchatwidget.cpp:2130
+#: acpclientchatwidget.cpp:2136
 #, fuzzy, kde-format
 #| msgid "Agent"
 msgctxt "@label:listbox the mode the agent operates in"
 msgid "Agent"
 msgstr "סוכן"
 
-#: acpclientchatwidget.cpp:2131
+#: acpclientchatwidget.cpp:2137
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the agent mode, for example build or plan"
 msgstr ""
 
-#: acpclientchatwidget.cpp:2145
+#: acpclientchatwidget.cpp:2151
 #, kde-format
 msgctxt "@label:listbox the model the agent uses"
 msgid "Model"
 msgstr ""
 
-#: acpclientchatwidget.cpp:2146
+#: acpclientchatwidget.cpp:2152
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the model used by the agent"
 msgstr ""
 
-#: acpclientchatwidget.cpp:2260
+#: acpclientchatwidget.cpp:2266
 #, kde-format
 msgid "Input: %1"
 msgstr ""
 
-#: acpclientchatwidget.cpp:2360
+#: acpclientchatwidget.cpp:2366
 #, kde-format
 msgid "ACP Chat: Session %1"
 msgstr "שיחת ACP: הפעלה %1"
 
-#: acpclientchatwidget.cpp:2402
+#: acpclientchatwidget.cpp:2408
 #, kde-format
 msgctxt "@action:button add the message to the queue"
 msgid "Queue"
 msgstr ""
 
-#: acpclientchatwidget.cpp:2403
+#: acpclientchatwidget.cpp:2409
 #, kde-format
 msgctxt "@action:button send the message to the agent"
 msgid "Send"
 msgstr ""
 
-#: acpclientchatwidget.cpp:2404
+#: acpclientchatwidget.cpp:2410
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Queue message, it is sent when the agent is done (Ctrl+Enter)"
 msgstr ""
 
-#: acpclientchatwidget.cpp:2405
+#: acpclientchatwidget.cpp:2411
 #, fuzzy, kde-format
 #| msgid "Send message (Ctrl+Enter)"
 msgctxt "@info:tooltip"
 msgid "Send message (Ctrl+Enter)"
 msgstr "שליחת הודעה (Ctrl+Enter)"
 
-#: acpclientchatwidget.cpp:2414
+#: acpclientchatwidget.cpp:2420
 #, kde-format
 msgctxt "@info the agent was asked to stop"
 msgid "⏳ Stopping…"
 msgstr ""
 
-#: acpclientchatwidget.cpp:2416
+#: acpclientchatwidget.cpp:2422
 #, kde-format
 msgctxt "@info the agent is working on a prompt"
 msgid "⏳ Working…"
 msgstr ""
 
-#: acpclientchatwidget.cpp:2418
+#: acpclientchatwidget.cpp:2424
 #, kde-format
 msgctxt "@info the agent is idle and waits for a prompt"
 msgid "✓ Ready"
 msgstr ""
 
-#: acpclientchatwidget.cpp:2423
+#: acpclientchatwidget.cpp:2429
 #, kde-format
 msgctxt ""
 "@info the state of the agent and how much is waiting for it, e.g. 'Working…, "
@@ -475,7 +475,7 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: acpclientchatwidget.cpp:2438
+#: acpclientchatwidget.cpp:2444
 #, kde-format
 msgid "Copy All"
 msgstr "העתקה של הכול"

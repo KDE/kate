@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-02 01:12+0000\n"
 "PO-Revision-Date: 2026-10-30 12:16+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -195,7 +195,7 @@ msgid " [read only]"
 msgstr " [vain luku]"
 
 #: lib/commitfilesview.cpp:475 lib/diagnostics/diagnosticview.cpp:553
-#: lib/filehistorywidget.cpp:601 lib/kateconfigplugindialogpage.cpp:109
+#: lib/filehistorywidget.cpp:645 lib/kateconfigplugindialogpage.cpp:109
 #, kde-format
 msgid "Filter…"
 msgstr "Suodata…"
@@ -212,7 +212,7 @@ msgid "Copy Location"
 msgstr "Kopioi sijainti"
 
 #: lib/commitfilesview.cpp:529 lib/commitfilesview.cpp:646
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:838
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
 #, kde-format
 msgid "Git"
 msgstr "Git"
@@ -227,7 +227,7 @@ msgstr "Muutettiin nimeä %1 ⇒ %2"
 msgid "Invalid hash"
 msgstr "Virheellinen tiiviste"
 
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:838
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
 #, kde-format
 msgid "%1 doesn't exist in a git repo."
 msgstr "%1 puuttuu Git-lähteestä."
@@ -624,13 +624,13 @@ msgstr "Poistettu tiedosto %1"
 msgid "No differences found"
 msgstr "Eroja ei löytynyt"
 
-#: lib/filehistorywidget.cpp:281
+#: lib/filehistorywidget.cpp:318
 #, kde-format
 msgctxt "error message"
 msgid "Invalid date: %1"
 msgstr "Virheellinen päiväys: %1"
 
-#: lib/filehistorywidget.cpp:609
+#: lib/filehistorywidget.cpp:653
 #, kde-format
 msgctxt "Help text"
 msgid ""
@@ -658,29 +658,29 @@ msgstr ""
 "vain hakusanat. Jos annetaan useampi, näytetään kaikkia hakusanoja vastaavat "
 "viestit.</li></ul>Suodatin tulee käyttöön <b>Enter</b>-painalluksella."
 
-#: lib/filehistorywidget.cpp:672
-#, kde-format
-msgid "Failed to get file history: git executable not found in PATH"
-msgstr "Tiedostohistoriaa ei saatu: git-ohjelmatiedostoa ei löydy hakupolusta"
-
-#: lib/filehistorywidget.cpp:698
+#: lib/filehistorywidget.cpp:727
 #, kde-format
 msgid "Failed to get file history: %1"
 msgstr "Tiedostohistoriaa ei saatu: %1"
 
-#: lib/filehistorywidget.cpp:713
+#: lib/filehistorywidget.cpp:770
+#, kde-format
+msgid "Failed to get file history: git executable not found in PATH"
+msgstr "Tiedostohistoriaa ei saatu: git-ohjelmatiedostoa ei löydy hakupolusta"
+
+#: lib/filehistorywidget.cpp:783
 #, kde-format
 msgctxt "@menu:action"
 msgid "Copy Commit Hash"
 msgstr "Kopioi toimitustiiviste"
 
-#: lib/filehistorywidget.cpp:721
+#: lib/filehistorywidget.cpp:791
 #, kde-format
 msgctxt "@menu:action"
 msgid "Show Full Commit"
 msgstr "Näytä täysi toimitus"
 
-#: lib/filehistorywidget.cpp:857
+#: lib/filehistorywidget.cpp:927
 #, kde-format
 msgctxt "@title:tab"
 msgid "History - %1"

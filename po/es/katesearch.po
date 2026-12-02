@@ -2,15 +2,15 @@
 # Copyright (C) 2011-2026 This file is copyright:
 # This file is distributed under the same license as the kate package.
 #
-# SPDX-FileCopyrightText: 2011, 2012 Cristina Yenyxe González García <the.blue.valkyrie@gmail.com>
+# SPDX-FileCopyrightText: 2011-2012 Cristina Yenyxe González García <the.blue.valkyrie@gmail.com>
 # SPDX-FileCopyrightText: 2012, 2015-2026 Eloy Cuadra <ecuadra@eloihr.net>
-# SPDX-FileCopyrightText: 2013, 2014 Rocio Gallego <traducciones@rociogallego.com>
+# SPDX-FileCopyrightText: 2013-2014 Rocio Gallego <traducciones@rociogallego.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: katesearch\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:11+0000\n"
-"PO-Revision-Date: 2026-11-17 19:37+0100\n"
+"PO-Revision-Date: 2026-12-01 23:55+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -216,12 +216,12 @@ msgstr "Filtrar…"
 #: ResultsTreeView.cpp:45
 #, kde-format
 msgid "Detach"
-msgstr ""
+msgstr "Desprender"
 
 #: ResultsTreeView.cpp:57
 #, kde-format
 msgid "Filter results"
-msgstr ""
+msgstr "Resultado del filtro"
 
 #: ResultsTreeView.cpp:63
 #, kde-format
@@ -766,6 +766,3 @@ msgstr "&Editar"
 #, kde-format
 msgid "Find in Files Variants"
 msgstr "Buscar variantes en archivos"
-
-#~ msgid "Click to filter through results"
-#~ msgstr "Clic para filtrar los resultados"

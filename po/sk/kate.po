@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-02 01:12+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <opensuse-translation@opensuse.org>\n"
@@ -179,7 +179,7 @@ msgid " [read only]"
 msgstr " [iba na čítanie]"
 
 #: lib/commitfilesview.cpp:475 lib/diagnostics/diagnosticview.cpp:553
-#: lib/filehistorywidget.cpp:601 lib/kateconfigplugindialogpage.cpp:109
+#: lib/filehistorywidget.cpp:645 lib/kateconfigplugindialogpage.cpp:109
 #, kde-format
 msgid "Filter…"
 msgstr "Filtrovať..."
@@ -196,7 +196,7 @@ msgid "Copy Location"
 msgstr "Kopírovať umiestnenie"
 
 #: lib/commitfilesview.cpp:529 lib/commitfilesview.cpp:646
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:838
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
 #, kde-format
 msgid "Git"
 msgstr "Git"
@@ -211,7 +211,7 @@ msgstr "Renamed %1 => %2"
 msgid "Invalid hash"
 msgstr "Neplatný hash"
 
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:838
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
 #, kde-format
 msgid "%1 doesn't exist in a git repo."
 msgstr "%1 neexistuje v git repo."
@@ -610,13 +610,13 @@ msgstr "Vymazaný súbor %1"
 msgid "No differences found"
 msgstr "Nenašli sa žiadne rozdiely"
 
-#: lib/filehistorywidget.cpp:281
+#: lib/filehistorywidget.cpp:318
 #, kde-format
 msgctxt "error message"
 msgid "Invalid date: %1"
 msgstr "Invalid date: %1"
 
-#: lib/filehistorywidget.cpp:609
+#: lib/filehistorywidget.cpp:653
 #, kde-format
 msgctxt "Help text"
 msgid ""
@@ -644,31 +644,31 @@ msgstr ""
 "terms are given then messages matching all the search terms will be shown.</"
 "li></ul>To trigger the filter, press the <b>Enter</b> key."
 
-#: lib/filehistorywidget.cpp:672
+#: lib/filehistorywidget.cpp:727
+#, kde-format
+msgid "Failed to get file history: %1"
+msgstr "Nepodarilo sa získať históriu súborov: %1"
+
+#: lib/filehistorywidget.cpp:770
 #, kde-format
 msgid "Failed to get file history: git executable not found in PATH"
 msgstr ""
 "Nepodarilo sa získať históriu súborov: spustiteľný súbor git sa nenašiel v "
 "PATH"
 
-#: lib/filehistorywidget.cpp:698
-#, kde-format
-msgid "Failed to get file history: %1"
-msgstr "Nepodarilo sa získať históriu súborov: %1"
-
-#: lib/filehistorywidget.cpp:713
+#: lib/filehistorywidget.cpp:783
 #, kde-format
 msgctxt "@menu:action"
 msgid "Copy Commit Hash"
 msgstr "Kopírovať hash začlenenia"
 
-#: lib/filehistorywidget.cpp:721
+#: lib/filehistorywidget.cpp:791
 #, kde-format
 msgctxt "@menu:action"
 msgid "Show Full Commit"
 msgstr "Zobraziť úplne začlenenie"
 
-#: lib/filehistorywidget.cpp:857
+#: lib/filehistorywidget.cpp:927
 #, kde-format
 msgctxt "@title:tab"
 msgid "History - %1"

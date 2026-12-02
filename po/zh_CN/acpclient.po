@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:11+0000\n"
+"POT-Creation-Date: 2026-12-02 01:12+0000\n"
 "PO-Revision-Date: 2026-11-24 19:36\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -31,37 +31,37 @@ msgstr "tds00@qq.com"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Selection"
-msgstr ""
+msgstr "复制选中内容"
 
 #: acpchatmessagewidget.cpp:295
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Message Text"
-msgstr ""
+msgstr "复制消息文本"
 
 #: acpchatmessagewidget.cpp:300
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Message Markdown"
-msgstr ""
+msgstr "复制消息 Markdown"
 
 #: acpchatmessagewidget.cpp:312
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Cancel Queued Message"
-msgstr ""
+msgstr "取消已排队的消息"
 
 #: acpchatmessagewidget.cpp:377
 #, kde-format
 msgctxt "@title the file a tool created"
 msgid "New file: %1"
-msgstr ""
+msgstr "新建文件：%1"
 
 #: acpchatmessagewidget.cpp:378
 #, kde-format
 msgctxt "@title the file a tool changed"
 msgid "Changes to %1"
-msgstr ""
+msgstr "文件更改：%1"
 
 #: acpchatmessagewidget.cpp:450 acpchatmessagewidget.cpp:1395
 #, kde-format
@@ -76,22 +76,22 @@ msgstr "拒绝"
 #: acpchatmessagewidget.cpp:1080
 #, kde-format
 msgid "Waiting for the agent…"
-msgstr ""
+msgstr "正在等待智能体…"
 
 #: acpchatmessagewidget.cpp:1093
 #, kde-format
 msgid "Reasoning"
-msgstr ""
+msgstr "推理"
 
 #: acpchatmessagewidget.cpp:1202
 #, kde-format
 msgid "Input"
-msgstr ""
+msgstr "输入"
 
 #: acpchatmessagewidget.cpp:1223 acpchatmessagewidget.cpp:1248
 #, kde-format
 msgid "Output"
-msgstr ""
+msgstr "输出"
 
 #: acpchatmessagewidget.cpp:1269
 #, kde-format
@@ -105,8 +105,8 @@ msgstr "用户"
 
 #: acpchatmessagewidget.cpp:1467 acpclientchatwidget.cpp:694
 #: acpclientchatwidget.cpp:1595 acpclientchatwidget.cpp:1617
-#: acpclientchatwidget.cpp:1648 acpclientchatwidget.cpp:1688
-#: acpclientchatwidget.cpp:1767 acpclientchatwidget.cpp:1865
+#: acpclientchatwidget.cpp:1654 acpclientchatwidget.cpp:1694
+#: acpclientchatwidget.cpp:1773 acpclientchatwidget.cpp:1871
 #, kde-format
 msgid "Agent"
 msgstr "智能体"
@@ -115,22 +115,22 @@ msgstr "智能体"
 #: acpchatmessagewidget.cpp:1469 acpclientchat.ui:86
 #, kde-format
 msgid "Thinking"
-msgstr ""
+msgstr "思考"
 
 #: acpchatmessagewidget.cpp:1471
 #, kde-format
 msgid "Working"
-msgstr ""
+msgstr "工作"
 
 #: acpchatmessagewidget.cpp:1473
 #, kde-format
 msgid "Cancelled"
-msgstr ""
+msgstr "已取消"
 
 #: acpchatmessagewidget.cpp:1473
 #, kde-format
 msgid "Queued"
-msgstr ""
+msgstr "已排队"
 
 #: acpchatmessagewidget.cpp:1475
 #, kde-format
@@ -174,7 +174,7 @@ msgid "ACP Chat"
 msgstr "ACP 对话"
 
 #. i18n: ectx: property (text), widget (QLabel, sessionLabel)
-#: acpclientchat.ui:31 acpclientchatwidget.cpp:2357
+#: acpclientchat.ui:31 acpclientchatwidget.cpp:2363
 #, kde-format
 msgid "ACP Chat: No active session"
 msgstr "ACP 对话：没有活动会话"
@@ -207,7 +207,7 @@ msgstr "结束当前 ACP 会话"
 #: acpclientchat.ui:92
 #, kde-format
 msgid "Show the reasoning of the agent expanded instead of collapsed"
-msgstr ""
+msgstr "显示展开而非折叠的智能体推理过程"
 
 #. i18n: ectx: property (text), widget (QPushButton, clearChatButton)
 #: acpclientchat.ui:108
@@ -225,14 +225,14 @@ msgstr "清除对话历史记录"
 #: acpclientchat.ui:150
 #, kde-format
 msgid "Load earlier messages"
-msgstr ""
+msgstr "加载较早的消息"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, loadEarlierButton)
 #: acpclientchat.ui:156
 #, kde-format
 msgid ""
 "Display more of the conversation, which is only built as far back as needed"
-msgstr ""
+msgstr "显示更多对话内容，对话仅按需向前构建"
 
 #. i18n: ectx: property (placeholderText), widget (QTextEdit, messageInput)
 #: acpclientchat.ui:202 acpclientchatwidget.cpp:157
@@ -243,22 +243,21 @@ msgstr "在此输入消息... (按 Ctrl + 回车 发送，按 Shift + 回车 换
 
 #. i18n: ectx: property (text), widget (QToolButton, commandsButton)
 #: acpclientchat.ui:230
-#, fuzzy, kde-format
-#| msgid "Command"
+#, kde-format
 msgid "/ Commands"
-msgstr "命令"
+msgstr "/ 命令"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, commandsButton)
 #: acpclientchat.ui:233
 #, kde-format
 msgid "Insert a slash command"
-msgstr ""
+msgstr "插入斜线命令"
 
 #. i18n: ectx: property (text), widget (QPushButton, sendButton)
 #: acpclientchat.ui:258
 #, kde-format
 msgid "Send"
-msgstr ""
+msgstr "发送"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, sendButton)
 #: acpclientchat.ui:264
@@ -276,7 +275,7 @@ msgstr "停止"
 #: acpclientchat.ui:289
 #, kde-format
 msgid "Stop the agent working on the current prompt"
-msgstr ""
+msgstr "停止智能体在当前提示词的工作"
 
 #: acpclientchatwidget.cpp:211 acpclientchatwidget.cpp:288
 #: acpclientchatwidget.cpp:1430
@@ -305,7 +304,7 @@ msgid "Using session: %1"
 msgstr "正在使用会话：%1"
 
 #: acpclientchatwidget.cpp:321 acpclientchatwidget.cpp:431
-#: acpclientchatwidget.cpp:1391 acpclientchatwidget.cpp:1754
+#: acpclientchatwidget.cpp:1391 acpclientchatwidget.cpp:1760
 #, kde-format
 msgid "You"
 msgstr "您"
@@ -315,7 +314,7 @@ msgstr "您"
 msgctxt "@action:button"
 msgid "Load earlier message (%1 hidden)"
 msgid_plural "Load earlier messages (%1 hidden)"
-msgstr[0] ""
+msgstr[0] "加载较早的消息 (%1 条隐藏)"
 
 #: acpclientchatwidget.cpp:1139 acpclientchatwidget.cpp:1513
 #: acpclientchatwidget.cpp:1515 acpclientchatwidget.cpp:1518
@@ -342,12 +341,12 @@ msgstr "会话已恢复：%1"
 #: acpclientchatwidget.cpp:1322
 #, kde-format
 msgid "The agent rejected the prompt"
-msgstr ""
+msgstr "智能体拒绝了提示词"
 
 #: acpclientchatwidget.cpp:1322
 #, kde-format
 msgid "The agent rejected the prompt: %1"
-msgstr ""
+msgstr "智能体拒绝了提示词：%1"
 
 #: acpclientchatwidget.cpp:1404
 #, kde-format
@@ -369,105 +368,103 @@ msgstr "错误 [%1]：%2"
 msgid "Error: %1"
 msgstr "错误：%1"
 
-#: acpclientchatwidget.cpp:1997
+#: acpclientchatwidget.cpp:2003
 #, kde-format
 msgid "Tokens: %1 / %2"
 msgstr "词元：%1 / %2"
 
-#: acpclientchatwidget.cpp:2042
+#: acpclientchatwidget.cpp:2048
 #, kde-format
 msgctxt "@label:listbox name of a session setting"
 msgid "%1:"
-msgstr ""
+msgstr "%1："
 
-#: acpclientchatwidget.cpp:2130
-#, fuzzy, kde-format
-#| msgid "Agent"
+#: acpclientchatwidget.cpp:2136
+#, kde-format
 msgctxt "@label:listbox the mode the agent operates in"
 msgid "Agent"
 msgstr "智能体"
 
-#: acpclientchatwidget.cpp:2131
+#: acpclientchatwidget.cpp:2137
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the agent mode, for example build or plan"
-msgstr ""
+msgstr "选择智能体模式，例如构建或计划"
 
-#: acpclientchatwidget.cpp:2145
+#: acpclientchatwidget.cpp:2151
 #, kde-format
 msgctxt "@label:listbox the model the agent uses"
 msgid "Model"
-msgstr ""
+msgstr "模型"
 
-#: acpclientchatwidget.cpp:2146
+#: acpclientchatwidget.cpp:2152
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the model used by the agent"
-msgstr ""
+msgstr "选择智能体使用的模型"
 
-#: acpclientchatwidget.cpp:2260
+#: acpclientchatwidget.cpp:2266
 #, kde-format
 msgid "Input: %1"
-msgstr ""
+msgstr "输入：%1"
 
-#: acpclientchatwidget.cpp:2360
+#: acpclientchatwidget.cpp:2366
 #, kde-format
 msgid "ACP Chat: Session %1"
 msgstr "ACP 对话：会话 %1"
 
-#: acpclientchatwidget.cpp:2402
+#: acpclientchatwidget.cpp:2408
 #, kde-format
 msgctxt "@action:button add the message to the queue"
 msgid "Queue"
-msgstr ""
+msgstr "加入队列"
 
-#: acpclientchatwidget.cpp:2403
+#: acpclientchatwidget.cpp:2409
 #, kde-format
 msgctxt "@action:button send the message to the agent"
 msgid "Send"
-msgstr ""
+msgstr "发送"
 
-#: acpclientchatwidget.cpp:2404
+#: acpclientchatwidget.cpp:2410
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Queue message, it is sent when the agent is done (Ctrl+Enter)"
-msgstr ""
+msgstr "将消息加入队列，它将在智能体处理完成后发送 (Ctrl+回车)"
 
-#: acpclientchatwidget.cpp:2405
-#, fuzzy, kde-format
-#| msgid "Send message (Ctrl+Enter)"
+#: acpclientchatwidget.cpp:2411
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Send message (Ctrl+Enter)"
-msgstr "发送消息 (Ctrl + 回车)"
+msgstr "发送消息 (Ctrl+回车)"
 
-#: acpclientchatwidget.cpp:2414
+#: acpclientchatwidget.cpp:2420
 #, kde-format
 msgctxt "@info the agent was asked to stop"
 msgid "⏳ Stopping…"
-msgstr ""
+msgstr "⏳ 正在停止…"
 
-#: acpclientchatwidget.cpp:2416
+#: acpclientchatwidget.cpp:2422
 #, kde-format
 msgctxt "@info the agent is working on a prompt"
 msgid "⏳ Working…"
-msgstr ""
+msgstr "⏳ 正在工作…"
 
-#: acpclientchatwidget.cpp:2418
+#: acpclientchatwidget.cpp:2424
 #, kde-format
 msgctxt "@info the agent is idle and waits for a prompt"
 msgid "✓ Ready"
-msgstr ""
+msgstr "✓ 就绪"
 
-#: acpclientchatwidget.cpp:2423
+#: acpclientchatwidget.cpp:2429
 #, kde-format
 msgctxt ""
 "@info the state of the agent and how much is waiting for it, e.g. 'Working…, "
 "2 messages queued'"
 msgid "%1, %2 message queued"
 msgid_plural "%1, %2 messages queued"
-msgstr[0] ""
+msgstr[0] "%1，%2 条消息已排队"
 
-#: acpclientchatwidget.cpp:2438
+#: acpclientchatwidget.cpp:2444
 #, kde-format
 msgid "Copy All"
 msgstr "复制全部"
@@ -502,11 +499,10 @@ msgstr "智能体客户端协议"
 #, kde-format
 msgctxt "@info"
 msgid "ACP: %1"
-msgstr ""
+msgstr "ACP：%1"
 
 #: acpclientpluginview.cpp:84
-#, fuzzy, kde-format
-#| msgid "ACP Client"
+#, kde-format
 msgctxt "@info"
 msgid "ACP Client"
 msgstr "ACP 客户端"
@@ -542,61 +538,57 @@ msgid "Failed to read server configuration: %1"
 msgstr "读取服务器配置失败：%1"
 
 #: acpclientservermanager.cpp:695
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to create session: %1"
-msgstr "读取服务器配置失败：%1"
+msgstr ""
 
 #: acpclientservermanager.cpp:710
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to load session: %1"
-msgstr "读取服务器配置失败：%1"
+msgstr ""
 
 #: acpclientservermanager.cpp:729
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to close session: %1"
-msgstr "读取服务器配置失败：%1"
+msgstr ""
 
 #: acpclientservermanager.cpp:737
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to delete session: %1"
-msgstr "读取服务器配置失败：%1"
+msgstr ""
 
 #: acpcollapsibletextwidget.cpp:236
 #, kde-format
 msgctxt "@action:button size of a text block"
 msgid "%1 line"
 msgid_plural "%1 lines"
-msgstr[0] ""
+msgstr[0] "%1 行"
 
 #: acpcollapsibletextwidget.cpp:237
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click to collapse the text"
-msgstr ""
+msgstr "点击折叠文本"
 
 #: acpcollapsibletextwidget.cpp:237
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click to show the whole text"
-msgstr ""
+msgstr "点击显示完整文本"
 
 #: acpcollapsibletextwidget.cpp:264
 #, kde-format
 msgctxt "@action:button"
 msgid "… %1 more line …"
 msgid_plural "… %1 more lines …"
-msgstr[0] ""
+msgstr[0] "… 还有 %1 行 …"
 
 #: acpcollapsibletextwidget.cpp:269
 #, kde-format
 msgctxt "@action:button"
 msgid "… %1 more character …"
 msgid_plural "… %1 more characters …"
-msgstr[0] ""
+msgstr[0] "… 还有 %1 个字符 …"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, ACPConfigWidget)
 #: acpconfigwidget.ui:14
@@ -644,7 +636,7 @@ msgstr "拒绝所有"
 #: acpconfigwidget.ui:107
 #, kde-format
 msgid "Log ACP messages to the output view"
-msgstr ""
+msgstr "记录 ACP 消息到输出视图"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, logMessagesCheckBox)
 #: acpconfigwidget.ui:110
@@ -653,18 +645,20 @@ msgid ""
 "Write every message exchanged with an agent, and the startup, exit and error "
 "output of the agent process, to Kate's output view."
 msgstr ""
+"将与智能体交换的每条消息，以及智能体进程的启动、退出和错误输出，全部写入 "
+"Kate 的输出视图。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, prettyPrintLogCheckBox)
 #: acpconfigwidget.ui:117
 #, kde-format
 msgid "Pretty print the logged JSON"
-msgstr ""
+msgstr "美化打印已记录的 JSON"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, prettyPrintLogCheckBox)
 #: acpconfigwidget.ui:120
 #, kde-format
 msgid "Log messages indented over several lines instead of on a single line."
-msgstr ""
+msgstr "将日志消息换行缩进，而不是写在一行上。"
 
 #: acpserverlistwidget.cpp:39
 #, kde-format
@@ -755,9 +749,3 @@ msgstr "恢复会话"
 #, kde-format
 msgid "Delete Session"
 msgstr "删除会话"
-
-#~ msgid "Tool Update:"
-#~ msgstr "工具更新："
-
-#~ msgid "Keyboard Macros"
-#~ msgstr "键盘宏"

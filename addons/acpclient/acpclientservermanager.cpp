@@ -298,7 +298,7 @@ QString ACPClientServerManager::createSession()
 {
     ACPClientServer *server = activeServer();
     if (!server || server->state() != ACPClientServer::ServerState::Initialized) {
-        Q_EMIT errorOccurred(tr("No active ACP server available"));
+        Q_EMIT errorOccurred(i18n("No active ACP server available"));
         return QString();
     }
 
@@ -324,7 +324,7 @@ QString ACPClientServerManager::loadSession(const QString &sessionId)
 {
     ACPClientServer *server = activeServer();
     if (!server || server->state() != ACPClientServer::ServerState::Initialized) {
-        Q_EMIT errorOccurred(tr("No active ACP server available"));
+        Q_EMIT errorOccurred(i18n("No active ACP server available"));
         return QString();
     }
 
@@ -350,7 +350,7 @@ QString ACPClientServerManager::resumeSession(const QString &sessionId)
 {
     ACPClientServer *server = activeServer();
     if (!server || server->state() != ACPClientServer::ServerState::Initialized) {
-        Q_EMIT errorOccurred(tr("No active ACP server available"));
+        Q_EMIT errorOccurred(i18n("No active ACP server available"));
         return QString();
     }
 
@@ -376,7 +376,7 @@ void ACPClientServerManager::closeSession(const QString &sessionId)
 {
     ACPClientServer *server = activeServer();
     if (!server || server->state() != ACPClientServer::ServerState::Initialized) {
-        Q_EMIT errorOccurred(tr("No active ACP server available"));
+        Q_EMIT errorOccurred(i18n("No active ACP server available"));
         return;
     }
 
@@ -402,7 +402,7 @@ void ACPClientServerManager::sendPrompt(const QString &sessionId, const QString 
 {
     ACPClientServer *server = activeServer();
     if (!server || server->state() != ACPClientServer::ServerState::Initialized) {
-        Q_EMIT errorOccurred(tr("No active ACP server available"));
+        Q_EMIT errorOccurred(i18n("No active ACP server available"));
         return;
     }
 
@@ -425,7 +425,7 @@ void ACPClientServerManager::sendPrompt(const QString &sessionId, const QString 
         m_pendingSessionIds[requestId] = sessionId;
         Q_EMIT promptStarted(sessionId);
     } else {
-        Q_EMIT promptFailed(sessionId, tr("Failed to send prompt to agent"));
+        Q_EMIT promptFailed(sessionId, i18n("Failed to send prompt to agent"));
     }
 }
 
@@ -433,7 +433,7 @@ void ACPClientServerManager::cancelPrompt(const QString &sessionId)
 {
     ACPClientServer *server = activeServer();
     if (!server || server->state() != ACPClientServer::ServerState::Initialized) {
-        Q_EMIT errorOccurred(tr("No active ACP server available"));
+        Q_EMIT errorOccurred(i18n("No active ACP server available"));
         return;
     }
 
@@ -448,7 +448,7 @@ void ACPClientServerManager::setSessionMode(const QString &sessionId, const QStr
 {
     ACPClientServer *server = activeServer();
     if (!server || server->state() != ACPClientServer::ServerState::Initialized) {
-        Q_EMIT errorOccurred(tr("No active ACP server available"));
+        Q_EMIT errorOccurred(i18n("No active ACP server available"));
         return;
     }
 
@@ -465,7 +465,7 @@ void ACPClientServerManager::setSessionModel(const QString &sessionId, const QSt
 {
     ACPClientServer *server = activeServer();
     if (!server || server->state() != ACPClientServer::ServerState::Initialized) {
-        Q_EMIT errorOccurred(tr("No active ACP server available"));
+        Q_EMIT errorOccurred(i18n("No active ACP server available"));
         return;
     }
 
@@ -482,7 +482,7 @@ void ACPClientServerManager::setSessionConfigOption(const QString &sessionId, co
 {
     ACPClientServer *server = activeServer();
     if (!server || server->state() != ACPClientServer::ServerState::Initialized) {
-        Q_EMIT errorOccurred(tr("No active ACP server available"));
+        Q_EMIT errorOccurred(i18n("No active ACP server available"));
         return;
     }
 
@@ -525,7 +525,7 @@ void ACPClientServerManager::deleteSession(const QString &sessionId)
 {
     ACPClientServer *server = activeServer();
     if (!server || server->state() != ACPClientServer::ServerState::Initialized) {
-        Q_EMIT errorOccurred(tr("No active ACP server available"));
+        Q_EMIT errorOccurred(i18n("No active ACP server available"));
         return;
     }
 
@@ -550,7 +550,7 @@ void ACPClientServerManager::listTools()
 {
     ACPClientServer *server = activeServer();
     if (!server || server->state() != ACPClientServer::ServerState::Initialized) {
-        Q_EMIT errorOccurred(tr("No active ACP server available"));
+        Q_EMIT errorOccurred(i18n("No active ACP server available"));
         return;
     }
 
@@ -567,7 +567,7 @@ void ACPClientServerManager::callTool(const QString &toolId, const QJsonObject &
 {
     ACPClientServer *server = activeServer();
     if (!server || server->state() != ACPClientServer::ServerState::Initialized) {
-        Q_EMIT errorOccurred(tr("No active ACP server available"));
+        Q_EMIT errorOccurred(i18n("No active ACP server available"));
         return;
     }
 
@@ -623,7 +623,7 @@ void ACPClientServerManager::onServerDisconnected()
         m_pendingRequests.clear();
         m_pendingSessionIds.clear();
         for (const QString &sessionId : promptSessions) {
-            Q_EMIT promptFailed(sessionId, tr("Server disconnected"));
+            Q_EMIT promptFailed(sessionId, i18n("Server disconnected"));
         }
 
         if (m_activeServer == server) {

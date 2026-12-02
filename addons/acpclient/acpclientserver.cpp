@@ -10,6 +10,8 @@
 #include "acpclientservermanager.h"
 
 #include <KAboutData>
+#include <KLocalizedString>
+
 #include <QIODevice>
 #include <QJsonParseError>
 #include <QProcess>
@@ -47,11 +49,11 @@ void ACPClientServer::stop()
     qCDebug(ACPCLIENT) << "Stopping ACP server:" << m_info.name;
 
     if (m_process && m_process->state() != QProcess::NotRunning) {
-        Q_EMIT logMessage(tr("Stopping agent process"), false);
+        Q_EMIT logMessage(i18n("Stopping agent process"), false);
 
         m_process->terminate();
         if (!m_process->waitForFinished(1000)) {
-            Q_EMIT logMessage(tr("Agent process did not terminate, killing it"), true);
+            Q_EMIT logMessage(i18n("Agent process did not terminate, killing it"), true);
             m_process->kill();
             m_process->waitForFinished(1000);
         }
@@ -106,7 +108,7 @@ void ACPClientServer::setupProcessConnection()
 
     // handle start done
     connect(m_process.get(), &QProcess::started, this, [this]() {
-        Q_EMIT logMessage(tr("Agent started with process id %1").arg(m_process->processId()), false);
+        Q_EMIT logMessage(i18n("Agent started with process id %1", m_process->processId()), false);
         setState(ServerState::Connected);
         initializeServer();
     });
@@ -114,7 +116,7 @@ void ACPClientServer::setupProcessConnection()
     // trigger starting. A failure to start arrives as QProcess::FailedToStart
     // in onProcessError(), which logs the reason along with the error output.
     const QString commandLine = (QStringList{m_info.command} + m_info.arguments).join(QLatin1Char(' '));
-    Q_EMIT logMessage(tr("Starting agent: %1").arg(commandLine), false);
+    Q_EMIT logMessage(i18n("Starting agent: %1", commandLine), false);
     m_process->start();
 }
 
@@ -153,7 +155,7 @@ void ACPClientServer::initializeServer()
             Q_EMIT initialized(result);
         } else {
             setState(ServerState::Error);
-            Q_EMIT errorOccurred(tr("Failed to parse initialize response"));
+            Q_EMIT errorOccurred(i18n("Failed to parse initialize response"));
         }
     };
 
@@ -161,7 +163,7 @@ void ACPClientServer::initializeServer()
     if (!sendMessage(request)) {
         m_pendingRequests.erase(requestId);
         setState(ServerState::Error);
-        Q_EMIT errorOccurred(tr("Failed to send initialize request"));
+        Q_EMIT errorOccurred(i18n("Failed to send initialize request"));
     }
 }
 
@@ -264,9 +266,9 @@ void ACPClientServer::onProcessError(QProcess::ProcessError error)
     // An agent that cannot be launched is the case this log exists for, so it
     // is told apart from an agent that ran into trouble later
     if (error == QProcess::FailedToStart) {
-        Q_EMIT logMessage(tr("Failed to start agent: %1").arg(m_process->errorString()), true);
+        Q_EMIT logMessage(i18n("Failed to start agent: %1", m_process->errorString()), true);
     } else {
-        Q_EMIT logMessage(tr("Agent process error: %1").arg(m_process->errorString()), true);
+        Q_EMIT logMessage(i18n("Agent process error: %1", m_process->errorString()), true);
     }
     reportErrorOutput(true);
 
@@ -289,9 +291,9 @@ void ACPClientServer::onProcessFinished(int exitCode, QProcess::ExitStatus exitS
     m_pendingRequests.clear();
 
     if (exitStatus == QProcess::CrashExit) {
-        Q_EMIT logMessage(tr("Agent process crashed"), true);
+        Q_EMIT logMessage(i18n("Agent process crashed"), true);
     } else {
-        Q_EMIT logMessage(tr("Agent process exited with code %1").arg(exitCode), exitCode != 0);
+        Q_EMIT logMessage(i18n("Agent process exited with code %1", exitCode), exitCode != 0);
     }
 
     setState(ServerState::Disconnected);

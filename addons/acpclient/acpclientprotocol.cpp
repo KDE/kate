@@ -918,13 +918,14 @@ bool ACPProtocol::parseAvailableCommands(const QJsonArray &commandsArray, QList<
             continue;
         }
 
-        const QJsonObject commandObject = commandValue.toObject();
+        const auto commandObject = commandValue.toObject();
         AvailableCommand command;
         command.name = commandObject[u"name"].toString();
         command.description = commandObject[u"description"].toString();
 
         if (commandObject.contains(u"input") && commandObject[u"input"].isObject()) {
-            command.inputHint = commandObject[u"input"].toObject()[u"hint"].toString();
+            const auto inputObject = commandObject[u"input"].toObject();
+            command.inputHint = inputObject[u"hint"].toString();
         }
 
         if (!command.name.isEmpty()) {

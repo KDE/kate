@@ -1579,83 +1579,89 @@ void ACPClientChatWidget::dispatchSessionUpdate(const QJsonObject &update)
 
 void ACPClientChatWidget::handleAgentMessageChunk(const QJsonObject &update)
 {
-    if (update.contains(u"content") && update[u"content"].isObject()) {
-        QJsonObject content = update[u"content"].toObject();
-        QString messageId = update[u"messageId"].toString();
+    if (!update.contains(u"content") || !update[u"content"].isObject()) {
+        return;
+    }
 
-        if (content.contains(u"type") && content[u"type"].toString() == QStringLiteral("text")) {
-            QString text = content[u"text"].toString();
+    const QJsonObject content = update[u"content"].toObject();
+    const QString messageId = update[u"messageId"].toString();
+    if (!content.contains(u"type") || content[u"type"].toString() != QStringLiteral("text")) {
+        return;
+    }
 
-            // Check if this is a new message or continuation
-            if (messageId != m_lastMessageId && !messageId.isEmpty()) {
-                // New message
-                m_lastMessageId = messageId;
-                ACPChatMessageWidget *msgWidget = new ACPChatMessageWidget(ACPChatMessageWidget::MessageType::Agent, m_chatListWidget);
-                msgWidget->setTimestamp(QDateTime::currentDateTime());
-                msgWidget->setSender(i18n("Agent"));
-                msgWidget->setMessageId(messageId);
-                msgWidget->setContent(text);
-                addMessageWidget(msgWidget);
-            } else if (!messageId.isEmpty()) {
-                // Continuation - try to find the last agent message and append
-                if (ACPChatMessageWidget *lastWidget = lastContentMessage()) {
-                    if (lastWidget->type() == ACPChatMessageWidget::MessageType::Agent && lastWidget->messageId() == messageId) {
-                        // Append to existing message
-                        QString existingContent = lastWidget->content();
-                        lastWidget->setContent(existingContent + text);
-                        // Update the item size hint
-                        QTimer::singleShot(10, this, [this, lastWidget]() {
-                            updateWidgetSizeHint(lastWidget);
-                            scrollToBottom();
-                        });
-                        return;
-                    }
-                }
-                // Fallback: create new message
-                ACPChatMessageWidget *msgWidget = new ACPChatMessageWidget(ACPChatMessageWidget::MessageType::Agent, m_chatListWidget);
-                msgWidget->setTimestamp(QDateTime::currentDateTime());
-                msgWidget->setSender(i18n("Agent"));
-                msgWidget->setContent(text);
-                addMessageWidget(msgWidget);
-            } else {
-                // No message ID - try to update the last agent message
-                if (!m_messageWidgets.isEmpty()) {
-                    // Find the last Agent message widget
-                    ACPChatMessageWidget *lastAgentWidget = nullptr;
-                    for (auto it = m_messageWidgets.rbegin(); it != m_messageWidgets.rend(); ++it) {
-                        // step not over the last user message
-                        // otherwise we might update a very old output after a new prompt
-                        if ((*it)->type() == ACPChatMessageWidget::MessageType::User) {
-                            break;
-                        }
+    const QString text = content[u"text"].toString();
+    if (text.isEmpty()) {
+        return;
+    }
 
-                        if ((*it)->type() == ACPChatMessageWidget::MessageType::Agent) {
-                            lastAgentWidget = *it;
-                            break;
-                        }
-                    }
-
-                    if (lastAgentWidget) {
-                        // Append to the last agent message
-                        QString existingContent = lastAgentWidget->content();
-                        lastAgentWidget->setContent(existingContent + text);
-                        // Update the item size hint and scroll
-                        QTimer::singleShot(10, this, [this, lastAgentWidget]() {
-                            updateWidgetSizeHint(lastAgentWidget);
-                            scrollToBottom();
-                        });
-                        return;
-                    }
-                }
-
-                // Fallback: create new message if no agent message exists
-                ACPChatMessageWidget *msgWidget = new ACPChatMessageWidget(ACPChatMessageWidget::MessageType::Agent, m_chatListWidget);
-                msgWidget->setTimestamp(QDateTime::currentDateTime());
-                msgWidget->setSender(i18n("Agent"));
-                msgWidget->setContent(text);
-                addMessageWidget(msgWidget);
+    // Check if this is a new message or continuation
+    if (messageId != m_lastMessageId && !messageId.isEmpty()) {
+        // New message
+        m_lastMessageId = messageId;
+        ACPChatMessageWidget *msgWidget = new ACPChatMessageWidget(ACPChatMessageWidget::MessageType::Agent, m_chatListWidget);
+        msgWidget->setTimestamp(QDateTime::currentDateTime());
+        msgWidget->setSender(i18n("Agent"));
+        msgWidget->setMessageId(messageId);
+        msgWidget->setContent(text);
+        addMessageWidget(msgWidget);
+    } else if (!messageId.isEmpty()) {
+        // Continuation - try to find the last agent message and append
+        if (ACPChatMessageWidget *lastWidget = lastContentMessage()) {
+            if (lastWidget->type() == ACPChatMessageWidget::MessageType::Agent && lastWidget->messageId() == messageId) {
+                // Append to existing message
+                QString existingContent = lastWidget->content();
+                lastWidget->setContent(existingContent + text);
+                // Update the item size hint
+                QTimer::singleShot(10, this, [this, lastWidget]() {
+                    updateWidgetSizeHint(lastWidget);
+                    scrollToBottom();
+                });
+                return;
             }
         }
+        // Fallback: create new message
+        ACPChatMessageWidget *msgWidget = new ACPChatMessageWidget(ACPChatMessageWidget::MessageType::Agent, m_chatListWidget);
+        msgWidget->setTimestamp(QDateTime::currentDateTime());
+        msgWidget->setSender(i18n("Agent"));
+        msgWidget->setContent(text);
+        addMessageWidget(msgWidget);
+    } else {
+        // No message ID - try to update the last agent message
+        if (!m_messageWidgets.isEmpty()) {
+            // Find the last Agent message widget
+            ACPChatMessageWidget *lastAgentWidget = nullptr;
+            for (auto it = m_messageWidgets.rbegin(); it != m_messageWidgets.rend(); ++it) {
+                // step not over the last user message
+                // otherwise we might update a very old output after a new prompt
+                if ((*it)->type() == ACPChatMessageWidget::MessageType::User) {
+                    break;
+                }
+
+                if ((*it)->type() == ACPChatMessageWidget::MessageType::Agent) {
+                    lastAgentWidget = *it;
+                    break;
+                }
+            }
+
+            if (lastAgentWidget) {
+                // Append to the last agent message
+                QString existingContent = lastAgentWidget->content();
+                lastAgentWidget->setContent(existingContent + text);
+                // Update the item size hint and scroll
+                QTimer::singleShot(10, this, [this, lastAgentWidget]() {
+                    updateWidgetSizeHint(lastAgentWidget);
+                    scrollToBottom();
+                });
+                return;
+            }
+        }
+
+        // Fallback: create new message if no agent message exists
+        ACPChatMessageWidget *msgWidget = new ACPChatMessageWidget(ACPChatMessageWidget::MessageType::Agent, m_chatListWidget);
+        msgWidget->setTimestamp(QDateTime::currentDateTime());
+        msgWidget->setSender(i18n("Agent"));
+        msgWidget->setContent(text);
+        addMessageWidget(msgWidget);
     }
 }
 

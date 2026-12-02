@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-02 01:12+0000\n"
 "PO-Revision-Date: 2020-07-27 23:03+0200\n"
 "Last-Translator: Martin Schlander <mschlander@opensuse.org>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -175,7 +175,7 @@ msgid " [read only]"
 msgstr " [skrivebeskyttet]"
 
 #: lib/commitfilesview.cpp:475 lib/diagnostics/diagnosticview.cpp:553
-#: lib/filehistorywidget.cpp:601 lib/kateconfigplugindialogpage.cpp:109
+#: lib/filehistorywidget.cpp:645 lib/kateconfigplugindialogpage.cpp:109
 #, kde-format
 msgid "Filter…"
 msgstr "Filtrér…"
@@ -192,7 +192,7 @@ msgid "Copy Location"
 msgstr "Kopiér placering"
 
 #: lib/commitfilesview.cpp:529 lib/commitfilesview.cpp:646
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:838
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
 #, kde-format
 msgid "Git"
 msgstr "Git"
@@ -207,7 +207,7 @@ msgstr "Omdøbt %1 => %2"
 msgid "Invalid hash"
 msgstr "Ugyldig hash"
 
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:838
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
 #, kde-format
 msgid "%1 doesn't exist in a git repo."
 msgstr "%1 findes ikke i et git-arkiv."
@@ -603,13 +603,13 @@ msgstr "Slettet fil %1"
 msgid "No differences found"
 msgstr "Ingen forskelle fundet"
 
-#: lib/filehistorywidget.cpp:281
+#: lib/filehistorywidget.cpp:318
 #, kde-format
 msgctxt "error message"
 msgid "Invalid date: %1"
 msgstr "Ugyldig dato: %1"
 
-#: lib/filehistorywidget.cpp:609
+#: lib/filehistorywidget.cpp:653
 #, kde-format
 msgctxt "Help text"
 msgid ""
@@ -638,31 +638,31 @@ msgstr ""
 "alle søgebegreber blive vist.</li></ul>Tryk på <b>Enter</b>-tasten for at "
 "udløse filtret."
 
-#: lib/filehistorywidget.cpp:672
+#: lib/filehistorywidget.cpp:727
+#, kde-format
+msgid "Failed to get file history: %1"
+msgstr "Kunne ikke hente filhistorik: %1"
+
+#: lib/filehistorywidget.cpp:770
 #, kde-format
 msgid "Failed to get file history: git executable not found in PATH"
 msgstr ""
 "Kunne ikke hente filhistorik: den eksekverbare git-fil blev ikke fundet i "
 "PATH"
 
-#: lib/filehistorywidget.cpp:698
-#, kde-format
-msgid "Failed to get file history: %1"
-msgstr "Kunne ikke hente filhistorik: %1"
-
-#: lib/filehistorywidget.cpp:713
+#: lib/filehistorywidget.cpp:783
 #, kde-format
 msgctxt "@menu:action"
 msgid "Copy Commit Hash"
 msgstr "Kopiér commit-hash"
 
-#: lib/filehistorywidget.cpp:721
+#: lib/filehistorywidget.cpp:791
 #, kde-format
 msgctxt "@menu:action"
 msgid "Show Full Commit"
 msgstr "Vis fuld commit"
 
-#: lib/filehistorywidget.cpp:857
+#: lib/filehistorywidget.cpp:927
 #, kde-format
 msgctxt "@title:tab"
 msgid "History - %1"

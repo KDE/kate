@@ -1,0 +1,761 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kate\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-02 01:12+0000\n"
+"PO-Revision-Date: 2026-12-01 09:14+0100\n"
+"Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
+"Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Temuri Doghonadze"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "temuri.doghonadze@gmail.com"
+
+#: acpchatmessagewidget.cpp:288
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Selection"
+msgstr "მონიშნულის კოპირება"
+
+#: acpchatmessagewidget.cpp:295
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Message Text"
+msgstr "შეტყობინების ტექსტის კოპირება"
+
+#: acpchatmessagewidget.cpp:300
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Message Markdown"
+msgstr "შეტყობინების Markdown-ის კოპირება"
+
+#: acpchatmessagewidget.cpp:312
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Cancel Queued Message"
+msgstr "რიგში მდგომი შეტყობინების გაუქმება"
+
+#: acpchatmessagewidget.cpp:377
+#, kde-format
+msgctxt "@title the file a tool created"
+msgid "New file: %1"
+msgstr "ახალი ფაილი: %1"
+
+#: acpchatmessagewidget.cpp:378
+#, kde-format
+msgctxt "@title the file a tool changed"
+msgid "Changes to %1"
+msgstr "ცვლილებები %1-ში"
+
+#: acpchatmessagewidget.cpp:450 acpchatmessagewidget.cpp:1395
+#, kde-format
+msgid "Allow"
+msgstr "დაშვება"
+
+#: acpchatmessagewidget.cpp:453 acpchatmessagewidget.cpp:1403
+#, kde-format
+msgid "Reject"
+msgstr "უარყოფა"
+
+#: acpchatmessagewidget.cpp:1080
+#, kde-format
+msgid "Waiting for the agent…"
+msgstr "აგენტის მოლოდინი…"
+
+#: acpchatmessagewidget.cpp:1093
+#, kde-format
+msgid "Reasoning"
+msgstr "მსჯელობა"
+
+#: acpchatmessagewidget.cpp:1202
+#, kde-format
+msgid "Input"
+msgstr "შეყვანა"
+
+#: acpchatmessagewidget.cpp:1223 acpchatmessagewidget.cpp:1248
+#, kde-format
+msgid "Output"
+msgstr "გამოტანა"
+
+#: acpchatmessagewidget.cpp:1269
+#, kde-format
+msgid "Usage:"
+msgstr "გამოყენება:"
+
+#: acpchatmessagewidget.cpp:1465
+#, kde-format
+msgid "User"
+msgstr "მომხმარებელი"
+
+#: acpchatmessagewidget.cpp:1467 acpclientchatwidget.cpp:694
+#: acpclientchatwidget.cpp:1595 acpclientchatwidget.cpp:1617
+#: acpclientchatwidget.cpp:1654 acpclientchatwidget.cpp:1694
+#: acpclientchatwidget.cpp:1773 acpclientchatwidget.cpp:1871
+#, kde-format
+msgid "Agent"
+msgstr "აგენტი"
+
+#. i18n: ectx: property (text), widget (QToolButton, showThinkingButton)
+#: acpchatmessagewidget.cpp:1469 acpclientchat.ui:86
+#, kde-format
+msgid "Thinking"
+msgstr "ფიქრი"
+
+#: acpchatmessagewidget.cpp:1471
+#, kde-format
+msgid "Working"
+msgstr "მუშაობს"
+
+#: acpchatmessagewidget.cpp:1473
+#, kde-format
+msgid "Cancelled"
+msgstr "გაუქმებულია"
+
+#: acpchatmessagewidget.cpp:1473
+#, kde-format
+msgid "Queued"
+msgstr "რიგშია"
+
+#: acpchatmessagewidget.cpp:1475
+#, kde-format
+msgid "System"
+msgstr "სისტემა"
+
+#: acpchatmessagewidget.cpp:1477
+#, kde-format
+msgid "Plan"
+msgstr "გეგმა"
+
+#: acpchatmessagewidget.cpp:1479
+#, kde-format
+msgid "Tool Call"
+msgstr "ხელსაწყოს გამოძახება"
+
+#: acpchatmessagewidget.cpp:1481
+#, kde-format
+msgid "Tool Update"
+msgstr "ხელსაწყოს განახლება"
+
+#: acpchatmessagewidget.cpp:1483
+#, kde-format
+msgid "Usage"
+msgstr "გამოყენება"
+
+#: acpchatmessagewidget.cpp:1485
+#, kde-format
+msgid "Permission Request"
+msgstr "წვდომის მოთხოვნა"
+
+#: acpchatmessagewidget.cpp:1487 acpserverlistwidget.cpp:141
+#, kde-format
+msgid "Error"
+msgstr "შეცდომა"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ACPChatWidget)
+#: acpclientchat.ui:14 acpclientpluginview.cpp:109
+#, kde-format
+msgid "ACP Chat"
+msgstr "ACP ჩატი"
+
+#. i18n: ectx: property (text), widget (QLabel, sessionLabel)
+#: acpclientchat.ui:31 acpclientchatwidget.cpp:2363
+#, kde-format
+msgid "ACP Chat: No active session"
+msgstr "ACP ჩატი: აქტიური სესიის გარეშე"
+
+#. i18n: ectx: property (text), widget (QPushButton, newSessionButton)
+#: acpclientchat.ui:57 acpsessionlistwidget.cpp:46
+#, kde-format
+msgid "New Session"
+msgstr "ახალი სესია"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, newSessionButton)
+#: acpclientchat.ui:63
+#, kde-format
+msgid "Start a new ACP chat session"
+msgstr "ახალი ACP ჩატის სესიის გაშვება"
+
+#. i18n: ectx: property (text), widget (QPushButton, endSessionButton)
+#: acpclientchat.ui:70
+#, kde-format
+msgid "End Session"
+msgstr "სესიის დასრულება"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, endSessionButton)
+#: acpclientchat.ui:76
+#, kde-format
+msgid "End the current ACP session"
+msgstr "მიმდინარე ACP სესიის დასრულება"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, showThinkingButton)
+#: acpclientchat.ui:92
+#, kde-format
+msgid "Show the reasoning of the agent expanded instead of collapsed"
+msgstr "აგენტის მსჯელობის აკეცილად ჩვენება ჩამოშლილის მაგიერ"
+
+#. i18n: ectx: property (text), widget (QPushButton, clearChatButton)
+#: acpclientchat.ui:108
+#, kde-format
+msgid "Clear"
+msgstr "სუფთა ცა"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, clearChatButton)
+#: acpclientchat.ui:114
+#, kde-format
+msgid "Clear the chat history"
+msgstr "ჩატის ისტორიის გასუფთავება"
+
+#. i18n: ectx: property (text), widget (QPushButton, loadEarlierButton)
+#: acpclientchat.ui:150
+#, kde-format
+msgid "Load earlier messages"
+msgstr "წინა შეტყობინებების ჩატვირთვა"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, loadEarlierButton)
+#: acpclientchat.ui:156
+#, kde-format
+msgid ""
+"Display more of the conversation, which is only built as far back as needed"
+msgstr "მეტი საუბრის ჩვენება, რომელიც იმდენია აგებული, რამდენიც საჭიროა"
+
+#. i18n: ectx: property (placeholderText), widget (QTextEdit, messageInput)
+#: acpclientchat.ui:202 acpclientchatwidget.cpp:157
+#, kde-format
+msgid ""
+"Type your message here... (Ctrl+Enter to send, Shift+Enter for new line)"
+msgstr ""
+"აკრიფეთ აქ თქვენი შეტყობინება... (Ctrl+Enter გასაგზავნად, Shift+Enter ახალი "
+"ხაზისთვის)"
+
+#. i18n: ectx: property (text), widget (QToolButton, commandsButton)
+#: acpclientchat.ui:230
+#, kde-format
+msgid "/ Commands"
+msgstr "/ ბრძანებები"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, commandsButton)
+#: acpclientchat.ui:233
+#, kde-format
+msgid "Insert a slash command"
+msgstr "/ ბრძანების ჩასმა"
+
+#. i18n: ectx: property (text), widget (QPushButton, sendButton)
+#: acpclientchat.ui:258
+#, kde-format
+msgid "Send"
+msgstr "გაგზავნა"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, sendButton)
+#: acpclientchat.ui:264
+#, kde-format
+msgid "Send message (Ctrl+Enter)"
+msgstr "შეტყობინების გაგზავნა (Ctrl+Enter)"
+
+#. i18n: ectx: property (text), widget (QPushButton, cancelPromptButton)
+#: acpclientchat.ui:283 acpserverlistwidget.cpp:113
+#, kde-format
+msgid "Stop"
+msgstr "გაჩერება"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, cancelPromptButton)
+#: acpclientchat.ui:289
+#, kde-format
+msgid "Stop the agent working on the current prompt"
+msgstr "აგენტის მიმდინარე მოთხოვნაზე მუშაობის გაჩერება"
+
+#: acpclientchatwidget.cpp:211 acpclientchatwidget.cpp:288
+#: acpclientchatwidget.cpp:1430
+#, kde-format
+msgid "No ACP server manager available"
+msgstr "ACP სერვერის მმართველი ხელმისაწვდომი არაა"
+
+#: acpclientchatwidget.cpp:217 acpclientchatwidget.cpp:294
+#, kde-format
+msgid "No active ACP server. Please connect to an agent first."
+msgstr "აქტიური ACP სერვერის გარეშე. ჯერ დაუკავშირდით აგენტს."
+
+#: acpclientchatwidget.cpp:239
+#, kde-format
+msgid "New ACP session started: %1"
+msgstr "ახალი ACP სესია დაიწყო: %1"
+
+#: acpclientchatwidget.cpp:245
+#, kde-format
+msgid "Creating new ACP session..."
+msgstr "ახალი ACP სესიის შექმნა..."
+
+#: acpclientchatwidget.cpp:308
+#, kde-format
+msgid "Using session: %1"
+msgstr "გამოიყენება სესია: %1"
+
+#: acpclientchatwidget.cpp:321 acpclientchatwidget.cpp:431
+#: acpclientchatwidget.cpp:1391 acpclientchatwidget.cpp:1760
+#, kde-format
+msgid "You"
+msgstr "თქვენ"
+
+#: acpclientchatwidget.cpp:614
+#, kde-format
+msgctxt "@action:button"
+msgid "Load earlier message (%1 hidden)"
+msgid_plural "Load earlier messages (%1 hidden)"
+msgstr[0] "წინა შეტყობინების ჩატვირთვა (%1 დამალულია)"
+msgstr[1] "წინა შეტყობინებების ჩატვირთვა (%1 დამალულია)"
+
+#: acpclientchatwidget.cpp:1139 acpclientchatwidget.cpp:1513
+#: acpclientchatwidget.cpp:1515 acpclientchatwidget.cpp:1518
+#: acpclientchatwidget.cpp:1520 acpclientchatwidget.cpp:1533
+#, kde-format
+msgid "ACP Agent"
+msgstr "ACP აგენტი"
+
+#: acpclientchatwidget.cpp:1192
+#, kde-format
+msgid "Server disconnected"
+msgstr "სერვერი გათიშულია"
+
+#: acpclientchatwidget.cpp:1254
+#, kde-format
+msgid "Session loaded: %1"
+msgstr "სესია ჩატვირთულია: %1"
+
+#: acpclientchatwidget.cpp:1265
+#, kde-format
+msgid "Session resumed: %1"
+msgstr "სესია გაგრძელდა: %1"
+
+#: acpclientchatwidget.cpp:1322
+#, kde-format
+msgid "The agent rejected the prompt"
+msgstr "აგენტმა უარყო მოთხოვნა"
+
+#: acpclientchatwidget.cpp:1322
+#, kde-format
+msgid "The agent rejected the prompt: %1"
+msgstr "აგენტმა უარყო მოთხოვნა: %1"
+
+#: acpclientchatwidget.cpp:1404
+#, kde-format
+msgid "No active session. Please start a new session first."
+msgstr "აქტიური სესიის გარეშე. ჯერ დაიწყეთ ახალი სესია."
+
+#: acpclientchatwidget.cpp:1435
+#, kde-format
+msgid "No active session to end"
+msgstr "დასასრულებელი აქტიური სესიის გარეშე"
+
+#: acpclientchatwidget.cpp:1463
+#, kde-format
+msgid "Error [%1]: %2"
+msgstr "შეცდომა [%1]: %2"
+
+#: acpclientchatwidget.cpp:1520
+#, kde-format
+msgid "Error: %1"
+msgstr "შეცდომა: %1"
+
+#: acpclientchatwidget.cpp:2003
+#, kde-format
+msgid "Tokens: %1 / %2"
+msgstr "ტოკენები: %1 / %2"
+
+#: acpclientchatwidget.cpp:2048
+#, kde-format
+msgctxt "@label:listbox name of a session setting"
+msgid "%1:"
+msgstr "%1:"
+
+#: acpclientchatwidget.cpp:2136
+#, kde-format
+msgctxt "@label:listbox the mode the agent operates in"
+msgid "Agent"
+msgstr "აგენტი"
+
+#: acpclientchatwidget.cpp:2137
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the agent mode, for example build or plan"
+msgstr "აირჩიეთ აგენტის რეჟიმი. მაგ: აგება ან დაგეგმვა"
+
+#: acpclientchatwidget.cpp:2151
+#, kde-format
+msgctxt "@label:listbox the model the agent uses"
+msgid "Model"
+msgstr "მოდელი"
+
+#: acpclientchatwidget.cpp:2152
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the model used by the agent"
+msgstr "აირჩიეთ აგენტის მიერ გამოყენებული მოდელი"
+
+#: acpclientchatwidget.cpp:2266
+#, kde-format
+msgid "Input: %1"
+msgstr "შეყვანა: %1"
+
+#: acpclientchatwidget.cpp:2366
+#, kde-format
+msgid "ACP Chat: Session %1"
+msgstr "ACP ჩატი: სესია %1"
+
+#: acpclientchatwidget.cpp:2408
+#, kde-format
+msgctxt "@action:button add the message to the queue"
+msgid "Queue"
+msgstr "რიგი"
+
+#: acpclientchatwidget.cpp:2409
+#, kde-format
+msgctxt "@action:button send the message to the agent"
+msgid "Send"
+msgstr "გაგზავნა"
+
+#: acpclientchatwidget.cpp:2410
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Queue message, it is sent when the agent is done (Ctrl+Enter)"
+msgstr ""
+"შეტყობინების რიგში ჩასმა. ის იგზავნება, როცა აგენტი მზადაა (Ctrl+Enter)"
+
+#: acpclientchatwidget.cpp:2411
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Send message (Ctrl+Enter)"
+msgstr "შეტყობინების გაგზავნა (Ctrl+Enter)"
+
+#: acpclientchatwidget.cpp:2420
+#, kde-format
+msgctxt "@info the agent was asked to stop"
+msgid "⏳ Stopping…"
+msgstr "⏳ გაჩერება…"
+
+#: acpclientchatwidget.cpp:2422
+#, kde-format
+msgctxt "@info the agent is working on a prompt"
+msgid "⏳ Working…"
+msgstr "⏳ ვმუშაობ…"
+
+#: acpclientchatwidget.cpp:2424
+#, kde-format
+msgctxt "@info the agent is idle and waits for a prompt"
+msgid "✓ Ready"
+msgstr "✓ მზადაა"
+
+#: acpclientchatwidget.cpp:2429
+#, kde-format
+msgctxt ""
+"@info the state of the agent and how much is waiting for it, e.g. 'Working…, "
+"2 messages queued'"
+msgid "%1, %2 message queued"
+msgid_plural "%1, %2 messages queued"
+msgstr[0] "%1, %2 შეტყობინება რიგშია"
+msgstr[1] "%1, %2 შეტყობინება რიგშია"
+
+#: acpclientchatwidget.cpp:2444
+#, kde-format
+msgid "Copy All"
+msgstr "ყველას კოპირება"
+
+#: acpclientconfigpage.cpp:33
+#, kde-format
+msgid "User Server Settings"
+msgstr "მომხმარებლის სერვერის პარამეტრები"
+
+#: acpclientconfigpage.cpp:34
+#, kde-format
+msgid "Default Server Settings"
+msgstr "სერვერის ნაგულისხმები პარამეტრები"
+
+#. i18n: ectx: Menu (acp_client)
+#: acpclientconfigpage.cpp:53 acpclientplugin.cpp:87 ui.rc:7
+#, kde-format
+msgid "ACP Client"
+msgstr "ACP კლიენტი"
+
+#: acpclientconfigpage.cpp:58
+#, kde-format
+msgid "Agent Client Protocol Client Configuration"
+msgstr "აგენტის კლიენტის პროტოკოლის კლიენტის მორგება"
+
+#: acpclientpluginview.cpp:34
+#, kde-format
+msgid "Agent Client Protocol"
+msgstr "აგენტის კლიენტის პროტოკოლი"
+
+#: acpclientpluginview.cpp:84
+#, kde-format
+msgctxt "@info"
+msgid "ACP: %1"
+msgstr "ACP: %1"
+
+#: acpclientpluginview.cpp:84
+#, kde-format
+msgctxt "@info"
+msgid "ACP Client"
+msgstr "ACP კლიენტი"
+
+#: acpclientpluginview.cpp:118
+#, kde-format
+msgid "Servers"
+msgstr "სერვერები"
+
+#: acpclientpluginview.cpp:123 acpsessionlistwidget.cpp:37
+#, kde-format
+msgid "Sessions"
+msgstr "სესიები"
+
+#: acpclientpluginview.cpp:128
+#, kde-format
+msgid "Chat"
+msgstr "ჩატი"
+
+#: acpclientservermanager.cpp:53
+#, kde-format
+msgid "Failed to parse server configuration '%1': no JSON object"
+msgstr ""
+"შეცდომა სერვერის კონფიგურაციის ('%1') დამუშავებისას: JSON ობიექტი არ არსებობს"
+
+#: acpclientservermanager.cpp:56
+#, kde-format
+msgid "Failed to parse server configuration '%1': %2"
+msgstr "შეცდომა სერვერის კონფიგურაციის ('%1') დამუშავებისას: %2"
+
+#: acpclientservermanager.cpp:60
+#, kde-format
+msgid "Failed to read server configuration: %1"
+msgstr "შეცდომა სერვერის კონფიგურაციის კითხვისას: %1"
+
+#: acpclientservermanager.cpp:695
+#, kde-format
+msgid "Failed to create session: %1"
+msgstr "სესიის შექმნა ჩავარდა: %1"
+
+#: acpclientservermanager.cpp:710
+#, kde-format
+msgid "Failed to load session: %1"
+msgstr "სესიის ჩატვირთვის შეცდომა: %1"
+
+#: acpclientservermanager.cpp:729
+#, kde-format
+msgid "Failed to close session: %1"
+msgstr "სესიის დახურვის შეცდომა: %1"
+
+#: acpclientservermanager.cpp:737
+#, kde-format
+msgid "Failed to delete session: %1"
+msgstr "სესიის წაშლის შეცდომა: %1"
+
+#: acpcollapsibletextwidget.cpp:236
+#, kde-format
+msgctxt "@action:button size of a text block"
+msgid "%1 line"
+msgid_plural "%1 lines"
+msgstr[0] "1 ხაზი"
+msgstr[1] "%1 ხაზი"
+
+#: acpcollapsibletextwidget.cpp:237
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Click to collapse the text"
+msgstr "დააწკაპუნეთ ტექსტის ასაკეცად"
+
+#: acpcollapsibletextwidget.cpp:237
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Click to show the whole text"
+msgstr "დააწკაპუნეთ მთელი ტექსტის საჩვენებლად"
+
+#: acpcollapsibletextwidget.cpp:264
+#, kde-format
+msgctxt "@action:button"
+msgid "… %1 more line …"
+msgid_plural "… %1 more lines …"
+msgstr[0] "… კიდევ %1 ხაზი …"
+msgstr[1] "… კიდევ %1 ხაზი …"
+
+#: acpcollapsibletextwidget.cpp:269
+#, kde-format
+msgctxt "@action:button"
+msgid "… %1 more character …"
+msgid_plural "… %1 more characters …"
+msgstr[0] "… კიდევ %1 სიმბოლო …"
+msgstr[1] "… კიდევ %1 სიმბოლო …"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ACPConfigWidget)
+#: acpconfigwidget.ui:14
+#, kde-format
+msgid "ACP Client Configuration"
+msgstr "ACP კლიენტის კონფიგურაცია"
+
+#. i18n: ectx: attribute (title), widget (QWidget, clientSettingsTab)
+#: acpconfigwidget.ui:36
+#, kde-format
+msgid "Client Settings"
+msgstr "კლიენტის მორგება"
+
+#. i18n: ectx: property (text), widget (QLabel, descriptionLabel)
+#: acpconfigwidget.ui:54
+#, kde-format
+msgid "Configure Agent Client Protocol (ACP) agents for Kate."
+msgstr "აგენტის კლიენტის პროტოკოლის (ACP) აგენტების მორგება Kate-სთვის."
+
+#. i18n: ectx: property (text), widget (QLabel, toolCallPermissionLabel)
+#: acpconfigwidget.ui:66
+#, kde-format
+msgid "Tool call permission:"
+msgstr "ხელსაწყოს გამოძახების უფლება:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, toolCallPermissionComboBox)
+#: acpconfigwidget.ui:74
+#, kde-format
+msgid "Ask each time"
+msgstr "ყოველ ჯერზე კითხვა"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, toolCallPermissionComboBox)
+#: acpconfigwidget.ui:79
+#, kde-format
+msgid "Allow all"
+msgstr "ყველას დაშვება"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, toolCallPermissionComboBox)
+#: acpconfigwidget.ui:84
+#, kde-format
+msgid "Deny all"
+msgstr "ყველას უარყოფა"
+
+#. i18n: ectx: property (text), widget (QCheckBox, logMessagesCheckBox)
+#: acpconfigwidget.ui:107
+#, kde-format
+msgid "Log ACP messages to the output view"
+msgstr "ACP-ის შეტყობინებების ჩაწერა გამოტანის ხედში"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, logMessagesCheckBox)
+#: acpconfigwidget.ui:110
+#, kde-format
+msgid ""
+"Write every message exchanged with an agent, and the startup, exit and error "
+"output of the agent process, to Kate's output view."
+msgstr ""
+"ყველა აგენტთან გაცვლილი შეტყობინების და აგენტის პროცესის გაშვების, გასვლის "
+"და შეცდომის შეტყობინებების ჩაწერა Kate-ის გამოტანის ხედში."
+
+#. i18n: ectx: property (text), widget (QCheckBox, prettyPrintLogCheckBox)
+#: acpconfigwidget.ui:117
+#, kde-format
+msgid "Pretty print the logged JSON"
+msgstr "ჟურნალის JSON-ის ლამაზად გამოტანა"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, prettyPrintLogCheckBox)
+#: acpconfigwidget.ui:120
+#, kde-format
+msgid "Log messages indented over several lines instead of on a single line."
+msgstr "ჟურნალის ჩანაწერების ერთი გრძელი ხაზის მაგიერ რამდენიმე ხაზად შენახვა."
+
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Actions"
+msgstr "ქმედებები"
+
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Status"
+msgstr "სტატუსი"
+
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Name"
+msgstr "სახელით"
+
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Command"
+msgstr "ბრძანება"
+
+#: acpserverlistwidget.cpp:83
+#, kde-format
+msgid "No servers available"
+msgstr "სერვერები ხელმისაწვდომი არაა"
+
+#: acpserverlistwidget.cpp:111
+#, kde-format
+msgid "Start"
+msgstr "დაწყება"
+
+#: acpserverlistwidget.cpp:129
+#, kde-format
+msgid "Disconnected"
+msgstr "გათიშულია"
+
+#: acpserverlistwidget.cpp:132
+#, kde-format
+msgid "Connecting..."
+msgstr "დაკავშირება..."
+
+#: acpserverlistwidget.cpp:135
+#, kde-format
+msgid "Initializing..."
+msgstr "ინიციალიზაცია..."
+
+#: acpserverlistwidget.cpp:138
+#, kde-format
+msgid "Connected"
+msgstr "დაკავშირებულია"
+
+#: acpserverlistwidget.cpp:144
+#, kde-format
+msgid "Unknown"
+msgstr "უცნობი"
+
+#: acpsessionlistwidget.cpp:52
+#, kde-format
+msgid "Reload session list"
+msgstr "სესიების სიის თავიდან ჩატვირთვა"
+
+#: acpsessionlistwidget.cpp:69
+#, kde-format
+msgid "Updated"
+msgstr "განახლებულია"
+
+#: acpsessionlistwidget.cpp:69
+#, kde-format
+msgid "Title"
+msgstr "თანამდებობა"
+
+#: acpsessionlistwidget.cpp:69
+#, kde-format
+msgid "Working Directory"
+msgstr "სამუშაო საქაღალდე"
+
+#: acpsessionlistwidget.cpp:112
+#, kde-format
+msgid "No sessions available"
+msgstr "სესიები ხელმისაწვდომი არაა"
+
+#: acpsessionlistwidget.cpp:227
+#, kde-format
+msgid "Resume Session"
+msgstr "სესიის გაგრძელება"
+
+#: acpsessionlistwidget.cpp:232
+#, kde-format
+msgid "Delete Session"
+msgstr "სესიის წაშლა"

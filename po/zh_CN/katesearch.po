@@ -716,6 +716,3 @@ msgstr "编辑(&E)"
 #, kde-format
 msgid "Find in Files Variants"
 msgstr "在文件变体中查找"
-
-#~ msgid "Click to filter through results"
-#~ msgstr "点击过滤结果"

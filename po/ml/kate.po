@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-02 01:12+0000\n"
 "PO-Revision-Date: 2020-03-17 11:50+0000\n"
 "Last-Translator: amrithandh m <amrithanadhm@gmail.com>\n"
 "Language-Team: Swathanthra|സ്വതന്ത്ര Malayalam|മലയാളം Computing|കമ്പ്യൂട്ടിങ്ങ് <smc."
@@ -164,7 +164,7 @@ msgid " [read only]"
 msgstr ""
 
 #: lib/commitfilesview.cpp:475 lib/diagnostics/diagnosticview.cpp:553
-#: lib/filehistorywidget.cpp:601 lib/kateconfigplugindialogpage.cpp:109
+#: lib/filehistorywidget.cpp:645 lib/kateconfigplugindialogpage.cpp:109
 #, fuzzy, kde-format
 #| msgid "Close Document"
 msgid "Filter…"
@@ -182,7 +182,7 @@ msgid "Copy Location"
 msgstr ""
 
 #: lib/commitfilesview.cpp:529 lib/commitfilesview.cpp:646
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:838
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
 #, kde-format
 msgid "Git"
 msgstr ""
@@ -197,7 +197,7 @@ msgstr ""
 msgid "Invalid hash"
 msgstr ""
 
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:838
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
 #, kde-format
 msgid "%1 doesn't exist in a git repo."
 msgstr ""
@@ -595,13 +595,13 @@ msgstr "പ്രമാണം കളയുക"
 msgid "No differences found"
 msgstr ""
 
-#: lib/filehistorywidget.cpp:281
+#: lib/filehistorywidget.cpp:318
 #, kde-format
 msgctxt "error message"
 msgid "Invalid date: %1"
 msgstr ""
 
-#: lib/filehistorywidget.cpp:609
+#: lib/filehistorywidget.cpp:653
 #, kde-format
 msgctxt "Help text"
 msgid ""
@@ -618,29 +618,29 @@ msgid ""
 "li></ul>To trigger the filter, press the <b>Enter</b> key."
 msgstr ""
 
-#: lib/filehistorywidget.cpp:672
-#, kde-format
-msgid "Failed to get file history: git executable not found in PATH"
-msgstr ""
-
-#: lib/filehistorywidget.cpp:698
+#: lib/filehistorywidget.cpp:727
 #, kde-format
 msgid "Failed to get file history: %1"
 msgstr ""
 
-#: lib/filehistorywidget.cpp:713
+#: lib/filehistorywidget.cpp:770
+#, kde-format
+msgid "Failed to get file history: git executable not found in PATH"
+msgstr ""
+
+#: lib/filehistorywidget.cpp:783
 #, kde-format
 msgctxt "@menu:action"
 msgid "Copy Commit Hash"
 msgstr ""
 
-#: lib/filehistorywidget.cpp:721
+#: lib/filehistorywidget.cpp:791
 #, kde-format
 msgctxt "@menu:action"
 msgid "Show Full Commit"
 msgstr ""
 
-#: lib/filehistorywidget.cpp:857
+#: lib/filehistorywidget.cpp:927
 #, kde-format
 msgctxt "@title:tab"
 msgid "History - %1"

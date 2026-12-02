@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-02 01:12+0000\n"
 "PO-Revision-Date: 2025-03-23 07:29+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -170,7 +170,7 @@ msgid " [read only]"
 msgstr "[nurlegebla]"
 
 #: lib/commitfilesview.cpp:475 lib/diagnostics/diagnosticview.cpp:553
-#: lib/filehistorywidget.cpp:601 lib/kateconfigplugindialogpage.cpp:109
+#: lib/filehistorywidget.cpp:645 lib/kateconfigplugindialogpage.cpp:109
 #, kde-format
 msgid "Filter…"
 msgstr "Filtrilo…"
@@ -187,7 +187,7 @@ msgid "Copy Location"
 msgstr "Kopii Lokon"
 
 #: lib/commitfilesview.cpp:529 lib/commitfilesview.cpp:646
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:838
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
 #, kde-format
 msgid "Git"
 msgstr "Git"
@@ -202,7 +202,7 @@ msgstr ""
 msgid "Invalid hash"
 msgstr "Nevalida haketkodo"
 
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:838
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
 #, kde-format
 msgid "%1 doesn't exist in a git repo."
 msgstr "%1 ne ekzistas en git-repo."
@@ -603,14 +603,14 @@ msgstr "Forigita dosiero %1"
 msgid "No differences found"
 msgstr "Neniuj diferencoj trovitaj"
 
-#: lib/filehistorywidget.cpp:281
+#: lib/filehistorywidget.cpp:318
 #, fuzzy, kde-format
 #| msgid "Invalid hash"
 msgctxt "error message"
 msgid "Invalid date: %1"
 msgstr "Nevalida haketkodo"
 
-#: lib/filehistorywidget.cpp:609
+#: lib/filehistorywidget.cpp:653
 #, kde-format
 msgctxt "Help text"
 msgid ""
@@ -627,29 +627,29 @@ msgid ""
 "li></ul>To trigger the filter, press the <b>Enter</b> key."
 msgstr ""
 
-#: lib/filehistorywidget.cpp:672
-#, kde-format
-msgid "Failed to get file history: git executable not found in PATH"
-msgstr "Malsukcesis akiri dosierhistorion: git rulebla ne trovita en PATH"
-
-#: lib/filehistorywidget.cpp:698
+#: lib/filehistorywidget.cpp:727
 #, kde-format
 msgid "Failed to get file history: %1"
 msgstr "Malsukcesis akiri dosierhistorion: %1"
 
-#: lib/filehistorywidget.cpp:713
+#: lib/filehistorywidget.cpp:770
+#, kde-format
+msgid "Failed to get file history: git executable not found in PATH"
+msgstr "Malsukcesis akiri dosierhistorion: git rulebla ne trovita en PATH"
+
+#: lib/filehistorywidget.cpp:783
 #, kde-format
 msgctxt "@menu:action"
 msgid "Copy Commit Hash"
 msgstr "Kopii Enmet-Haketaĵon (hash)"
 
-#: lib/filehistorywidget.cpp:721
+#: lib/filehistorywidget.cpp:791
 #, kde-format
 msgctxt "@menu:action"
 msgid "Show Full Commit"
 msgstr "Montri Plenan Enmeton"
 
-#: lib/filehistorywidget.cpp:857
+#: lib/filehistorywidget.cpp:927
 #, fuzzy, kde-format
 #| msgctxt "@title:tab"
 #| msgid "File History - %1"

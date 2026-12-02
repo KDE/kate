@@ -200,7 +200,7 @@ void ACPClientServer::drainRemainingOutput()
 
     // A message that is not followed by a newline is still a message once no
     // more data can arrive
-    QByteArray rest = m_process->readAllStandardOutput();
+    const auto rest = m_process->readAllStandardOutput();
     if (rest.isEmpty()) {
         return;
     }

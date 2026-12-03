@@ -8,8 +8,13 @@ target_sources(
     gitdecorationsplugin.cpp
     gitannotationmodel.cpp
     gitannotationdelegate.cpp
+    gitchangepopup.cpp
 )
 
 if (ENABLE_PCH)
     target_precompile_headers(gitdecorationsplugin REUSE_FROM katepch)
+endif()
+
+if(BUILD_TESTING)
+  add_subdirectory(autotests)
 endif()

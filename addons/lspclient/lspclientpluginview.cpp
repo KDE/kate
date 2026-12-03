@@ -477,7 +477,7 @@ public:
         , m_semHighlightingManager(m_serverManager)
         , m_inlayHintsHandler(m_serverManager, this)
         , m_diagnosticProvider(mainWin, this)
-        , m_symbolHighlighter(actionCollection())
+        , m_symbolHighlighter(m_serverManager, actionCollection())
     {
         KXMLGUIClient::setComponentName(QStringLiteral("lspclient"), i18n("LSP Client"));
         setXMLFile(QStringLiteral("ui.rc"));

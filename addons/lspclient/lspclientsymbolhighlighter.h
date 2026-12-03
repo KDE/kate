@@ -18,12 +18,13 @@ class MovingRange;
 class View;
 }
 class KActionCollection;
+class LSPClientServerManager;
 
 // Highlights all occurrences of symbol under the cursor
 class LSPClientSymbolHighlighter : public QObject
 {
 public:
-    explicit LSPClientSymbolHighlighter(KActionCollection *actions);
+    explicit LSPClientSymbolHighlighter(std::shared_ptr<LSPClientServerManager> serverManager, KActionCollection *actions);
 
     void attach(KTextEditor::View *view, std::shared_ptr<LSPClientServer> server);
 
@@ -44,6 +45,7 @@ private:
     void goToRange(const KTextEditor::MovingRange &range);
 
 private:
+    std::shared_ptr<LSPClientServerManager> m_serverManager;
     KTextEditor::Attribute::Ptr m_highlightAttribute;
     QAction *m_nextSymbolHighlight;
     QAction *m_prevSymbolHighlight;

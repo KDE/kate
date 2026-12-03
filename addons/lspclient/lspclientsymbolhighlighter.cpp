@@ -15,8 +15,11 @@
 #include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
 
-LSPClientSymbolHighlighter::LSPClientSymbolHighlighter(KActionCollection *actions)
-    : m_highlightAttribute(new KTextEditor::Attribute())
+#include <utility>
+
+LSPClientSymbolHighlighter::LSPClientSymbolHighlighter(std::shared_ptr<LSPClientServerManager> serverManager, KActionCollection *actions)
+    : m_serverManager(std::move(serverManager))
+    , m_highlightAttribute(new KTextEditor::Attribute())
 {
     m_highlightDelayTimer.setSingleShot(true);
     m_highlightDelayTimer.setInterval(100);
@@ -87,13 +90,17 @@ void LSPClientSymbolHighlighter::cancelRequest()
 
 void LSPClientSymbolHighlighter::highlight()
 {
-    if (!m_currentView || !m_currentServer) {
+    if (!m_currentView || !m_currentServer || !m_currentView->document()) {
         return;
     }
 
+    auto document = m_currentView->document();
+    // Flush pending edits so the server sees the text matching cursorPosition()
+    m_serverManager->update(document, false);
+
     m_requestTimeout.start();
     m_requestHandle.cancel() =
-        m_currentServer->documentHighlight(m_currentView->document()->url(),
+        m_currentServer->documentHighlight(document->url(),
                                            m_currentView->cursorPosition(),
                                            this,
                                            [this](const QList<LSPDocumentHighlight> &locations) {

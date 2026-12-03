@@ -205,7 +205,8 @@ void ACPClientServer::drainRemainingOutput()
         return;
     }
 
-    for (const QByteArray &line : rest.split('\n')) {
+    const auto lines = rest.split('\n');
+    for (const QByteArray &line : lines) {
         if (line.trimmed().isEmpty()) {
             continue;
         }

@@ -6,7 +6,7 @@
 #include "gitdecorationsplugin.h"
 #include "gitannotationdelegate.h"
 #include "gitannotationmodel.h"
-#include "gitdiff.h"
+#include "gitchangepopup.h"
 #include "gitprocess.h"
 #include "hostprocess.h"
 
@@ -15,6 +15,7 @@
 #include <QLoggingCategory>
 #include <QObject>
 #include <QPointer>
+#include <QStringDecoder>
 
 #include <KLocalizedString>
 #include <KPluginFactory>
@@ -350,8 +351,10 @@ void GitDecorationsPlugin::annotateDocument(KTextEditor::Document *document)
             return;
         }
 
-        VcsDiff diff;
-        diff.setDiff(QString::fromUtf8(diffProcess->readAllStandardOutput()));
+        // Decode like the document, so that the old lines shown on click read right
+        const QByteArray diffOutput = diffProcess->readAllStandardOutput();
+        QStringDecoder decoder(targetDocument->encoding().toUtf8().constData());
+        const QString diff = decoder.isValid() ? decoder.decode(diffOutput) : QString::fromUtf8(diffOutput);
 
         auto *annotationModel = targetDocument->annotationModel();
         auto *gitAnnotationModel = qobject_cast<GitAnnotationModel *>(annotationModel);
@@ -403,8 +406,24 @@ void GitDecorationsPlugin::annotateView(KTextEditor::View *view)
             if (!qobject_cast<GitAnnotationDelegate *>(view->annotationItemDelegate())) {
                 view->setAnnotationItemDelegate(new GitAnnotationDelegate(view));
             }
+            connect(view, &KTextEditor::View::annotationActivated, this, &GitDecorationsPlugin::showChange, Qt::UniqueConnection);
         }
     }
+}
+
+void GitDecorationsPlugin::showChange(KTextEditor::View *view, int line)
+{
+    if (!view || !view->document()) {
+        return;
+    }
+
+    // The annotation model may belong to someone else by now
+    const auto *model = qobject_cast<GitAnnotationModel *>(view->document()->annotationModel());
+    if (!model) {
+        return;
+    }
+
+    showGitChangePopup(view, line, model->changesAt(line));
 }
 
 GitDecorationsPluginView::GitDecorationsPluginView(GitDecorationsPlugin *plugin, KTextEditor::MainWindow *mainwindow)

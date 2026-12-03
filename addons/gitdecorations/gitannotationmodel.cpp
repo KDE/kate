@@ -4,11 +4,23 @@
 */
 
 #include "gitannotationmodel.h"
-#include "gitdiff.h"
 
-#include <QBrush>
-#include <QColor>
+#include <QRegularExpression>
+#include <QStringTokenizer>
 #include <QVariant>
+
+namespace
+{
+QString lineContent(QStringView diffLine)
+{
+    // Drop the +/- prefix, and the CR of files with CRLF line endings
+    QStringView content = diffLine.mid(1);
+    if (content.endsWith(u'\r')) {
+        content.chop(1);
+    }
+    return content.toString();
+}
+}
 
 GitAnnotationModel::GitAnnotationModel(QObject *parent)
     : KTextEditor::AnnotationModel()
@@ -16,85 +28,113 @@ GitAnnotationModel::GitAnnotationModel(QObject *parent)
     setParent(parent);
 }
 
-void GitAnnotationModel::setDiff(const VcsDiff &diff)
+void GitAnnotationModel::setDiff(const QString &diff)
 {
+    m_lineChanges.clear();
     m_changes.clear();
 
-    const QString diffText = diff.diff();
-    const QStringTokenizer lines{diffText, u'\n'};
+    // @@ -oldStart[,oldCount] +newStart[,newCount] @@
+    static const QRegularExpression hunkHeader(QStringLiteral(R"(^@@ -(\d+)(?:,(\d+))? \+(\d+)(?:,(\d+))? @@)"));
 
-    int addedCount = 0;
-    int removedCount = 0;
-    int firstAddedLine = -1;
-    int lastContextLine = -1;
+    // Lines of the current hunk not seen yet; the hunk ends when both reach 0. Counting them
+    // (instead of looking at prefixes) keeps a removed "-- comment" line from passing as a "--- file" header.
+    int oldRemaining = 0;
+    int newRemaining = 0;
+    // 0-based document line of the next added or context line, and the same in the old version
+    int newLine = 0;
+    int oldLine = 0;
+    // The run of removed/added lines being collected
+    Change current;
 
-    int i = 0;
-    for (const auto &line : lines) {
-        const int lineIndex = i++;
+    auto flush = [this, &current, &newLine](bool followedByContext) {
+        if (current.removedLines.isEmpty() && current.addedLines.isEmpty()) {
+            return;
+        }
+
+        if (current.addedLines.isEmpty()) {
+            // Pure deletion: mark the line after it, or at the end of a hunk the line before it
+            if (followedByContext || newLine == 0) {
+                current.startLine = newLine;
+                m_lineChanges[newLine] |= ChangeType::RemovedBefore;
+            } else {
+                current.startLine = newLine - 1;
+                m_lineChanges[newLine - 1] |= ChangeType::RemovedAfter;
+            }
+            current.endLine = current.startLine;
+        } else {
+            current.endLine = newLine - 1;
+            if (current.removedLines.size() > current.addedLines.size()) {
+                m_lineChanges[current.startLine] |= ChangeType::RemovedBefore;
+            }
+        }
+
+        m_changes.push_back(std::move(current));
+        current = {};
+    };
+
+    for (const QStringView line : QStringTokenizer{diff, u'\n'}) {
+        if (oldRemaining == 0 && newRemaining == 0) {
+            // Outside a hunk: file headers, or the next hunk's header
+            const auto match = hunkHeader.matchView(line);
+            if (match.hasMatch()) {
+                const int oldStart = match.capturedView(1).toInt();
+                oldRemaining = match.hasCaptured(2) ? match.capturedView(2).toInt() : 1;
+                const int newStart = match.capturedView(3).toInt();
+                newRemaining = match.hasCaptured(4) ? match.capturedView(4).toInt() : 1;
+                // For an empty range git gives the line before it
+                oldLine = oldRemaining == 0 ? oldStart : oldStart - 1;
+                newLine = newRemaining == 0 ? newStart : newStart - 1;
+            }
+            continue;
+        }
 
         // TODO: handle conflict markers
 
-        // File header
-        if (line.startsWith(u"--- ") || line.startsWith(u"+++ ")) {
-            continue;
-        }
-
-        // No newline at EOF marker
         if (line.startsWith(u'\\')) {
+            // "\ No newline at end of file"
             continue;
         }
 
-        // Removed line
         if (line.startsWith(u'-')) {
-            ++removedCount;
-            continue;
-        }
-
-        const int targetLine = diff.diffLineToTargetLine(lineIndex);
-
-        // Added line
-        if (line.startsWith(u'+')) {
-            if (targetLine >= 0) {
-                ++addedCount;
-                m_changes[targetLine] |= ChangeType::Modified;
-                if (firstAddedLine < 0) {
-                    firstAddedLine = targetLine;
-                }
+            if (current.removedLines.isEmpty()) {
+                current.oldStartLine = oldLine;
             }
-
-            continue;
-        }
-
-        // Context line
-        if (removedCount > 0 || addedCount > 0) {
-            if (addedCount == 0 && targetLine >= 0) {
-                m_changes[targetLine] |= ChangeType::RemovedBefore;
-            } else if (addedCount > 0 && removedCount > addedCount) {
-                m_changes[firstAddedLine] |= ChangeType::RemovedBefore;
+            current.removedLines.push_back(lineContent(line));
+            ++oldLine;
+            --oldRemaining;
+        } else if (line.startsWith(u'+')) {
+            if (current.addedLines.isEmpty()) {
+                current.startLine = newLine;
             }
-
-            addedCount = 0;
-            removedCount = 0;
-            firstAddedLine = -1;
+            current.addedLines.push_back(lineContent(line));
+            m_lineChanges[newLine] |= ChangeType::Modified;
+            ++newLine;
+            --newRemaining;
+        } else {
+            // Context line
+            flush(true);
+            ++newLine;
+            ++oldLine;
+            --oldRemaining;
+            --newRemaining;
         }
 
-        if (targetLine >= 0) {
-            lastContextLine = targetLine;
+        if (oldRemaining <= 0 && newRemaining <= 0) {
+            flush(false);
+            oldRemaining = newRemaining = 0;
         }
     }
 
-    // The diff ended with removed lines
-    if (removedCount > 0 && addedCount == 0 && lastContextLine >= 0) {
-        m_changes[lastContextLine] |= ChangeType::RemovedAfter;
-    }
+    // A truncated diff
+    flush(false);
 
     Q_EMIT reset();
 }
 
 QVariant GitAnnotationModel::data(int line, Qt::ItemDataRole role) const
 {
-    const auto it = m_changes.constFind(line);
-    if (it == m_changes.constEnd()) {
+    const auto it = m_lineChanges.constFind(line);
+    if (it == m_lineChanges.constEnd()) {
         return {};
     }
 
@@ -103,6 +143,17 @@ QVariant GitAnnotationModel::data(int line, Qt::ItemDataRole role) const
     }
 
     return {};
+}
+
+QList<GitAnnotationModel::Change> GitAnnotationModel::changesAt(int line) const
+{
+    QList<Change> changes;
+    for (const auto &change : m_changes) {
+        if (change.startLine <= line && line <= change.endLine) {
+            changes.push_back(change);
+        }
+    }
+    return changes;
 }
 
 #include "moc_gitannotationmodel.cpp"

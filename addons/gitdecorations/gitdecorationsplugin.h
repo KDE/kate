@@ -40,6 +40,7 @@ private:
     void trackRepository(const QString &repoBasePath);
     void untrackRepository(const QString &repoBasePath);
     void refreshRepositoryHead(const QString &repoBasePath);
+    void showChange(KTextEditor::View *view, int line);
 
 private:
     struct DocumentContext {

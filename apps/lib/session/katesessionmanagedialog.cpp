@@ -19,6 +19,7 @@
 
 #include <QKeyEvent>
 #include <QPointer>
+#include <QShortcut>
 #include <QTimer>
 
 KateSessionManageDialog::KateSessionManageDialog(QWidget *parent)
@@ -36,6 +37,14 @@ KateSessionManageDialog::KateSessionManageDialog(QWidget *parent)
 
     m_filterBox->installEventFilter(this);
     connect(m_filterBox, &QLineEdit::textChanged, this, &KateSessionManageDialog::filterChanged);
+
+    // allow to reach the filter field via keyboard, the session list is the next tab stop
+    auto *filterShortcut = new QShortcut(QKeySequence::Find, this);
+    connect(filterShortcut, &QShortcut::activated, this, [this]() {
+        m_filterBox->setFocus(Qt::ShortcutFocusReason);
+        m_filterBox->selectAll();
+    });
+    m_filterBox->setPlaceholderText(i18nc("@info:placeholder", "Filter Sessions (%1)", QKeySequence(QKeySequence::Find).toString(QKeySequence::NativeText)));
 
     m_newButton->setShortcut(QKeySequence::New);
     connect(m_newButton, &QPushButton::clicked, this, &KateSessionManageDialog::openNewSession);
@@ -148,7 +157,7 @@ void KateSessionManageDialog::selectionChanged(QTreeWidgetItem *current, QTreeWi
     m_deleteButton->setEnabled(notActiveSession);
 
     if (m_deleteList.contains(currentSelectedSession())) {
-        m_deleteButton->setText(i18n("Restore"));
+        m_deleteButton->setText(i18n("Re&store"));
         m_openButton->setEnabled(false);
         m_templateButton->setEnabled(false);
         m_copyButton->setEnabled(true); // Looks a little strange but is OK

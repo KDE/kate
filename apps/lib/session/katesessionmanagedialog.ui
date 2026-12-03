@@ -94,7 +94,7 @@
          <item>
           <widget class="QPushButton" name="m_newButton">
            <property name="text">
-            <string>New Session</string>
+            <string>&amp;New Session</string>
            </property>
            <property name="icon">
             <iconset theme="list-add"/>
@@ -104,14 +104,14 @@
          <item>
           <widget class="QPushButton" name="m_templateButton">
            <property name="text">
-            <string>Open as Template</string>
+            <string>Open as &amp;Template</string>
            </property>
           </widget>
          </item>
          <item>
           <widget class="QCheckBox" name="m_dontAskCheckBox">
            <property name="text">
-            <string>Don't ask again</string>
+            <string>Don't &amp;ask again</string>
            </property>
           </widget>
          </item>
@@ -131,7 +131,7 @@
          <item>
           <widget class="QPushButton" name="m_copyButton">
            <property name="text">
-            <string>Duplicate...</string>
+            <string>D&amp;uplicate...</string>
            </property>
           </widget>
          </item>
@@ -158,7 +158,7 @@
          <item>
           <widget class="QPushButton" name="m_deleteButton">
            <property name="text">
-            <string>Delete</string>
+            <string>&amp;Delete</string>
            </property>
           </widget>
          </item>

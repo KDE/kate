@@ -745,6 +745,3 @@ msgstr "&Rediger"
 #, kde-format
 msgid "Find in Files Variants"
 msgstr "Finn i filer (variantar)"
-
-#~ msgid "Click to filter through results"
-#~ msgstr "Trykk for å filtrera resultata"

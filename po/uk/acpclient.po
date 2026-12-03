@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:12+0000\n"
+"POT-Creation-Date: 2026-12-03 01:06+0000\n"
 "PO-Revision-Date: 2026-11-29 12:18+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -105,9 +105,9 @@ msgid "User"
 msgstr "Користувач"
 
 #: acpchatmessagewidget.cpp:1467 acpclientchatwidget.cpp:694
-#: acpclientchatwidget.cpp:1595 acpclientchatwidget.cpp:1617
-#: acpclientchatwidget.cpp:1654 acpclientchatwidget.cpp:1694
-#: acpclientchatwidget.cpp:1773 acpclientchatwidget.cpp:1871
+#: acpclientchatwidget.cpp:1603 acpclientchatwidget.cpp:1625
+#: acpclientchatwidget.cpp:1662 acpclientchatwidget.cpp:1700
+#: acpclientchatwidget.cpp:1779 acpclientchatwidget.cpp:1877
 #, kde-format
 msgid "Agent"
 msgstr "Агент"
@@ -175,7 +175,7 @@ msgid "ACP Chat"
 msgstr "Спілкування ACP"
 
 #. i18n: ectx: property (text), widget (QLabel, sessionLabel)
-#: acpclientchat.ui:31 acpclientchatwidget.cpp:2363
+#: acpclientchat.ui:31 acpclientchatwidget.cpp:2369
 #, kde-format
 msgid "ACP Chat: No active session"
 msgstr "Спілкування з ACP: немає активного сеансу"
@@ -310,7 +310,7 @@ msgid "Using session: %1"
 msgstr "Використаний сеанс: %1"
 
 #: acpclientchatwidget.cpp:321 acpclientchatwidget.cpp:431
-#: acpclientchatwidget.cpp:1391 acpclientchatwidget.cpp:1760
+#: acpclientchatwidget.cpp:1391 acpclientchatwidget.cpp:1766
 #, kde-format
 msgid "You"
 msgstr "Ви"
@@ -332,7 +332,7 @@ msgstr[3] "Завантажити попереднє повідомлення (%
 msgid "ACP Agent"
 msgstr "Агент ACP"
 
-#: acpclientchatwidget.cpp:1192
+#: acpclientchatwidget.cpp:1192 acpclientservermanager.cpp:626
 #, kde-format
 msgid "Server disconnected"
 msgstr "З'єднання з сервером розірвано"
@@ -377,64 +377,64 @@ msgstr "Помилка [%1]: %2"
 msgid "Error: %1"
 msgstr "Помилка: %1"
 
-#: acpclientchatwidget.cpp:2003
+#: acpclientchatwidget.cpp:2009
 #, kde-format
 msgid "Tokens: %1 / %2"
 msgstr "Жетони: %1 з %2"
 
-#: acpclientchatwidget.cpp:2048
+#: acpclientchatwidget.cpp:2054
 #, kde-format
 msgctxt "@label:listbox name of a session setting"
 msgid "%1:"
 msgstr "%1:"
 
-#: acpclientchatwidget.cpp:2136
+#: acpclientchatwidget.cpp:2142
 #, kde-format
 msgctxt "@label:listbox the mode the agent operates in"
 msgid "Agent"
 msgstr "Агент"
 
-#: acpclientchatwidget.cpp:2137
+#: acpclientchatwidget.cpp:2143
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the agent mode, for example build or plan"
 msgstr "Виберіть режим агента. Приклади: build або plan"
 
-#: acpclientchatwidget.cpp:2151
+#: acpclientchatwidget.cpp:2157
 #, kde-format
 msgctxt "@label:listbox the model the agent uses"
 msgid "Model"
 msgstr "Модель"
 
-#: acpclientchatwidget.cpp:2152
+#: acpclientchatwidget.cpp:2158
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the model used by the agent"
 msgstr "Виберіть модель, яку буде використано агентом"
 
-#: acpclientchatwidget.cpp:2266
+#: acpclientchatwidget.cpp:2272
 #, kde-format
 msgid "Input: %1"
 msgstr "Введення: %1"
 
-#: acpclientchatwidget.cpp:2366
+#: acpclientchatwidget.cpp:2372
 #, kde-format
 msgid "ACP Chat: Session %1"
 msgstr "Спілкування ACP: сеанс %1"
 
-#: acpclientchatwidget.cpp:2408
+#: acpclientchatwidget.cpp:2414
 #, kde-format
 msgctxt "@action:button add the message to the queue"
 msgid "Queue"
 msgstr "Додати до черги"
 
-#: acpclientchatwidget.cpp:2409
+#: acpclientchatwidget.cpp:2415
 #, kde-format
 msgctxt "@action:button send the message to the agent"
 msgid "Send"
 msgstr "Надіслати"
 
-#: acpclientchatwidget.cpp:2410
+#: acpclientchatwidget.cpp:2416
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Queue message, it is sent when the agent is done (Ctrl+Enter)"
@@ -442,31 +442,31 @@ msgstr ""
 "Поставити повідомлення до черги; його буде надіслано, коли агент завершить "
 "роботу (Ctrl+Enter)"
 
-#: acpclientchatwidget.cpp:2411
+#: acpclientchatwidget.cpp:2417
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Send message (Ctrl+Enter)"
 msgstr "Надіслати повідомлення (Ctrl+Enter)"
 
-#: acpclientchatwidget.cpp:2420
+#: acpclientchatwidget.cpp:2426
 #, kde-format
 msgctxt "@info the agent was asked to stop"
 msgid "⏳ Stopping…"
 msgstr "⏳ Зупинення…"
 
-#: acpclientchatwidget.cpp:2422
+#: acpclientchatwidget.cpp:2428
 #, kde-format
 msgctxt "@info the agent is working on a prompt"
 msgid "⏳ Working…"
 msgstr "⏳ Обробка…"
 
-#: acpclientchatwidget.cpp:2424
+#: acpclientchatwidget.cpp:2430
 #, kde-format
 msgctxt "@info the agent is idle and waits for a prompt"
 msgid "✓ Ready"
 msgstr "✓ Готово"
 
-#: acpclientchatwidget.cpp:2429
+#: acpclientchatwidget.cpp:2435
 #, kde-format
 msgctxt ""
 "@info the state of the agent and how much is waiting for it, e.g. 'Working…, "
@@ -478,7 +478,7 @@ msgstr[1] "%1, %2 повідомлення у черзі"
 msgstr[2] "%1, %2 повідомлень у черзі"
 msgstr[3] "%1, %2 повідомлення у черзі"
 
-#: acpclientchatwidget.cpp:2444
+#: acpclientchatwidget.cpp:2450
 #, kde-format
 msgid "Copy All"
 msgstr "Копіювати все"
@@ -536,6 +536,58 @@ msgstr "Сеанси"
 msgid "Chat"
 msgstr "Спілкування"
 
+#: acpclientserver.cpp:52
+#, kde-format
+msgid "Stopping agent process"
+msgstr ""
+
+#: acpclientserver.cpp:56
+#, kde-format
+msgid "Agent process did not terminate, killing it"
+msgstr ""
+
+#: acpclientserver.cpp:111
+#, kde-format
+msgid "Agent started with process id %1"
+msgstr ""
+
+#: acpclientserver.cpp:119
+#, kde-format
+msgid "Starting agent: %1"
+msgstr ""
+
+#: acpclientserver.cpp:158
+#, fuzzy, kde-format
+#| msgid "Failed to create session: %1"
+msgid "Failed to parse initialize response"
+msgstr "Не вдалося створити сеанс: %1"
+
+#: acpclientserver.cpp:166
+#, kde-format
+msgid "Failed to send initialize request"
+msgstr ""
+
+#: acpclientserver.cpp:269
+#, fuzzy, kde-format
+#| msgid "Failed to create session: %1"
+msgid "Failed to start agent: %1"
+msgstr "Не вдалося створити сеанс: %1"
+
+#: acpclientserver.cpp:271
+#, kde-format
+msgid "Agent process error: %1"
+msgstr ""
+
+#: acpclientserver.cpp:294
+#, kde-format
+msgid "Agent process crashed"
+msgstr ""
+
+#: acpclientserver.cpp:296
+#, kde-format
+msgid "Agent process exited with code %1"
+msgstr ""
+
 #: acpclientservermanager.cpp:53
 #, kde-format
 msgid "Failed to parse server configuration '%1': no JSON object"
@@ -550,6 +602,22 @@ msgstr "Не вдалося обробити налаштування серве
 #, kde-format
 msgid "Failed to read server configuration: %1"
 msgstr "Не вдалося прочитати налаштування сервера: %1"
+
+#: acpclientservermanager.cpp:301 acpclientservermanager.cpp:327
+#: acpclientservermanager.cpp:353 acpclientservermanager.cpp:379
+#: acpclientservermanager.cpp:405 acpclientservermanager.cpp:436
+#: acpclientservermanager.cpp:451 acpclientservermanager.cpp:468
+#: acpclientservermanager.cpp:485 acpclientservermanager.cpp:528
+#: acpclientservermanager.cpp:553 acpclientservermanager.cpp:570
+#, fuzzy, kde-format
+#| msgid "No servers available"
+msgid "No active ACP server available"
+msgstr "Немає доступних серверів"
+
+#: acpclientservermanager.cpp:428
+#, kde-format
+msgid "Failed to send prompt to agent"
+msgstr ""
 
 #: acpclientservermanager.cpp:695
 #, kde-format

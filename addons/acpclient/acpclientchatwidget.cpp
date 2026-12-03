@@ -908,6 +908,79 @@ void ACPClientChatWidget::onInputTextChanged()
     updatePromptState();
 }
 
+namespace
+{
+
+QString joinStringArray(const QJsonArray &arr)
+{
+    QStringList items;
+    for (const QJsonValue &val : arr) {
+        if (val.isString()) {
+            const QString str = val.toString();
+            if (!str.isEmpty()) {
+                items << str;
+            }
+        }
+    }
+    return items.join(QLatin1Char(' '));
+}
+
+QString extractCommandFromToolCall(const QJsonObject &toolCall)
+{
+    if (toolCall.contains(u"rawInput") && toolCall[u"rawInput"].isObject()) {
+        const QJsonObject rawInput = toolCall[u"rawInput"].toObject();
+        if (rawInput.contains(u"command") && rawInput[u"command"].isString()) {
+            const QString cmd = rawInput[u"command"].toString();
+            if (!cmd.isEmpty()) {
+                return cmd;
+            }
+        }
+        if (rawInput.contains(u"args") && rawInput[u"args"].isArray()) {
+            const QString cmd = joinStringArray(rawInput[u"args"].toArray());
+            if (!cmd.isEmpty()) {
+                return cmd;
+            }
+        }
+    }
+
+    if (toolCall.contains(u"arguments") && toolCall[u"arguments"].isObject()) {
+        const QJsonObject argsObj = toolCall[u"arguments"].toObject();
+        if (argsObj.contains(u"command") && argsObj[u"command"].isString()) {
+            const QString cmd = argsObj[u"command"].toString();
+            if (!cmd.isEmpty()) {
+                return cmd;
+            }
+        }
+        if (argsObj.contains(u"cmd") && argsObj[u"cmd"].isString()) {
+            const QString cmd = argsObj[u"cmd"].toString();
+            if (!cmd.isEmpty()) {
+                return cmd;
+            }
+        }
+        if (argsObj.contains(u"args") && argsObj[u"args"].isArray()) {
+            const QString cmd = joinStringArray(argsObj[u"args"].toArray());
+            if (!cmd.isEmpty()) {
+                return cmd;
+            }
+        }
+    }
+
+    const QString title = toolCall[u"title"].toString();
+    if (!title.isEmpty() && title.contains(u":")) {
+        const int colonPos = title.indexOf(u":");
+        if (colonPos >= 0 && colonPos < title.length() - 1) {
+            const QString cmd = title.mid(colonPos + 1).trimmed();
+            if (!cmd.isEmpty()) {
+                return cmd;
+            }
+        }
+    }
+
+    return {};
+}
+
+} // namespace
+
 void ACPClientChatWidget::onPermissionRequested(const QJsonValue &requestId, const QJsonObject &toolCall, const QJsonArray &options)
 {
     // Log the request ID (handle both integer and string)
@@ -1071,40 +1144,24 @@ void ACPClientChatWidget::onPermissionRequested(const QJsonValue &requestId, con
     QString content = fullToolCall[u"content"].toString();
     QString textContent = fullToolCall[u"text"].toString();
 
-    // Build arguments string
-    if (!content.isEmpty()) {
-        argumentsStr = content;
-    } else if (!textContent.isEmpty()) {
-        argumentsStr = textContent;
-    } else if (fullToolCall.contains(u"rawInput") && fullToolCall[u"rawInput"].isObject()) {
-        // For shell tools, extract the command from rawInput
-        QJsonObject rawInput = fullToolCall[u"rawInput"].toObject();
-        if (rawInput.contains(u"command") && rawInput[u"command"].isString()) {
-            argumentsStr = rawInput[u"command"].toString();
-        }
-    } else if (!title.isEmpty() && title.contains(u":")) {
-        // Extract command from title if in "tool: command" format
-        int colonPos = title.indexOf(u":");
-        if (colonPos >= 0 && colonPos < title.length() - 1) {
-            argumentsStr = title.mid(colonPos + 1).trimmed();
-        }
-    } else if (!argumentsObj.isEmpty()) {
-        // For bash/shell tools, extract the command directly
-        if (argumentsObj.contains(u"command")) {
-            argumentsStr = argumentsObj[u"command"].toString();
-        } else {
-            // For other tools, show the full arguments as JSON
+    // Extract explicit command first so descriptive fields cannot shadow it
+    argumentsStr = extractCommandFromToolCall(fullToolCall);
+    if (argumentsStr.isEmpty()) {
+        if (!content.isEmpty()) {
+            argumentsStr = content;
+        } else if (!textContent.isEmpty()) {
+            argumentsStr = textContent;
+        } else if (!argumentsObj.isEmpty()) {
             argumentsStr = QString::fromUtf8(QJsonDocument(argumentsObj).toJson());
             if (argumentsStr == QStringLiteral("{}")) {
                 argumentsStr.clear();
             }
-        }
-    } else if (!locationPaths.isEmpty()) {
-        // If we have location paths but no arguments, use them
-        if (locationPaths.size() == 1) {
-            argumentsStr = locationPaths.first();
-        } else if (locationPaths.size() > 1) {
-            argumentsStr = locationPaths.join(QStringLiteral(", "));
+        } else if (!locationPaths.isEmpty()) {
+            if (locationPaths.size() == 1) {
+                argumentsStr = locationPaths.first();
+            } else if (locationPaths.size() > 1) {
+                argumentsStr = locationPaths.join(QStringLiteral(", "));
+            }
         }
     }
 

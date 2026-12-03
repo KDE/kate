@@ -1314,33 +1314,24 @@ void ACPChatMessageWidget::updateContentDisplay()
             permissionLayout->addWidget(titleLabel);
         }
 
-        // Tool name and command
-        QString toolInfo;
+        QFont monoFont(QFontDatabase::systemFont(QFontDatabase::FixedFont));
+        monoFont.setPointSize(qMax(1, monoFont.pointSize() - 1));
+
         if (!m_permissionToolName.isEmpty()) {
-            toolInfo = m_permissionToolName;
-            if (!m_permissionCommand.isEmpty()) {
-                toolInfo += QStringLiteral(": ") + m_permissionCommand;
-            }
-        } else if (!m_permissionCommand.isEmpty()) {
-            toolInfo = m_permissionCommand;
+            QLabel *toolLabel = new QLabel(m_permissionToolName, permissionWidget);
+            toolLabel->setFont(monoFont);
+            toolLabel->setTextInteractionFlags(Qt::TextBrowserInteraction);
+            toolLabel->setWordWrap(true);
+            permissionLayout->addWidget(toolLabel);
         }
 
-        if (!toolInfo.isEmpty()) {
-            QLabel *commandLabel = new QLabel(toolInfo, permissionWidget);
-            // Use a monospace font
-            QFont monoFont(QFontDatabase::systemFont(QFontDatabase::FixedFont));
-            monoFont.setPointSize(monoFont.pointSize() - 1);
-            commandLabel->setFont(monoFont);
-            // Use alternate background for command display with proper text color
-            QPalette cmdPal = commandLabel->palette();
-            cmdPal.setColor(QPalette::Base, cmdPal.color(QPalette::AlternateBase));
-            cmdPal.setColor(QPalette::WindowText, cmdPal.color(QPalette::Text));
-            commandLabel->setPalette(cmdPal);
-            commandLabel->setAutoFillBackground(true);
-            commandLabel->setTextInteractionFlags(Qt::TextBrowserInteraction);
-            commandLabel->setWordWrap(true);
-            commandLabel->setContentsMargins(4, 4, 4, 4);
-            permissionLayout->addWidget(commandLabel);
+        if (!m_permissionCommand.isEmpty()) {
+            auto *commandWidget = new ACPCollapsibleTextWidget(i18n("Command"), permissionWidget);
+            commandWidget->setMonospace(true);
+            commandWidget->setBlockBackground(codeBackgroundColor());
+            commandWidget->setExpanded(true);
+            commandWidget->setText(m_permissionCommand);
+            permissionLayout->addWidget(commandWidget);
         }
 
         // Buttons - create a button for each permission option

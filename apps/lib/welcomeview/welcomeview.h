@@ -9,9 +9,9 @@
 
 #include "ui_welcomeview.h"
 
+class KRecentFilesModel;
 class KateViewManager;
 class Placeholder;
-class RecentItemsModel;
 class SavedSessionsModel;
 
 class WelcomeView : public QScrollArea, Ui::WelcomeView
@@ -24,8 +24,6 @@ public:
 protected:
     bool event(QEvent *event) override;
     void resizeEvent(QResizeEvent *event) override;
-
-    bool eventFilter(QObject *watched, QEvent *event) override;
 
 private Q_SLOTS:
     void onPluginViewChanged(const QString &pluginName = QString());
@@ -41,7 +39,7 @@ private:
     bool updateLayout();
 
     KateViewManager *m_viewManager = nullptr;
-    RecentItemsModel *m_recentItemsModel = nullptr;
+    KRecentFilesModel *m_recentFilesModel = nullptr;
     SavedSessionsModel *m_savedSessionsModel = nullptr;
     Placeholder *m_placeholderRecentItems = nullptr;
     Placeholder *m_placeholderSavedSessions = nullptr;

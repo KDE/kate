@@ -10,7 +10,6 @@
 #include "kateapp.h"
 #include "katemainwindow.h"
 #include "kateviewmanager.h"
-#include "recentitemsmodel.h"
 #include "savedsessionsmodel.h"
 
 #include <KAboutData>
@@ -19,8 +18,8 @@
 #include <KIconLoader>
 #include <KMessageBox>
 #include <KRecentFilesAction>
+#include <KRecentFilesModel>
 #include <KSharedConfig>
-#include <QTimer>
 
 #include <QClipboard>
 #include <QDesktopServices>
@@ -67,27 +66,29 @@ WelcomeView::WelcomeView(KateViewManager *viewManager, QWidget *parent)
     layoutPlaceholderRecentItems->addWidget(m_placeholderRecentItems);
     listViewRecentItems->setLayout(layoutPlaceholderRecentItems);
 
-    m_recentItemsModel = new RecentItemsModel(this);
-    connect(m_recentItemsModel, &RecentItemsModel::modelReset, this, [this]() {
-        const bool noRecentItems = m_recentItemsModel->rowCount() == 0;
-        buttonClearRecentItems->setDisabled(noRecentItems);
-        m_placeholderRecentItems->setVisible(noRecentItems);
-    });
-
     KRecentFilesAction *recentFilesAction = m_viewManager->mainWindow()->recentFilesAction();
-    m_recentItemsModel->refresh(recentFilesAction->urls());
-    recentFilesAction->menu()->installEventFilter(this);
+    m_recentFilesModel = recentFilesAction->model();
 
-    listViewRecentItems->setModel(m_recentItemsModel);
+    listViewRecentItems->setModel(m_recentFilesModel);
     connect(listViewRecentItems, &QListView::customContextMenuRequested, this, &WelcomeView::onRecentItemsContextMenuRequested);
     connect(listViewRecentItems, &QListView::activated, this, [this](const QModelIndex &index) {
         if (index.isValid()) {
-            const QUrl url = m_recentItemsModel->url(index);
+            const QUrl url = index.data(KRecentFilesModel::UrlRole).toUrl();
 
             // Check with QFile if file exists, display error message if it doesn't
             m_viewManager->openRecent(url);
         }
     });
+
+    auto updateRecentItems = [this]() {
+        const bool noRecentItems = m_recentFilesModel->rowCount() == 0;
+        buttonClearRecentItems->setDisabled(noRecentItems);
+        m_placeholderRecentItems->setVisible(noRecentItems);
+    };
+    connect(m_recentFilesModel, &QAbstractItemModel::modelReset, this, updateRecentItems);
+    connect(m_recentFilesModel, &QAbstractItemModel::rowsInserted, this, updateRecentItems);
+    connect(m_recentFilesModel, &QAbstractItemModel::rowsRemoved, this, updateRecentItems);
+    updateRecentItems();
 
     connect(buttonNewFile, &QPushButton::clicked, m_viewManager, &KateViewManager::slotDocumentNew);
     connect(buttonOpenFile, &QPushButton::clicked, m_viewManager, &KateViewManager::slotDocumentOpen);
@@ -196,28 +197,6 @@ void WelcomeView::resizeEvent(QResizeEvent *event)
     updateLayout();
 }
 
-bool WelcomeView::eventFilter(QObject *watched, QEvent *event)
-{
-    KRecentFilesAction *recentFilesAction = m_viewManager->mainWindow()->recentFilesAction();
-    if (watched == recentFilesAction->menu()) {
-        switch (event->type()) {
-        case QEvent::ActionAdded:
-        case QEvent::ActionRemoved:
-            // since the KRecentFilesAction doesn't notify about adding or
-            // deleting items, we should use this dirty trick to find out
-            // the KRecentFilesAction has changed
-            QTimer::singleShot(0, this, [this, recentFilesAction]() {
-                m_recentItemsModel->refresh(recentFilesAction->urls());
-            });
-            break;
-        default:
-            break;
-        }
-    }
-
-    return QScrollArea::eventFilter(watched, event);
-}
-
 void WelcomeView::onPluginViewChanged(const QString &pluginName)
 {
     static const QString projectPluginName = QStringLiteral("kateprojectplugin");
@@ -239,27 +218,32 @@ void WelcomeView::onRecentItemsContextMenuRequested(const QPoint &pos)
         return;
     }
 
-    const QUrl clickedUrl = m_recentItemsModel->url(indexAtPosition);
+    const QUrl clickedUrl = indexAtPosition.data(KRecentFilesModel::UrlRole).toUrl();
     Q_ASSERT(clickedUrl.isValid());
 
     QMenu contextMenu(listViewRecentItems);
 
     const auto selectedIndexes = listViewRecentItems->selectionModel()->selectedIndexes();
-    auto allSelectedAreFiles = [this, selectedIndexes] {
-        return std::all_of(selectedIndexes.begin(), selectedIndexes.end(), [model = m_recentItemsModel](const QModelIndex &index) {
-            const QUrl url = model->url(index);
+    QList<QUrl> selectedUrls;
+    selectedUrls.reserve(selectedIndexes.size());
+    for (const QModelIndex &index : selectedIndexes) {
+        const QUrl url = index.data(KRecentFilesModel::UrlRole).toUrl();
+        if (url.isValid()) {
+            selectedUrls.append(url);
+        }
+    }
+
+    auto allSelectedAreFiles = [selectedUrls] {
+        return std::all_of(selectedUrls.begin(), selectedUrls.end(), [](const QUrl &url) {
             return !url.isLocalFile() || QFileInfo(url.toLocalFile()).isFile();
         });
     };
     if (selectedIndexes.size() > 1 && allSelectedAreFiles()) {
         auto *action = new QAction(i18n("Open Selected Files..."), this);
         action->setIcon(QIcon::fromTheme(QStringLiteral("document-open")));
-        connect(action, &QAction::triggered, this, [this, selectedIndexes]() {
-            for (const auto &index : selectedIndexes) {
-                const auto url = m_recentItemsModel->url(index);
-                if (url.isValid()) {
-                    m_viewManager->openUrl(url);
-                }
+        connect(action, &QAction::triggered, this, [this, selectedUrls]() {
+            for (const QUrl &url : selectedUrls) {
+                m_viewManager->openUrl(url);
             }
         });
         contextMenu.addAction(action);
@@ -282,18 +266,15 @@ void WelcomeView::onRecentItemsContextMenuRequested(const QPoint &pos)
 
     action = new QAction(i18n("&Remove"), this);
     action->setIcon(QIcon::fromTheme(QStringLiteral("edit-delete")));
-    connect(action, &QAction::triggered, this, [this, clickedUrl, selectedIndexes]() {
+    connect(action, &QAction::triggered, this, [this, clickedUrl, selectedUrls]() {
         KRecentFilesAction *recentFilesAction = m_viewManager->mainWindow()->recentFilesAction();
-        if (selectedIndexes.empty()) {
+        if (selectedUrls.isEmpty()) {
             if (clickedUrl.isValid()) {
                 recentFilesAction->removeUrl(clickedUrl);
             }
         } else {
-            for (const auto &index : selectedIndexes) {
-                const auto selectedUrl = m_recentItemsModel->url(index);
-                if (selectedUrl.isValid()) {
-                    recentFilesAction->removeUrl(selectedUrl);
-                }
+            for (const QUrl &url : selectedUrls) {
+                recentFilesAction->removeUrl(url);
             }
         }
     });

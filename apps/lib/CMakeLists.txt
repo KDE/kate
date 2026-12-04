@@ -187,7 +187,6 @@ target_sources(
     commitfilesview.cpp
 
     welcomeview/welcomeview.cpp
-    welcomeview/recentitemsmodel.cpp
     welcomeview/savedsessionsmodel.cpp
 
     jsonsettings.h

@@ -77,6 +77,7 @@ private Q_SLOTS:
     void testViewspaceWithWidgetDoesntCrashOnClose();
     void testDetachDoc();
     void testKwriteInSDIModeWithOpenMultipleUrls();
+    void testSDIModeDoesNotRestoreMinimizedWindow();
     void testTabbarContextMenu();
     void testTabbarContextMenu2();
     void testTabbarMiddleClick();

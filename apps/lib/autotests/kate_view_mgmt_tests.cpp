@@ -806,6 +806,42 @@ void KateViewManagementTests::testKwriteInSDIModeWithOpenMultipleUrls()
     }
 }
 
+void KateViewManagementTests::testSDIModeDoesNotRestoreMinimizedWindow()
+{
+    app->sessionManager()->sessionNew();
+    const auto mainWindows = app->mainWindows();
+    for (auto mw : mainWindows) {
+        if (mw != app->activeMainWindow()) {
+            delete mw->window();
+        }
+    }
+
+    TempConfigChanger changeSdiMode(app.get(), "SDI Mode", true);
+
+    KateMainWindow *mw = app->activeKateMainWindow();
+    QVERIFY(mw->viewManager()->m_sdiMode);
+    clearAllDocs(mw);
+    QCOMPARE(app->mainWindowsCount(), 1);
+
+    const QDir d = QDir::current();
+    const QUrl file1 = QUrl::fromLocalFile(d.absoluteFilePath(QStringLiteral("File1")));
+    const QUrl file2 = QUrl::fromLocalFile(d.absoluteFilePath(QStringLiteral("File2")));
+
+    app->openDocUrl(file1, QString(), false, /*activateView=*/false);
+    mw->showMinimized();
+    QVERIFY(mw->isMinimized());
+
+    app->openDocUrl(file2, QString(), false, /*activateView=*/false);
+    app->activate();
+
+    QCOMPARE(app->mainWindowsCount(), 2);
+    KateMainWindow *newWin = app->kateMainWindows().constLast();
+    QVERIFY(newWin != mw);
+    QVERIFY(mw->isMinimized());
+    QVERIFY(!newWin->isMinimized());
+    QCOMPARE(app->activeKateMainWindow(), newWin);
+}
+
 void KateViewManagementTests::testTabbarContextMenu()
 {
     QTemporaryFile f1;

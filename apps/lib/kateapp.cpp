@@ -865,13 +865,17 @@ KateMainWindow *KateApp::activeKateMainWindow()
         return nullptr;
     }
 
-    int n = m_mainWindows.indexOf(qApp->activeWindow());
-
-    if (n < 0) {
-        n = 0;
+    if (const qsizetype n = m_mainWindows.indexOf(qApp->activeWindow()); n >= 0 && !m_mainWindows[n]->isMinimized()) {
+        return m_mainWindows[n];
     }
 
-    return m_mainWindows[n];
+    for (qsizetype i = m_mainWindows.size() - 1; i >= 0; --i) {
+        if (!m_mainWindows[i]->isMinimized()) {
+            return m_mainWindows[i];
+        }
+    }
+
+    return m_mainWindows[0];
 }
 
 int KateApp::mainWindowsCount() const

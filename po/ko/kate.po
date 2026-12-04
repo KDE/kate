@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:12+0000\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
 "PO-Revision-Date: 2026-11-21 23:51+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -170,18 +170,20 @@ msgid " [read only]"
 msgstr " [읽기 전용]"
 
 #: lib/commitfilesview.cpp:475 lib/diagnostics/diagnosticview.cpp:553
-#: lib/filehistorywidget.cpp:645 lib/kateconfigplugindialogpage.cpp:109
+#: lib/filehistorywidget.cpp:645 lib/kateconfigdialog.cpp:519
+#: lib/kateconfigplugindialogpage.cpp:109
 #, kde-format
 msgid "Filter…"
 msgstr "필터…"
 
-#: lib/commitfilesview.cpp:500 lib/kateviewmanager.cpp:370
-#: lib/kateviewmanager.cpp:372
+#: lib/commitfilesview.cpp:500 lib/kateviewmanager.cpp:371
+#: lib/kateviewmanager.cpp:373
 #, kde-format
 msgid "Open File"
 msgstr "파일 열기"
 
 #: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:463
+#: lib/kateviewspace.cpp:1354
 #, kde-format
 msgid "Copy Location"
 msgstr "위치 복사"
@@ -256,7 +258,7 @@ msgid "&View"
 msgstr "보기(&V)"
 
 #. i18n: ectx: Menu (view-split)
-#: lib/data/kateui.rc:77 lib/kateviewspace.cpp:154
+#: lib/data/kateui.rc:77 lib/kateviewspace.cpp:155
 #, kde-format
 msgid "Split View"
 msgstr "나누어서 보기"
@@ -360,7 +362,7 @@ msgstr "진단 필터 지우기"
 msgid "Show Hover Info"
 msgstr "위에 있을 때 표시"
 
-#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:394
+#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:402
 #, kde-format
 msgid "Diagnostics"
 msgstr "진단"
@@ -381,13 +383,13 @@ msgctxt "@info:tooltip"
 msgid "Clear diagnostics"
 msgstr "진단 지우기"
 
-#: lib/diagnostics/diagnosticview.cpp:1237 lib/kateconfigdialog.cpp:167
+#: lib/diagnostics/diagnosticview.cpp:1237 lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Error"
 msgstr "오류"
 
-#: lib/diagnostics/diagnosticview.cpp:1241 lib/kateconfigdialog.cpp:167
-#: lib/kateconfigdialog.cpp:810
+#: lib/diagnostics/diagnosticview.cpp:1241 lib/kateconfigdialog.cpp:175
+#: lib/kateconfigdialog.cpp:952
 #, kde-format
 msgid "Warning"
 msgstr "경고"
@@ -458,17 +460,17 @@ msgstr "수리 표시"
 msgid "Change Style"
 msgstr "스타일 변경"
 
-#: lib/diff/diffeditor.cpp:205 lib/kateconfigdialog.cpp:374
+#: lib/diff/diffeditor.cpp:205 lib/kateconfigdialog.cpp:382
 #, kde-format
 msgid "Side By Side"
 msgstr "나란히 보기"
 
-#: lib/diff/diffeditor.cpp:208 lib/kateconfigdialog.cpp:375
+#: lib/diff/diffeditor.cpp:208 lib/kateconfigdialog.cpp:383
 #, kde-format
 msgid "Unified"
 msgstr "통합 형식"
 
-#: lib/diff/diffeditor.cpp:211 lib/kateconfigdialog.cpp:376
+#: lib/diff/diffeditor.cpp:211 lib/kateconfigdialog.cpp:384
 #, kde-format
 msgid "Raw"
 msgstr "원시"
@@ -533,7 +535,7 @@ msgstr ""
 "하십시오. 참조: https://git-scm.com/downloads"
 
 #: lib/diff/diffwidget.cpp:64 lib/diff/diffwidget.cpp:1306
-#: lib/kateconfigdialog.cpp:368
+#: lib/kateconfigdialog.cpp:376
 #, kde-format
 msgid "Diff"
 msgstr "차이점"
@@ -712,354 +714,354 @@ msgstr ""
 "에 노출될 수 있습니다. 편집기를 일반 사용자로 실행하십시오. 문서를 저장할 때 "
 "권한 상승이 필요하면 물어 볼 것입니다."
 
-#: lib/kateapp.cpp:387
+#: lib/kateapp.cpp:392
 #, kde-format
 msgid "Christoph Cullmann"
 msgstr "Christoph Cullmann"
 
-#: lib/kateapp.cpp:387
+#: lib/kateapp.cpp:392
 #, kde-format
 msgid "Maintainer"
 msgstr "관리자"
 
-#: lib/kateapp.cpp:388
+#: lib/kateapp.cpp:393
 #, kde-format
 msgid "Dominik Haumann"
 msgstr "Dominik Haumann"
 
-#: lib/kateapp.cpp:388 lib/kateapp.cpp:391 lib/kateapp.cpp:392
-#: lib/kateapp.cpp:393 lib/kateapp.cpp:394 lib/kateapp.cpp:400
+#: lib/kateapp.cpp:393 lib/kateapp.cpp:396 lib/kateapp.cpp:397
+#: lib/kateapp.cpp:398 lib/kateapp.cpp:399 lib/kateapp.cpp:405
 #, kde-format
 msgid "Core Developer"
 msgstr "핵심 개발자"
 
-#: lib/kateapp.cpp:389
+#: lib/kateapp.cpp:394
 #, kde-format
 msgid "Sven Brauch"
 msgstr "Sven Brauch"
 
-#: lib/kateapp.cpp:389 lib/kateapp.cpp:390 lib/kateapp.cpp:395
+#: lib/kateapp.cpp:394 lib/kateapp.cpp:395 lib/kateapp.cpp:400
 #, kde-format
 msgid "Developer"
 msgstr "개발자"
 
-#: lib/kateapp.cpp:390
+#: lib/kateapp.cpp:395
 #, kde-format
 msgid "Kåre Särs"
 msgstr "Kåre Särs"
 
-#: lib/kateapp.cpp:391
+#: lib/kateapp.cpp:396
 #, kde-format
 msgid "Waqar Ahmed"
 msgstr "Waqar Ahmed"
 
-#: lib/kateapp.cpp:392
+#: lib/kateapp.cpp:397
 #, kde-format
 msgid "Anders Lund"
 msgstr "Anders Lund"
 
-#: lib/kateapp.cpp:393
+#: lib/kateapp.cpp:398
 #, kde-format
 msgid "Joseph Wenninger"
 msgstr "Joseph Wenninger"
 
-#: lib/kateapp.cpp:394
+#: lib/kateapp.cpp:399
 #, kde-format
 msgid "Hamish Rodda"
 msgstr "Hamish Rodda"
 
-#: lib/kateapp.cpp:395
+#: lib/kateapp.cpp:400
 #, kde-format
 msgid "Alexander Neundorf"
 msgstr "Alexander Neundorf"
 
-#: lib/kateapp.cpp:396
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "Waldo Bastian"
 msgstr "Waldo Bastian"
 
-#: lib/kateapp.cpp:396
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "The cool buffersystem"
 msgstr "괜찮은 버퍼 시스템"
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "Charles Samuels"
 msgstr "Charles Samuels"
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "The Editing Commands"
 msgstr "편집 명령"
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "Matt Newell"
 msgstr "Matt Newell"
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "Testing, ..."
 msgstr "테스트, ..."
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Michael Bartl"
 msgstr "Michael Bartl"
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Former Core Developer"
 msgstr "예전 핵심 개발자"
 
-#: lib/kateapp.cpp:400
+#: lib/kateapp.cpp:405
 #, kde-format
 msgid "Michael McCallum"
 msgstr "Michael McCallum"
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "Jochen Wilhemly"
 msgstr "Jochen Wilhemly"
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "KWrite Author"
 msgstr "KWrite 작성자"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "Michael Koch"
 msgstr "Michael Koch"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "KWrite port to KParts"
 msgstr "KWrite KParts 포팅"
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "Christian Gebauer"
 msgstr "Christian Gebauer"
 
-#: lib/kateapp.cpp:404
+#: lib/kateapp.cpp:409
 #, kde-format
 msgid "Simon Hausmann"
 msgstr "Simon Hausmann"
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:410
 #, kde-format
 msgid "Glen Parker"
 msgstr "Glen Parker"
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:410
 #, kde-format
 msgid "KWrite Undo History, Kspell integration"
 msgstr "KWrite 실행 취소 역사, Kspell 통합"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:411
 #, kde-format
 msgid "Scott Manson"
 msgstr "Scott Manson"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:411
 #, kde-format
 msgid "KWrite XML Syntax highlighting support"
 msgstr "KWrite XML 구문 강조 지원"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:412
 #, kde-format
 msgid "John Firebaugh"
 msgstr "John Firebaugh"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:412
 #, kde-format
 msgid "Patches and more"
 msgstr "패치와 그 밖에 여러가지"
 
-#: lib/kateapp.cpp:408
+#: lib/kateapp.cpp:413
 #, kde-format
 msgid "Pablo Martín"
 msgstr "Pablo Martín"
 
-#: lib/kateapp.cpp:409
+#: lib/kateapp.cpp:414
 #, kde-format
 msgid "Python Plugin Developer"
 msgstr "파이썬 플러그인 개발자"
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:417
 #, kde-format
 msgid "Gerald Senarclens de Grancy"
 msgstr "Gerald Senarclens de Grancy"
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:417
 #, kde-format
 msgid "QA and Scripting"
 msgstr "QA 및 스크립팅"
 
-#: lib/kateapp.cpp:415
+#: lib/kateapp.cpp:420
 #, kde-format
 msgid "Tyson Tan"
 msgstr "Tyson Tan"
 
-#: lib/kateapp.cpp:416
+#: lib/kateapp.cpp:421
 #, kde-format
 msgid "Designer of Kate's mascot 'Kate the Cyber Woodpecker'"
 msgstr "Kate의 마스코트 'Kate 사이버 딱따구리' 제작자"
 
-#: lib/kateapp.cpp:419
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Matteo Merli"
 msgstr "Matteo Merli"
 
-#: lib/kateapp.cpp:419
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Highlighting for RPM Spec-Files, Perl, Diff and more"
 msgstr "RPM Spec 파일, 펄, Diff 등 구문 강조"
 
-#: lib/kateapp.cpp:420
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Rocky Scaletta"
 msgstr "Rocky Scaletta"
 
-#: lib/kateapp.cpp:420
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Highlighting for VHDL"
 msgstr "VHDL 구문 강조"
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Yury Lebedev"
 msgstr "Yury Lebedev"
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Highlighting for SQL"
 msgstr "SQL 구문 강조"
 
-#: lib/kateapp.cpp:422
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Chris Ross"
 msgstr "Chris Ross"
 
-#: lib/kateapp.cpp:422
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Highlighting for Ferite"
 msgstr "Ferite 구문 강조"
 
-#: lib/kateapp.cpp:423
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Nick Roux"
 msgstr "Nick Roux"
 
-#: lib/kateapp.cpp:423
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Highlighting for ILERPG"
 msgstr "ILERPG 구문 강조"
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Carsten Niehaus"
 msgstr "Carsten Niehaus"
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Highlighting for LaTeX"
 msgstr "LaTeX 구문 강조"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Per Wigren"
 msgstr "Per Wigren"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Highlighting for Makefiles, Python"
 msgstr "파이썬, Makefile 구문 강조"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Jan Fritz"
 msgstr "Jan Fritz"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Highlighting for Python"
 msgstr "파이썬 구문 강조"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:432
 #, kde-format
 msgid "Daniel Naber"
 msgstr "Daniel Naber"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:433
 #, kde-format
 msgid "Roland Pabel"
 msgstr "Roland Pabel"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:433
 #, kde-format
 msgid "Highlighting for Scheme"
 msgstr "스킴 구문 강조"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:434
 #, kde-format
 msgid "Cristi Dumitrescu"
 msgstr "Cristi Dumitrescu"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:434
 #, kde-format
 msgid "PHP Keyword/Datatype list"
 msgstr "PHP 키워드/자료형 목록"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:435
 #, kde-format
 msgid "Carsten Pfeiffer"
 msgstr "Carsten Pfeiffer"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:435
 #, kde-format
 msgid "Very nice help"
 msgstr "매우 좋은 도움말"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:436
 #, kde-format
 msgid "All people who have contributed and I have forgotten to mention"
 msgstr "여기에 언급하지 않았지만 기여를 해 준 많은 좋은 사람"
 
-#: lib/kateapp.cpp:602
+#: lib/kateapp.cpp:607
 #, kde-format
 msgid "Folders can only be opened when the projects plugin is enabled"
 msgstr "프로젝트 플러그인이 활성화되어 있어야만 폴더를 열 수 있음"
 
-#: lib/kateapp.cpp:695
+#: lib/kateapp.cpp:700
 #, kde-format
 msgid ""
 "The file '%1' could not be opened: it is not a normal file, it is a folder."
 msgstr "파일 '%1'을(를) 열 수 없습니다: 일반적인 파일이 아닌 폴더입니다."
 
-#: lib/kateconfigdialog.cpp:57
+#: lib/kateconfigdialog.cpp:64
 #, kde-format
 msgid "Configure"
 msgstr "설정"
 
-#: lib/kateconfigdialog.cpp:113
+#: lib/kateconfigdialog.cpp:121
 #, kde-format
 msgid "Behavior"
 msgstr "행동"
 
-#: lib/kateconfigdialog.cpp:115
+#: lib/kateconfigdialog.cpp:123
 #, kde-format
 msgid "Behavior Options"
 msgstr "행동 옵션"
 
-#: lib/kateconfigdialog.cpp:122
+#: lib/kateconfigdialog.cpp:130
 #, kde-format
 msgid "PATH"
 msgstr "PATH"
 
-#: lib/kateconfigdialog.cpp:128
+#: lib/kateconfigdialog.cpp:136
 #, kde-format
 msgid ""
 "List of %1 separated directories where Kate will look for programs to run. "
@@ -1070,17 +1072,17 @@ msgstr ""
 "다. 해당 디렉터리는 PATH 환경 변수보다 우선 순위를 가집니다. 예: '/home/USER/"
 "myapps/bin/:/home/USER/.local/bin'"
 
-#: lib/kateconfigdialog.cpp:144
+#: lib/kateconfigdialog.cpp:152
 #, kde-format
 msgid "&Behavior"
 msgstr "행동(&B)"
 
-#: lib/kateconfigdialog.cpp:149
+#: lib/kateconfigdialog.cpp:157
 #, kde-format
 msgid "Open each document in its own window"
 msgstr "각각 문서를 개별 창으로 열기"
 
-#: lib/kateconfigdialog.cpp:152
+#: lib/kateconfigdialog.cpp:160
 #, kde-format
 msgid ""
 "If enabled, each document will be opened in its own window. If not enabled, "
@@ -1089,43 +1091,43 @@ msgstr ""
 "이 옵션을 사용하면 각각 문서를 개별 창으로 엽니다. 이 옵션을 사용하지 않으면 "
 "각각 문서를 현재 창에 새 탭으로 엽니다."
 
-#: lib/kateconfigdialog.cpp:162
+#: lib/kateconfigdialog.cpp:170
 #, kde-format
 msgid "&Switch to output view upon message type:"
 msgstr "메시지 형식에 따라서 출력 보기로 전환(&S):"
 
-#: lib/kateconfigdialog.cpp:167
+#: lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Never"
 msgstr "하지 않음"
 
-#: lib/kateconfigdialog.cpp:167
+#: lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Info"
 msgstr "정보"
 
-#: lib/kateconfigdialog.cpp:167
+#: lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Log"
 msgstr "로그"
 
-#: lib/kateconfigdialog.cpp:173
+#: lib/kateconfigdialog.cpp:181
 #, kde-format
 msgid "&Limit output view history:"
 msgstr "출력 보기 과거 기록 크기 제한(&L):"
 
-#: lib/kateconfigdialog.cpp:179 lib/kateconfigdialog.cpp:250
-#: lib/kateconfigdialog.cpp:402
+#: lib/kateconfigdialog.cpp:187 lib/kateconfigdialog.cpp:258
+#: lib/kateconfigdialog.cpp:410
 #, kde-format
 msgid "Unlimited"
 msgstr "무제한"
 
-#: lib/kateconfigdialog.cpp:186
+#: lib/kateconfigdialog.cpp:194
 #, kde-format
 msgid "Use a separate &dialog for handling externally modified files"
 msgstr "외부에서 수정된 파일을 처리할 때 별도의 대화 상자 사용(&D)"
 
-#: lib/kateconfigdialog.cpp:189
+#: lib/kateconfigdialog.cpp:197
 #, kde-format
 msgid ""
 "If enabled, a modal dialog will be used to show all of the modified files. "
@@ -1136,28 +1138,28 @@ msgstr ""
 "지 않으면 해당 파일 보기로 전환할 때마다 수정된 파일별로 취할 동작을 물어 봅"
 "니다."
 
-#: lib/kateconfigdialog.cpp:194
+#: lib/kateconfigdialog.cpp:202
 #, kde-format
 msgid "Output timestamps with date"
 msgstr "날짜를 포함하여 타임스탬프 출력"
 
-#: lib/kateconfigdialog.cpp:196
+#: lib/kateconfigdialog.cpp:204
 #, kde-format
 msgid ""
 "When enabled, the output line timestamp headers will be prefixed with date."
 msgstr "이 옵션을 사용하면 출력 줄 타임스탬프 헤더에 날짜를 추가합니다."
 
-#: lib/kateconfigdialog.cpp:204
+#: lib/kateconfigdialog.cpp:212
 #, kde-format
 msgid "&Sidebars"
 msgstr "사이드바(&S)"
 
-#: lib/kateconfigdialog.cpp:207
+#: lib/kateconfigdialog.cpp:215
 #, kde-format
 msgid "Sync section size with tab positions"
 msgstr "탭 위치와 구역 크기 동기화"
 
-#: lib/kateconfigdialog.cpp:210
+#: lib/kateconfigdialog.cpp:218
 #, kde-format
 msgid ""
 "When enabled the section size will be determined by the position of the "
@@ -1167,27 +1169,27 @@ msgstr ""
 "이 옵션을 사용하면 구역 크기를 탭 위치에 따라서 결정합니다.\n"
 "이 옵션은 아래쪽 사이드바에는 영향을 주지 않습니다."
 
-#: lib/kateconfigdialog.cpp:215
+#: lib/kateconfigdialog.cpp:223
 #, kde-format
 msgid "Show text for left and right sidebar buttons"
 msgstr "왼쪽과 오른쪽 사이드바 단추 텍스트 표시"
 
-#: lib/kateconfigdialog.cpp:220
+#: lib/kateconfigdialog.cpp:228
 #, kde-format
 msgid "Icon size for left and right sidebar buttons:"
 msgstr "왼쪽과 오른쪽 사이드바 단추 아이콘 크기:"
 
-#: lib/kateconfigdialog.cpp:240
+#: lib/kateconfigdialog.cpp:248
 #, kde-format
 msgid "&Tabs"
 msgstr "탭(&T)"
 
-#: lib/kateconfigdialog.cpp:244
+#: lib/kateconfigdialog.cpp:252
 #, kde-format
 msgid "&Limit number of tabs:"
 msgstr "최대 탭 개수 제한(&L):"
 
-#: lib/kateconfigdialog.cpp:255
+#: lib/kateconfigdialog.cpp:263
 #, kde-format
 msgid ""
 "A high limit can increase the window size, please enable 'Allow tab "
@@ -1196,94 +1198,94 @@ msgstr ""
 "제한을 높이면 창 크기를 증가시킬 수 있으며, \"탭 스크롤 허용\"을 선택하면 방"
 "지할 수 있습니다. 무제한 탭은 항상 스크롤 가능합니다."
 
-#: lib/kateconfigdialog.cpp:259
+#: lib/kateconfigdialog.cpp:267
 #, kde-format
 msgid "&Auto hide tabs"
 msgstr "자동으로 탭 숨기기(&A)"
 
-#: lib/kateconfigdialog.cpp:261
+#: lib/kateconfigdialog.cpp:269
 #, kde-format
 msgid "When checked tabs will be hidden if only one document is open."
 msgstr "이 옵션을 선택하면 문서 한 개만 열려 있을 때 탭을 숨깁니다."
 
-#: lib/kateconfigdialog.cpp:265
+#: lib/kateconfigdialog.cpp:273
 #, kde-format
 msgid "&Show close button"
 msgstr "닫기 단추 표시(&S)"
 
-#: lib/kateconfigdialog.cpp:267
+#: lib/kateconfigdialog.cpp:275
 #, kde-format
 msgid "When checked each tab will display a close button."
 msgstr "이 옵션을 사용하면 각각 탭에 닫기 단추를 표시합니다."
 
-#: lib/kateconfigdialog.cpp:271
+#: lib/kateconfigdialog.cpp:279
 #, kde-format
 msgid "&Expand tabs"
 msgstr "탭 확장(&E)"
 
-#: lib/kateconfigdialog.cpp:273
+#: lib/kateconfigdialog.cpp:281
 #, kde-format
 msgid "When checked tabs take as much size as possible."
 msgstr "이 옵션을 선택하면 탭의 크기를 최대로 늘립니다."
 
-#: lib/kateconfigdialog.cpp:277
+#: lib/kateconfigdialog.cpp:285
 #, kde-format
 msgid "&Double click opens a new document"
 msgstr "두 번 클릭해서 새로운 문서 열기(&D)"
 
-#: lib/kateconfigdialog.cpp:279
+#: lib/kateconfigdialog.cpp:287
 #, kde-format
 msgid "When checked double click opens a new document."
 msgstr "이 옵션을 사용하면 두 번 클릭할 때 새 문서를 엽니다."
 
-#: lib/kateconfigdialog.cpp:283
+#: lib/kateconfigdialog.cpp:291
 #, kde-format
 msgid "&Middle click closes a document"
 msgstr "가운데 단추로 클릭할 때 문서 닫기(&M)"
 
-#: lib/kateconfigdialog.cpp:285
+#: lib/kateconfigdialog.cpp:293
 #, kde-format
 msgid "When checked middle click closes a document."
 msgstr "이 옵션을 사용하면 가운데 단추로 클릭할 때 문서를 닫습니다."
 
-#: lib/kateconfigdialog.cpp:289
+#: lib/kateconfigdialog.cpp:297
 #, kde-format
 msgid "Allow tab scrolling"
 msgstr "탭 스크롤 허용"
 
-#: lib/kateconfigdialog.cpp:291
+#: lib/kateconfigdialog.cpp:299
 #, kde-format
 msgid ""
 "When checked this will allow scrolling in tab bar when number of tabs is "
 "large."
 msgstr "이 옵션을 사용하면 탭 표시줄에 열린 탭이 많을 때 스크롤을 허용합니다."
 
-#: lib/kateconfigdialog.cpp:295
+#: lib/kateconfigdialog.cpp:303
 #, kde-format
 msgid "Elide tab text"
 msgstr "탭 텍스트 중간 생략"
 
-#: lib/kateconfigdialog.cpp:297
+#: lib/kateconfigdialog.cpp:305
 #, kde-format
 msgid "When checked tab text might be elided if it is too long."
 msgstr "이 옵션을 선택하면 탭 텍스트가 너무 길 때 중간을 생략합니다."
 
-#: lib/kateconfigdialog.cpp:301
+#: lib/kateconfigdialog.cpp:309
 #, kde-format
 msgid "Open new tabs to the right of the current tab"
 msgstr "현재 탭 오른쪽에 새 탭 열기"
 
-#: lib/kateconfigdialog.cpp:303
+#: lib/kateconfigdialog.cpp:311
 #, kde-format
 msgid "If unchecked the new tab will open at the end."
 msgstr "이 옵션을 사용하지 않으면 새 탭을 맨 끝에 엽니다."
 
-#: lib/kateconfigdialog.cpp:314
+#: lib/kateconfigdialog.cpp:322
 #, kde-format
 msgid "Allow cycling through tabs"
 msgstr "탭 목록 순환 허용"
 
-#: lib/kateconfigdialog.cpp:316
+#: lib/kateconfigdialog.cpp:324
 #, kde-format
 msgctxt "If 'Allow cycling through tabs' is disabled."
 msgid ""
@@ -1293,150 +1295,172 @@ msgstr ""
 "이 옵션을 사용하지 않으면 탭 목록 끝에서 '%1'/'%2' 동작 실행 시 첫/마지막 탭"
 "으로 이동하지 않습니다."
 
-#: lib/kateconfigdialog.cpp:339
+#: lib/kateconfigdialog.cpp:347
 #, kde-format
 msgid "&Mouse"
 msgstr "마우스(&M)"
 
-#: lib/kateconfigdialog.cpp:344
+#: lib/kateconfigdialog.cpp:352
 #, kde-format
 msgid "&Backward button pressed:"
 msgstr "뒤로 단추를 눌렀을 때(&B):"
 
-#: lib/kateconfigdialog.cpp:349
+#: lib/kateconfigdialog.cpp:357
 #, kde-format
 msgid "Previous tab"
 msgstr "이전 탭"
 
-#: lib/kateconfigdialog.cpp:349
+#: lib/kateconfigdialog.cpp:357
 #, kde-format
 msgid "History back"
 msgstr "과거 기록 뒤로"
 
-#: lib/kateconfigdialog.cpp:355
+#: lib/kateconfigdialog.cpp:363
 #, kde-format
 msgid "&Forward button pressed:"
 msgstr "앞으로 단추를 눌렀을 때(&F):"
 
-#: lib/kateconfigdialog.cpp:360
+#: lib/kateconfigdialog.cpp:368
 #, kde-format
 msgid "Next tab"
 msgstr "다음 탭"
 
-#: lib/kateconfigdialog.cpp:360
+#: lib/kateconfigdialog.cpp:368
 #, kde-format
 msgid "History forward"
 msgstr "과거 기록 앞으로"
 
-#: lib/kateconfigdialog.cpp:377
+#: lib/kateconfigdialog.cpp:385
 #, kde-format
 msgid "Diff Style:"
 msgstr "Diff 스타일:"
 
-#: lib/kateconfigdialog.cpp:384
+#: lib/kateconfigdialog.cpp:392
 #, kde-format
 msgid "Navigation Bar"
 msgstr "탐색 표시줄"
 
-#: lib/kateconfigdialog.cpp:389
+#: lib/kateconfigdialog.cpp:397
 #, kde-format
 msgid "Show current symbol in navigation bar"
 msgstr "탐색 표시줄에 현재 기호 표시"
 
-#: lib/kateconfigdialog.cpp:399
+#: lib/kateconfigdialog.cpp:407
 #, kde-format
 msgid "Diagnostics limit:"
 msgstr "진단 제한:"
 
-#: lib/kateconfigdialog.cpp:404
+#: lib/kateconfigdialog.cpp:412
 #, kde-format
 msgid "Max number of diagnostics allowed in the Diagnostics toolview."
 msgstr "진단 도구 보기에 표시할 최대 진단 개수입니다."
 
-#: lib/kateconfigdialog.cpp:409
+#: lib/kateconfigdialog.cpp:417
 #, kde-format
 msgid "Show diagnostic messages at the end of the line"
 msgstr "줄 끝에 진단 메시지 표시"
 
-#: lib/kateconfigdialog.cpp:411
+#: lib/kateconfigdialog.cpp:419
 #, kde-format
 msgid ""
 "Show the message of the most severe diagnostic of a line after its text."
 msgstr "각 줄의 가장 우선 순위가 높은 진단 메시지를 텍스트 뒤에 표시합니다."
 
-#: lib/kateconfigdialog.cpp:415 lib/texthint/hintview.cpp:25
+#: lib/kateconfigdialog.cpp:423 lib/texthint/hintview.cpp:25
 #, kde-format
 msgid "Context"
 msgstr "문맥"
 
-#: lib/kateconfigdialog.cpp:420
+#: lib/kateconfigdialog.cpp:428
 #, kde-format
 msgid "Enable tool view"
 msgstr "도구 보기 활성화"
 
-#: lib/kateconfigdialog.cpp:422
+#: lib/kateconfigdialog.cpp:430
 #, kde-format
 msgid ""
 "A tool view to display context associated with the current cursor position "
 "(LSP hints, diagnostics)"
 msgstr "현재 커서 위치와 연관된 문맥 정보를 표시하는 도구 보기(LSP 힌트, 진단)"
 
-#: lib/kateconfigdialog.cpp:437
+#: lib/kateconfigdialog.cpp:442 lib/kateconfigdialog.cpp:444
+#, fuzzy, kde-format
+#| msgid "Context"
+msgid "Context Menus"
+msgstr "문맥"
+
+#: lib/kateconfigdialog.cpp:452
+#, kde-format
+msgid "Select which entries should be shown in the context menus:"
+msgstr ""
+
+#: lib/kateconfigdialog.cpp:485
+#, fuzzy, kde-format
+#| msgid "&Edit"
+msgid "Editor"
+msgstr "편집(&E)"
+
+#: lib/kateconfigdialog.cpp:499
+#, kde-format
+msgid "Open a document to configure the entries of this menu."
+msgstr ""
+
+#: lib/kateconfigdialog.cpp:547
 #, kde-format
 msgid "Session"
 msgstr "세션"
 
-#: lib/kateconfigdialog.cpp:439
+#: lib/kateconfigdialog.cpp:549
 #, kde-format
 msgid "Session Management"
 msgstr "세션 관리"
 
-#: lib/kateconfigdialog.cpp:451
+#: lib/kateconfigdialog.cpp:561
 #, kde-format
 msgctxt "The special case of 'Delete unused meta-information after'"
 msgid "(never)"
 msgstr "(하지 않음)"
 
-#: lib/kateconfigdialog.cpp:453
+#: lib/kateconfigdialog.cpp:563
 #, kde-format
 msgctxt "The suffix of 'Delete unused meta-information after'"
 msgid "%v day"
 msgid_plural "%v days"
 msgstr[0] "%v일"
 
-#: lib/kateconfigdialog.cpp:483
+#: lib/kateconfigdialog.cpp:593
 #, kde-format
 msgid ""
 "When a window is closed the documents opened only in this window are closed "
 "as well."
 msgstr "창을 닫을 때 이 창에만 열려 있는 문서도 같이 닫힙니다."
 
-#: lib/kateconfigdialog.cpp:518
+#: lib/kateconfigdialog.cpp:628
 #, kde-format
 msgid "Plugins"
 msgstr "플러그인"
 
-#: lib/kateconfigdialog.cpp:520
+#: lib/kateconfigdialog.cpp:630
 #, kde-format
 msgid "Plugin Manager"
 msgstr "플러그인 관리자"
 
-#: lib/kateconfigdialog.cpp:538 lib/kateconfigdialog.cpp:540
+#: lib/kateconfigdialog.cpp:648 lib/kateconfigdialog.cpp:650
 #, kde-format
 msgid "User Feedback"
 msgstr "사용자 피드백"
 
-#: lib/kateconfigdialog.cpp:733
+#: lib/kateconfigdialog.cpp:875
 #, kde-format
 msgid "Bad PATH value"
 msgstr "잘못된 PATH 값"
 
-#: lib/kateconfigdialog.cpp:733
+#: lib/kateconfigdialog.cpp:875
 #, kde-format
 msgid "The path '%1' doesn't exist"
 msgstr "경로 '%1'이(가) 없음"
 
-#: lib/kateconfigdialog.cpp:809
+#: lib/kateconfigdialog.cpp:951
 #, kde-format
 msgid ""
 "You have unsaved changes. Do you want to apply the changes or discard them?"
@@ -1686,7 +1710,7 @@ msgstr "삭제"
 msgid "Deletes the file belonging to the current document."
 msgstr "현재 문서에 해당하는 파일을 삭제합니다."
 
-#: lib/katemainwindow.cpp:509
+#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1357
 #, kde-format
 msgid "Properties"
 msgstr "속성"
@@ -1863,12 +1887,12 @@ msgstr "활성 문서 고정/고정 해제"
 msgid "Open Next Pinned Document"
 msgstr "다음 고정된 문서 열기"
 
-#: lib/katemainwindow.cpp:682 lib/kateviewspace.cpp:72
+#: lib/katemainwindow.cpp:682 lib/kateviewspace.cpp:73
 #, kde-format
 msgid "Go to Previous Location"
 msgstr "이전 위치로 이동"
 
-#: lib/katemainwindow.cpp:691 lib/kateviewspace.cpp:84
+#: lib/katemainwindow.cpp:691 lib/kateviewspace.cpp:85
 #, kde-format
 msgid "Go to Next Location"
 msgstr "다음 위치로 이동"
@@ -2306,32 +2330,32 @@ msgctxt "@menu:action"
 msgid "Copy Item"
 msgstr "항목 복사"
 
-#: lib/kateviewmanager.cpp:151
+#: lib/kateviewmanager.cpp:152
 #, kde-format
 msgid "Split Ve&rtical"
 msgstr "세로로 분할(&R)"
 
-#: lib/kateviewmanager.cpp:155
+#: lib/kateviewmanager.cpp:156
 #, kde-format
 msgid "Split the currently active view vertically into two views."
 msgstr "현재 활성 보기를 세로로 두 개로 나눕니다."
 
-#: lib/kateviewmanager.cpp:159
+#: lib/kateviewmanager.cpp:160
 #, kde-format
 msgid "Split &Horizontal"
 msgstr "가로로 분할(&H)"
 
-#: lib/kateviewmanager.cpp:163
+#: lib/kateviewmanager.cpp:164
 #, kde-format
 msgid "Split the currently active view horizontally into two views."
 msgstr "현재 활성 보기를 가로로 두 개로 나눕니다."
 
-#: lib/kateviewmanager.cpp:167
+#: lib/kateviewmanager.cpp:168
 #, kde-format
 msgid "Move Document to New Vertical Split"
 msgstr "문서를 새로운 세로 분할로 이동"
 
-#: lib/kateviewmanager.cpp:171
+#: lib/kateviewmanager.cpp:172
 #, kde-format
 msgid ""
 "Split the currently active view vertically into two views and move the "
@@ -2340,12 +2364,12 @@ msgstr ""
 "현재 활성 보기를 세로로 두 개로 나누고 현재 활성화된 문서를 오른쪽 보기로 이"
 "동합니다."
 
-#: lib/kateviewmanager.cpp:176
+#: lib/kateviewmanager.cpp:177
 #, kde-format
 msgid "Move Document to New Horizontal Split"
 msgstr "문서를 새로운 가로 분할로 이동"
 
-#: lib/kateviewmanager.cpp:180
+#: lib/kateviewmanager.cpp:181
 #, kde-format
 msgid ""
 "Split the currently active view horizontally into two views and move the "
@@ -2354,188 +2378,188 @@ msgstr ""
 "현재 활성 보기를 가로로 두 개로 나누고 현재 활성화된 문서를 아래쪽 보기로 이"
 "동합니다."
 
-#: lib/kateviewmanager.cpp:185
+#: lib/kateviewmanager.cpp:186
 #, kde-format
 msgid "Cl&ose Current View"
 msgstr "현재 보기 닫기(&O)"
 
-#: lib/kateviewmanager.cpp:189
+#: lib/kateviewmanager.cpp:190
 #, kde-format
 msgid "Close the currently active split view"
 msgstr "현재 활성화된 나뉜 보기 닫기"
 
-#: lib/kateviewmanager.cpp:193
+#: lib/kateviewmanager.cpp:194
 #, kde-format
 msgid "Close Inactive Views"
 msgstr "비활성 보기 닫기"
 
-#: lib/kateviewmanager.cpp:196
+#: lib/kateviewmanager.cpp:197
 #, kde-format
 msgid "Close every view but the active one"
 msgstr "현재 활성 보기를 제외한 보기 닫기"
 
-#: lib/kateviewmanager.cpp:200
+#: lib/kateviewmanager.cpp:201
 #, kde-format
 msgid "Hide Inactive Views"
 msgstr "비활성 보기 닫기"
 
-#: lib/kateviewmanager.cpp:204
+#: lib/kateviewmanager.cpp:205
 #, kde-format
 msgid "Hide every view but the active one"
 msgstr "현재 활성 보기를 제외한 보기 닫기"
 
-#: lib/kateviewmanager.cpp:207
+#: lib/kateviewmanager.cpp:208
 #, kde-format
 msgid "Toggle Orientation"
 msgstr "방향 전환"
 
-#: lib/kateviewmanager.cpp:210
+#: lib/kateviewmanager.cpp:211
 #, kde-format
 msgid "Toggles the orientation of the current split view"
 msgstr "현재 분할 보기 방향 전환"
 
-#: lib/kateviewmanager.cpp:213
+#: lib/kateviewmanager.cpp:214
 #, kde-format
 msgid "Next Split View"
 msgstr "다음 분할 보기로 이동"
 
-#: lib/kateviewmanager.cpp:218
+#: lib/kateviewmanager.cpp:219
 #, kde-format
 msgid "Make the next split view the active one."
 msgstr "다음 분할 보기를 활성화합니다."
 
-#: lib/kateviewmanager.cpp:221
+#: lib/kateviewmanager.cpp:222
 #, kde-format
 msgid "Previous Split View"
 msgstr "이전 분할 보기로 이동"
 
-#: lib/kateviewmanager.cpp:226
+#: lib/kateviewmanager.cpp:227
 #, kde-format
 msgid "Make the previous split view the active one."
 msgstr "이전 분할 보기를 활성화합니다."
 
-#: lib/kateviewmanager.cpp:229
+#: lib/kateviewmanager.cpp:230
 #, kde-format
 msgid "Left Split View"
 msgstr "왼쪽으로 보기 분할"
 
-#: lib/kateviewmanager.cpp:234
+#: lib/kateviewmanager.cpp:235
 #, kde-format
 msgid "Make the split view intuitively on the left the active one."
 msgstr "현재 보기 왼쪽에 분할된 보기를 생성합니다."
 
-#: lib/kateviewmanager.cpp:237
+#: lib/kateviewmanager.cpp:238
 #, kde-format
 msgid "Right Split View"
 msgstr "오른쪽으로 보기 분할"
 
-#: lib/kateviewmanager.cpp:242
+#: lib/kateviewmanager.cpp:243
 #, kde-format
 msgid "Make the split view intuitively on the right the active one."
 msgstr "현재 보기 오른쪽에 분할된 보기를 생성합니다."
 
-#: lib/kateviewmanager.cpp:245
+#: lib/kateviewmanager.cpp:246
 #, kde-format
 msgid "Upward Split View"
 msgstr "위쪽으로 보기 분할"
 
-#: lib/kateviewmanager.cpp:250
+#: lib/kateviewmanager.cpp:251
 #, kde-format
 msgid "Make the split view intuitively upward the active one."
 msgstr "현재 보기 위쪽에 분할된 보기를 생성합니다."
 
-#: lib/kateviewmanager.cpp:253
+#: lib/kateviewmanager.cpp:254
 #, kde-format
 msgid "Downward Split View"
 msgstr "아래쪽으로 보기 분할"
 
-#: lib/kateviewmanager.cpp:258
+#: lib/kateviewmanager.cpp:259
 #, kde-format
 msgid "Make the split view intuitively downward the active one."
 msgstr "현재 보기 아래쪽에 분할된 보기를 생성합니다."
 
-#: lib/kateviewmanager.cpp:261
+#: lib/kateviewmanager.cpp:262
 #, kde-format
 msgid "Move Splitter Right"
 msgstr "구분자 오른쪽으로 이동"
 
-#: lib/kateviewmanager.cpp:264
+#: lib/kateviewmanager.cpp:265
 #, kde-format
 msgid "Move the splitter of the current view to the right"
 msgstr "현재 보기의 구분자를 오른쪽으로 이동"
 
-#: lib/kateviewmanager.cpp:267
+#: lib/kateviewmanager.cpp:268
 #, kde-format
 msgid "Move Splitter Left"
 msgstr "구분자 왼쪽으로 이동"
 
-#: lib/kateviewmanager.cpp:270
+#: lib/kateviewmanager.cpp:271
 #, kde-format
 msgid "Move the splitter of the current view to the left"
 msgstr "현재 보기의 구분자를 왼쪽으로 이동"
 
-#: lib/kateviewmanager.cpp:273
+#: lib/kateviewmanager.cpp:274
 #, kde-format
 msgid "Move Splitter Up"
 msgstr "구분자 위로 이동"
 
-#: lib/kateviewmanager.cpp:276
+#: lib/kateviewmanager.cpp:277
 #, kde-format
 msgid "Move the splitter of the current view up"
 msgstr "현재 보기의 구분자를 위로 이동"
 
-#: lib/kateviewmanager.cpp:279
+#: lib/kateviewmanager.cpp:280
 #, kde-format
 msgid "Move Splitter Down"
 msgstr "구분자 아래로 이동"
 
-#: lib/kateviewmanager.cpp:282
+#: lib/kateviewmanager.cpp:283
 #, kde-format
 msgid "Move the splitter of the current view down"
 msgstr "현재 보기의 구분자를 아래로 이동"
 
-#: lib/kateviewmanager.cpp:285
+#: lib/kateviewmanager.cpp:286
 #, kde-format
 msgid "Focus Navigation Bar"
 msgstr "탐색 표시줄에 포커스 맞추기"
 
-#: lib/kateviewmanager.cpp:286
+#: lib/kateviewmanager.cpp:287
 #, kde-format
 msgid "Focus the navigation bar"
 msgstr "탐색 표시줄에 포커스 맞추기"
 
-#: lib/kateviewmanager.cpp:293
+#: lib/kateviewmanager.cpp:294
 #, kde-format
 msgid "Welcome Page"
 msgstr "환영 페이지"
 
-#: lib/kateviewmanager.cpp:298
+#: lib/kateviewmanager.cpp:299
 #, kde-format
 msgid "Show the welcome page"
 msgstr "환영 페이지 표시"
 
-#: lib/kateviewmanager.cpp:304
+#: lib/kateviewmanager.cpp:305
 #, kde-format
 msgid "Toggle Scroll Synchronization"
 msgstr "스크롤 동기화 전환"
 
-#: lib/kateviewmanager.cpp:305
+#: lib/kateviewmanager.cpp:306
 #, kde-format
 msgid "Toggle scroll synchronization for the current view"
 msgstr "현재 보기의 스크롤 동기화 전환"
 
-#: lib/kateviewmanager.cpp:315
+#: lib/kateviewmanager.cpp:316
 #, kde-format
 msgid "Detach Active Document"
 msgstr "활성 문서 떼내기"
 
-#: lib/kateviewmanager.cpp:316
+#: lib/kateviewmanager.cpp:317
 #, kde-format
 msgid ""
 "Opens the active document in a new window and closes it in the current window"
 msgstr "활성화된 문서를 새 창으로 열고 현재 창에 열린 문서 닫기"
 
-#: lib/kateviewmanager.cpp:391
+#: lib/kateviewmanager.cpp:392
 #, kde-format
 msgid ""
 "<p>You are attempting to open one or more large files:</p><ul>%1</ul><p>Do "
@@ -2546,78 +2570,78 @@ msgstr ""
 "겠습니까?</p><p><strong>큰 파일을 열 때 Kate가 응답하지 않을 수도 있습니다.</"
 "strong></p>"
 
-#: lib/kateviewmanager.cpp:394
+#: lib/kateviewmanager.cpp:395
 #, kde-format
 msgid "Opening Large File"
 msgstr "큰 파일 열기"
 
-#: lib/kateviewmanager.cpp:597
+#: lib/kateviewmanager.cpp:598
 #, kde-format
 msgid "%1 cannot open folders"
 msgstr "%1에서 폴더를 열 수 없음"
 
-#: lib/kateviewmanager.cpp:613
+#: lib/kateviewmanager.cpp:614
 #, kde-format
 msgid "The plugin required to open folders was not found"
 msgstr "폴더를 열 때 필요한 플러그인을 찾을 수 없음"
 
-#: lib/kateviewmanager.cpp:619
+#: lib/kateviewmanager.cpp:620
 #, kde-format
 msgid ""
 "In order to open folders, the <b>%1</b> plugin must be enabled. Enable it?"
 msgstr ""
 "폴더를 열려면 <b>%1</b> 플러그인을 활성화해야 합니다. 활성화하시겠습니까?"
 
-#: lib/kateviewmanager.cpp:622
+#: lib/kateviewmanager.cpp:623
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Folder"
 msgstr "폴더 열기"
 
-#: lib/kateviewmanager.cpp:623
+#: lib/kateviewmanager.cpp:624
 #, kde-format
 msgctxt "@action:button"
 msgid "Enable"
 msgstr "활성화"
 
-#: lib/kateviewmanager.cpp:630
+#: lib/kateviewmanager.cpp:631
 #, kde-format
 msgid "Failed to enable <b>%1</b> plugin"
 msgstr "<b>%1</b> 플러그인을 활성화할 수 없음"
 
-#: lib/kateviewmanager.cpp:651
+#: lib/kateviewmanager.cpp:652
 #, kde-format
 msgid "The file '%1' does not exist"
 msgstr "파일 '%1'이(가) 없음"
 
-#: lib/kateviewspace.cpp:109
+#: lib/kateviewspace.cpp:110
 #, kde-format
 msgid "Synchronize Scrolling"
 msgstr "스크롤 동기화"
 
-#: lib/kateviewspace.cpp:111
+#: lib/kateviewspace.cpp:112
 #, kde-format
 msgid ""
 "Synchronize scrolling of this split-view with other synchronized split-views"
 msgstr "이 분할 보기의 스크롤을 다른 분할 보기와 동기화"
 
-#: lib/kateviewspace.cpp:133
+#: lib/kateviewspace.cpp:134
 #, kde-format
 msgctxt "indicator for more documents"
 msgid "+%1"
 msgstr "+%1"
 
-#: lib/kateviewspace.cpp:138 lib/kateviewspace.cpp:271
+#: lib/kateviewspace.cpp:139 lib/kateviewspace.cpp:272
 #, kde-format
 msgid "Click here to switch to the Quick Open view."
 msgstr "빠른 열기 화면으로 전환하려면 클릭하십시오."
 
-#: lib/kateviewspace.cpp:155
+#: lib/kateviewspace.cpp:156
 #, kde-format
 msgid "Control view space splitting"
 msgstr "제어 화면 공간 나누기"
 
-#: lib/kateviewspace.cpp:272
+#: lib/kateviewspace.cpp:273
 #, kde-format
 msgid ""
 "Currently, there is one more document open. To see all open documents, "
@@ -2629,50 +2653,99 @@ msgstr[0] ""
 "문서 %1개가 더 열려 있습니다. 모든 열린 문서를 보려면 여기를 클릭해서 빠른 열"
 "기 화면으로 전환하십시오."
 
-#: lib/kateviewspace.cpp:1166
-#, kde-format
-msgid "&Close Tab"
-msgstr "탭 닫기(&C)"
-
-#: lib/kateviewspace.cpp:1173
-#, kde-format
-msgid "Close &Other Tabs"
-msgstr "다른 탭 닫기(&O)"
-
-#: lib/kateviewspace.cpp:1187
-#, kde-format
-msgid "Close All &Tabs"
-msgstr "모든 탭 닫기(&T)"
-
-#: lib/kateviewspace.cpp:1218
-#, kde-format
-msgid "D&etach Document"
-msgstr "문서 떼내기(&E)"
-
-#: lib/kateviewspace.cpp:1223
+#: lib/kateviewspace.cpp:1231
 #, kde-format
 msgid "Opens the document in a new window and closes it in the current window"
 msgstr "현재 문서를 새 창으로 열고 현재 창에 열린 문서 닫기"
 
-#: lib/kateviewspace.cpp:1264
-#, kde-format
-msgid "Compare with Active Document"
-msgstr "활성 문서와 비교"
-
-#: lib/kateviewspace.cpp:1270
-#, kde-format
-msgid "Compare with Active Document Using"
-msgstr "다음을 사용하여 활성 문서와 비교"
-
-#: lib/kateviewspace.cpp:1278
+#: lib/kateviewspace.cpp:1285
 #, kde-format
 msgid "Unpin Document"
 msgstr "문서 고정 해제"
 
-#: lib/kateviewspace.cpp:1280
+#: lib/kateviewspace.cpp:1287
 #, kde-format
 msgid "Pin Document"
 msgstr "문서 고정"
+
+#: lib/kateviewspace.cpp:1342
+#, fuzzy, kde-format
+#| msgid "&Tabs"
+msgid "Tab"
+msgstr "탭(&T)"
+
+#: lib/kateviewspace.cpp:1348
+#, kde-format
+msgid "&Close Tab"
+msgstr "탭 닫기(&C)"
+
+#: lib/kateviewspace.cpp:1349
+#, kde-format
+msgid "Close &Other Tabs"
+msgstr "다른 탭 닫기(&O)"
+
+#: lib/kateviewspace.cpp:1350
+#, kde-format
+msgid "Close All &Tabs"
+msgstr "모든 탭 닫기(&T)"
+
+#: lib/kateviewspace.cpp:1351
+#, fuzzy, kde-format
+#| msgid "&Reopen Latest Closed Document(s)"
+msgid "Reopen Latest Closed Document"
+msgstr "마지막으로 닫았던 문서 다시 불러오기(&R)"
+
+#: lib/kateviewspace.cpp:1352
+#, fuzzy, kde-format
+#| msgid "&Open"
+msgid "Open…"
+msgstr "열기(&O)"
+
+#: lib/kateviewspace.cpp:1353
+#, kde-format
+msgid "D&etach Document"
+msgstr "문서 떼내기(&E)"
+
+#: lib/kateviewspace.cpp:1355
+#, fuzzy, kde-format
+#| msgid "Copy Filename"
+msgid "Copy File Name"
+msgstr "파일 이름 복사"
+
+#: lib/kateviewspace.cpp:1356
+#, fuzzy, kde-format
+#| msgid "&Open Containing Folder"
+msgid "Open Containing Folder"
+msgstr "포함하는 폴더 열기(&O)"
+
+#: lib/kateviewspace.cpp:1358
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Rename..."
+msgid "Rename…"
+msgstr "이름 바꾸기..."
+
+#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
+#: lib/kateviewspace.cpp:1359 lib/session/katesessionmanagedialog.ui:161
+#, kde-format
+msgid "Delete"
+msgstr "삭제"
+
+#: lib/kateviewspace.cpp:1360
+#, kde-format
+msgid "Compare with Active Document"
+msgstr "활성 문서와 비교"
+
+#: lib/kateviewspace.cpp:1361
+#, kde-format
+msgid "Compare with Active Document Using"
+msgstr "다음을 사용하여 활성 문서와 비교"
+
+#: lib/kateviewspace.cpp:1363
+#, fuzzy, kde-format
+#| msgid "Unpin Document"
+msgid "Pin/Unpin Document"
+msgstr "문서 고정 해제"
 
 #: lib/ktexteditor_utils.cpp:254
 #, kde-format
@@ -2839,12 +2912,6 @@ msgstr "복제..."
 #, kde-format
 msgid "&Rename..."
 msgstr "이름 바꾸기(&R)..."
-
-#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
-#: lib/session/katesessionmanagedialog.ui:161
-#, kde-format
-msgid "Delete"
-msgstr "삭제"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_closeButton)
 #: lib/session/katesessionmanagedialog.ui:183

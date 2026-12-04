@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 01:01+0000\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
 "PO-Revision-Date: 2026-11-21 23:53+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -67,7 +67,7 @@ msgstr "마지막 활동"
 msgid "Last Commit"
 msgstr "마지막 커밋"
 
-#: branchdeletedialog.cpp:137 kateprojecttreeviewcontextmenu.cpp:139
+#: branchdeletedialog.cpp:137 kateprojecttreeviewcontextmenu.cpp:323
 #, kde-format
 msgid "Delete"
 msgstr "삭제"
@@ -84,7 +84,7 @@ msgid "Select Branch..."
 msgstr "브랜치 선택..."
 
 #: branchesdialog.cpp:108 gitwidget.cpp:551 kateprojectconfigpage.cpp:32
-#: kateprojectpluginview.cpp:77
+#: kateprojectpluginview.cpp:78
 #, kde-format
 msgid "Git"
 msgstr "Git"
@@ -714,8 +714,8 @@ msgstr "'%1' 파일의 이름을 '%2'(으)로 변경할 수 없음: %3"
 msgid "Malformed JSON file '%1': %2"
 msgstr "잘못된 JSON 파일 '%1': %2"
 
-#: kateproject.cpp:527 kateprojectplugin.cpp:906 kateprojectpluginview.cpp:82
-#: kateprojectpluginview.cpp:238 kateprojectviewtree.cpp:384
+#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:83
+#: kateprojectpluginview.cpp:239 kateprojectviewtree.cpp:384
 #: kateprojectviewtree.cpp:395 kateprojectviewtree.cpp:425
 #: kateprojectviewtree.cpp:432
 #, kde-format
@@ -943,7 +943,8 @@ msgctxt "Groupbox title"
 msgid "Git Hosting"
 msgstr "Git 호스팅"
 
-#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:76
+#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:77
+#: kateprojecttreeviewcontextmenu.cpp:315
 #, kde-format
 msgid "Projects"
 msgstr "프로젝트"
@@ -1081,22 +1082,22 @@ msgstr "색인을 만들 수 없습니다. 'ctags'를 설치하십시오."
 msgid "Indexing is not enabled"
 msgstr "색인 생성이 비활성화됨"
 
-#: kateprojectplugin.cpp:312
+#: kateprojectplugin.cpp:322
 #, kde-format
 msgid "Confirm project closing: %1"
 msgstr "프로젝트 닫기 확인: %1"
 
-#: kateprojectplugin.cpp:313
+#: kateprojectplugin.cpp:323
 #, kde-format
 msgid "Do you want to close the project %1 and the related %2 open documents?"
 msgstr "프로젝트 %1 및 열린 문서 %2개를 닫으시겠습니까?"
 
-#: kateprojectplugin.cpp:759
+#: kateprojectplugin.cpp:769
 #, kde-format
 msgid "Full path to current project excluding the file name."
 msgstr "파일 이름을 제외한 현재 프로젝트의 전체 경로입니다."
 
-#: kateprojectplugin.cpp:776
+#: kateprojectplugin.cpp:786
 #, kde-format
 msgid ""
 "Full path to current project excluding the file name, with native path "
@@ -1105,206 +1106,211 @@ msgstr ""
 "네이티브 경로 구분자를 사용하는 파일 이름을 제외한 현재 프로젝트의 전체 경로"
 "입니다(Windows의 경우 백슬래시)."
 
-#: kateprojectplugin.cpp:793
+#: kateprojectplugin.cpp:803
 #, kde-format
 msgid "File path relative to the project directory"
 msgstr "프로젝트 디렉터리에 상대적인 파일 경로"
 
-#: kateprojectpluginview.cpp:66
+#: kateprojectpluginview.cpp:67
 #, kde-format
 msgid "Project Manager"
 msgstr "프로젝트 관리자"
 
-#: kateprojectpluginview.cpp:87
+#: kateprojectpluginview.cpp:88
 #, kde-format
 msgid "Current Project"
 msgstr "현재 프로젝트"
 
-#: kateprojectpluginview.cpp:89
+#: kateprojectpluginview.cpp:90
 #, kde-format
 msgid "Open projects list"
 msgstr "열린 프로젝트 목록"
 
-#: kateprojectpluginview.cpp:97
+#: kateprojectpluginview.cpp:98
 #, kde-format
 msgid "Reload project"
 msgstr "프로젝트 새로 고침"
 
-#: kateprojectpluginview.cpp:100
+#: kateprojectpluginview.cpp:101
 #, kde-format
 msgid "Close project"
 msgstr "프로젝트 닫기"
 
-#: kateprojectpluginview.cpp:176
+#: kateprojectpluginview.cpp:177
 #, kde-format
 msgid "Open &Folder..."
 msgstr "폴더 열기(&F)..."
 
-#: kateprojectpluginview.cpp:182
+#: kateprojectpluginview.cpp:183
 #, kde-format
 msgid "Project TODOs"
 msgstr "프로젝트 TODO 목록"
 
-#: kateprojectpluginview.cpp:187
+#: kateprojectpluginview.cpp:188
 #, kde-format
 msgid "Activate Previous Project"
 msgstr "이전 프로젝트 활성화"
 
-#: kateprojectpluginview.cpp:193
+#: kateprojectpluginview.cpp:194
 #, kde-format
 msgid "Activate Next Project"
 msgstr "다음 프로젝트 활성화"
 
-#: kateprojectpluginview.cpp:199
+#: kateprojectpluginview.cpp:200
 #, kde-format
 msgid "Lookup"
 msgstr "찾아보기"
 
-#: kateprojectpluginview.cpp:204
+#: kateprojectpluginview.cpp:205
 #, kde-format
 msgid "Close Project"
 msgstr "프로젝트 닫기"
 
-#: kateprojectpluginview.cpp:209
+#: kateprojectpluginview.cpp:210
 #, kde-format
 msgid "Close All Projects"
 msgstr "모든 프로젝트 닫기"
 
-#: kateprojectpluginview.cpp:214
+#: kateprojectpluginview.cpp:215
 #, kde-format
 msgid "Close Orphaned Projects"
 msgstr "접근 불가능한 프로젝트 닫기"
 
-#: kateprojectpluginview.cpp:219
+#: kateprojectpluginview.cpp:220
 #, kde-format
 msgid "Reload Project"
 msgstr "프로젝트 새로 고침"
 
-#: kateprojectpluginview.cpp:224
+#: kateprojectpluginview.cpp:225
 #, kde-format
 msgid "Reload All Projects"
 msgstr "모든 프로젝트 새로 고침"
 
-#: kateprojectpluginview.cpp:235
+#: kateprojectpluginview.cpp:236
 #, kde-format
 msgid "Checkout Git Branch"
 msgstr "Git 브랜치 체크아웃"
 
-#: kateprojectpluginview.cpp:241 kateprojectpluginview.cpp:890
+#: kateprojectpluginview.cpp:242 kateprojectpluginview.cpp:898
 #, kde-format
 msgid "Lookup: %1"
 msgstr "찾아보기: %1"
 
-#: kateprojectpluginview.cpp:242 kateprojectpluginview.cpp:891
+#: kateprojectpluginview.cpp:243 kateprojectpluginview.cpp:899
 #, kde-format
 msgid "Goto: %1"
 msgstr "이동: %1"
 
-#: kateprojectpluginview.cpp:244 kateprojecttreeviewcontextmenu.cpp:189
+#: kateprojectpluginview.cpp:245 kateprojecttreeviewcontextmenu.cpp:330
 #, kde-format
 msgid "Git Hosting"
 msgstr "Git 호스팅"
 
-#: kateprojectpluginview.cpp:248 kateprojectpluginview.cpp:905
-#: kateprojectpluginview.cpp:935
+#: kateprojectpluginview.cpp:249 kateprojectpluginview.cpp:913
+#: kateprojectpluginview.cpp:943
 #, kde-format
 msgid "Open on Git Hosting Service"
 msgstr "Git 호스팅 서비스에서 열기"
 
-#: kateprojectpluginview.cpp:249 kateprojectpluginview.cpp:901
+#: kateprojectpluginview.cpp:250 kateprojectpluginview.cpp:909
 #, kde-format
 msgid "Copy Git Hosting Link"
 msgstr "Git 호스팅 링크 복사"
 
-#: kateprojectpluginview.cpp:336
+#: kateprojectpluginview.cpp:337
 #, kde-format
 msgid "Projects Index"
 msgstr "프로젝트 색인"
 
-#: kateprojectpluginview.cpp:900 kateprojecttreeviewcontextmenu.cpp:190
+#: kateprojectpluginview.cpp:908 kateprojecttreeviewcontextmenu.cpp:204
 #, kde-format
 msgid "Detecting Git hosting service…"
 msgstr "Git 호스팅 서비스 감지 중…"
 
-#: kateprojectpluginview.cpp:932 kateprojecttreeviewcontextmenu.cpp:203
+#: kateprojectpluginview.cpp:940 kateprojecttreeviewcontextmenu.cpp:217
 #, kde-format
 msgid "Open on %1"
 msgstr "%1에서 열기"
 
-#: kateprojectpluginview.cpp:933 kateprojecttreeviewcontextmenu.cpp:206
+#: kateprojectpluginview.cpp:941 kateprojecttreeviewcontextmenu.cpp:220
 #, kde-format
 msgid "Copy %1 Link"
 msgstr "%1 링크 복사"
 
-#: kateprojectpluginview.cpp:998
+#: kateprojectpluginview.cpp:1006
 #, kde-format
 msgid "Choose a directory"
 msgstr "디렉터리 선택"
 
-#: kateprojecttreeviewcontextmenu.cpp:54
+#: kateprojecttreeviewcontextmenu.cpp:55
 #, kde-format
 msgid "Enter name:"
 msgstr "이름 입력:"
 
-#: kateprojecttreeviewcontextmenu.cpp:119
-#, kde-format
-msgid "Copy Location"
-msgstr "위치 복사"
-
-#: kateprojecttreeviewcontextmenu.cpp:126
-#, kde-format
-msgid "New File…"
-msgstr "새 파일…"
-
-#: kateprojecttreeviewcontextmenu.cpp:127
-#, kde-format
-msgid "New Folder…"
-msgstr "새 폴더…"
-
-#: kateprojecttreeviewcontextmenu.cpp:134
-#, kde-format
-msgid "&Rename"
-msgstr "이름 바꾸기(&R)"
-
-#: kateprojecttreeviewcontextmenu.cpp:145
-#, kde-format
-msgid "Properties"
-msgstr "속성"
-
-#: kateprojecttreeviewcontextmenu.cpp:149
-#, kde-format
-msgid "Open With"
-msgstr "다음으로 열기"
-
-#: kateprojecttreeviewcontextmenu.cpp:157
-#, kde-format
-msgid "Open Internal Terminal Here"
-msgstr "여기에서 내부 터미널 열기"
-
-#: kateprojecttreeviewcontextmenu.cpp:169
-#, kde-format
-msgid "Open External Terminal Here"
-msgstr "여기에서 외부 터미널 열기"
-
-#: kateprojecttreeviewcontextmenu.cpp:175
-#, kde-format
-msgid "&Open Containing Folder"
-msgstr "포함하는 폴더 열기(&O)"
-
-#: kateprojecttreeviewcontextmenu.cpp:184
-#, kde-format
-msgid "Show Git History"
-msgstr "Git 기록 표시"
-
-#: kateprojecttreeviewcontextmenu.cpp:280
+#: kateprojecttreeviewcontextmenu.cpp:296
 #, kde-format
 msgid "New File"
 msgstr "새 파일"
 
-#: kateprojecttreeviewcontextmenu.cpp:285
+#: kateprojecttreeviewcontextmenu.cpp:301
 #, kde-format
 msgid "New Folder"
 msgstr "새 폴더"
+
+#: kateprojecttreeviewcontextmenu.cpp:319
+#, kde-format
+msgid "Copy Location"
+msgstr "위치 복사"
+
+#: kateprojecttreeviewcontextmenu.cpp:320
+#, kde-format
+msgid "New File…"
+msgstr "새 파일…"
+
+#: kateprojecttreeviewcontextmenu.cpp:321
+#, kde-format
+msgid "New Folder…"
+msgstr "새 폴더…"
+
+#: kateprojecttreeviewcontextmenu.cpp:322
+#, kde-format
+msgid "&Rename"
+msgstr "이름 바꾸기(&R)"
+
+#: kateprojecttreeviewcontextmenu.cpp:324
+#, kde-format
+msgid "Properties"
+msgstr "속성"
+
+#: kateprojecttreeviewcontextmenu.cpp:325
+#, kde-format
+msgid "Open With"
+msgstr "다음으로 열기"
+
+#: kateprojecttreeviewcontextmenu.cpp:326
+#, kde-format
+msgid "Open Internal Terminal Here"
+msgstr "여기에서 내부 터미널 열기"
+
+#: kateprojecttreeviewcontextmenu.cpp:327
+#, kde-format
+msgid "Open External Terminal Here"
+msgstr "여기에서 외부 터미널 열기"
+
+#: kateprojecttreeviewcontextmenu.cpp:328
+#, kde-format
+msgid "&Open Containing Folder"
+msgstr "포함하는 폴더 열기(&O)"
+
+#: kateprojecttreeviewcontextmenu.cpp:329
+#, kde-format
+msgid "Show Git History"
+msgstr "Git 기록 표시"
+
+#: kateprojecttreeviewcontextmenu.cpp:331
+#, kde-format
+msgid "External Tools"
+msgstr ""
 
 #: kateprojectviewtree.cpp:384
 #, kde-format

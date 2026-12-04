@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: acpclient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:06+0000\n"
-"PO-Revision-Date: 2026-12-02 11:34+0100\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"PO-Revision-Date: 2026-12-04 00:30+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -65,12 +65,12 @@ msgctxt "@title the file a tool changed"
 msgid "Changes to %1"
 msgstr "Cambios en %1"
 
-#: acpchatmessagewidget.cpp:450 acpchatmessagewidget.cpp:1395
+#: acpchatmessagewidget.cpp:450 acpchatmessagewidget.cpp:1386
 #, kde-format
 msgid "Allow"
 msgstr "Permitir"
 
-#: acpchatmessagewidget.cpp:453 acpchatmessagewidget.cpp:1403
+#: acpchatmessagewidget.cpp:453 acpchatmessagewidget.cpp:1394
 #, kde-format
 msgid "Reject"
 msgstr "Rechazar"
@@ -100,71 +100,76 @@ msgstr "Salida"
 msgid "Usage:"
 msgstr "Uso:"
 
-#: acpchatmessagewidget.cpp:1465
+#: acpchatmessagewidget.cpp:1329 acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Command"
+msgstr "Orden"
+
+#: acpchatmessagewidget.cpp:1456
 #, kde-format
 msgid "User"
 msgstr "Usuario"
 
-#: acpchatmessagewidget.cpp:1467 acpclientchatwidget.cpp:694
-#: acpclientchatwidget.cpp:1603 acpclientchatwidget.cpp:1625
-#: acpclientchatwidget.cpp:1662 acpclientchatwidget.cpp:1700
-#: acpclientchatwidget.cpp:1779 acpclientchatwidget.cpp:1877
+#: acpchatmessagewidget.cpp:1458 acpclientchatwidget.cpp:694
+#: acpclientchatwidget.cpp:1660 acpclientchatwidget.cpp:1682
+#: acpclientchatwidget.cpp:1719 acpclientchatwidget.cpp:1757
+#: acpclientchatwidget.cpp:1836 acpclientchatwidget.cpp:1934
 #, kde-format
 msgid "Agent"
 msgstr "Agente"
 
 #. i18n: ectx: property (text), widget (QToolButton, showThinkingButton)
-#: acpchatmessagewidget.cpp:1469 acpclientchat.ui:86
+#: acpchatmessagewidget.cpp:1460 acpclientchat.ui:86
 #, kde-format
 msgid "Thinking"
 msgstr "Pensando"
 
-#: acpchatmessagewidget.cpp:1471
+#: acpchatmessagewidget.cpp:1462
 #, kde-format
 msgid "Working"
 msgstr "Trabajando"
 
-#: acpchatmessagewidget.cpp:1473
+#: acpchatmessagewidget.cpp:1464
 #, kde-format
 msgid "Cancelled"
 msgstr "Cancelado"
 
-#: acpchatmessagewidget.cpp:1473
+#: acpchatmessagewidget.cpp:1464
 #, kde-format
 msgid "Queued"
 msgstr "En cola"
 
-#: acpchatmessagewidget.cpp:1475
+#: acpchatmessagewidget.cpp:1466
 #, kde-format
 msgid "System"
 msgstr "Sistema"
 
-#: acpchatmessagewidget.cpp:1477
+#: acpchatmessagewidget.cpp:1468
 #, kde-format
 msgid "Plan"
 msgstr "Plan"
 
-#: acpchatmessagewidget.cpp:1479
+#: acpchatmessagewidget.cpp:1470
 #, kde-format
 msgid "Tool Call"
 msgstr "Llamada a la herramienta"
 
-#: acpchatmessagewidget.cpp:1481
+#: acpchatmessagewidget.cpp:1472
 #, kde-format
 msgid "Tool Update"
 msgstr "Actualización de la herramienta"
 
-#: acpchatmessagewidget.cpp:1483
+#: acpchatmessagewidget.cpp:1474
 #, kde-format
 msgid "Usage"
 msgstr "Uso"
 
-#: acpchatmessagewidget.cpp:1485
+#: acpchatmessagewidget.cpp:1476
 #, kde-format
 msgid "Permission Request"
 msgstr "Solicitud de permiso"
 
-#: acpchatmessagewidget.cpp:1487 acpserverlistwidget.cpp:141
+#: acpchatmessagewidget.cpp:1478 acpserverlistwidget.cpp:141
 #, kde-format
 msgid "Error"
 msgstr "Error"
@@ -176,7 +181,7 @@ msgid "ACP Chat"
 msgstr "Conversación ACP"
 
 #. i18n: ectx: property (text), widget (QLabel, sessionLabel)
-#: acpclientchat.ui:31 acpclientchatwidget.cpp:2369
+#: acpclientchat.ui:31 acpclientchatwidget.cpp:2426
 #, kde-format
 msgid "ACP Chat: No active session"
 msgstr "Conversación ACP: No hay ninguna sesión activa"
@@ -284,7 +289,7 @@ msgid "Stop the agent working on the current prompt"
 msgstr "Detener al agente que trabaja en la indicación actual"
 
 #: acpclientchatwidget.cpp:211 acpclientchatwidget.cpp:288
-#: acpclientchatwidget.cpp:1430
+#: acpclientchatwidget.cpp:1487
 #, kde-format
 msgid "No ACP server manager available"
 msgstr "No hay disponible ningún gestor de servidor ACP"
@@ -310,7 +315,7 @@ msgid "Using session: %1"
 msgstr "Usando la sesión: %1"
 
 #: acpclientchatwidget.cpp:321 acpclientchatwidget.cpp:431
-#: acpclientchatwidget.cpp:1391 acpclientchatwidget.cpp:1766
+#: acpclientchatwidget.cpp:1448 acpclientchatwidget.cpp:1823
 #, kde-format
 msgid "You"
 msgstr "Usted"
@@ -323,146 +328,146 @@ msgid_plural "Load earlier messages (%1 hidden)"
 msgstr[0] "Cargar mensajes anteriores (%1 oculto)"
 msgstr[1] "Cargar mensajes anteriores (%1 ocultos)"
 
-#: acpclientchatwidget.cpp:1139 acpclientchatwidget.cpp:1513
-#: acpclientchatwidget.cpp:1515 acpclientchatwidget.cpp:1518
-#: acpclientchatwidget.cpp:1520 acpclientchatwidget.cpp:1533
+#: acpclientchatwidget.cpp:1196 acpclientchatwidget.cpp:1570
+#: acpclientchatwidget.cpp:1572 acpclientchatwidget.cpp:1575
+#: acpclientchatwidget.cpp:1577 acpclientchatwidget.cpp:1590
 #, kde-format
 msgid "ACP Agent"
 msgstr "Agente ACP"
 
-#: acpclientchatwidget.cpp:1192 acpclientservermanager.cpp:626
+#: acpclientchatwidget.cpp:1249 acpclientservermanager.cpp:626
 #, kde-format
 msgid "Server disconnected"
 msgstr "Servidor desconectado"
 
-#: acpclientchatwidget.cpp:1254
+#: acpclientchatwidget.cpp:1311
 #, kde-format
 msgid "Session loaded: %1"
 msgstr "Sesión cargada: %1"
 
-#: acpclientchatwidget.cpp:1265
+#: acpclientchatwidget.cpp:1322
 #, kde-format
 msgid "Session resumed: %1"
 msgstr "Sesión reanudada: %1"
 
-#: acpclientchatwidget.cpp:1322
+#: acpclientchatwidget.cpp:1379
 #, kde-format
 msgid "The agent rejected the prompt"
 msgstr "El agente ha rechazado la indicación"
 
-#: acpclientchatwidget.cpp:1322
+#: acpclientchatwidget.cpp:1379
 #, kde-format
 msgid "The agent rejected the prompt: %1"
 msgstr "El agente ha rechazado la indicación: %1"
 
-#: acpclientchatwidget.cpp:1404
+#: acpclientchatwidget.cpp:1461
 #, kde-format
 msgid "No active session. Please start a new session first."
 msgstr "No hay ninguna sesión activa. Inicie primero una nueva sesión."
 
-#: acpclientchatwidget.cpp:1435
+#: acpclientchatwidget.cpp:1492
 #, kde-format
 msgid "No active session to end"
 msgstr "No hay ninguna sesión activa que terminar"
 
-#: acpclientchatwidget.cpp:1463
+#: acpclientchatwidget.cpp:1520
 #, kde-format
 msgid "Error [%1]: %2"
 msgstr "Error [%1]: %2"
 
-#: acpclientchatwidget.cpp:1520
+#: acpclientchatwidget.cpp:1577
 #, kde-format
 msgid "Error: %1"
 msgstr "Error: %1"
 
-#: acpclientchatwidget.cpp:2009
+#: acpclientchatwidget.cpp:2066
 #, kde-format
 msgid "Tokens: %1 / %2"
 msgstr "Tókenes: %1 / %2"
 
-#: acpclientchatwidget.cpp:2054
+#: acpclientchatwidget.cpp:2111
 #, kde-format
 msgctxt "@label:listbox name of a session setting"
 msgid "%1:"
 msgstr "%1:"
 
-#: acpclientchatwidget.cpp:2142
+#: acpclientchatwidget.cpp:2199
 #, kde-format
 msgctxt "@label:listbox the mode the agent operates in"
 msgid "Agent"
 msgstr "Agente"
 
-#: acpclientchatwidget.cpp:2143
+#: acpclientchatwidget.cpp:2200
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the agent mode, for example build or plan"
 msgstr "Seleccione el modo del agente, como «compilar» o «planificar»"
 
-#: acpclientchatwidget.cpp:2157
+#: acpclientchatwidget.cpp:2214
 #, kde-format
 msgctxt "@label:listbox the model the agent uses"
 msgid "Model"
 msgstr "Modelo"
 
-#: acpclientchatwidget.cpp:2158
+#: acpclientchatwidget.cpp:2215
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the model used by the agent"
 msgstr "Seleccione el modelo que usa el agente"
 
-#: acpclientchatwidget.cpp:2272
+#: acpclientchatwidget.cpp:2329
 #, kde-format
 msgid "Input: %1"
 msgstr "Entrada: %1"
 
-#: acpclientchatwidget.cpp:2372
+#: acpclientchatwidget.cpp:2429
 #, kde-format
 msgid "ACP Chat: Session %1"
 msgstr "Conversación ACP: Sesión %1"
 
-#: acpclientchatwidget.cpp:2414
+#: acpclientchatwidget.cpp:2471
 #, kde-format
 msgctxt "@action:button add the message to the queue"
 msgid "Queue"
 msgstr "Poner en cola"
 
-#: acpclientchatwidget.cpp:2415
+#: acpclientchatwidget.cpp:2472
 #, kde-format
 msgctxt "@action:button send the message to the agent"
 msgid "Send"
 msgstr "Enviar"
 
-#: acpclientchatwidget.cpp:2416
+#: acpclientchatwidget.cpp:2473
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Queue message, it is sent when the agent is done (Ctrl+Enter)"
 msgstr "Poner mensaje en cola; se envía cuando el agente termina (Ctrl+Intro)"
 
-#: acpclientchatwidget.cpp:2417
+#: acpclientchatwidget.cpp:2474
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Send message (Ctrl+Enter)"
 msgstr "Enviar mensaje (Ctrl+Intro)"
 
-#: acpclientchatwidget.cpp:2426
+#: acpclientchatwidget.cpp:2483
 #, kde-format
 msgctxt "@info the agent was asked to stop"
 msgid "⏳ Stopping…"
 msgstr "⏳ Deteniendo…"
 
-#: acpclientchatwidget.cpp:2428
+#: acpclientchatwidget.cpp:2485
 #, kde-format
 msgctxt "@info the agent is working on a prompt"
 msgid "⏳ Working…"
 msgstr "⏳ Trabajando…"
 
-#: acpclientchatwidget.cpp:2430
+#: acpclientchatwidget.cpp:2487
 #, kde-format
 msgctxt "@info the agent is idle and waits for a prompt"
 msgid "✓ Ready"
 msgstr "✓ Preparado"
 
-#: acpclientchatwidget.cpp:2435
+#: acpclientchatwidget.cpp:2492
 #, kde-format
 msgctxt ""
 "@info the state of the agent and how much is waiting for it, e.g. 'Working…, "
@@ -472,7 +477,7 @@ msgid_plural "%1, %2 messages queued"
 msgstr[0] "%1, %2 mensaje en cola"
 msgstr[1] "%1, %2 mensajes en cola"
 
-#: acpclientchatwidget.cpp:2450
+#: acpclientchatwidget.cpp:2507
 #, kde-format
 msgid "Copy All"
 msgstr "Copiar todo"
@@ -533,54 +538,52 @@ msgstr "Conversación"
 #: acpclientserver.cpp:52
 #, kde-format
 msgid "Stopping agent process"
-msgstr ""
+msgstr "Deteniendo el proceso del agente"
 
 #: acpclientserver.cpp:56
 #, kde-format
 msgid "Agent process did not terminate, killing it"
-msgstr ""
+msgstr "El proceso del agente no ha terminado; se elimina."
 
 #: acpclientserver.cpp:111
 #, kde-format
 msgid "Agent started with process id %1"
-msgstr ""
+msgstr "Se ha iniciado el agente con el ID de proceso %1"
 
 #: acpclientserver.cpp:119
 #, kde-format
 msgid "Starting agent: %1"
-msgstr ""
+msgstr "Iniciando agente: %1"
 
 #: acpclientserver.cpp:158
-#, fuzzy, kde-format
-#| msgid "Failed to create session: %1"
+#, kde-format
 msgid "Failed to parse initialize response"
-msgstr "No se ha podido crear la sesión: %1"
+msgstr "No se ha podido analizar la respuesta de inicialización"
 
 #: acpclientserver.cpp:166
 #, kde-format
 msgid "Failed to send initialize request"
-msgstr ""
+msgstr "No se ha podido enviar la petición de inicialización"
 
-#: acpclientserver.cpp:269
-#, fuzzy, kde-format
-#| msgid "Failed to create session: %1"
+#: acpclientserver.cpp:270
+#, kde-format
 msgid "Failed to start agent: %1"
-msgstr "No se ha podido crear la sesión: %1"
+msgstr "No se ha podido iniciar el agente: %1"
 
-#: acpclientserver.cpp:271
+#: acpclientserver.cpp:272
 #, kde-format
 msgid "Agent process error: %1"
-msgstr ""
+msgstr "Error en el proceso del agente: %1"
 
-#: acpclientserver.cpp:294
+#: acpclientserver.cpp:295
 #, kde-format
 msgid "Agent process crashed"
-msgstr ""
+msgstr "El proceso del agente ha fallado"
 
-#: acpclientserver.cpp:296
+#: acpclientserver.cpp:297
 #, kde-format
 msgid "Agent process exited with code %1"
-msgstr ""
+msgstr "El proceso del agente ha salido con el código %1"
 
 #: acpclientservermanager.cpp:53
 #, kde-format
@@ -605,15 +608,14 @@ msgstr "No se ha podido leer la configuración del servidor: %1"
 #: acpclientservermanager.cpp:451 acpclientservermanager.cpp:468
 #: acpclientservermanager.cpp:485 acpclientservermanager.cpp:528
 #: acpclientservermanager.cpp:553 acpclientservermanager.cpp:570
-#, fuzzy, kde-format
-#| msgid "No servers available"
+#, kde-format
 msgid "No active ACP server available"
-msgstr "No hay ningún servidor disponible"
+msgstr "No hay ningún servidor ACP activo disponible"
 
 #: acpclientservermanager.cpp:428
 #, kde-format
 msgid "Failed to send prompt to agent"
-msgstr ""
+msgstr "No se ha podido enviar la indicación al agente"
 
 #: acpclientservermanager.cpp:695
 #, kde-format
@@ -757,11 +759,6 @@ msgstr "Estado"
 #, kde-format
 msgid "Name"
 msgstr "Nombre"
-
-#: acpserverlistwidget.cpp:39
-#, kde-format
-msgid "Command"
-msgstr "Orden"
 
 #: acpserverlistwidget.cpp:83
 #, kde-format

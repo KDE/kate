@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-11 00:55+0000\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
 "PO-Revision-Date: 2025-11-07 18:22+0200\n"
 "Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -18,228 +18,255 @@ msgstr ""
 "2);\n"
 "X-Generator: Lokalize 25.08.2\n"
 
-#: katefiletree.cpp:315
+#: katefiletree.cpp:301 katefiletreeconfigpage.cpp:154
+#: katefiletreeplugin.cpp:138 katefiletreeplugin.cpp:145
 #, kde-format
-msgid "Open..."
-msgstr "Atvērt..."
+msgid "Documents"
+msgstr "Dokumenti"
 
-#: katefiletree.cpp:319
-#, kde-format
-msgid "Open File"
-msgstr "Atvērt datni"
-
-#: katefiletree.cpp:326
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Reloa&d"
-msgstr "&Pārlādēt"
-
-#: katefiletree.cpp:328
-#, kde-format
-msgid "Reload selected document(s) from disk."
-msgstr "Pārlādē atlasīto dokumentu(-us) no diska."
-
-#: katefiletree.cpp:330
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Close"
-msgstr "Aizvērt"
-
-#: katefiletree.cpp:332
-#, kde-format
-msgid "Close the current document."
-msgstr "Aizver pašreizējo dokumentu."
-
-#: katefiletree.cpp:334
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Expand Recursively"
-msgstr "Izvērst rekursīvi"
-
-#: katefiletree.cpp:336
-#, kde-format
-msgid "Expand the file list sub tree recursively."
-msgstr "Rekursīvi izvērš datņu saraksta apakškoku."
-
-#: katefiletree.cpp:338
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Collapse Recursively"
-msgstr "Sakļaut rekursīvi"
-
-#: katefiletree.cpp:340
-#, kde-format
-msgid "Collapse the file list sub tree recursively."
-msgstr "Rekursīvi sakļauj datņu saraksta apakškoku."
-
-#: katefiletree.cpp:342
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Close Other"
-msgstr "Aizvērt pārējos"
-
-#: katefiletree.cpp:344
-#, kde-format
-msgid "Close other documents in this folder."
-msgstr "Aizver pārējos dokumentus šajā mapē."
-
-#: katefiletree.cpp:347
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Open Containing Folder"
-msgstr "Atvērt saturošo mapi"
-
-#: katefiletree.cpp:349
-#, kde-format
-msgid "Open the folder this file is located in."
-msgstr "Atver mapi, kurā atrodas šī datne."
-
-#: katefiletree.cpp:351
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Copy Location"
-msgstr "Kopēt vietu"
-
-#: katefiletree.cpp:353
-#, kde-format
-msgid "Copy path and filename to the clipboard."
-msgstr "Starpliktuvē kopē ceļu un datnes nosaukumu."
-
-#: katefiletree.cpp:355
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Rename..."
-msgstr "Pārdēvēt..."
-
-#: katefiletree.cpp:357
-#, kde-format
-msgid "Rename the selected file."
-msgstr "Pārdēvē atlasīto datni"
-
-#: katefiletree.cpp:360
-#, kde-format
-msgid "Print selected document."
-msgstr "Drukāt atlasīto dokumentu."
-
-#: katefiletree.cpp:363
-#, kde-format
-msgid "Show print preview of current document"
-msgstr "Rādīt pašreizējā dokumenta drukas priekšskatījumu"
-
-#: katefiletree.cpp:365
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Delete"
-msgstr "Dzēst"
-
-#: katefiletree.cpp:367
-#, kde-format
-msgid "Close and delete selected file from storage."
-msgstr "Aizvērt un no ierīces dzēst atlasīto datni."
-
-#: katefiletree.cpp:375
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Tree Mode"
-msgstr "Koka režīms"
-
-#: katefiletree.cpp:376
-#, kde-format
-msgid "Set view style to Tree Mode"
-msgstr "Noteikt koka režīma skata stilu"
-
-#: katefiletree.cpp:382
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "List Mode"
-msgstr "Saraksta režīms"
-
-#: katefiletree.cpp:383
-#, kde-format
-msgid "Set view style to List Mode"
-msgstr "Noteikt saraksta režīma skata stilu"
-
-#: katefiletree.cpp:390
-#, kde-format
-msgctxt "@action:inmenu sorting option"
-msgid "Document Name"
-msgstr "Dokumenta nosaukums"
-
-#: katefiletree.cpp:391
-#, kde-format
-msgid "Sort by Document Name"
-msgstr "Kārtot pēc dokumenta nosaukuma"
-
-#: katefiletree.cpp:396
-#, kde-format
-msgctxt "@action:inmenu sorting option"
-msgid "Document Path"
-msgstr "Dokumenta ceļš"
-
-#: katefiletree.cpp:396
-#, kde-format
-msgid "Sort by Document Path"
-msgstr "Kārtot pēc dokumenta ceļa"
-
-#: katefiletree.cpp:400
-#, kde-format
-msgctxt "@action:inmenu sorting option"
-msgid "Opening Order"
-msgstr "Atvēršanas secība"
-
-#: katefiletree.cpp:401
-#, kde-format
-msgid "Sort by Opening Order"
-msgstr "Kārtot pēc atvēršanas secības"
-
-#: katefiletree.cpp:404 katefiletreeconfigpage.cpp:72
-#, kde-format
-msgid "Custom Sorting"
-msgstr "Pielāgota kārtošana"
-
-#: katefiletree.cpp:421
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Clear History"
-msgstr "Notīrīt vēsturi"
-
-#: katefiletree.cpp:423
-#, kde-format
-msgid "Clear edit/view history."
-msgstr "Notīra rediģēšanas un skatīšanas vēsturi."
-
-#: katefiletree.cpp:428
+#: katefiletree.cpp:305
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open With"
 msgstr "Atvērt ar"
 
-#: katefiletree.cpp:445
+#: katefiletree.cpp:306
+#, kde-format
+msgid "Open..."
+msgstr "Atvērt..."
+
+#: katefiletree.cpp:307
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Location"
+msgstr "Kopēt vietu"
+
+#: katefiletree.cpp:308
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Rename..."
+msgstr "Pārdēvēt..."
+
+#: katefiletree.cpp:309
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Delete"
+msgstr "Dzēst"
+
+#: katefiletree.cpp:310
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reloa&d"
+msgstr "&Pārlādēt"
+
+#: katefiletree.cpp:311
 #, kde-format
 msgid "Show Git History"
 msgstr "Rādīt „Git“ vēsturi"
 
-#: katefiletree.cpp:457
-#, kde-format
-msgid "Unpin Document"
+#: katefiletree.cpp:312
+#, fuzzy, kde-format
+#| msgid "Unpin Document"
+msgid "Pin/Unpin Document"
 msgstr "Noņemt dokumenta piespraudi"
 
-#: katefiletree.cpp:459
+#: katefiletree.cpp:313
 #, kde-format
-msgid "Pin Document"
-msgstr "Piespraust dokumentu"
+msgid "External Tools"
+msgstr ""
 
-#: katefiletree.cpp:507
+#: katefiletree.cpp:314
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Containing Folder"
+msgstr "Atvērt saturošo mapi"
+
+#: katefiletree.cpp:315
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close"
+msgstr "Aizvērt"
+
+#: katefiletree.cpp:316
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close Other"
+msgstr "Aizvērt pārējos"
+
+#: katefiletree.cpp:317
+#, kde-format
+msgid "Print"
+msgstr ""
+
+#: katefiletree.cpp:318
+#, kde-format
+msgid "Print Preview"
+msgstr ""
+
+#: katefiletree.cpp:319
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Expand Recursively"
+msgstr "Izvērst rekursīvi"
+
+#: katefiletree.cpp:320
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Collapse Recursively"
+msgstr "Sakļaut rekursīvi"
+
+#: katefiletree.cpp:321
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "View Mode"
 msgstr "Skata režīms"
 
-#: katefiletree.cpp:511
+#: katefiletree.cpp:322
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Sort By"
 msgstr "Kārtot pēc"
+
+#: katefiletree.cpp:323
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Clear History"
+msgstr "Notīrīt vēsturi"
+
+#: katefiletree.cpp:372
+#, kde-format
+msgid "Open File"
+msgstr "Atvērt datni"
+
+#: katefiletree.cpp:379
+#, kde-format
+msgid "Reload selected document(s) from disk."
+msgstr "Pārlādē atlasīto dokumentu(-us) no diska."
+
+#: katefiletree.cpp:380
+#, kde-format
+msgid "Close the current document."
+msgstr "Aizver pašreizējo dokumentu."
+
+#: katefiletree.cpp:382
+#, kde-format
+msgid "Expand the file list sub tree recursively."
+msgstr "Rekursīvi izvērš datņu saraksta apakškoku."
+
+#: katefiletree.cpp:384
+#, kde-format
+msgid "Collapse the file list sub tree recursively."
+msgstr "Rekursīvi sakļauj datņu saraksta apakškoku."
+
+#: katefiletree.cpp:386
+#, kde-format
+msgid "Close other documents in this folder."
+msgstr "Aizver pārējos dokumentus šajā mapē."
+
+#: katefiletree.cpp:388
+#, kde-format
+msgid "Open the folder this file is located in."
+msgstr "Atver mapi, kurā atrodas šī datne."
+
+#: katefiletree.cpp:389
+#, kde-format
+msgid "Copy path and filename to the clipboard."
+msgstr "Starpliktuvē kopē ceļu un datnes nosaukumu."
+
+#: katefiletree.cpp:390
+#, kde-format
+msgid "Rename the selected file."
+msgstr "Pārdēvē atlasīto datni"
+
+#: katefiletree.cpp:391
+#, kde-format
+msgid "Close and delete selected file from storage."
+msgstr "Aizvērt un no ierīces dzēst atlasīto datni."
+
+#: katefiletree.cpp:395
+#, kde-format
+msgid "Print selected document."
+msgstr "Drukāt atlasīto dokumentu."
+
+#: katefiletree.cpp:399
+#, kde-format
+msgid "Show print preview of current document"
+msgstr "Rādīt pašreizējā dokumenta drukas priekšskatījumu"
+
+#: katefiletree.cpp:407
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Tree Mode"
+msgstr "Koka režīms"
+
+#: katefiletree.cpp:408
+#, kde-format
+msgid "Set view style to Tree Mode"
+msgstr "Noteikt koka režīma skata stilu"
+
+#: katefiletree.cpp:414
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "List Mode"
+msgstr "Saraksta režīms"
+
+#: katefiletree.cpp:415
+#, kde-format
+msgid "Set view style to List Mode"
+msgstr "Noteikt saraksta režīma skata stilu"
+
+#: katefiletree.cpp:422
+#, kde-format
+msgctxt "@action:inmenu sorting option"
+msgid "Document Name"
+msgstr "Dokumenta nosaukums"
+
+#: katefiletree.cpp:423
+#, kde-format
+msgid "Sort by Document Name"
+msgstr "Kārtot pēc dokumenta nosaukuma"
+
+#: katefiletree.cpp:428
+#, kde-format
+msgctxt "@action:inmenu sorting option"
+msgid "Document Path"
+msgstr "Dokumenta ceļš"
+
+#: katefiletree.cpp:428
+#, kde-format
+msgid "Sort by Document Path"
+msgstr "Kārtot pēc dokumenta ceļa"
+
+#: katefiletree.cpp:432
+#, kde-format
+msgctxt "@action:inmenu sorting option"
+msgid "Opening Order"
+msgstr "Atvēršanas secība"
+
+#: katefiletree.cpp:433
+#, kde-format
+msgid "Sort by Opening Order"
+msgstr "Kārtot pēc atvēršanas secības"
+
+#: katefiletree.cpp:436 katefiletreeconfigpage.cpp:72
+#, kde-format
+msgid "Custom Sorting"
+msgstr "Pielāgota kārtošana"
+
+#: katefiletree.cpp:453
+#, kde-format
+msgid "Clear edit/view history."
+msgstr "Notīra rediģēšanas un skatīšanas vēsturi."
+
+#: katefiletree.cpp:487
+#, kde-format
+msgid "Unpin Document"
+msgstr "Noņemt dokumenta piespraudi"
+
+#: katefiletree.cpp:489
+#, kde-format
+msgid "Pin Document"
+msgstr "Piespraust dokumentu"
 
 #: katefiletreeconfigpage.cpp:43
 #, kde-format
@@ -354,12 +381,6 @@ msgstr ""
 "Kad ieslēgts, virs dokumentu saraksta ir redzama rīkjosla ar saglabāšanas un "
 "citām pogām."
 
-#: katefiletreeconfigpage.cpp:154 katefiletreeplugin.cpp:130
-#: katefiletreeplugin.cpp:137
-#, kde-format
-msgid "Documents"
-msgstr "Dokumenti"
-
 #: katefiletreeconfigpage.cpp:159
 #, kde-format
 msgid "Configure Documents"
@@ -379,42 +400,42 @@ msgid ""
 "<p><b>%1</b></p><p>The document has been modified by another application.</p>"
 msgstr "<p><b>%1</b></p><p>Dokumentu ir izmainījusi cita programma.</p>"
 
-#: katefiletreeplugin.cpp:173
+#: katefiletreeplugin.cpp:181
 #, kde-format
 msgid "Filter…"
 msgstr "Filtrēt…"
 
-#: katefiletreeplugin.cpp:245
+#: katefiletreeplugin.cpp:253
 #, kde-format
 msgid "Previous Document"
 msgstr "Iepriekšējais dokuments"
 
-#: katefiletreeplugin.cpp:251
+#: katefiletreeplugin.cpp:259
 #, kde-format
 msgid "Next Document"
 msgstr "Nākamais dokuments"
 
-#: katefiletreeplugin.cpp:257
+#: katefiletreeplugin.cpp:265
 #, kde-format
 msgid "&Show Active Document"
 msgstr "&Rādīt aktīvo dokumentu"
 
-#: katefiletreeplugin.cpp:263
+#: katefiletreeplugin.cpp:271
 #, kde-format
 msgid "Save"
 msgstr "Saglabāt"
 
-#: katefiletreeplugin.cpp:264
+#: katefiletreeplugin.cpp:272
 #, kde-format
 msgid "Save the current document"
 msgstr "Saglabāt pašreizējo dokumentu"
 
-#: katefiletreeplugin.cpp:269
+#: katefiletreeplugin.cpp:277
 #, kde-format
 msgid "Save As"
 msgstr "Saglabāt kā"
 
-#: katefiletreeplugin.cpp:270
+#: katefiletreeplugin.cpp:278
 #, kde-format
 msgid "Save the current document under a new name"
 msgstr "Saglabāt pašreizējo dokumentu ar jaunu nosaukumu"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 01:01+0000\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
 "PO-Revision-Date: 2013-02-26 11:54+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -67,7 +67,7 @@ msgstr ""
 msgid "Last Commit"
 msgstr ""
 
-#: branchdeletedialog.cpp:137 kateprojecttreeviewcontextmenu.cpp:139
+#: branchdeletedialog.cpp:137 kateprojecttreeviewcontextmenu.cpp:323
 #, kde-format
 msgid "Delete"
 msgstr ""
@@ -85,7 +85,7 @@ msgid "Select Branch..."
 msgstr ""
 
 #: branchesdialog.cpp:108 gitwidget.cpp:551 kateprojectconfigpage.cpp:32
-#: kateprojectpluginview.cpp:77
+#: kateprojectpluginview.cpp:78
 #, kde-format
 msgid "Git"
 msgstr ""
@@ -711,8 +711,8 @@ msgstr ""
 msgid "Malformed JSON file '%1': %2"
 msgstr ""
 
-#: kateproject.cpp:527 kateprojectplugin.cpp:906 kateprojectpluginview.cpp:82
-#: kateprojectpluginview.cpp:238 kateprojectviewtree.cpp:384
+#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:83
+#: kateprojectpluginview.cpp:239 kateprojectviewtree.cpp:384
 #: kateprojectviewtree.cpp:395 kateprojectviewtree.cpp:425
 #: kateprojectviewtree.cpp:432
 #, fuzzy, kde-format
@@ -933,7 +933,8 @@ msgctxt "Groupbox title"
 msgid "Git Hosting"
 msgstr ""
 
-#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:76
+#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:77
+#: kateprojecttreeviewcontextmenu.cpp:315
 #, kde-format
 msgid "Projects"
 msgstr "परियोजना"
@@ -1073,245 +1074,250 @@ msgstr "अनुक्रमणिका तयार करू शकत न�
 msgid "Indexing is not enabled"
 msgstr ""
 
-#: kateprojectplugin.cpp:312
+#: kateprojectplugin.cpp:322
 #, kde-format
 msgid "Confirm project closing: %1"
 msgstr ""
 
-#: kateprojectplugin.cpp:313
+#: kateprojectplugin.cpp:323
 #, kde-format
 msgid "Do you want to close the project %1 and the related %2 open documents?"
 msgstr ""
 
-#: kateprojectplugin.cpp:759
+#: kateprojectplugin.cpp:769
 #, kde-format
 msgid "Full path to current project excluding the file name."
 msgstr ""
 
-#: kateprojectplugin.cpp:776
+#: kateprojectplugin.cpp:786
 #, kde-format
 msgid ""
 "Full path to current project excluding the file name, with native path "
 "separator (backslash on Windows)."
 msgstr ""
 
-#: kateprojectplugin.cpp:793
+#: kateprojectplugin.cpp:803
 #, kde-format
 msgid "File path relative to the project directory"
 msgstr ""
 
-#: kateprojectpluginview.cpp:66
+#: kateprojectpluginview.cpp:67
 #, fuzzy, kde-format
 #| msgid "Projects"
 msgid "Project Manager"
 msgstr "परियोजना"
 
-#: kateprojectpluginview.cpp:87
+#: kateprojectpluginview.cpp:88
 #, fuzzy, kde-format
 #| msgid "Current Project"
 msgid "Current Project"
 msgstr "वर्तमान परियोजना"
 
-#: kateprojectpluginview.cpp:89
+#: kateprojectpluginview.cpp:90
 #, fuzzy, kde-format
 #| msgid "Current Project"
 msgid "Open projects list"
 msgstr "वर्तमान परियोजना"
 
-#: kateprojectpluginview.cpp:97
+#: kateprojectpluginview.cpp:98
 #, fuzzy, kde-format
 #| msgid "Current Project"
 msgid "Reload project"
 msgstr "वर्तमान परियोजना"
 
-#: kateprojectpluginview.cpp:100
+#: kateprojectpluginview.cpp:101
 #, fuzzy, kde-format
 #| msgid "Current Project"
 msgid "Close project"
 msgstr "वर्तमान परियोजना"
 
-#: kateprojectpluginview.cpp:176
+#: kateprojectpluginview.cpp:177
 #, fuzzy, kde-format
 #| msgid "Open With"
 msgid "Open &Folder..."
 msgstr "यामध्ये उघडा"
 
-#: kateprojectpluginview.cpp:182
+#: kateprojectpluginview.cpp:183
 #, fuzzy, kde-format
 #| msgid "Projects"
 msgid "Project TODOs"
 msgstr "परियोजना"
 
-#: kateprojectpluginview.cpp:187
+#: kateprojectpluginview.cpp:188
 #, kde-format
 msgid "Activate Previous Project"
 msgstr ""
 
-#: kateprojectpluginview.cpp:193
+#: kateprojectpluginview.cpp:194
 #, kde-format
 msgid "Activate Next Project"
 msgstr ""
 
-#: kateprojectpluginview.cpp:199
+#: kateprojectpluginview.cpp:200
 #, kde-format
 msgid "Lookup"
 msgstr ""
 
-#: kateprojectpluginview.cpp:204
+#: kateprojectpluginview.cpp:205
 #, fuzzy, kde-format
 #| msgid "Current Project"
 msgid "Close Project"
 msgstr "वर्तमान परियोजना"
 
-#: kateprojectpluginview.cpp:209
+#: kateprojectpluginview.cpp:210
 #, fuzzy, kde-format
 #| msgid "Current Project"
 msgid "Close All Projects"
 msgstr "वर्तमान परियोजना"
 
-#: kateprojectpluginview.cpp:214
+#: kateprojectpluginview.cpp:215
 #, fuzzy, kde-format
 #| msgid "Current Project"
 msgid "Close Orphaned Projects"
 msgstr "वर्तमान परियोजना"
 
-#: kateprojectpluginview.cpp:219
+#: kateprojectpluginview.cpp:220
 #, fuzzy, kde-format
 #| msgid "Current Project"
 msgid "Reload Project"
 msgstr "वर्तमान परियोजना"
 
-#: kateprojectpluginview.cpp:224
+#: kateprojectpluginview.cpp:225
 #, fuzzy, kde-format
 #| msgid "Current Project"
 msgid "Reload All Projects"
 msgstr "वर्तमान परियोजना"
 
-#: kateprojectpluginview.cpp:235
+#: kateprojectpluginview.cpp:236
 #, kde-format
 msgid "Checkout Git Branch"
 msgstr ""
 
-#: kateprojectpluginview.cpp:241 kateprojectpluginview.cpp:890
+#: kateprojectpluginview.cpp:242 kateprojectpluginview.cpp:898
 #, kde-format
 msgid "Lookup: %1"
 msgstr ""
 
-#: kateprojectpluginview.cpp:242 kateprojectpluginview.cpp:891
+#: kateprojectpluginview.cpp:243 kateprojectpluginview.cpp:899
 #, kde-format
 msgid "Goto: %1"
 msgstr ""
 
-#: kateprojectpluginview.cpp:244 kateprojecttreeviewcontextmenu.cpp:189
+#: kateprojectpluginview.cpp:245 kateprojecttreeviewcontextmenu.cpp:330
 #, kde-format
 msgid "Git Hosting"
 msgstr ""
 
-#: kateprojectpluginview.cpp:248 kateprojectpluginview.cpp:905
-#: kateprojectpluginview.cpp:935
+#: kateprojectpluginview.cpp:249 kateprojectpluginview.cpp:913
+#: kateprojectpluginview.cpp:943
 #, kde-format
 msgid "Open on Git Hosting Service"
 msgstr ""
 
-#: kateprojectpluginview.cpp:249 kateprojectpluginview.cpp:901
+#: kateprojectpluginview.cpp:250 kateprojectpluginview.cpp:909
 #, kde-format
 msgid "Copy Git Hosting Link"
 msgstr ""
 
-#: kateprojectpluginview.cpp:336
+#: kateprojectpluginview.cpp:337
 #, fuzzy, kde-format
 #| msgid "Projects"
 msgid "Projects Index"
 msgstr "परियोजना"
 
-#: kateprojectpluginview.cpp:900 kateprojecttreeviewcontextmenu.cpp:190
+#: kateprojectpluginview.cpp:908 kateprojecttreeviewcontextmenu.cpp:204
 #, kde-format
 msgid "Detecting Git hosting service…"
 msgstr ""
 
-#: kateprojectpluginview.cpp:932 kateprojecttreeviewcontextmenu.cpp:203
+#: kateprojectpluginview.cpp:940 kateprojecttreeviewcontextmenu.cpp:217
 #, kde-format
 msgid "Open on %1"
 msgstr ""
 
-#: kateprojectpluginview.cpp:933 kateprojecttreeviewcontextmenu.cpp:206
+#: kateprojectpluginview.cpp:941 kateprojecttreeviewcontextmenu.cpp:220
 #, kde-format
 msgid "Copy %1 Link"
 msgstr ""
 
-#: kateprojectpluginview.cpp:998
+#: kateprojectpluginview.cpp:1006
 #, kde-format
 msgid "Choose a directory"
 msgstr ""
 
-#: kateprojecttreeviewcontextmenu.cpp:54
+#: kateprojecttreeviewcontextmenu.cpp:55
 #, kde-format
 msgid "Enter name:"
 msgstr ""
 
-#: kateprojecttreeviewcontextmenu.cpp:119
-#, kde-format
-msgid "Copy Location"
-msgstr ""
-
-#: kateprojecttreeviewcontextmenu.cpp:126
-#, fuzzy, kde-format
-#| msgid "Open With"
-msgid "New File…"
-msgstr "यामध्ये उघडा"
-
-#: kateprojecttreeviewcontextmenu.cpp:127
-#, kde-format
-msgid "New Folder…"
-msgstr ""
-
-#: kateprojecttreeviewcontextmenu.cpp:134
-#, kde-format
-msgid "&Rename"
-msgstr ""
-
-#: kateprojecttreeviewcontextmenu.cpp:145
-#, fuzzy, kde-format
-#| msgid "Project Completion"
-msgid "Properties"
-msgstr "परियोजना पूर्णत्व"
-
-#: kateprojecttreeviewcontextmenu.cpp:149
-#, kde-format
-msgid "Open With"
-msgstr "यामध्ये उघडा"
-
-#: kateprojecttreeviewcontextmenu.cpp:157
-#, kde-format
-msgid "Open Internal Terminal Here"
-msgstr ""
-
-#: kateprojecttreeviewcontextmenu.cpp:169
-#, kde-format
-msgid "Open External Terminal Here"
-msgstr ""
-
-#: kateprojecttreeviewcontextmenu.cpp:175
-#, kde-format
-msgid "&Open Containing Folder"
-msgstr ""
-
-#: kateprojecttreeviewcontextmenu.cpp:184
-#, kde-format
-msgid "Show Git History"
-msgstr ""
-
-#: kateprojecttreeviewcontextmenu.cpp:280
+#: kateprojecttreeviewcontextmenu.cpp:296
 #, fuzzy, kde-format
 #| msgid "Open With"
 msgid "New File"
 msgstr "यामध्ये उघडा"
 
-#: kateprojecttreeviewcontextmenu.cpp:285
+#: kateprojecttreeviewcontextmenu.cpp:301
 #, fuzzy, kde-format
 #| msgid "Open With"
 msgid "New Folder"
 msgstr "यामध्ये उघडा"
+
+#: kateprojecttreeviewcontextmenu.cpp:319
+#, kde-format
+msgid "Copy Location"
+msgstr ""
+
+#: kateprojecttreeviewcontextmenu.cpp:320
+#, fuzzy, kde-format
+#| msgid "Open With"
+msgid "New File…"
+msgstr "यामध्ये उघडा"
+
+#: kateprojecttreeviewcontextmenu.cpp:321
+#, kde-format
+msgid "New Folder…"
+msgstr ""
+
+#: kateprojecttreeviewcontextmenu.cpp:322
+#, kde-format
+msgid "&Rename"
+msgstr ""
+
+#: kateprojecttreeviewcontextmenu.cpp:324
+#, fuzzy, kde-format
+#| msgid "Project Completion"
+msgid "Properties"
+msgstr "परियोजना पूर्णत्व"
+
+#: kateprojecttreeviewcontextmenu.cpp:325
+#, kde-format
+msgid "Open With"
+msgstr "यामध्ये उघडा"
+
+#: kateprojecttreeviewcontextmenu.cpp:326
+#, kde-format
+msgid "Open Internal Terminal Here"
+msgstr ""
+
+#: kateprojecttreeviewcontextmenu.cpp:327
+#, kde-format
+msgid "Open External Terminal Here"
+msgstr ""
+
+#: kateprojecttreeviewcontextmenu.cpp:328
+#, kde-format
+msgid "&Open Containing Folder"
+msgstr ""
+
+#: kateprojecttreeviewcontextmenu.cpp:329
+#, kde-format
+msgid "Show Git History"
+msgstr ""
+
+#: kateprojecttreeviewcontextmenu.cpp:331
+#, kde-format
+msgid "External Tools"
+msgstr ""
 
 #: kateprojectviewtree.cpp:384
 #, kde-format

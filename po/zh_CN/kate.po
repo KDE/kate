@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:12+0000\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -172,18 +172,20 @@ msgid " [read only]"
 msgstr " [只读]"
 
 #: lib/commitfilesview.cpp:475 lib/diagnostics/diagnosticview.cpp:553
-#: lib/filehistorywidget.cpp:645 lib/kateconfigplugindialogpage.cpp:109
+#: lib/filehistorywidget.cpp:645 lib/kateconfigdialog.cpp:519
+#: lib/kateconfigplugindialogpage.cpp:109
 #, kde-format
 msgid "Filter…"
 msgstr "过滤…"
 
-#: lib/commitfilesview.cpp:500 lib/kateviewmanager.cpp:370
-#: lib/kateviewmanager.cpp:372
+#: lib/commitfilesview.cpp:500 lib/kateviewmanager.cpp:371
+#: lib/kateviewmanager.cpp:373
 #, kde-format
 msgid "Open File"
 msgstr "打开文件"
 
 #: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:463
+#: lib/kateviewspace.cpp:1354
 #, kde-format
 msgid "Copy Location"
 msgstr "复制位置"
@@ -258,7 +260,7 @@ msgid "&View"
 msgstr "视图(&V)"
 
 #. i18n: ectx: Menu (view-split)
-#: lib/data/kateui.rc:77 lib/kateviewspace.cpp:154
+#: lib/data/kateui.rc:77 lib/kateviewspace.cpp:155
 #, kde-format
 msgid "Split View"
 msgstr "拆分视图"
@@ -360,7 +362,7 @@ msgstr "清除诊断信息过滤器"
 msgid "Show Hover Info"
 msgstr "显示悬停信息"
 
-#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:394
+#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:402
 #, kde-format
 msgid "Diagnostics"
 msgstr "诊断"
@@ -381,13 +383,13 @@ msgctxt "@info:tooltip"
 msgid "Clear diagnostics"
 msgstr "清除诊断信息"
 
-#: lib/diagnostics/diagnosticview.cpp:1237 lib/kateconfigdialog.cpp:167
+#: lib/diagnostics/diagnosticview.cpp:1237 lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Error"
 msgstr "错误"
 
-#: lib/diagnostics/diagnosticview.cpp:1241 lib/kateconfigdialog.cpp:167
-#: lib/kateconfigdialog.cpp:810
+#: lib/diagnostics/diagnosticview.cpp:1241 lib/kateconfigdialog.cpp:175
+#: lib/kateconfigdialog.cpp:952
 #, kde-format
 msgid "Warning"
 msgstr "警告"
@@ -458,17 +460,17 @@ msgstr "显示修复"
 msgid "Change Style"
 msgstr "更改样式"
 
-#: lib/diff/diffeditor.cpp:205 lib/kateconfigdialog.cpp:374
+#: lib/diff/diffeditor.cpp:205 lib/kateconfigdialog.cpp:382
 #, kde-format
 msgid "Side By Side"
 msgstr "并排"
 
-#: lib/diff/diffeditor.cpp:208 lib/kateconfigdialog.cpp:375
+#: lib/diff/diffeditor.cpp:208 lib/kateconfigdialog.cpp:383
 #, kde-format
 msgid "Unified"
 msgstr "整合"
 
-#: lib/diff/diffeditor.cpp:211 lib/kateconfigdialog.cpp:376
+#: lib/diff/diffeditor.cpp:211 lib/kateconfigdialog.cpp:384
 #, kde-format
 msgid "Raw"
 msgstr "原始"
@@ -532,7 +534,7 @@ msgstr ""
 "保它已添加到您的 PATH 变量。详情请见 https://git-scm.com/downloads"
 
 #: lib/diff/diffwidget.cpp:64 lib/diff/diffwidget.cpp:1306
-#: lib/kateconfigdialog.cpp:368
+#: lib/kateconfigdialog.cpp:376
 #, kde-format
 msgid "Diff"
 msgstr "比较"
@@ -707,354 +709,354 @@ msgstr ""
 "用 kdesu 运行此编辑器可能会导致程序错误，并使你暴露在安全风险中。请以正常方式"
 "运行此编辑器，如果在保存文档时需要提升权限，程序将提示您进行身份验证。"
 
-#: lib/kateapp.cpp:387
+#: lib/kateapp.cpp:392
 #, kde-format
 msgid "Christoph Cullmann"
 msgstr "Christoph Cullmann"
 
-#: lib/kateapp.cpp:387
+#: lib/kateapp.cpp:392
 #, kde-format
 msgid "Maintainer"
 msgstr "维护者"
 
-#: lib/kateapp.cpp:388
+#: lib/kateapp.cpp:393
 #, kde-format
 msgid "Dominik Haumann"
 msgstr "Dominik Haumann"
 
-#: lib/kateapp.cpp:388 lib/kateapp.cpp:391 lib/kateapp.cpp:392
-#: lib/kateapp.cpp:393 lib/kateapp.cpp:394 lib/kateapp.cpp:400
+#: lib/kateapp.cpp:393 lib/kateapp.cpp:396 lib/kateapp.cpp:397
+#: lib/kateapp.cpp:398 lib/kateapp.cpp:399 lib/kateapp.cpp:405
 #, kde-format
 msgid "Core Developer"
 msgstr "核心开发者"
 
-#: lib/kateapp.cpp:389
+#: lib/kateapp.cpp:394
 #, kde-format
 msgid "Sven Brauch"
 msgstr "Sven Brauch"
 
-#: lib/kateapp.cpp:389 lib/kateapp.cpp:390 lib/kateapp.cpp:395
+#: lib/kateapp.cpp:394 lib/kateapp.cpp:395 lib/kateapp.cpp:400
 #, kde-format
 msgid "Developer"
 msgstr "开发者"
 
-#: lib/kateapp.cpp:390
+#: lib/kateapp.cpp:395
 #, kde-format
 msgid "Kåre Särs"
 msgstr "Kåre Särs"
 
-#: lib/kateapp.cpp:391
+#: lib/kateapp.cpp:396
 #, kde-format
 msgid "Waqar Ahmed"
 msgstr "Waqar Ahmed"
 
-#: lib/kateapp.cpp:392
+#: lib/kateapp.cpp:397
 #, kde-format
 msgid "Anders Lund"
 msgstr "Anders Lund"
 
-#: lib/kateapp.cpp:393
+#: lib/kateapp.cpp:398
 #, kde-format
 msgid "Joseph Wenninger"
 msgstr "Joseph Wenninger"
 
-#: lib/kateapp.cpp:394
+#: lib/kateapp.cpp:399
 #, kde-format
 msgid "Hamish Rodda"
 msgstr "Hamish Rodda"
 
-#: lib/kateapp.cpp:395
+#: lib/kateapp.cpp:400
 #, kde-format
 msgid "Alexander Neundorf"
 msgstr "Alexander Neundorf"
 
-#: lib/kateapp.cpp:396
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "Waldo Bastian"
 msgstr "Waldo Bastian"
 
-#: lib/kateapp.cpp:396
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "The cool buffersystem"
 msgstr "极好的缓冲系统"
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "Charles Samuels"
 msgstr "Charles Samuels"
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "The Editing Commands"
 msgstr "编辑命令"
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "Matt Newell"
 msgstr "Matt Newell"
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "Testing, ..."
 msgstr "协助测试等..."
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Michael Bartl"
 msgstr "Michael Bartl"
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Former Core Developer"
 msgstr "前核心开发者"
 
-#: lib/kateapp.cpp:400
+#: lib/kateapp.cpp:405
 #, kde-format
 msgid "Michael McCallum"
 msgstr "Michael McCallum"
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "Jochen Wilhemly"
 msgstr "Jochen Wilhemly"
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "KWrite Author"
 msgstr "KWrite 作者"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "Michael Koch"
 msgstr "Michael Koch"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "KWrite port to KParts"
 msgstr "KWrite 移植到 KParts"
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "Christian Gebauer"
 msgstr "Christian Gebauer"
 
-#: lib/kateapp.cpp:404
+#: lib/kateapp.cpp:409
 #, kde-format
 msgid "Simon Hausmann"
 msgstr "Simon Hausmann"
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:410
 #, kde-format
 msgid "Glen Parker"
 msgstr "Glen Parker"
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:410
 #, kde-format
 msgid "KWrite Undo History, Kspell integration"
 msgstr "KWrite 撤销历史，Kspell 集成"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:411
 #, kde-format
 msgid "Scott Manson"
 msgstr "Scott Manson"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:411
 #, kde-format
 msgid "KWrite XML Syntax highlighting support"
 msgstr "KWrite XML 语法高亮支持"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:412
 #, kde-format
 msgid "John Firebaugh"
 msgstr "John Firebaugh"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:412
 #, kde-format
 msgid "Patches and more"
 msgstr "补丁及其他"
 
-#: lib/kateapp.cpp:408
+#: lib/kateapp.cpp:413
 #, kde-format
 msgid "Pablo Martín"
 msgstr "Pablo Martín"
 
-#: lib/kateapp.cpp:409
+#: lib/kateapp.cpp:414
 #, kde-format
 msgid "Python Plugin Developer"
 msgstr "Python 插件开发者"
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:417
 #, kde-format
 msgid "Gerald Senarclens de Grancy"
 msgstr "Gerald Senarclens de Grancy"
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:417
 #, kde-format
 msgid "QA and Scripting"
 msgstr "QA 和脚本"
 
-#: lib/kateapp.cpp:415
+#: lib/kateapp.cpp:420
 #, kde-format
 msgid "Tyson Tan"
 msgstr "Tyson Tan (谭代山/钛山)"
 
-#: lib/kateapp.cpp:416
+#: lib/kateapp.cpp:421
 #, kde-format
 msgid "Designer of Kate's mascot 'Kate the Cyber Woodpecker'"
 msgstr "Kate 的吉祥物“电子啄木鸟 Kate”的设计者"
 
-#: lib/kateapp.cpp:419
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Matteo Merli"
 msgstr "Matteo Merli"
 
-#: lib/kateapp.cpp:419
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Highlighting for RPM Spec-Files, Perl, Diff and more"
 msgstr "RPM Spec 文件、Perl、Diff 和其他类型的语法高亮"
 
-#: lib/kateapp.cpp:420
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Rocky Scaletta"
 msgstr "Rocky Scaletta"
 
-#: lib/kateapp.cpp:420
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Highlighting for VHDL"
 msgstr "VHDL 语法高亮"
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Yury Lebedev"
 msgstr "Yury Lebedev"
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Highlighting for SQL"
 msgstr "SQL 语法高亮"
 
-#: lib/kateapp.cpp:422
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Chris Ross"
 msgstr "Chris Ross"
 
-#: lib/kateapp.cpp:422
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Highlighting for Ferite"
 msgstr "Ferite 语法高亮"
 
-#: lib/kateapp.cpp:423
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Nick Roux"
 msgstr "Nick Roux"
 
-#: lib/kateapp.cpp:423
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Highlighting for ILERPG"
 msgstr "ILERPG 语法高亮"
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Carsten Niehaus"
 msgstr "Carsten Niehaus"
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Highlighting for LaTeX"
 msgstr "LaTeX 语法高亮"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Per Wigren"
 msgstr "Per Wigren"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Highlighting for Makefiles, Python"
 msgstr "Makefiles、Python 语法高亮"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Jan Fritz"
 msgstr "Jan Fritz"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Highlighting for Python"
 msgstr "Python 语法高亮"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:432
 #, kde-format
 msgid "Daniel Naber"
 msgstr "Daniel Naber"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:433
 #, kde-format
 msgid "Roland Pabel"
 msgstr "Roland Pabel"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:433
 #, kde-format
 msgid "Highlighting for Scheme"
 msgstr "Scheme 语法高亮"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:434
 #, kde-format
 msgid "Cristi Dumitrescu"
 msgstr "Cristi Dumitrescu"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:434
 #, kde-format
 msgid "PHP Keyword/Datatype list"
 msgstr "PHP 关键字/数据类型列表"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:435
 #, kde-format
 msgid "Carsten Pfeiffer"
 msgstr "Carsten Pfeiffer"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:435
 #, kde-format
 msgid "Very nice help"
 msgstr "很好的帮助"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:436
 #, kde-format
 msgid "All people who have contributed and I have forgotten to mention"
 msgstr "所有做出贡献而我却没能提到的人员"
 
-#: lib/kateapp.cpp:602
+#: lib/kateapp.cpp:607
 #, kde-format
 msgid "Folders can only be opened when the projects plugin is enabled"
 msgstr "只有启用项目插件时才能打开文件夹"
 
-#: lib/kateapp.cpp:695
+#: lib/kateapp.cpp:700
 #, kde-format
 msgid ""
 "The file '%1' could not be opened: it is not a normal file, it is a folder."
 msgstr "无法打开文件“%1”；它不是一个普通文件，而是一个文件夹。"
 
-#: lib/kateconfigdialog.cpp:57
+#: lib/kateconfigdialog.cpp:64
 #, kde-format
 msgid "Configure"
 msgstr "配置"
 
-#: lib/kateconfigdialog.cpp:113
+#: lib/kateconfigdialog.cpp:121
 #, kde-format
 msgid "Behavior"
 msgstr "行为"
 
-#: lib/kateconfigdialog.cpp:115
+#: lib/kateconfigdialog.cpp:123
 #, kde-format
 msgid "Behavior Options"
 msgstr "行为选项"
 
-#: lib/kateconfigdialog.cpp:122
+#: lib/kateconfigdialog.cpp:130
 #, kde-format
 msgid "PATH"
 msgstr "PATH"
 
-#: lib/kateconfigdialog.cpp:128
+#: lib/kateconfigdialog.cpp:136
 #, kde-format
 msgid ""
 "List of %1 separated directories where Kate will look for programs to run. "
@@ -1064,17 +1066,17 @@ msgstr ""
 "Kate 将在其中查找要运行的程序的目录列表，各目录以 %1 分隔。此列表将添加到您"
 "的 PATH 环境变量的开头。例如：/home/USER/myapps/bin/:/home/USER/.local/bin"
 
-#: lib/kateconfigdialog.cpp:144
+#: lib/kateconfigdialog.cpp:152
 #, kde-format
 msgid "&Behavior"
 msgstr "行为(&B)"
 
-#: lib/kateconfigdialog.cpp:149
+#: lib/kateconfigdialog.cpp:157
 #, kde-format
 msgid "Open each document in its own window"
 msgstr "在单独的窗口中打开每个文档"
 
-#: lib/kateconfigdialog.cpp:152
+#: lib/kateconfigdialog.cpp:160
 #, kde-format
 msgid ""
 "If enabled, each document will be opened in its own window. If not enabled, "
@@ -1083,43 +1085,43 @@ msgstr ""
 "如果启用，每个文档将在自己单独的窗口中打开。如果不启用，每个文档将在当前窗口"
 "的新标签页中打开。"
 
-#: lib/kateconfigdialog.cpp:162
+#: lib/kateconfigdialog.cpp:170
 #, kde-format
 msgid "&Switch to output view upon message type:"
 msgstr "根据消息类型切换输出视图(&S)："
 
-#: lib/kateconfigdialog.cpp:167
+#: lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Never"
 msgstr "从不"
 
-#: lib/kateconfigdialog.cpp:167
+#: lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Info"
 msgstr "信息"
 
-#: lib/kateconfigdialog.cpp:167
+#: lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Log"
 msgstr "日志"
 
-#: lib/kateconfigdialog.cpp:173
+#: lib/kateconfigdialog.cpp:181
 #, kde-format
 msgid "&Limit output view history:"
 msgstr "限制输出视图历史(&L)："
 
-#: lib/kateconfigdialog.cpp:179 lib/kateconfigdialog.cpp:250
-#: lib/kateconfigdialog.cpp:402
+#: lib/kateconfigdialog.cpp:187 lib/kateconfigdialog.cpp:258
+#: lib/kateconfigdialog.cpp:410
 #, kde-format
 msgid "Unlimited"
 msgstr "无限制"
 
-#: lib/kateconfigdialog.cpp:186
+#: lib/kateconfigdialog.cpp:194
 #, kde-format
 msgid "Use a separate &dialog for handling externally modified files"
 msgstr "使用单独的对话框处理外部修改的文件(&D)"
 
-#: lib/kateconfigdialog.cpp:189
+#: lib/kateconfigdialog.cpp:197
 #, kde-format
 msgid ""
 "If enabled, a modal dialog will be used to show all of the modified files. "
@@ -1129,28 +1131,28 @@ msgstr ""
 "如果启用，将使用一个模态对话框来显示所有修改过的文件。 如果未启用，只有在该文"
 "件的视图获得焦点时，您才会被单独询问如何处理每个被修改的文件。"
 
-#: lib/kateconfigdialog.cpp:194
+#: lib/kateconfigdialog.cpp:202
 #, kde-format
 msgid "Output timestamps with date"
 msgstr "输出带日期的时间戳"
 
-#: lib/kateconfigdialog.cpp:196
+#: lib/kateconfigdialog.cpp:204
 #, kde-format
 msgid ""
 "When enabled, the output line timestamp headers will be prefixed with date."
 msgstr "如果启用，输出行时间戳头将用日期作为前缀。"
 
-#: lib/kateconfigdialog.cpp:204
+#: lib/kateconfigdialog.cpp:212
 #, kde-format
 msgid "&Sidebars"
 msgstr "侧边栏(&S)"
 
-#: lib/kateconfigdialog.cpp:207
+#: lib/kateconfigdialog.cpp:215
 #, kde-format
 msgid "Sync section size with tab positions"
 msgstr "将显示区域大小与标签页大小同步"
 
-#: lib/kateconfigdialog.cpp:210
+#: lib/kateconfigdialog.cpp:218
 #, kde-format
 msgid ""
 "When enabled the section size will be determined by the position of the "
@@ -1160,27 +1162,27 @@ msgstr ""
 "启用后，显示区域大小将由标签页位置决定。\n"
 "此选项不影响底部侧边栏。"
 
-#: lib/kateconfigdialog.cpp:215
+#: lib/kateconfigdialog.cpp:223
 #, kde-format
 msgid "Show text for left and right sidebar buttons"
 msgstr "显示左右侧边栏按钮的文本"
 
-#: lib/kateconfigdialog.cpp:220
+#: lib/kateconfigdialog.cpp:228
 #, kde-format
 msgid "Icon size for left and right sidebar buttons:"
 msgstr "左右侧边栏图标大小："
 
-#: lib/kateconfigdialog.cpp:240
+#: lib/kateconfigdialog.cpp:248
 #, kde-format
 msgid "&Tabs"
 msgstr "标签页(&T)"
 
-#: lib/kateconfigdialog.cpp:244
+#: lib/kateconfigdialog.cpp:252
 #, kde-format
 msgid "&Limit number of tabs:"
 msgstr "限制标签页数量(&L)："
 
-#: lib/kateconfigdialog.cpp:255
+#: lib/kateconfigdialog.cpp:263
 #, kde-format
 msgid ""
 "A high limit can increase the window size, please enable 'Allow tab "
@@ -1189,94 +1191,94 @@ msgstr ""
 "限制值较高时可能会导致窗口变大，请勾选“允许标签页滚动”来防止此类现象。无限数"
 "量的标签页总是可以滚动。"
 
-#: lib/kateconfigdialog.cpp:259
+#: lib/kateconfigdialog.cpp:267
 #, kde-format
 msgid "&Auto hide tabs"
 msgstr "自动隐藏标签页(&A)"
 
-#: lib/kateconfigdialog.cpp:261
+#: lib/kateconfigdialog.cpp:269
 #, kde-format
 msgid "When checked tabs will be hidden if only one document is open."
 msgstr "选中后，如果只打开一个文档，标签页将自动隐藏"
 
-#: lib/kateconfigdialog.cpp:265
+#: lib/kateconfigdialog.cpp:273
 #, kde-format
 msgid "&Show close button"
 msgstr "显示关闭按钮(&S)"
 
-#: lib/kateconfigdialog.cpp:267
+#: lib/kateconfigdialog.cpp:275
 #, kde-format
 msgid "When checked each tab will display a close button."
 msgstr "选中时，每个标签页将显示一个关闭按钮。"
 
-#: lib/kateconfigdialog.cpp:271
+#: lib/kateconfigdialog.cpp:279
 #, kde-format
 msgid "&Expand tabs"
 msgstr "扩展标签页(&E)"
 
-#: lib/kateconfigdialog.cpp:273
+#: lib/kateconfigdialog.cpp:281
 #, kde-format
 msgid "When checked tabs take as much size as possible."
 msgstr "选中后，标签页会占据尽可能多的宽度。"
 
-#: lib/kateconfigdialog.cpp:277
+#: lib/kateconfigdialog.cpp:285
 #, kde-format
 msgid "&Double click opens a new document"
 msgstr "双击打开新文档(&D)"
 
-#: lib/kateconfigdialog.cpp:279
+#: lib/kateconfigdialog.cpp:287
 #, kde-format
 msgid "When checked double click opens a new document."
 msgstr "选中时，双击时将打开新文档。"
 
-#: lib/kateconfigdialog.cpp:283
+#: lib/kateconfigdialog.cpp:291
 #, kde-format
 msgid "&Middle click closes a document"
 msgstr "中键点击关闭文档(&M)"
 
-#: lib/kateconfigdialog.cpp:285
+#: lib/kateconfigdialog.cpp:293
 #, kde-format
 msgid "When checked middle click closes a document."
 msgstr "选中时，点击中键将关闭文档。"
 
-#: lib/kateconfigdialog.cpp:289
+#: lib/kateconfigdialog.cpp:297
 #, kde-format
 msgid "Allow tab scrolling"
 msgstr "允许标签页滚动"
 
-#: lib/kateconfigdialog.cpp:291
+#: lib/kateconfigdialog.cpp:299
 #, kde-format
 msgid ""
 "When checked this will allow scrolling in tab bar when number of tabs is "
 "large."
 msgstr "勾选此项后，标签页数量较多时可以滚动标签页栏。"
 
-#: lib/kateconfigdialog.cpp:295
+#: lib/kateconfigdialog.cpp:303
 #, kde-format
 msgid "Elide tab text"
 msgstr "省略标签页文字"
 
-#: lib/kateconfigdialog.cpp:297
+#: lib/kateconfigdialog.cpp:305
 #, kde-format
 msgid "When checked tab text might be elided if it is too long."
 msgstr "勾选此项后，标签页文字过长时将被省略。"
 
-#: lib/kateconfigdialog.cpp:301
+#: lib/kateconfigdialog.cpp:309
 #, kde-format
 msgid "Open new tabs to the right of the current tab"
 msgstr "在当前标签页右侧打开新标签页"
 
-#: lib/kateconfigdialog.cpp:303
+#: lib/kateconfigdialog.cpp:311
 #, kde-format
 msgid "If unchecked the new tab will open at the end."
 msgstr "如果不勾选此项，则新标签页将在标签页队列末尾打开。"
 
-#: lib/kateconfigdialog.cpp:314
+#: lib/kateconfigdialog.cpp:322
 #, kde-format
 msgid "Allow cycling through tabs"
 msgstr "允许循环切换标签"
 
-#: lib/kateconfigdialog.cpp:316
+#: lib/kateconfigdialog.cpp:324
 #, kde-format
 msgctxt "If 'Allow cycling through tabs' is disabled."
 msgid ""
@@ -1286,150 +1288,172 @@ msgstr ""
 "如果不勾选，“%1”/“%2”操作在抵达第一个/最后一个标签页时将不会循环切换到另一"
 "端。"
 
-#: lib/kateconfigdialog.cpp:339
+#: lib/kateconfigdialog.cpp:347
 #, kde-format
 msgid "&Mouse"
 msgstr "鼠标(&M)"
 
-#: lib/kateconfigdialog.cpp:344
+#: lib/kateconfigdialog.cpp:352
 #, kde-format
 msgid "&Backward button pressed:"
 msgstr "按下后退按钮(&B)："
 
-#: lib/kateconfigdialog.cpp:349
+#: lib/kateconfigdialog.cpp:357
 #, kde-format
 msgid "Previous tab"
 msgstr "上一个标签页"
 
-#: lib/kateconfigdialog.cpp:349
+#: lib/kateconfigdialog.cpp:357
 #, kde-format
 msgid "History back"
 msgstr "历史记录后退"
 
-#: lib/kateconfigdialog.cpp:355
+#: lib/kateconfigdialog.cpp:363
 #, kde-format
 msgid "&Forward button pressed:"
 msgstr "按下前进按钮(&F)："
 
-#: lib/kateconfigdialog.cpp:360
+#: lib/kateconfigdialog.cpp:368
 #, kde-format
 msgid "Next tab"
 msgstr "下一个标签页"
 
-#: lib/kateconfigdialog.cpp:360
+#: lib/kateconfigdialog.cpp:368
 #, kde-format
 msgid "History forward"
 msgstr "历史记录前进"
 
-#: lib/kateconfigdialog.cpp:377
+#: lib/kateconfigdialog.cpp:385
 #, kde-format
 msgid "Diff Style:"
 msgstr "比较样式："
 
-#: lib/kateconfigdialog.cpp:384
+#: lib/kateconfigdialog.cpp:392
 #, kde-format
 msgid "Navigation Bar"
 msgstr "导航栏"
 
-#: lib/kateconfigdialog.cpp:389
+#: lib/kateconfigdialog.cpp:397
 #, kde-format
 msgid "Show current symbol in navigation bar"
 msgstr "在导航栏中显示当前符号"
 
-#: lib/kateconfigdialog.cpp:399
+#: lib/kateconfigdialog.cpp:407
 #, kde-format
 msgid "Diagnostics limit:"
 msgstr "诊断数量上限："
 
-#: lib/kateconfigdialog.cpp:404
+#: lib/kateconfigdialog.cpp:412
 #, kde-format
 msgid "Max number of diagnostics allowed in the Diagnostics toolview."
 msgstr "诊断工具视图允许的最大诊断数量。"
 
-#: lib/kateconfigdialog.cpp:409
+#: lib/kateconfigdialog.cpp:417
 #, kde-format
 msgid "Show diagnostic messages at the end of the line"
 msgstr "行尾显示诊断消息"
 
-#: lib/kateconfigdialog.cpp:411
+#: lib/kateconfigdialog.cpp:419
 #, kde-format
 msgid ""
 "Show the message of the most severe diagnostic of a line after its text."
 msgstr "在每行文本之后显示该行最严重的诊断信息。"
 
-#: lib/kateconfigdialog.cpp:415 lib/texthint/hintview.cpp:25
+#: lib/kateconfigdialog.cpp:423 lib/texthint/hintview.cpp:25
 #, kde-format
 msgid "Context"
 msgstr "上下文"
 
-#: lib/kateconfigdialog.cpp:420
+#: lib/kateconfigdialog.cpp:428
 #, kde-format
 msgid "Enable tool view"
 msgstr "启用工具视图"
 
-#: lib/kateconfigdialog.cpp:422
+#: lib/kateconfigdialog.cpp:430
 #, kde-format
 msgid ""
 "A tool view to display context associated with the current cursor position "
 "(LSP hints, diagnostics)"
 msgstr "用于显示与当前光标位置相关联的上下文的工具视图 (LSP 提示、诊断信息)"
 
-#: lib/kateconfigdialog.cpp:437
+#: lib/kateconfigdialog.cpp:442 lib/kateconfigdialog.cpp:444
+#, fuzzy, kde-format
+#| msgid "Context"
+msgid "Context Menus"
+msgstr "上下文"
+
+#: lib/kateconfigdialog.cpp:452
+#, kde-format
+msgid "Select which entries should be shown in the context menus:"
+msgstr ""
+
+#: lib/kateconfigdialog.cpp:485
+#, fuzzy, kde-format
+#| msgid "&Edit"
+msgid "Editor"
+msgstr "编辑(&E)"
+
+#: lib/kateconfigdialog.cpp:499
+#, kde-format
+msgid "Open a document to configure the entries of this menu."
+msgstr ""
+
+#: lib/kateconfigdialog.cpp:547
 #, kde-format
 msgid "Session"
 msgstr "会话"
 
-#: lib/kateconfigdialog.cpp:439
+#: lib/kateconfigdialog.cpp:549
 #, kde-format
 msgid "Session Management"
 msgstr "会话管理"
 
-#: lib/kateconfigdialog.cpp:451
+#: lib/kateconfigdialog.cpp:561
 #, kde-format
 msgctxt "The special case of 'Delete unused meta-information after'"
 msgid "(never)"
 msgstr "(从不)"
 
-#: lib/kateconfigdialog.cpp:453
+#: lib/kateconfigdialog.cpp:563
 #, kde-format
 msgctxt "The suffix of 'Delete unused meta-information after'"
 msgid "%v day"
 msgid_plural "%v days"
 msgstr[0] "%v 天"
 
-#: lib/kateconfigdialog.cpp:483
+#: lib/kateconfigdialog.cpp:593
 #, kde-format
 msgid ""
 "When a window is closed the documents opened only in this window are closed "
 "as well."
 msgstr "当一个窗口被关闭时，仅在此窗口中打开的文档也将会被关闭。"
 
-#: lib/kateconfigdialog.cpp:518
+#: lib/kateconfigdialog.cpp:628
 #, kde-format
 msgid "Plugins"
 msgstr "插件"
 
-#: lib/kateconfigdialog.cpp:520
+#: lib/kateconfigdialog.cpp:630
 #, kde-format
 msgid "Plugin Manager"
 msgstr "插件管理器"
 
-#: lib/kateconfigdialog.cpp:538 lib/kateconfigdialog.cpp:540
+#: lib/kateconfigdialog.cpp:648 lib/kateconfigdialog.cpp:650
 #, kde-format
 msgid "User Feedback"
 msgstr "用户反馈"
 
-#: lib/kateconfigdialog.cpp:733
+#: lib/kateconfigdialog.cpp:875
 #, kde-format
 msgid "Bad PATH value"
 msgstr "错误的 PATH 值"
 
-#: lib/kateconfigdialog.cpp:733
+#: lib/kateconfigdialog.cpp:875
 #, kde-format
 msgid "The path '%1' doesn't exist"
 msgstr "路径“%1”不存在"
 
-#: lib/kateconfigdialog.cpp:809
+#: lib/kateconfigdialog.cpp:951
 #, kde-format
 msgid ""
 "You have unsaved changes. Do you want to apply the changes or discard them?"
@@ -1678,7 +1702,7 @@ msgstr "删除"
 msgid "Deletes the file belonging to the current document."
 msgstr "删除属于当前文档的文件。"
 
-#: lib/katemainwindow.cpp:509
+#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1357
 #, kde-format
 msgid "Properties"
 msgstr "属性"
@@ -1855,12 +1879,12 @@ msgstr "固定/取消固定活动文档"
 msgid "Open Next Pinned Document"
 msgstr "打开下一个固定文档"
 
-#: lib/katemainwindow.cpp:682 lib/kateviewspace.cpp:72
+#: lib/katemainwindow.cpp:682 lib/kateviewspace.cpp:73
 #, kde-format
 msgid "Go to Previous Location"
 msgstr "跳转到上一个位置"
 
-#: lib/katemainwindow.cpp:691 lib/kateviewspace.cpp:84
+#: lib/katemainwindow.cpp:691 lib/kateviewspace.cpp:85
 #, kde-format
 msgid "Go to Next Location"
 msgstr "跳转到下一个位置"
@@ -2292,232 +2316,232 @@ msgctxt "@menu:action"
 msgid "Copy Item"
 msgstr "复制项目"
 
-#: lib/kateviewmanager.cpp:151
+#: lib/kateviewmanager.cpp:152
 #, kde-format
 msgid "Split Ve&rtical"
 msgstr "垂直拆分(&R)"
 
-#: lib/kateviewmanager.cpp:155
+#: lib/kateviewmanager.cpp:156
 #, kde-format
 msgid "Split the currently active view vertically into two views."
 msgstr "把当前的活动视图垂直拆分成两个视图。"
 
-#: lib/kateviewmanager.cpp:159
+#: lib/kateviewmanager.cpp:160
 #, kde-format
 msgid "Split &Horizontal"
 msgstr "水平拆分(&H)"
 
-#: lib/kateviewmanager.cpp:163
+#: lib/kateviewmanager.cpp:164
 #, kde-format
 msgid "Split the currently active view horizontally into two views."
 msgstr "把当前的活动视图水平拆分成两个视图。"
 
-#: lib/kateviewmanager.cpp:167
+#: lib/kateviewmanager.cpp:168
 #, kde-format
 msgid "Move Document to New Vertical Split"
 msgstr "移动文档到新的垂直拆分视图"
 
-#: lib/kateviewmanager.cpp:171
+#: lib/kateviewmanager.cpp:172
 #, kde-format
 msgid ""
 "Split the currently active view vertically into two views and move the "
 "currently active document to right view."
 msgstr "将当前活动视图垂直拆分成两个视图，并将当前活动文档移动到右边视图。"
 
-#: lib/kateviewmanager.cpp:176
+#: lib/kateviewmanager.cpp:177
 #, kde-format
 msgid "Move Document to New Horizontal Split"
 msgstr "移动文档到新的水平拆分视图"
 
-#: lib/kateviewmanager.cpp:180
+#: lib/kateviewmanager.cpp:181
 #, kde-format
 msgid ""
 "Split the currently active view horizontally into two views and move the "
 "currently active document to view below."
 msgstr "将当前活动视图水平拆分成两个视图，并将当前活动文档移动到下方视图。"
 
-#: lib/kateviewmanager.cpp:185
+#: lib/kateviewmanager.cpp:186
 #, kde-format
 msgid "Cl&ose Current View"
 msgstr "关闭当前视图(&O)"
 
-#: lib/kateviewmanager.cpp:189
+#: lib/kateviewmanager.cpp:190
 #, kde-format
 msgid "Close the currently active split view"
 msgstr "关闭当前活动的拆分视图"
 
-#: lib/kateviewmanager.cpp:193
+#: lib/kateviewmanager.cpp:194
 #, kde-format
 msgid "Close Inactive Views"
 msgstr "关闭不活动视图"
 
-#: lib/kateviewmanager.cpp:196
+#: lib/kateviewmanager.cpp:197
 #, kde-format
 msgid "Close every view but the active one"
 msgstr "关闭活动视图外的所有视图"
 
-#: lib/kateviewmanager.cpp:200
+#: lib/kateviewmanager.cpp:201
 #, kde-format
 msgid "Hide Inactive Views"
 msgstr "隐藏不活动视图"
 
-#: lib/kateviewmanager.cpp:204
+#: lib/kateviewmanager.cpp:205
 #, kde-format
 msgid "Hide every view but the active one"
 msgstr "隐藏活动视图外的所有视图"
 
-#: lib/kateviewmanager.cpp:207
+#: lib/kateviewmanager.cpp:208
 #, kde-format
 msgid "Toggle Orientation"
 msgstr "切换方向"
 
-#: lib/kateviewmanager.cpp:210
+#: lib/kateviewmanager.cpp:211
 #, kde-format
 msgid "Toggles the orientation of the current split view"
 msgstr "切换当前视图的拆分方向"
 
-#: lib/kateviewmanager.cpp:213
+#: lib/kateviewmanager.cpp:214
 #, kde-format
 msgid "Next Split View"
 msgstr "下一个拆分视图"
 
-#: lib/kateviewmanager.cpp:218
+#: lib/kateviewmanager.cpp:219
 #, kde-format
 msgid "Make the next split view the active one."
 msgstr "使下一个拆分视图成为活动视图。"
 
-#: lib/kateviewmanager.cpp:221
+#: lib/kateviewmanager.cpp:222
 #, kde-format
 msgid "Previous Split View"
 msgstr "上一个拆分视图"
 
-#: lib/kateviewmanager.cpp:226
+#: lib/kateviewmanager.cpp:227
 #, kde-format
 msgid "Make the previous split view the active one."
 msgstr "使上一个拆分视图成为活动视图。"
 
-#: lib/kateviewmanager.cpp:229
+#: lib/kateviewmanager.cpp:230
 #, kde-format
 msgid "Left Split View"
 msgstr "左侧拆分视图"
 
-#: lib/kateviewmanager.cpp:234
+#: lib/kateviewmanager.cpp:235
 #, kde-format
 msgid "Make the split view intuitively on the left the active one."
 msgstr "将位于左侧的拆分视图设为活动视图。"
 
-#: lib/kateviewmanager.cpp:237
+#: lib/kateviewmanager.cpp:238
 #, kde-format
 msgid "Right Split View"
 msgstr "右侧拆分视图"
 
-#: lib/kateviewmanager.cpp:242
+#: lib/kateviewmanager.cpp:243
 #, kde-format
 msgid "Make the split view intuitively on the right the active one."
 msgstr "将位于右侧的拆分视图设为活动视图。"
 
-#: lib/kateviewmanager.cpp:245
+#: lib/kateviewmanager.cpp:246
 #, kde-format
 msgid "Upward Split View"
 msgstr "上方拆分视图"
 
-#: lib/kateviewmanager.cpp:250
+#: lib/kateviewmanager.cpp:251
 #, kde-format
 msgid "Make the split view intuitively upward the active one."
 msgstr "将位于上方的拆分视图设为活动视图。"
 
-#: lib/kateviewmanager.cpp:253
+#: lib/kateviewmanager.cpp:254
 #, kde-format
 msgid "Downward Split View"
 msgstr "下方拆分视图"
 
-#: lib/kateviewmanager.cpp:258
+#: lib/kateviewmanager.cpp:259
 #, kde-format
 msgid "Make the split view intuitively downward the active one."
 msgstr "将位于下方的拆分视图设为活动视图。"
 
-#: lib/kateviewmanager.cpp:261
+#: lib/kateviewmanager.cpp:262
 #, kde-format
 msgid "Move Splitter Right"
 msgstr "右移拆分线"
 
-#: lib/kateviewmanager.cpp:264
+#: lib/kateviewmanager.cpp:265
 #, kde-format
 msgid "Move the splitter of the current view to the right"
 msgstr "将当前活动视图的拆分线右移"
 
-#: lib/kateviewmanager.cpp:267
+#: lib/kateviewmanager.cpp:268
 #, kde-format
 msgid "Move Splitter Left"
 msgstr "左移拆分线"
 
-#: lib/kateviewmanager.cpp:270
+#: lib/kateviewmanager.cpp:271
 #, kde-format
 msgid "Move the splitter of the current view to the left"
 msgstr "将当前活动视图的拆分线左移"
 
-#: lib/kateviewmanager.cpp:273
+#: lib/kateviewmanager.cpp:274
 #, kde-format
 msgid "Move Splitter Up"
 msgstr "上移拆分线"
 
-#: lib/kateviewmanager.cpp:276
+#: lib/kateviewmanager.cpp:277
 #, kde-format
 msgid "Move the splitter of the current view up"
 msgstr "将当前活动视图的拆分线上移"
 
-#: lib/kateviewmanager.cpp:279
+#: lib/kateviewmanager.cpp:280
 #, kde-format
 msgid "Move Splitter Down"
 msgstr "下移拆分线"
 
-#: lib/kateviewmanager.cpp:282
+#: lib/kateviewmanager.cpp:283
 #, kde-format
 msgid "Move the splitter of the current view down"
 msgstr "将当前活动视图的拆分线下移"
 
-#: lib/kateviewmanager.cpp:285
+#: lib/kateviewmanager.cpp:286
 #, kde-format
 msgid "Focus Navigation Bar"
 msgstr "焦点移至导航栏"
 
-#: lib/kateviewmanager.cpp:286
+#: lib/kateviewmanager.cpp:287
 #, kde-format
 msgid "Focus the navigation bar"
 msgstr "焦点移至导航栏"
 
-#: lib/kateviewmanager.cpp:293
+#: lib/kateviewmanager.cpp:294
 #, kde-format
 msgid "Welcome Page"
 msgstr "欢迎页面"
 
-#: lib/kateviewmanager.cpp:298
+#: lib/kateviewmanager.cpp:299
 #, kde-format
 msgid "Show the welcome page"
 msgstr "显示欢迎页面"
 
-#: lib/kateviewmanager.cpp:304
+#: lib/kateviewmanager.cpp:305
 #, kde-format
 msgid "Toggle Scroll Synchronization"
 msgstr "打开/关闭滚动同步"
 
-#: lib/kateviewmanager.cpp:305
+#: lib/kateviewmanager.cpp:306
 #, kde-format
 msgid "Toggle scroll synchronization for the current view"
 msgstr "打开/关闭当前视图的滚动同步"
 
-#: lib/kateviewmanager.cpp:315
+#: lib/kateviewmanager.cpp:316
 #, kde-format
 msgid "Detach Active Document"
 msgstr "分离显示活动文档"
 
-#: lib/kateviewmanager.cpp:316
+#: lib/kateviewmanager.cpp:317
 #, kde-format
 msgid ""
 "Opens the active document in a new window and closes it in the current window"
 msgstr "用新窗口打开活动文档，并在当前窗口关闭它"
 
-#: lib/kateviewmanager.cpp:391
+#: lib/kateviewmanager.cpp:392
 #, kde-format
 msgid ""
 "<p>You are attempting to open one or more large files:</p><ul>%1</ul><p>Do "
@@ -2527,77 +2551,77 @@ msgstr ""
 "<p>您正在尝试打开一个或多个大文件：</p><ul>%1</ul><p>您希望继续吗？</"
 "p><p><strong>请注意 Kate 可能会在打开大文件时失去响应。</strong></p>"
 
-#: lib/kateviewmanager.cpp:394
+#: lib/kateviewmanager.cpp:395
 #, kde-format
 msgid "Opening Large File"
 msgstr "正在打开大文件"
 
-#: lib/kateviewmanager.cpp:597
+#: lib/kateviewmanager.cpp:598
 #, kde-format
 msgid "%1 cannot open folders"
 msgstr "%1 无法打开文件夹"
 
-#: lib/kateviewmanager.cpp:613
+#: lib/kateviewmanager.cpp:614
 #, kde-format
 msgid "The plugin required to open folders was not found"
 msgstr "未找到打开文件夹所需的插件"
 
-#: lib/kateviewmanager.cpp:619
+#: lib/kateviewmanager.cpp:620
 #, kde-format
 msgid ""
 "In order to open folders, the <b>%1</b> plugin must be enabled. Enable it?"
 msgstr "要打开文件夹，必须启用 <b>%1</b> 插件。启用它？"
 
-#: lib/kateviewmanager.cpp:622
+#: lib/kateviewmanager.cpp:623
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Folder"
 msgstr "打开文件夹"
 
-#: lib/kateviewmanager.cpp:623
+#: lib/kateviewmanager.cpp:624
 #, kde-format
 msgctxt "@action:button"
 msgid "Enable"
 msgstr "启用"
 
-#: lib/kateviewmanager.cpp:630
+#: lib/kateviewmanager.cpp:631
 #, kde-format
 msgid "Failed to enable <b>%1</b> plugin"
 msgstr "启用插件 <b>%1</b> 失败"
 
-#: lib/kateviewmanager.cpp:651
+#: lib/kateviewmanager.cpp:652
 #, kde-format
 msgid "The file '%1' does not exist"
 msgstr "文件“%1”不存在。"
 
-#: lib/kateviewspace.cpp:109
+#: lib/kateviewspace.cpp:110
 #, kde-format
 msgid "Synchronize Scrolling"
 msgstr "同步滚动"
 
-#: lib/kateviewspace.cpp:111
+#: lib/kateviewspace.cpp:112
 #, kde-format
 msgid ""
 "Synchronize scrolling of this split-view with other synchronized split-views"
 msgstr "同步滚动此拆分视图和其他同步的拆分视图"
 
-#: lib/kateviewspace.cpp:133
+#: lib/kateviewspace.cpp:134
 #, kde-format
 msgctxt "indicator for more documents"
 msgid "+%1"
 msgstr "+%1"
 
-#: lib/kateviewspace.cpp:138 lib/kateviewspace.cpp:271
+#: lib/kateviewspace.cpp:139 lib/kateviewspace.cpp:272
 #, kde-format
 msgid "Click here to switch to the Quick Open view."
 msgstr "点击这里切换到快速打开视图。"
 
-#: lib/kateviewspace.cpp:155
+#: lib/kateviewspace.cpp:156
 #, kde-format
 msgid "Control view space splitting"
 msgstr "控制视图空间拆分"
 
-#: lib/kateviewspace.cpp:272
+#: lib/kateviewspace.cpp:273
 #, kde-format
 msgid ""
 "Currently, there is one more document open. To see all open documents, "
@@ -2608,50 +2632,99 @@ msgid_plural ""
 msgstr[0] ""
 "当前还有 %1 个文档已打开。要查看所有打开文档，请点击此处切换到快速打开视图。"
 
-#: lib/kateviewspace.cpp:1166
-#, kde-format
-msgid "&Close Tab"
-msgstr "关闭标签页(&C)"
-
-#: lib/kateviewspace.cpp:1173
-#, kde-format
-msgid "Close &Other Tabs"
-msgstr "关闭其他标签页(&O)"
-
-#: lib/kateviewspace.cpp:1187
-#, kde-format
-msgid "Close All &Tabs"
-msgstr "关闭所有标签页(&T)"
-
-#: lib/kateviewspace.cpp:1218
-#, kde-format
-msgid "D&etach Document"
-msgstr "分离文档到新窗口(&E)"
-
-#: lib/kateviewspace.cpp:1223
+#: lib/kateviewspace.cpp:1231
 #, kde-format
 msgid "Opens the document in a new window and closes it in the current window"
 msgstr "移动文档到新窗口"
 
-#: lib/kateviewspace.cpp:1264
-#, kde-format
-msgid "Compare with Active Document"
-msgstr "与当前文档进行比较"
-
-#: lib/kateviewspace.cpp:1270
-#, kde-format
-msgid "Compare with Active Document Using"
-msgstr "与当前文档进行比较"
-
-#: lib/kateviewspace.cpp:1278
+#: lib/kateviewspace.cpp:1285
 #, kde-format
 msgid "Unpin Document"
 msgstr "取消固定文档"
 
-#: lib/kateviewspace.cpp:1280
+#: lib/kateviewspace.cpp:1287
 #, kde-format
 msgid "Pin Document"
 msgstr "固定文档"
+
+#: lib/kateviewspace.cpp:1342
+#, fuzzy, kde-format
+#| msgid "&Tabs"
+msgid "Tab"
+msgstr "标签页(&T)"
+
+#: lib/kateviewspace.cpp:1348
+#, kde-format
+msgid "&Close Tab"
+msgstr "关闭标签页(&C)"
+
+#: lib/kateviewspace.cpp:1349
+#, kde-format
+msgid "Close &Other Tabs"
+msgstr "关闭其他标签页(&O)"
+
+#: lib/kateviewspace.cpp:1350
+#, kde-format
+msgid "Close All &Tabs"
+msgstr "关闭所有标签页(&T)"
+
+#: lib/kateviewspace.cpp:1351
+#, fuzzy, kde-format
+#| msgid "&Reopen Latest Closed Document(s)"
+msgid "Reopen Latest Closed Document"
+msgstr "重新打开最近关闭的文档(&R)"
+
+#: lib/kateviewspace.cpp:1352
+#, fuzzy, kde-format
+#| msgid "&Open"
+msgid "Open…"
+msgstr "打开(&O)"
+
+#: lib/kateviewspace.cpp:1353
+#, kde-format
+msgid "D&etach Document"
+msgstr "分离文档到新窗口(&E)"
+
+#: lib/kateviewspace.cpp:1355
+#, fuzzy, kde-format
+#| msgid "Copy Filename"
+msgid "Copy File Name"
+msgstr "复制文件名"
+
+#: lib/kateviewspace.cpp:1356
+#, fuzzy, kde-format
+#| msgid "&Open Containing Folder"
+msgid "Open Containing Folder"
+msgstr "打开所在文件夹(&O)"
+
+#: lib/kateviewspace.cpp:1358
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Rename..."
+msgid "Rename…"
+msgstr "重命名..."
+
+#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
+#: lib/kateviewspace.cpp:1359 lib/session/katesessionmanagedialog.ui:161
+#, kde-format
+msgid "Delete"
+msgstr "删除"
+
+#: lib/kateviewspace.cpp:1360
+#, kde-format
+msgid "Compare with Active Document"
+msgstr "与当前文档进行比较"
+
+#: lib/kateviewspace.cpp:1361
+#, kde-format
+msgid "Compare with Active Document Using"
+msgstr "与当前文档进行比较"
+
+#: lib/kateviewspace.cpp:1363
+#, fuzzy, kde-format
+#| msgid "Unpin Document"
+msgid "Pin/Unpin Document"
+msgstr "取消固定文档"
 
 #: lib/ktexteditor_utils.cpp:254
 #, kde-format
@@ -2813,12 +2886,6 @@ msgstr "创建副本..."
 #, kde-format
 msgid "&Rename..."
 msgstr "重命名(&R)..."
-
-#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
-#: lib/session/katesessionmanagedialog.ui:161
-#, kde-format
-msgid "Delete"
-msgstr "删除"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_closeButton)
 #: lib/session/katesessionmanagedialog.ui:183

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-11 00:55+0000\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
 "PO-Revision-Date: 2014-09-18 23:24+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -22,98 +22,30 @@ msgstr ""
 "X-Generator: Lokalize 1.4\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: katefiletree.cpp:315
+#: katefiletree.cpp:301 katefiletreeconfigpage.cpp:154
+#: katefiletreeplugin.cpp:138 katefiletreeplugin.cpp:145
+#, kde-format
+msgid "Documents"
+msgstr "Dokmenten"
+
+#: katefiletree.cpp:305
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open With"
+msgstr "Opmaken mit"
+
+#: katefiletree.cpp:306
 #, kde-format
 msgid "Open..."
 msgstr ""
 
-#: katefiletree.cpp:319
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Open With"
-msgid "Open File"
-msgstr "Opmaken mit"
-
-#: katefiletree.cpp:326
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Reloa&d"
-msgstr "Nieg la&den"
-
-#: katefiletree.cpp:328
-#, kde-format
-msgid "Reload selected document(s) from disk."
-msgstr "Utsöcht Dokment(en) nieg vun de Fastplaat laden"
-
-#: katefiletree.cpp:330
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Close"
-msgstr "Tomaken"
-
-#: katefiletree.cpp:332
-#, kde-format
-msgid "Close the current document."
-msgstr "Dit Dokment tomaken."
-
-#: katefiletree.cpp:334
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Expand Recursively"
-msgstr ""
-
-#: katefiletree.cpp:336
-#, kde-format
-msgid "Expand the file list sub tree recursively."
-msgstr ""
-
-#: katefiletree.cpp:338
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Collapse Recursively"
-msgstr ""
-
-#: katefiletree.cpp:340
-#, kde-format
-msgid "Collapse the file list sub tree recursively."
-msgstr ""
-
-#: katefiletree.cpp:342
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Close Other"
-msgstr "Anner tomaken"
-
-#: katefiletree.cpp:344
-#, kde-format
-msgid "Close other documents in this folder."
-msgstr "Anner Dokmenten binnen dissen Orner tomaken"
-
-#: katefiletree.cpp:347
-#, fuzzy, kde-format
-#| msgid "Opening Order"
-msgctxt "@action:inmenu"
-msgid "Open Containing Folder"
-msgstr "Reeg vun't Opmaken"
-
-#: katefiletree.cpp:349
-#, kde-format
-msgid "Open the folder this file is located in."
-msgstr ""
-
-#: katefiletree.cpp:351
+#: katefiletree.cpp:307
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Location"
 msgstr ""
 
-#: katefiletree.cpp:353
-#, fuzzy, kde-format
-#| msgid "Copy the filename of the file."
-msgid "Copy path and filename to the clipboard."
-msgstr "Dateinaam koperen"
-
-#: katefiletree.cpp:355
+#: katefiletree.cpp:308
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Rename File"
@@ -121,138 +53,233 @@ msgctxt "@action:inmenu"
 msgid "Rename..."
 msgstr "Datei ümnömen"
 
-#: katefiletree.cpp:357
-#, kde-format
-msgid "Rename the selected file."
-msgstr "De utsöchte Datei ümnömen"
-
-#: katefiletree.cpp:360
-#, kde-format
-msgid "Print selected document."
-msgstr "Utsöcht Dokment drucken."
-
-#: katefiletree.cpp:363
-#, kde-format
-msgid "Show print preview of current document"
-msgstr "Druckvöransicht vun't aktuelle Dokment wiesen"
-
-#: katefiletree.cpp:365
+#: katefiletree.cpp:309
 #, fuzzy, kde-format
 #| msgid "Delete file?"
 msgctxt "@action:inmenu"
 msgid "Delete"
 msgstr "Datei wegdoon?"
 
-#: katefiletree.cpp:367
-#, kde-format
-msgid "Close and delete selected file from storage."
-msgstr "Tomaken un utsöcht Dokment ut de Aflaag wegdoon."
-
-#: katefiletree.cpp:375
+#: katefiletree.cpp:310
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Tree Mode"
-msgstr "Boomansicht"
+msgid "Reloa&d"
+msgstr "Nieg la&den"
 
-#: katefiletree.cpp:376
-#, kde-format
-msgid "Set view style to Tree Mode"
-msgstr "Boomansicht as Ansichtstil fastleggen"
-
-#: katefiletree.cpp:382
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "List Mode"
-msgstr "Listansicht"
-
-#: katefiletree.cpp:383
-#, kde-format
-msgid "Set view style to List Mode"
-msgstr "Listansicht as Ansichtstil fastleggen"
-
-#: katefiletree.cpp:390
-#, kde-format
-msgctxt "@action:inmenu sorting option"
-msgid "Document Name"
-msgstr "Dokmentnaam"
-
-#: katefiletree.cpp:391
-#, kde-format
-msgid "Sort by Document Name"
-msgstr "Na Dokmentnaam sorteren"
-
-#: katefiletree.cpp:396
-#, kde-format
-msgctxt "@action:inmenu sorting option"
-msgid "Document Path"
-msgstr "Dokmentpadd"
-
-#: katefiletree.cpp:396
-#, kde-format
-msgid "Sort by Document Path"
-msgstr "Na Dokmentpadd sorteren"
-
-#: katefiletree.cpp:400
-#, kde-format
-msgctxt "@action:inmenu sorting option"
-msgid "Opening Order"
-msgstr "Reeg vun't Opmaken"
-
-#: katefiletree.cpp:401
-#, kde-format
-msgid "Sort by Opening Order"
-msgstr "Na Reeg vun't Opmaken sorteren"
-
-#: katefiletree.cpp:404 katefiletreeconfigpage.cpp:72
-#, kde-format
-msgid "Custom Sorting"
-msgstr ""
-
-#: katefiletree.cpp:421
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Clear History"
-msgstr "Vörgeschicht leddig maken"
-
-#: katefiletree.cpp:423
-#, kde-format
-msgid "Clear edit/view history."
-msgstr "Bewerk-/Ankiek-Vörgeschicht leddig maken"
-
-#: katefiletree.cpp:428
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Open With"
-msgstr "Opmaken mit"
-
-#: katefiletree.cpp:445
+#: katefiletree.cpp:311
 #, kde-format
 msgid "Show Git History"
 msgstr ""
 
-#: katefiletree.cpp:457
+#: katefiletree.cpp:312
 #, fuzzy, kde-format
 #| msgid "Documents"
-msgid "Unpin Document"
+msgid "Pin/Unpin Document"
 msgstr "Dokmenten"
 
-#: katefiletree.cpp:459
+#: katefiletree.cpp:313
+#, kde-format
+msgid "External Tools"
+msgstr ""
+
+#: katefiletree.cpp:314
 #, fuzzy, kde-format
-#| msgid "Documents"
-msgid "Pin Document"
-msgstr "Dokmenten"
+#| msgid "Opening Order"
+msgctxt "@action:inmenu"
+msgid "Open Containing Folder"
+msgstr "Reeg vun't Opmaken"
 
-#: katefiletree.cpp:507
+#: katefiletree.cpp:315
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close"
+msgstr "Tomaken"
+
+#: katefiletree.cpp:316
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close Other"
+msgstr "Anner tomaken"
+
+#: katefiletree.cpp:317
+#, kde-format
+msgid "Print"
+msgstr ""
+
+#: katefiletree.cpp:318
+#, kde-format
+msgid "Print Preview"
+msgstr ""
+
+#: katefiletree.cpp:319
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Expand Recursively"
+msgstr ""
+
+#: katefiletree.cpp:320
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Collapse Recursively"
+msgstr ""
+
+#: katefiletree.cpp:321
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "View Mode"
 msgstr "Ansicht"
 
-#: katefiletree.cpp:511
+#: katefiletree.cpp:322
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Sort By"
 msgstr "Sorteren na"
+
+#: katefiletree.cpp:323
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Clear History"
+msgstr "Vörgeschicht leddig maken"
+
+#: katefiletree.cpp:372
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Open With"
+msgid "Open File"
+msgstr "Opmaken mit"
+
+#: katefiletree.cpp:379
+#, kde-format
+msgid "Reload selected document(s) from disk."
+msgstr "Utsöcht Dokment(en) nieg vun de Fastplaat laden"
+
+#: katefiletree.cpp:380
+#, kde-format
+msgid "Close the current document."
+msgstr "Dit Dokment tomaken."
+
+#: katefiletree.cpp:382
+#, kde-format
+msgid "Expand the file list sub tree recursively."
+msgstr ""
+
+#: katefiletree.cpp:384
+#, kde-format
+msgid "Collapse the file list sub tree recursively."
+msgstr ""
+
+#: katefiletree.cpp:386
+#, kde-format
+msgid "Close other documents in this folder."
+msgstr "Anner Dokmenten binnen dissen Orner tomaken"
+
+#: katefiletree.cpp:388
+#, kde-format
+msgid "Open the folder this file is located in."
+msgstr ""
+
+#: katefiletree.cpp:389
+#, fuzzy, kde-format
+#| msgid "Copy the filename of the file."
+msgid "Copy path and filename to the clipboard."
+msgstr "Dateinaam koperen"
+
+#: katefiletree.cpp:390
+#, kde-format
+msgid "Rename the selected file."
+msgstr "De utsöchte Datei ümnömen"
+
+#: katefiletree.cpp:391
+#, kde-format
+msgid "Close and delete selected file from storage."
+msgstr "Tomaken un utsöcht Dokment ut de Aflaag wegdoon."
+
+#: katefiletree.cpp:395
+#, kde-format
+msgid "Print selected document."
+msgstr "Utsöcht Dokment drucken."
+
+#: katefiletree.cpp:399
+#, kde-format
+msgid "Show print preview of current document"
+msgstr "Druckvöransicht vun't aktuelle Dokment wiesen"
+
+#: katefiletree.cpp:407
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Tree Mode"
+msgstr "Boomansicht"
+
+#: katefiletree.cpp:408
+#, kde-format
+msgid "Set view style to Tree Mode"
+msgstr "Boomansicht as Ansichtstil fastleggen"
+
+#: katefiletree.cpp:414
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "List Mode"
+msgstr "Listansicht"
+
+#: katefiletree.cpp:415
+#, kde-format
+msgid "Set view style to List Mode"
+msgstr "Listansicht as Ansichtstil fastleggen"
+
+#: katefiletree.cpp:422
+#, kde-format
+msgctxt "@action:inmenu sorting option"
+msgid "Document Name"
+msgstr "Dokmentnaam"
+
+#: katefiletree.cpp:423
+#, kde-format
+msgid "Sort by Document Name"
+msgstr "Na Dokmentnaam sorteren"
+
+#: katefiletree.cpp:428
+#, kde-format
+msgctxt "@action:inmenu sorting option"
+msgid "Document Path"
+msgstr "Dokmentpadd"
+
+#: katefiletree.cpp:428
+#, kde-format
+msgid "Sort by Document Path"
+msgstr "Na Dokmentpadd sorteren"
+
+#: katefiletree.cpp:432
+#, kde-format
+msgctxt "@action:inmenu sorting option"
+msgid "Opening Order"
+msgstr "Reeg vun't Opmaken"
+
+#: katefiletree.cpp:433
+#, kde-format
+msgid "Sort by Opening Order"
+msgstr "Na Reeg vun't Opmaken sorteren"
+
+#: katefiletree.cpp:436 katefiletreeconfigpage.cpp:72
+#, kde-format
+msgid "Custom Sorting"
+msgstr ""
+
+#: katefiletree.cpp:453
+#, kde-format
+msgid "Clear edit/view history."
+msgstr "Bewerk-/Ankiek-Vörgeschicht leddig maken"
+
+#: katefiletree.cpp:487
+#, fuzzy, kde-format
+#| msgid "Documents"
+msgid "Unpin Document"
+msgstr "Dokmenten"
+
+#: katefiletree.cpp:489
+#, fuzzy, kde-format
+#| msgid "Documents"
+msgid "Pin Document"
+msgstr "Dokmenten"
 
 #: katefiletreeconfigpage.cpp:43
 #, kde-format
@@ -366,12 +393,6 @@ msgid ""
 "list of documents."
 msgstr ""
 
-#: katefiletreeconfigpage.cpp:154 katefiletreeplugin.cpp:130
-#: katefiletreeplugin.cpp:137
-#, kde-format
-msgid "Documents"
-msgstr "Dokmenten"
-
 #: katefiletreeconfigpage.cpp:159
 #, kde-format
 msgid "Configure Documents"
@@ -393,44 +414,44 @@ msgid ""
 "<p><b>%1</b></p><p>The document has been modified by another application.</p>"
 msgstr "<p><b>%1</b></p><p>En anner Programm hett dat Dokment ännert.</p>"
 
-#: katefiletreeplugin.cpp:173
+#: katefiletreeplugin.cpp:181
 #, fuzzy, kde-format
 #| msgid "&Other..."
 msgid "Filter…"
 msgstr "&Anner..."
 
-#: katefiletreeplugin.cpp:245
+#: katefiletreeplugin.cpp:253
 #, kde-format
 msgid "Previous Document"
 msgstr "Verleden Dokment"
 
-#: katefiletreeplugin.cpp:251
+#: katefiletreeplugin.cpp:259
 #, kde-format
 msgid "Next Document"
 msgstr "Nakamen Dokment"
 
-#: katefiletreeplugin.cpp:257
+#: katefiletreeplugin.cpp:265
 #, fuzzy, kde-format
 #| msgid "&Show Active"
 msgid "&Show Active Document"
 msgstr "Aktive wie&sen"
 
-#: katefiletreeplugin.cpp:263
+#: katefiletreeplugin.cpp:271
 #, kde-format
 msgid "Save"
 msgstr ""
 
-#: katefiletreeplugin.cpp:264
+#: katefiletreeplugin.cpp:272
 #, kde-format
 msgid "Save the current document"
 msgstr "Dat aktuelle Dokment tomaken"
 
-#: katefiletreeplugin.cpp:269
+#: katefiletreeplugin.cpp:277
 #, kde-format
 msgid "Save As"
 msgstr ""
 
-#: katefiletreeplugin.cpp:270
+#: katefiletreeplugin.cpp:278
 #, fuzzy, kde-format
 #| msgid "Save current document under new name"
 msgid "Save the current document under a new name"

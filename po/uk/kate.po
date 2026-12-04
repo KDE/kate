@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:12+0000\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
 "PO-Revision-Date: 2026-11-14 21:01+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -178,18 +178,20 @@ msgid " [read only]"
 msgstr " [лише читання]"
 
 #: lib/commitfilesview.cpp:475 lib/diagnostics/diagnosticview.cpp:553
-#: lib/filehistorywidget.cpp:645 lib/kateconfigplugindialogpage.cpp:109
+#: lib/filehistorywidget.cpp:645 lib/kateconfigdialog.cpp:519
+#: lib/kateconfigplugindialogpage.cpp:109
 #, kde-format
 msgid "Filter…"
 msgstr "Фільтрувати…"
 
-#: lib/commitfilesview.cpp:500 lib/kateviewmanager.cpp:370
-#: lib/kateviewmanager.cpp:372
+#: lib/commitfilesview.cpp:500 lib/kateviewmanager.cpp:371
+#: lib/kateviewmanager.cpp:373
 #, kde-format
 msgid "Open File"
 msgstr "Відкрити файл"
 
 #: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:463
+#: lib/kateviewspace.cpp:1354
 #, kde-format
 msgid "Copy Location"
 msgstr "Копіювати адресу"
@@ -264,7 +266,7 @@ msgid "&View"
 msgstr "П&ерегляд"
 
 #. i18n: ectx: Menu (view-split)
-#: lib/data/kateui.rc:77 lib/kateviewspace.cpp:154
+#: lib/data/kateui.rc:77 lib/kateviewspace.cpp:155
 #, kde-format
 msgid "Split View"
 msgstr "Розділений перегляд"
@@ -368,7 +370,7 @@ msgstr "Вилучити фільтр діагностики"
 msgid "Show Hover Info"
 msgstr "Показувати дані при наведенні"
 
-#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:394
+#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:402
 #, kde-format
 msgid "Diagnostics"
 msgstr "Діагностика"
@@ -389,13 +391,13 @@ msgctxt "@info:tooltip"
 msgid "Clear diagnostics"
 msgstr "Вилучити дані діагностики"
 
-#: lib/diagnostics/diagnosticview.cpp:1237 lib/kateconfigdialog.cpp:167
+#: lib/diagnostics/diagnosticview.cpp:1237 lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Error"
 msgstr "Помилка"
 
-#: lib/diagnostics/diagnosticview.cpp:1241 lib/kateconfigdialog.cpp:167
-#: lib/kateconfigdialog.cpp:810
+#: lib/diagnostics/diagnosticview.cpp:1241 lib/kateconfigdialog.cpp:175
+#: lib/kateconfigdialog.cpp:952
 #, kde-format
 msgid "Warning"
 msgstr "Попередження"
@@ -466,17 +468,17 @@ msgstr "Показати виправлення"
 msgid "Change Style"
 msgstr "Змінити стиль"
 
-#: lib/diff/diffeditor.cpp:205 lib/kateconfigdialog.cpp:374
+#: lib/diff/diffeditor.cpp:205 lib/kateconfigdialog.cpp:382
 #, kde-format
 msgid "Side By Side"
 msgstr "Обабіч"
 
-#: lib/diff/diffeditor.cpp:208 lib/kateconfigdialog.cpp:375
+#: lib/diff/diffeditor.cpp:208 lib/kateconfigdialog.cpp:383
 #, kde-format
 msgid "Unified"
 msgstr "Уніфікований"
 
-#: lib/diff/diffeditor.cpp:211 lib/kateconfigdialog.cpp:376
+#: lib/diff/diffeditor.cpp:211 lib/kateconfigdialog.cpp:384
 #, kde-format
 msgid "Raw"
 msgstr "Без обробки"
@@ -550,7 +552,7 @@ msgstr ""
 "вказано у змінній PATH. Див. https://git-scm.com/downloads"
 
 #: lib/diff/diffwidget.cpp:64 lib/diff/diffwidget.cpp:1306
-#: lib/kateconfigdialog.cpp:368
+#: lib/kateconfigdialog.cpp:376
 #, kde-format
 msgid "Diff"
 msgstr "Різниця"
@@ -735,354 +737,354 @@ msgstr ""
 "звичайному режимі, а коли знадобляться розширені права доступу для "
 "збереження документів, програма сама попросить вас їх надати."
 
-#: lib/kateapp.cpp:387
+#: lib/kateapp.cpp:392
 #, kde-format
 msgid "Christoph Cullmann"
 msgstr "Christoph Cullmann"
 
-#: lib/kateapp.cpp:387
+#: lib/kateapp.cpp:392
 #, kde-format
 msgid "Maintainer"
 msgstr "Супровід"
 
-#: lib/kateapp.cpp:388
+#: lib/kateapp.cpp:393
 #, kde-format
 msgid "Dominik Haumann"
 msgstr "Dominik Haumann"
 
-#: lib/kateapp.cpp:388 lib/kateapp.cpp:391 lib/kateapp.cpp:392
-#: lib/kateapp.cpp:393 lib/kateapp.cpp:394 lib/kateapp.cpp:400
+#: lib/kateapp.cpp:393 lib/kateapp.cpp:396 lib/kateapp.cpp:397
+#: lib/kateapp.cpp:398 lib/kateapp.cpp:399 lib/kateapp.cpp:405
 #, kde-format
 msgid "Core Developer"
 msgstr "Головний розробник"
 
-#: lib/kateapp.cpp:389
+#: lib/kateapp.cpp:394
 #, kde-format
 msgid "Sven Brauch"
 msgstr "Sven Brauch"
 
-#: lib/kateapp.cpp:389 lib/kateapp.cpp:390 lib/kateapp.cpp:395
+#: lib/kateapp.cpp:394 lib/kateapp.cpp:395 lib/kateapp.cpp:400
 #, kde-format
 msgid "Developer"
 msgstr "Розробник"
 
-#: lib/kateapp.cpp:390
+#: lib/kateapp.cpp:395
 #, kde-format
 msgid "Kåre Särs"
 msgstr "Kåre Särs"
 
-#: lib/kateapp.cpp:391
+#: lib/kateapp.cpp:396
 #, kde-format
 msgid "Waqar Ahmed"
 msgstr "Waqar Ahmed"
 
-#: lib/kateapp.cpp:392
+#: lib/kateapp.cpp:397
 #, kde-format
 msgid "Anders Lund"
 msgstr "Anders Lund"
 
-#: lib/kateapp.cpp:393
+#: lib/kateapp.cpp:398
 #, kde-format
 msgid "Joseph Wenninger"
 msgstr "Joseph Wenninger"
 
-#: lib/kateapp.cpp:394
+#: lib/kateapp.cpp:399
 #, kde-format
 msgid "Hamish Rodda"
 msgstr "Hamish Rodda"
 
-#: lib/kateapp.cpp:395
+#: lib/kateapp.cpp:400
 #, kde-format
 msgid "Alexander Neundorf"
 msgstr "Alexander Neundorf"
 
-#: lib/kateapp.cpp:396
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "Waldo Bastian"
 msgstr "Waldo Bastian"
 
-#: lib/kateapp.cpp:396
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "The cool buffersystem"
 msgstr "Передова система буферизації"
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "Charles Samuels"
 msgstr "Charles Samuels"
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "The Editing Commands"
 msgstr "Команди редагування"
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "Matt Newell"
 msgstr "Matt Newell"
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "Testing, ..."
 msgstr "Тестування, …"
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Michael Bartl"
 msgstr "Michael Bartl"
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Former Core Developer"
 msgstr "Попередній розробник ядра"
 
-#: lib/kateapp.cpp:400
+#: lib/kateapp.cpp:405
 #, kde-format
 msgid "Michael McCallum"
 msgstr "Michael McCallum"
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "Jochen Wilhemly"
 msgstr "Jochen Wilhemly"
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "KWrite Author"
 msgstr "Автор KWrite"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "Michael Koch"
 msgstr "Michael Koch"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "KWrite port to KParts"
 msgstr "Порт KWrite до KParts"
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "Christian Gebauer"
 msgstr "Christian Gebauer"
 
-#: lib/kateapp.cpp:404
+#: lib/kateapp.cpp:409
 #, kde-format
 msgid "Simon Hausmann"
 msgstr "Simon Hausmann"
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:410
 #, kde-format
 msgid "Glen Parker"
 msgstr "Glen Parker"
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:410
 #, kde-format
 msgid "KWrite Undo History, Kspell integration"
 msgstr "Історія повернень KWrite, інтеграція з Kspell"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:411
 #, kde-format
 msgid "Scott Manson"
 msgstr "Scott Manson"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:411
 #, kde-format
 msgid "KWrite XML Syntax highlighting support"
 msgstr "Підсвічування синтаксису XML для KWrite"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:412
 #, kde-format
 msgid "John Firebaugh"
 msgstr "John Firebaugh"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:412
 #, kde-format
 msgid "Patches and more"
 msgstr "Латки та інше"
 
-#: lib/kateapp.cpp:408
+#: lib/kateapp.cpp:413
 #, kde-format
 msgid "Pablo Martín"
 msgstr "Pablo Martín"
 
-#: lib/kateapp.cpp:409
+#: lib/kateapp.cpp:414
 #, kde-format
 msgid "Python Plugin Developer"
 msgstr "Розробника додатка Python"
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:417
 #, kde-format
 msgid "Gerald Senarclens de Grancy"
 msgstr "Gerald Senarclens de Grancy"
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:417
 #, kde-format
 msgid "QA and Scripting"
 msgstr "Забезпечення якості та робота зі скриптами"
 
-#: lib/kateapp.cpp:415
+#: lib/kateapp.cpp:420
 #, kde-format
 msgid "Tyson Tan"
 msgstr "Тайсон Тан"
 
-#: lib/kateapp.cpp:416
+#: lib/kateapp.cpp:421
 #, kde-format
 msgid "Designer of Kate's mascot 'Kate the Cyber Woodpecker'"
 msgstr "Дизайнер маскота Kate «Kate — кібердятел»"
 
-#: lib/kateapp.cpp:419
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Matteo Merli"
 msgstr "Matteo Merli"
 
-#: lib/kateapp.cpp:419
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Highlighting for RPM Spec-Files, Perl, Diff and more"
 msgstr "Підсвічування для файлів RPM Spec, Perl, Diff та інших"
 
-#: lib/kateapp.cpp:420
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Rocky Scaletta"
 msgstr "Rocky Scaletta"
 
-#: lib/kateapp.cpp:420
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Highlighting for VHDL"
 msgstr "Підсвічування для VHDL"
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Yury Lebedev"
 msgstr "Yury Lebedev"
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Highlighting for SQL"
 msgstr "Підсвічування для SQL"
 
-#: lib/kateapp.cpp:422
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Chris Ross"
 msgstr "Chris Ross"
 
-#: lib/kateapp.cpp:422
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Highlighting for Ferite"
 msgstr "Підсвічування для Ferite"
 
-#: lib/kateapp.cpp:423
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Nick Roux"
 msgstr "Nick Roux"
 
-#: lib/kateapp.cpp:423
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Highlighting for ILERPG"
 msgstr "Підсвічування для ILERPG"
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Carsten Niehaus"
 msgstr "Carsten Niehaus"
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Highlighting for LaTeX"
 msgstr "Підсвічування для LaTeX"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Per Wigren"
 msgstr "Per Wigren"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Highlighting for Makefiles, Python"
 msgstr "Підсвічування для Makefiles, Python"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Jan Fritz"
 msgstr "Jan Fritz"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Highlighting for Python"
 msgstr "Підсвічування для Python"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:432
 #, kde-format
 msgid "Daniel Naber"
 msgstr "Daniel Naber"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:433
 #, kde-format
 msgid "Roland Pabel"
 msgstr "Roland Pabel"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:433
 #, kde-format
 msgid "Highlighting for Scheme"
 msgstr "Підсвічування для Scheme"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:434
 #, kde-format
 msgid "Cristi Dumitrescu"
 msgstr "Cristi Dumitrescu"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:434
 #, kde-format
 msgid "PHP Keyword/Datatype list"
 msgstr "Список типів даних та ключових слів PHP"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:435
 #, kde-format
 msgid "Carsten Pfeiffer"
 msgstr "Carsten Pfeiffer"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:435
 #, kde-format
 msgid "Very nice help"
 msgstr "Дуже гарна довідка"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:436
 #, kde-format
 msgid "All people who have contributed and I have forgotten to mention"
 msgstr "Всі люди, що зробили свій внесок та я забув їх навести"
 
-#: lib/kateapp.cpp:602
+#: lib/kateapp.cpp:607
 #, kde-format
 msgid "Folders can only be opened when the projects plugin is enabled"
 msgstr "Теки можна відкривати, лише якщо увімкнено додаток проєктів"
 
-#: lib/kateapp.cpp:695
+#: lib/kateapp.cpp:700
 #, kde-format
 msgid ""
 "The file '%1' could not be opened: it is not a normal file, it is a folder."
 msgstr "Неможливо відкрити файл «%1», оскільки це тека."
 
-#: lib/kateconfigdialog.cpp:57
+#: lib/kateconfigdialog.cpp:64
 #, kde-format
 msgid "Configure"
 msgstr "Налаштувати"
 
-#: lib/kateconfigdialog.cpp:113
+#: lib/kateconfigdialog.cpp:121
 #, kde-format
 msgid "Behavior"
 msgstr "Поведінка"
 
-#: lib/kateconfigdialog.cpp:115
+#: lib/kateconfigdialog.cpp:123
 #, kde-format
 msgid "Behavior Options"
 msgstr "Параметри поведінки"
 
-#: lib/kateconfigdialog.cpp:122
+#: lib/kateconfigdialog.cpp:130
 #, kde-format
 msgid "PATH"
 msgstr "ШЛЯХ"
 
-#: lib/kateconfigdialog.cpp:128
+#: lib/kateconfigdialog.cpp:136
 #, kde-format
 msgid ""
 "List of %1 separated directories where Kate will look for programs to run. "
@@ -1093,17 +1095,17 @@ msgstr ""
 "запуску. Цей список буде дописано на початку до змінної середовища PATH. "
 "Приклад: «/home/USER/myapps/bin/:/home/USER/.local/bin»"
 
-#: lib/kateconfigdialog.cpp:144
+#: lib/kateconfigdialog.cpp:152
 #, kde-format
 msgid "&Behavior"
 msgstr "&Поведінка"
 
-#: lib/kateconfigdialog.cpp:149
+#: lib/kateconfigdialog.cpp:157
 #, kde-format
 msgid "Open each document in its own window"
 msgstr "Відкривати кожен документ у власному вікні"
 
-#: lib/kateconfigdialog.cpp:152
+#: lib/kateconfigdialog.cpp:160
 #, kde-format
 msgid ""
 "If enabled, each document will be opened in its own window. If not enabled, "
@@ -1112,43 +1114,43 @@ msgstr ""
 "Якщо позначено, кожне документ буде відкрито у власному вікні. Якщо не "
 "позначено, кожен документ буде відкрито у новій вкладці поточного вікна."
 
-#: lib/kateconfigdialog.cpp:162
+#: lib/kateconfigdialog.cpp:170
 #, kde-format
 msgid "&Switch to output view upon message type:"
 msgstr "П&еремикання на панель виведення, якщо маємо повідомлення типу:"
 
-#: lib/kateconfigdialog.cpp:167
+#: lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Never"
 msgstr "Ніколи"
 
-#: lib/kateconfigdialog.cpp:167
+#: lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Info"
 msgstr "Інформація"
 
-#: lib/kateconfigdialog.cpp:167
+#: lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Log"
 msgstr "Журнал"
 
-#: lib/kateconfigdialog.cpp:173
+#: lib/kateconfigdialog.cpp:181
 #, kde-format
 msgid "&Limit output view history:"
 msgstr "&Обмеження журналу виведення:"
 
-#: lib/kateconfigdialog.cpp:179 lib/kateconfigdialog.cpp:250
-#: lib/kateconfigdialog.cpp:402
+#: lib/kateconfigdialog.cpp:187 lib/kateconfigdialog.cpp:258
+#: lib/kateconfigdialog.cpp:410
 #, kde-format
 msgid "Unlimited"
 msgstr "Без обмежень"
 
-#: lib/kateconfigdialog.cpp:186
+#: lib/kateconfigdialog.cpp:194
 #, kde-format
 msgid "Use a separate &dialog for handling externally modified files"
 msgstr "Окреме ві&кно для обробки файлів, які змінено сторонніми програмами"
 
-#: lib/kateconfigdialog.cpp:189
+#: lib/kateconfigdialog.cpp:197
 #, kde-format
 msgid ""
 "If enabled, a modal dialog will be used to show all of the modified files. "
@@ -1160,12 +1162,12 @@ msgstr ""
 "вас про подальші дії щодо кожного зміненого файла окремо і лише тоді, коли "
 "панель перегляду файла отримуватиме фокусування."
 
-#: lib/kateconfigdialog.cpp:194
+#: lib/kateconfigdialog.cpp:202
 #, kde-format
 msgid "Output timestamps with date"
 msgstr "Виводити часові позначки з датою"
 
-#: lib/kateconfigdialog.cpp:196
+#: lib/kateconfigdialog.cpp:204
 #, kde-format
 msgid ""
 "When enabled, the output line timestamp headers will be prefixed with date."
@@ -1173,17 +1175,17 @@ msgstr ""
 "Якщо увімкнено, заголовки часових позначок рядка виведення матимуть префікс "
 "— дату."
 
-#: lib/kateconfigdialog.cpp:204
+#: lib/kateconfigdialog.cpp:212
 #, kde-format
 msgid "&Sidebars"
 msgstr "&Бічні панелі"
 
-#: lib/kateconfigdialog.cpp:207
+#: lib/kateconfigdialog.cpp:215
 #, kde-format
 msgid "Sync section size with tab positions"
 msgstr "Синхронізувати розмір розділу із позиціями табуляції"
 
-#: lib/kateconfigdialog.cpp:210
+#: lib/kateconfigdialog.cpp:218
 #, kde-format
 msgid ""
 "When enabled the section size will be determined by the position of the "
@@ -1193,27 +1195,27 @@ msgstr ""
 "Якщо позначено, розмір розділу буде визначено за позицією табуляцій.\n"
 "Цей параметр не впливає на розміри нижньої бічної панелі."
 
-#: lib/kateconfigdialog.cpp:215
+#: lib/kateconfigdialog.cpp:223
 #, kde-format
 msgid "Show text for left and right sidebar buttons"
 msgstr "Показувати текст для кнопок на лівій і правій бічних панелях"
 
-#: lib/kateconfigdialog.cpp:220
+#: lib/kateconfigdialog.cpp:228
 #, kde-format
 msgid "Icon size for left and right sidebar buttons:"
 msgstr "Розмір піктограми для кнопок на лівій і правій бічних панелях:"
 
-#: lib/kateconfigdialog.cpp:240
+#: lib/kateconfigdialog.cpp:248
 #, kde-format
 msgid "&Tabs"
 msgstr "В&кладки"
 
-#: lib/kateconfigdialog.cpp:244
+#: lib/kateconfigdialog.cpp:252
 #, kde-format
 msgid "&Limit number of tabs:"
 msgstr "&Обмеження кількості вкладок:"
 
-#: lib/kateconfigdialog.cpp:255
+#: lib/kateconfigdialog.cpp:263
 #, kde-format
 msgid ""
 "A high limit can increase the window size, please enable 'Allow tab "
@@ -1223,64 +1225,64 @@ msgstr ""
 "позначте пункт «Дозволити гортання вкладок», щоб уникнути цього. Якщо "
 "кількість вкладок не обмежено, гортання буде увімкнено автоматично."
 
-#: lib/kateconfigdialog.cpp:259
+#: lib/kateconfigdialog.cpp:267
 #, kde-format
 msgid "&Auto hide tabs"
 msgstr "&Автоприховування вкладок"
 
-#: lib/kateconfigdialog.cpp:261
+#: lib/kateconfigdialog.cpp:269
 #, kde-format
 msgid "When checked tabs will be hidden if only one document is open."
 msgstr ""
 "Якщо позначено, панель вкладок буде автоматично приховано, якщо відкрито "
 "лише один документ."
 
-#: lib/kateconfigdialog.cpp:265
+#: lib/kateconfigdialog.cpp:273
 #, kde-format
 msgid "&Show close button"
 msgstr "&Показувати кнопку закривання"
 
-#: lib/kateconfigdialog.cpp:267
+#: lib/kateconfigdialog.cpp:275
 #, kde-format
 msgid "When checked each tab will display a close button."
 msgstr "Якщо позначено, на кожній вкладці буде показано кнопку закриття."
 
-#: lib/kateconfigdialog.cpp:271
+#: lib/kateconfigdialog.cpp:279
 #, kde-format
 msgid "&Expand tabs"
 msgstr "&Розширювати вкладки"
 
-#: lib/kateconfigdialog.cpp:273
+#: lib/kateconfigdialog.cpp:281
 #, kde-format
 msgid "When checked tabs take as much size as possible."
 msgstr "Якщо позначено, вкладки займатимуть максимум доступного місця."
 
-#: lib/kateconfigdialog.cpp:277
+#: lib/kateconfigdialog.cpp:285
 #, kde-format
 msgid "&Double click opens a new document"
 msgstr "П&одвійне клацання відкриває новий документ"
 
-#: lib/kateconfigdialog.cpp:279
+#: lib/kateconfigdialog.cpp:287
 #, kde-format
 msgid "When checked double click opens a new document."
 msgstr "Якщо позначено, подвійне клацання відкриває документ."
 
-#: lib/kateconfigdialog.cpp:283
+#: lib/kateconfigdialog.cpp:291
 #, kde-format
 msgid "&Middle click closes a document"
 msgstr "Клацання с&ередньою закриває документ"
 
-#: lib/kateconfigdialog.cpp:285
+#: lib/kateconfigdialog.cpp:293
 #, kde-format
 msgid "When checked middle click closes a document."
 msgstr "Якщо позначено, клацання середньою закриває документ."
 
-#: lib/kateconfigdialog.cpp:289
+#: lib/kateconfigdialog.cpp:297
 #, kde-format
 msgid "Allow tab scrolling"
 msgstr "Дозволити гортання вкладок"
 
-#: lib/kateconfigdialog.cpp:291
+#: lib/kateconfigdialog.cpp:299
 #, kde-format
 msgid ""
 "When checked this will allow scrolling in tab bar when number of tabs is "
@@ -1289,35 +1291,35 @@ msgstr ""
 "Якщо позначено, уможливлює гортання на смужці вкладок, якщо кількість "
 "вкладок стає великою."
 
-#: lib/kateconfigdialog.cpp:295
+#: lib/kateconfigdialog.cpp:303
 #, kde-format
 msgid "Elide tab text"
 msgstr "Обривати текст вкладок трьома крапками"
 
-#: lib/kateconfigdialog.cpp:297
+#: lib/kateconfigdialog.cpp:305
 #, kde-format
 msgid "When checked tab text might be elided if it is too long."
 msgstr ""
 "Якщо позначено, текст заголовка вкладки може бути обірвано трьома крапками, "
 "якщо він є надто довгим."
 
-#: lib/kateconfigdialog.cpp:301
+#: lib/kateconfigdialog.cpp:309
 #, kde-format
 msgid "Open new tabs to the right of the current tab"
 msgstr "Відкривати нові вкладки праворуч від поточної вкладки"
 
-#: lib/kateconfigdialog.cpp:303
+#: lib/kateconfigdialog.cpp:311
 #, kde-format
 msgid "If unchecked the new tab will open at the end."
 msgstr ""
 "Якщо не позначено, нову вкладку буде відкрито наприкінці списку вкладок."
 
-#: lib/kateconfigdialog.cpp:314
+#: lib/kateconfigdialog.cpp:322
 #, kde-format
 msgid "Allow cycling through tabs"
 msgstr "Дозволити циклічний перехід вкладками"
 
-#: lib/kateconfigdialog.cpp:316
+#: lib/kateconfigdialog.cpp:324
 #, kde-format
 msgctxt "If 'Allow cycling through tabs' is disabled."
 msgid ""
@@ -1327,90 +1329,90 @@ msgstr ""
 "Якщо не позначено, дія «%1»/«%2» не переводитиме до першої або останньої "
 "вкладки після переходу за кінець списку."
 
-#: lib/kateconfigdialog.cpp:339
+#: lib/kateconfigdialog.cpp:347
 #, kde-format
 msgid "&Mouse"
 msgstr "&Миша"
 
-#: lib/kateconfigdialog.cpp:344
+#: lib/kateconfigdialog.cpp:352
 #, kde-format
 msgid "&Backward button pressed:"
 msgstr "Натиснуто кнопку &назад:"
 
-#: lib/kateconfigdialog.cpp:349
+#: lib/kateconfigdialog.cpp:357
 #, kde-format
 msgid "Previous tab"
 msgstr "Попередня вкладка"
 
-#: lib/kateconfigdialog.cpp:349
+#: lib/kateconfigdialog.cpp:357
 #, kde-format
 msgid "History back"
 msgstr "Назад у журналі"
 
-#: lib/kateconfigdialog.cpp:355
+#: lib/kateconfigdialog.cpp:363
 #, kde-format
 msgid "&Forward button pressed:"
 msgstr "Натиснуто кнопку &вперед:"
 
-#: lib/kateconfigdialog.cpp:360
+#: lib/kateconfigdialog.cpp:368
 #, kde-format
 msgid "Next tab"
 msgstr "Наступна вкладка"
 
-#: lib/kateconfigdialog.cpp:360
+#: lib/kateconfigdialog.cpp:368
 #, kde-format
 msgid "History forward"
 msgstr "Вперед у журналі"
 
-#: lib/kateconfigdialog.cpp:377
+#: lib/kateconfigdialog.cpp:385
 #, kde-format
 msgid "Diff Style:"
 msgstr "Стиль різниці:"
 
-#: lib/kateconfigdialog.cpp:384
+#: lib/kateconfigdialog.cpp:392
 #, kde-format
 msgid "Navigation Bar"
 msgstr "Панель навігації"
 
-#: lib/kateconfigdialog.cpp:389
+#: lib/kateconfigdialog.cpp:397
 #, kde-format
 msgid "Show current symbol in navigation bar"
 msgstr "Показувати поточний символ на панелі навігації"
 
-#: lib/kateconfigdialog.cpp:399
+#: lib/kateconfigdialog.cpp:407
 #, kde-format
 msgid "Diagnostics limit:"
 msgstr "Обмеження діагностики:"
 
-#: lib/kateconfigdialog.cpp:404
+#: lib/kateconfigdialog.cpp:412
 #, kde-format
 msgid "Max number of diagnostics allowed in the Diagnostics toolview."
 msgstr ""
 "Максимальний обсяг діагностичних повідомлень, який дозволено для панелі "
 "«Діагностика»."
 
-#: lib/kateconfigdialog.cpp:409
+#: lib/kateconfigdialog.cpp:417
 #, kde-format
 msgid "Show diagnostic messages at the end of the line"
 msgstr "Показувати діагностичні повідомлення наприкінці рядка"
 
-#: lib/kateconfigdialog.cpp:411
+#: lib/kateconfigdialog.cpp:419
 #, kde-format
 msgid ""
 "Show the message of the most severe diagnostic of a line after its text."
 msgstr "Показувати повідомлення найжорсткішої діагностики рядка після тексту."
 
-#: lib/kateconfigdialog.cpp:415 lib/texthint/hintview.cpp:25
+#: lib/kateconfigdialog.cpp:423 lib/texthint/hintview.cpp:25
 #, kde-format
 msgid "Context"
 msgstr "Контекст"
 
-#: lib/kateconfigdialog.cpp:420
+#: lib/kateconfigdialog.cpp:428
 #, kde-format
 msgid "Enable tool view"
 msgstr "Увімкнути панель інструментів"
 
-#: lib/kateconfigdialog.cpp:422
+#: lib/kateconfigdialog.cpp:430
 #, kde-format
 msgid ""
 "A tool view to display context associated with the current cursor position "
@@ -1419,23 +1421,45 @@ msgstr ""
 "Панель інструментів для показу контексту, який пов'язано із поточною "
 "позицією курсора (підказки LSP, діагностика)"
 
-#: lib/kateconfigdialog.cpp:437
+#: lib/kateconfigdialog.cpp:442 lib/kateconfigdialog.cpp:444
+#, fuzzy, kde-format
+#| msgid "Context"
+msgid "Context Menus"
+msgstr "Контекст"
+
+#: lib/kateconfigdialog.cpp:452
+#, kde-format
+msgid "Select which entries should be shown in the context menus:"
+msgstr ""
+
+#: lib/kateconfigdialog.cpp:485
+#, fuzzy, kde-format
+#| msgid "&Edit"
+msgid "Editor"
+msgstr "З&міни"
+
+#: lib/kateconfigdialog.cpp:499
+#, kde-format
+msgid "Open a document to configure the entries of this menu."
+msgstr ""
+
+#: lib/kateconfigdialog.cpp:547
 #, kde-format
 msgid "Session"
 msgstr "Сеанс"
 
-#: lib/kateconfigdialog.cpp:439
+#: lib/kateconfigdialog.cpp:549
 #, kde-format
 msgid "Session Management"
 msgstr "Керування сеансами"
 
-#: lib/kateconfigdialog.cpp:451
+#: lib/kateconfigdialog.cpp:561
 #, kde-format
 msgctxt "The special case of 'Delete unused meta-information after'"
 msgid "(never)"
 msgstr "(ніколи)"
 
-#: lib/kateconfigdialog.cpp:453
+#: lib/kateconfigdialog.cpp:563
 #, kde-format
 msgctxt "The suffix of 'Delete unused meta-information after'"
 msgid "%v day"
@@ -1445,7 +1469,7 @@ msgstr[1] "%v дні"
 msgstr[2] "%v днів"
 msgstr[3] "%v день"
 
-#: lib/kateconfigdialog.cpp:483
+#: lib/kateconfigdialog.cpp:593
 #, kde-format
 msgid ""
 "When a window is closed the documents opened only in this window are closed "
@@ -1454,32 +1478,32 @@ msgstr ""
 "Якщо закрити вікно, документи, які відкрито лише у цьому вікні, буде також "
 "закрито."
 
-#: lib/kateconfigdialog.cpp:518
+#: lib/kateconfigdialog.cpp:628
 #, kde-format
 msgid "Plugins"
 msgstr "Додатки"
 
-#: lib/kateconfigdialog.cpp:520
+#: lib/kateconfigdialog.cpp:630
 #, kde-format
 msgid "Plugin Manager"
 msgstr "Керування додатками"
 
-#: lib/kateconfigdialog.cpp:538 lib/kateconfigdialog.cpp:540
+#: lib/kateconfigdialog.cpp:648 lib/kateconfigdialog.cpp:650
 #, kde-format
 msgid "User Feedback"
 msgstr "Відгуки користувача"
 
-#: lib/kateconfigdialog.cpp:733
+#: lib/kateconfigdialog.cpp:875
 #, kde-format
 msgid "Bad PATH value"
 msgstr "Помилкове значення ШЛЯХ"
 
-#: lib/kateconfigdialog.cpp:733
+#: lib/kateconfigdialog.cpp:875
 #, kde-format
 msgid "The path '%1' doesn't exist"
 msgstr "Шляху «%1» не існує"
 
-#: lib/kateconfigdialog.cpp:809
+#: lib/kateconfigdialog.cpp:951
 #, kde-format
 msgid ""
 "You have unsaved changes. Do you want to apply the changes or discard them?"
@@ -1733,7 +1757,7 @@ msgstr "Вилучити"
 msgid "Deletes the file belonging to the current document."
 msgstr "Вилучити файл, що належить до поточного документа."
 
-#: lib/katemainwindow.cpp:509
+#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1357
 #, kde-format
 msgid "Properties"
 msgstr "Властивості"
@@ -1914,12 +1938,12 @@ msgstr "Пришпилити або відшпилити активний док
 msgid "Open Next Pinned Document"
 msgstr "Відкрити наступний пришпилений документ"
 
-#: lib/katemainwindow.cpp:682 lib/kateviewspace.cpp:72
+#: lib/katemainwindow.cpp:682 lib/kateviewspace.cpp:73
 #, kde-format
 msgid "Go to Previous Location"
 msgstr "Повернутися до попереднього місця"
 
-#: lib/katemainwindow.cpp:691 lib/kateviewspace.cpp:84
+#: lib/katemainwindow.cpp:691 lib/kateviewspace.cpp:85
 #, kde-format
 msgid "Go to Next Location"
 msgstr "Перейти до наступного місця"
@@ -2373,32 +2397,32 @@ msgctxt "@menu:action"
 msgid "Copy Item"
 msgstr "Копіювати запис"
 
-#: lib/kateviewmanager.cpp:151
+#: lib/kateviewmanager.cpp:152
 #, kde-format
 msgid "Split Ve&rtical"
 msgstr "Розділити &вертикально"
 
-#: lib/kateviewmanager.cpp:155
+#: lib/kateviewmanager.cpp:156
 #, kde-format
 msgid "Split the currently active view vertically into two views."
 msgstr "Вертикально розбиває поточний перегляд на два."
 
-#: lib/kateviewmanager.cpp:159
+#: lib/kateviewmanager.cpp:160
 #, kde-format
 msgid "Split &Horizontal"
 msgstr "Розділити &горизонтально"
 
-#: lib/kateviewmanager.cpp:163
+#: lib/kateviewmanager.cpp:164
 #, kde-format
 msgid "Split the currently active view horizontally into two views."
 msgstr "Розбиває поточний перегляд на два перегляди горизонтально."
 
-#: lib/kateviewmanager.cpp:167
+#: lib/kateviewmanager.cpp:168
 #, kde-format
 msgid "Move Document to New Vertical Split"
 msgstr "Пересунути документ до нового вертикального поділу"
 
-#: lib/kateviewmanager.cpp:171
+#: lib/kateviewmanager.cpp:172
 #, kde-format
 msgid ""
 "Split the currently active view vertically into two views and move the "
@@ -2407,12 +2431,12 @@ msgstr ""
 "Вертикально розбиває поточний перегляд на два і пересунути поточний активний "
 "документ на праву панель."
 
-#: lib/kateviewmanager.cpp:176
+#: lib/kateviewmanager.cpp:177
 #, kde-format
 msgid "Move Document to New Horizontal Split"
 msgstr "Пересунути документ до нового горизонтального поділу"
 
-#: lib/kateviewmanager.cpp:180
+#: lib/kateviewmanager.cpp:181
 #, kde-format
 msgid ""
 "Split the currently active view horizontally into two views and move the "
@@ -2421,191 +2445,191 @@ msgstr ""
 "Розбиває поточний перегляд на два перегляди вертикально і пересунути "
 "поточний активний документ на нижню панель."
 
-#: lib/kateviewmanager.cpp:185
+#: lib/kateviewmanager.cpp:186
 #, kde-format
 msgid "Cl&ose Current View"
 msgstr "Закрити &поточний перегляд"
 
-#: lib/kateviewmanager.cpp:189
+#: lib/kateviewmanager.cpp:190
 #, kde-format
 msgid "Close the currently active split view"
 msgstr "Закрити поточну активну панель розділеного перегляду"
 
-#: lib/kateviewmanager.cpp:193
+#: lib/kateviewmanager.cpp:194
 #, kde-format
 msgid "Close Inactive Views"
 msgstr "Закрити неактивні панелі перегляду"
 
-#: lib/kateviewmanager.cpp:196
+#: lib/kateviewmanager.cpp:197
 #, kde-format
 msgid "Close every view but the active one"
 msgstr "Закрити всі панелі перегляду, окрім поточної активної"
 
-#: lib/kateviewmanager.cpp:200
+#: lib/kateviewmanager.cpp:201
 #, kde-format
 msgid "Hide Inactive Views"
 msgstr "Приховати неактивні панелі перегляду"
 
-#: lib/kateviewmanager.cpp:204
+#: lib/kateviewmanager.cpp:205
 #, kde-format
 msgid "Hide every view but the active one"
 msgstr "Приховати усі панелі перегляду, окрім поточної активної"
 
-#: lib/kateviewmanager.cpp:207
+#: lib/kateviewmanager.cpp:208
 #, kde-format
 msgid "Toggle Orientation"
 msgstr "Перемкнути орієнтацію"
 
-#: lib/kateviewmanager.cpp:210
+#: lib/kateviewmanager.cpp:211
 #, kde-format
 msgid "Toggles the orientation of the current split view"
 msgstr "Перемкнути орієнтацію поточного режиму розділеного перегляду"
 
-#: lib/kateviewmanager.cpp:213
+#: lib/kateviewmanager.cpp:214
 #, kde-format
 msgid "Next Split View"
 msgstr "Наступний розділ перегляду"
 
-#: lib/kateviewmanager.cpp:218
+#: lib/kateviewmanager.cpp:219
 #, kde-format
 msgid "Make the next split view the active one."
 msgstr "Зробити активною наступну область розділеного перегляду."
 
-#: lib/kateviewmanager.cpp:221
+#: lib/kateviewmanager.cpp:222
 #, kde-format
 msgid "Previous Split View"
 msgstr "Попередній розділ перегляду"
 
-#: lib/kateviewmanager.cpp:226
+#: lib/kateviewmanager.cpp:227
 #, kde-format
 msgid "Make the previous split view the active one."
 msgstr "Зробити активною попередню область розділеного перегляду."
 
-#: lib/kateviewmanager.cpp:229
+#: lib/kateviewmanager.cpp:230
 #, kde-format
 msgid "Left Split View"
 msgstr "Лівий розділ перегляду"
 
-#: lib/kateviewmanager.cpp:234
+#: lib/kateviewmanager.cpp:235
 #, kde-format
 msgid "Make the split view intuitively on the left the active one."
 msgstr ""
 "Зробити активною область розділеного перегляду, яку розташовано ліворуч."
 
-#: lib/kateviewmanager.cpp:237
+#: lib/kateviewmanager.cpp:238
 #, kde-format
 msgid "Right Split View"
 msgstr "Правий розділ перегляду"
 
-#: lib/kateviewmanager.cpp:242
+#: lib/kateviewmanager.cpp:243
 #, kde-format
 msgid "Make the split view intuitively on the right the active one."
 msgstr ""
 "Зробити активною область розділеного перегляду, яку розташовано праворуч."
 
-#: lib/kateviewmanager.cpp:245
+#: lib/kateviewmanager.cpp:246
 #, kde-format
 msgid "Upward Split View"
 msgstr "Верхній розділ перегляду"
 
-#: lib/kateviewmanager.cpp:250
+#: lib/kateviewmanager.cpp:251
 #, kde-format
 msgid "Make the split view intuitively upward the active one."
 msgstr "Зробити активною область розділеного перегляду, яку розташовано згори."
 
-#: lib/kateviewmanager.cpp:253
+#: lib/kateviewmanager.cpp:254
 #, kde-format
 msgid "Downward Split View"
 msgstr "Нижній розділ перегляду"
 
-#: lib/kateviewmanager.cpp:258
+#: lib/kateviewmanager.cpp:259
 #, kde-format
 msgid "Make the split view intuitively downward the active one."
 msgstr "Зробити активною область розділеного перегляду, яку розташовано внизу."
 
-#: lib/kateviewmanager.cpp:261
+#: lib/kateviewmanager.cpp:262
 #, kde-format
 msgid "Move Splitter Right"
 msgstr "Пересунути розділювач праворуч"
 
-#: lib/kateviewmanager.cpp:264
+#: lib/kateviewmanager.cpp:265
 #, kde-format
 msgid "Move the splitter of the current view to the right"
 msgstr "Пересунути розділювач поточної панелі перегляду праворуч"
 
-#: lib/kateviewmanager.cpp:267
+#: lib/kateviewmanager.cpp:268
 #, kde-format
 msgid "Move Splitter Left"
 msgstr "Пересунути розділювач ліворуч"
 
-#: lib/kateviewmanager.cpp:270
+#: lib/kateviewmanager.cpp:271
 #, kde-format
 msgid "Move the splitter of the current view to the left"
 msgstr "Пересунути розділювач поточної панелі перегляду ліворуч"
 
-#: lib/kateviewmanager.cpp:273
+#: lib/kateviewmanager.cpp:274
 #, kde-format
 msgid "Move Splitter Up"
 msgstr "Пересунути розділювач вгору"
 
-#: lib/kateviewmanager.cpp:276
+#: lib/kateviewmanager.cpp:277
 #, kde-format
 msgid "Move the splitter of the current view up"
 msgstr "Пересунути розділювач поточної панелі перегляду вгору"
 
-#: lib/kateviewmanager.cpp:279
+#: lib/kateviewmanager.cpp:280
 #, kde-format
 msgid "Move Splitter Down"
 msgstr "Пересунути розділювач вниз"
 
-#: lib/kateviewmanager.cpp:282
+#: lib/kateviewmanager.cpp:283
 #, kde-format
 msgid "Move the splitter of the current view down"
 msgstr "Пересунути розділювач поточної панелі перегляду вниз"
 
-#: lib/kateviewmanager.cpp:285
+#: lib/kateviewmanager.cpp:286
 #, kde-format
 msgid "Focus Navigation Bar"
 msgstr "Фокусувати панель навігації"
 
-#: lib/kateviewmanager.cpp:286
+#: lib/kateviewmanager.cpp:287
 #, kde-format
 msgid "Focus the navigation bar"
 msgstr "Фокусувати панель навігації"
 
-#: lib/kateviewmanager.cpp:293
+#: lib/kateviewmanager.cpp:294
 #, kde-format
 msgid "Welcome Page"
 msgstr "Сторінка вітання"
 
-#: lib/kateviewmanager.cpp:298
+#: lib/kateviewmanager.cpp:299
 #, kde-format
 msgid "Show the welcome page"
 msgstr "Показувати сторінку вітання"
 
-#: lib/kateviewmanager.cpp:304
+#: lib/kateviewmanager.cpp:305
 #, kde-format
 msgid "Toggle Scroll Synchronization"
 msgstr "Увімкнути або вимкнути синхронізацію гортання"
 
-#: lib/kateviewmanager.cpp:305
+#: lib/kateviewmanager.cpp:306
 #, kde-format
 msgid "Toggle scroll synchronization for the current view"
 msgstr "Перемкнути синхронізацію гортання для поточної панелі перегляду"
 
-#: lib/kateviewmanager.cpp:315
+#: lib/kateviewmanager.cpp:316
 #, kde-format
 msgid "Detach Active Document"
 msgstr "Від'єднати активний документ"
 
-#: lib/kateviewmanager.cpp:316
+#: lib/kateviewmanager.cpp:317
 #, kde-format
 msgid ""
 "Opens the active document in a new window and closes it in the current window"
 msgstr ""
 "Відкриває активний документ у новому вікні і закриває його у поточному вікні"
 
-#: lib/kateviewmanager.cpp:391
+#: lib/kateviewmanager.cpp:392
 #, kde-format
 msgid ""
 "<p>You are attempting to open one or more large files:</p><ul>%1</ul><p>Do "
@@ -2617,56 +2641,56 @@ msgstr ""
 "p><p><strong>Зауважте, що протягом відкриття великого файла kate може "
 "припинити відповідати на ваші запити.</strong></p>"
 
-#: lib/kateviewmanager.cpp:394
+#: lib/kateviewmanager.cpp:395
 #, kde-format
 msgid "Opening Large File"
 msgstr "Відкриття великого файла"
 
-#: lib/kateviewmanager.cpp:597
+#: lib/kateviewmanager.cpp:598
 #, kde-format
 msgid "%1 cannot open folders"
 msgstr "%1 не може відкривати теки"
 
-#: lib/kateviewmanager.cpp:613
+#: lib/kateviewmanager.cpp:614
 #, kde-format
 msgid "The plugin required to open folders was not found"
 msgstr "Не знайдено додатка, який потрібен для відкриття тек"
 
-#: lib/kateviewmanager.cpp:619
+#: lib/kateviewmanager.cpp:620
 #, kde-format
 msgid ""
 "In order to open folders, the <b>%1</b> plugin must be enabled. Enable it?"
 msgstr ""
 "Для відкриття тек має бути увімкнено додаток <b>%1</b>. Увімкнути додаток?"
 
-#: lib/kateviewmanager.cpp:622
+#: lib/kateviewmanager.cpp:623
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Folder"
 msgstr "Відкрити теку"
 
-#: lib/kateviewmanager.cpp:623
+#: lib/kateviewmanager.cpp:624
 #, kde-format
 msgctxt "@action:button"
 msgid "Enable"
 msgstr "Увімкнути"
 
-#: lib/kateviewmanager.cpp:630
+#: lib/kateviewmanager.cpp:631
 #, kde-format
 msgid "Failed to enable <b>%1</b> plugin"
 msgstr "Не вдалося увімкнути додаток <b>%1</b>"
 
-#: lib/kateviewmanager.cpp:651
+#: lib/kateviewmanager.cpp:652
 #, kde-format
 msgid "The file '%1' does not exist"
 msgstr "Файла «%1» не існує"
 
-#: lib/kateviewspace.cpp:109
+#: lib/kateviewspace.cpp:110
 #, kde-format
 msgid "Synchronize Scrolling"
 msgstr "Синхронізувати гортання"
 
-#: lib/kateviewspace.cpp:111
+#: lib/kateviewspace.cpp:112
 #, kde-format
 msgid ""
 "Synchronize scrolling of this split-view with other synchronized split-views"
@@ -2674,23 +2698,23 @@ msgstr ""
 "Синхронізувати гортання у цьому розділеному перегляді із іншими "
 "синхронізованими розділеними переглядами"
 
-#: lib/kateviewspace.cpp:133
+#: lib/kateviewspace.cpp:134
 #, kde-format
 msgctxt "indicator for more documents"
 msgid "+%1"
 msgstr "+%1"
 
-#: lib/kateviewspace.cpp:138 lib/kateviewspace.cpp:271
+#: lib/kateviewspace.cpp:139 lib/kateviewspace.cpp:272
 #, kde-format
 msgid "Click here to switch to the Quick Open view."
 msgstr "Клацніть тут, щоб перемкнутися на панель швидкого відкриття."
 
-#: lib/kateviewspace.cpp:155
+#: lib/kateviewspace.cpp:156
 #, kde-format
 msgid "Control view space splitting"
 msgstr "Керування поділом простору перегляду"
 
-#: lib/kateviewspace.cpp:272
+#: lib/kateviewspace.cpp:273
 #, kde-format
 msgid ""
 "Currently, there is one more document open. To see all open documents, "
@@ -2715,50 +2739,99 @@ msgstr[3] ""
 "перемкніться на панель швидкого перегляду наведенням вказівника миші сюди з "
 "наступним клацанням лівою кнопкою миші."
 
-#: lib/kateviewspace.cpp:1166
-#, kde-format
-msgid "&Close Tab"
-msgstr "З&акрити вкладку"
-
-#: lib/kateviewspace.cpp:1173
-#, kde-format
-msgid "Close &Other Tabs"
-msgstr "Закрити ін&ші вкладки"
-
-#: lib/kateviewspace.cpp:1187
-#, kde-format
-msgid "Close All &Tabs"
-msgstr "Закрити &усі вкладки"
-
-#: lib/kateviewspace.cpp:1218
-#, kde-format
-msgid "D&etach Document"
-msgstr "В&ід'єднати документ"
-
-#: lib/kateviewspace.cpp:1223
+#: lib/kateviewspace.cpp:1231
 #, kde-format
 msgid "Opens the document in a new window and closes it in the current window"
 msgstr "Відкриває документ у новому вікні і закриває його у поточному вікні"
 
-#: lib/kateviewspace.cpp:1264
-#, kde-format
-msgid "Compare with Active Document"
-msgstr "Порівняти із активним документом"
-
-#: lib/kateviewspace.cpp:1270
-#, kde-format
-msgid "Compare with Active Document Using"
-msgstr "Порівняти із активним документом за допомогою"
-
-#: lib/kateviewspace.cpp:1278
+#: lib/kateviewspace.cpp:1285
 #, kde-format
 msgid "Unpin Document"
 msgstr "Відшпилити документ"
 
-#: lib/kateviewspace.cpp:1280
+#: lib/kateviewspace.cpp:1287
 #, kde-format
 msgid "Pin Document"
 msgstr "Пришпилити документ"
+
+#: lib/kateviewspace.cpp:1342
+#, fuzzy, kde-format
+#| msgid "&Tabs"
+msgid "Tab"
+msgstr "В&кладки"
+
+#: lib/kateviewspace.cpp:1348
+#, kde-format
+msgid "&Close Tab"
+msgstr "З&акрити вкладку"
+
+#: lib/kateviewspace.cpp:1349
+#, kde-format
+msgid "Close &Other Tabs"
+msgstr "Закрити ін&ші вкладки"
+
+#: lib/kateviewspace.cpp:1350
+#, kde-format
+msgid "Close All &Tabs"
+msgstr "Закрити &усі вкладки"
+
+#: lib/kateviewspace.cpp:1351
+#, fuzzy, kde-format
+#| msgid "&Reopen Latest Closed Document(s)"
+msgid "Reopen Latest Closed Document"
+msgstr "&Повторно відкрити останні закриті документи"
+
+#: lib/kateviewspace.cpp:1352
+#, fuzzy, kde-format
+#| msgid "&Open"
+msgid "Open…"
+msgstr "&Відкрити"
+
+#: lib/kateviewspace.cpp:1353
+#, kde-format
+msgid "D&etach Document"
+msgstr "В&ід'єднати документ"
+
+#: lib/kateviewspace.cpp:1355
+#, fuzzy, kde-format
+#| msgid "Copy Filename"
+msgid "Copy File Name"
+msgstr "Копіювати назву файла"
+
+#: lib/kateviewspace.cpp:1356
+#, fuzzy, kde-format
+#| msgid "&Open Containing Folder"
+msgid "Open Containing Folder"
+msgstr "Ві&дкрити теку, яка містить дані"
+
+#: lib/kateviewspace.cpp:1358
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Rename..."
+msgid "Rename…"
+msgstr "Перейменувати…"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
+#: lib/kateviewspace.cpp:1359 lib/session/katesessionmanagedialog.ui:161
+#, kde-format
+msgid "Delete"
+msgstr "Вилучити"
+
+#: lib/kateviewspace.cpp:1360
+#, kde-format
+msgid "Compare with Active Document"
+msgstr "Порівняти із активним документом"
+
+#: lib/kateviewspace.cpp:1361
+#, kde-format
+msgid "Compare with Active Document Using"
+msgstr "Порівняти із активним документом за допомогою"
+
+#: lib/kateviewspace.cpp:1363
+#, fuzzy, kde-format
+#| msgid "Unpin Document"
+msgid "Pin/Unpin Document"
+msgstr "Відшпилити документ"
 
 #: lib/ktexteditor_utils.cpp:254
 #, kde-format
@@ -2929,12 +3002,6 @@ msgstr "Здублювати…"
 #, kde-format
 msgid "&Rename..."
 msgstr "&Перейменувати…"
-
-#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
-#: lib/session/katesessionmanagedialog.ui:161
-#, kde-format
-msgid "Delete"
-msgstr "Вилучити"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_closeButton)
 #: lib/session/katesessionmanagedialog.ui:183

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-20 01:17+0000\n"
-"PO-Revision-Date: 2026-10-31 18:40+0400\n"
+"PO-Revision-Date: 2026-12-03 12:02+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -398,16 +398,12 @@ msgstr ""
 "الذي يتضمن كائناً فرعياً باسم 'servers'."
 
 #: lspclientservermanager.cpp:874
-#, fuzzy, kde-format
-#| msgid ""
-#| "Found old LSP config format for language '%1', please migrate to the new "
-#| "format with a 'servers' sub-object."
+#, kde-format
 msgid ""
 "Found old LSP command format for '%1', please migrate to a JSON array of "
 "strings."
 msgstr ""
-"عثر على تنسيق قديم لإعدادات LSP للغة '%1'؛ يرجى الانتقال إلى التنسيق الجديد "
-"الذي يتضمن كائناً فرعياً باسم 'servers'."
+"عُثر على تنسيق قديم لأمر LSP لـ «%1»، يرجى الترحيل إلى مصفوفة JSON من السلاسل."
 
 #: lspclientservermanager.cpp:975
 #, kde-format

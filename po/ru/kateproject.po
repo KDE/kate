@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 01:01+0000\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
 "PO-Revision-Date: 2026-11-08 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -77,7 +77,7 @@ msgstr "Последняя активность"
 msgid "Last Commit"
 msgstr "Последняя фиксация"
 
-#: branchdeletedialog.cpp:137 kateprojecttreeviewcontextmenu.cpp:139
+#: branchdeletedialog.cpp:137 kateprojecttreeviewcontextmenu.cpp:323
 #, kde-format
 msgid "Delete"
 msgstr "Удалить"
@@ -97,7 +97,7 @@ msgid "Select Branch..."
 msgstr "Выбрать ветвь…"
 
 #: branchesdialog.cpp:108 gitwidget.cpp:551 kateprojectconfigpage.cpp:32
-#: kateprojectpluginview.cpp:77
+#: kateprojectpluginview.cpp:78
 #, kde-format
 msgid "Git"
 msgstr "Git"
@@ -733,8 +733,8 @@ msgstr "Не удалось переименовать «%1» в «%2»: %3"
 msgid "Malformed JSON file '%1': %2"
 msgstr "Некорректный файл в формате JSON «%1»: %2"
 
-#: kateproject.cpp:527 kateprojectplugin.cpp:906 kateprojectpluginview.cpp:82
-#: kateprojectpluginview.cpp:238 kateprojectviewtree.cpp:384
+#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:83
+#: kateprojectpluginview.cpp:239 kateprojectviewtree.cpp:384
 #: kateprojectviewtree.cpp:395 kateprojectviewtree.cpp:425
 #: kateprojectviewtree.cpp:432
 #, kde-format
@@ -964,7 +964,8 @@ msgctxt "Groupbox title"
 msgid "Git Hosting"
 msgstr "Размещение Git"
 
-#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:76
+#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:77
+#: kateprojecttreeviewcontextmenu.cpp:315
 #, kde-format
 msgid "Projects"
 msgstr "Проекты"
@@ -1106,22 +1107,22 @@ msgstr "Не удалось создать индекс, установите «
 msgid "Indexing is not enabled"
 msgstr "Индексирование отключено"
 
-#: kateprojectplugin.cpp:312
+#: kateprojectplugin.cpp:322
 #, kde-format
 msgid "Confirm project closing: %1"
 msgstr "Подтвердите закрытие проекта: %1"
 
-#: kateprojectplugin.cpp:313
+#: kateprojectplugin.cpp:323
 #, kde-format
 msgid "Do you want to close the project %1 and the related %2 open documents?"
 msgstr "Закрыть проект «%1» и связанные с ним открытые документы (%2)?"
 
-#: kateprojectplugin.cpp:759
+#: kateprojectplugin.cpp:769
 #, kde-format
 msgid "Full path to current project excluding the file name."
 msgstr "Полный путь к текущему проекту, исключая имя файла."
 
-#: kateprojectplugin.cpp:776
+#: kateprojectplugin.cpp:786
 #, kde-format
 msgid ""
 "Full path to current project excluding the file name, with native path "
@@ -1130,206 +1131,211 @@ msgstr ""
 "Полный путь к текущему проекту, исключая имя файла, со стандартными для ОС "
 "разделителями (обратная косая черта в Windows)."
 
-#: kateprojectplugin.cpp:793
+#: kateprojectplugin.cpp:803
 #, kde-format
 msgid "File path relative to the project directory"
 msgstr "Путь к файлу относительно папки проекта"
 
-#: kateprojectpluginview.cpp:66
+#: kateprojectpluginview.cpp:67
 #, kde-format
 msgid "Project Manager"
 msgstr "Управление проектами"
 
-#: kateprojectpluginview.cpp:87
+#: kateprojectpluginview.cpp:88
 #, kde-format
 msgid "Current Project"
 msgstr "Текущий проект"
 
-#: kateprojectpluginview.cpp:89
+#: kateprojectpluginview.cpp:90
 #, kde-format
 msgid "Open projects list"
 msgstr "Открыть список проектов"
 
-#: kateprojectpluginview.cpp:97
+#: kateprojectpluginview.cpp:98
 #, kde-format
 msgid "Reload project"
 msgstr "Перечитать проект"
 
-#: kateprojectpluginview.cpp:100
+#: kateprojectpluginview.cpp:101
 #, kde-format
 msgid "Close project"
 msgstr "Закрыть проект"
 
-#: kateprojectpluginview.cpp:176
+#: kateprojectpluginview.cpp:177
 #, kde-format
 msgid "Open &Folder..."
 msgstr "Открыть &папку…"
 
-#: kateprojectpluginview.cpp:182
+#: kateprojectpluginview.cpp:183
 #, kde-format
 msgid "Project TODOs"
 msgstr "Задачи проекта"
 
-#: kateprojectpluginview.cpp:187
+#: kateprojectpluginview.cpp:188
 #, kde-format
 msgid "Activate Previous Project"
 msgstr "Активировать предыдущий проект"
 
-#: kateprojectpluginview.cpp:193
+#: kateprojectpluginview.cpp:194
 #, kde-format
 msgid "Activate Next Project"
 msgstr "Активировать следующий проект"
 
-#: kateprojectpluginview.cpp:199
+#: kateprojectpluginview.cpp:200
 #, kde-format
 msgid "Lookup"
 msgstr "Поиск"
 
-#: kateprojectpluginview.cpp:204
+#: kateprojectpluginview.cpp:205
 #, kde-format
 msgid "Close Project"
 msgstr "Закрыть проект"
 
-#: kateprojectpluginview.cpp:209
+#: kateprojectpluginview.cpp:210
 #, kde-format
 msgid "Close All Projects"
 msgstr "Закрыть все проекты"
 
-#: kateprojectpluginview.cpp:214
+#: kateprojectpluginview.cpp:215
 #, kde-format
 msgid "Close Orphaned Projects"
 msgstr "Закрыть недоступные проекты"
 
-#: kateprojectpluginview.cpp:219
+#: kateprojectpluginview.cpp:220
 #, kde-format
 msgid "Reload Project"
 msgstr "Перечитать проект"
 
-#: kateprojectpluginview.cpp:224
+#: kateprojectpluginview.cpp:225
 #, kde-format
 msgid "Reload All Projects"
 msgstr "Перечитать все проекты"
 
-#: kateprojectpluginview.cpp:235
+#: kateprojectpluginview.cpp:236
 #, kde-format
 msgid "Checkout Git Branch"
 msgstr "Извлечь ветвь Git"
 
-#: kateprojectpluginview.cpp:241 kateprojectpluginview.cpp:890
+#: kateprojectpluginview.cpp:242 kateprojectpluginview.cpp:898
 #, kde-format
 msgid "Lookup: %1"
 msgstr "Поиск: %1"
 
-#: kateprojectpluginview.cpp:242 kateprojectpluginview.cpp:891
+#: kateprojectpluginview.cpp:243 kateprojectpluginview.cpp:899
 #, kde-format
 msgid "Goto: %1"
 msgstr "Переход: %1"
 
-#: kateprojectpluginview.cpp:244 kateprojecttreeviewcontextmenu.cpp:189
+#: kateprojectpluginview.cpp:245 kateprojecttreeviewcontextmenu.cpp:330
 #, kde-format
 msgid "Git Hosting"
 msgstr "Размещение Git"
 
-#: kateprojectpluginview.cpp:248 kateprojectpluginview.cpp:905
-#: kateprojectpluginview.cpp:935
+#: kateprojectpluginview.cpp:249 kateprojectpluginview.cpp:913
+#: kateprojectpluginview.cpp:943
 #, kde-format
 msgid "Open on Git Hosting Service"
 msgstr "Открыть в службе размещения Git"
 
-#: kateprojectpluginview.cpp:249 kateprojectpluginview.cpp:901
+#: kateprojectpluginview.cpp:250 kateprojectpluginview.cpp:909
 #, kde-format
 msgid "Copy Git Hosting Link"
 msgstr "Копировать ссылку на службу размещения Git"
 
-#: kateprojectpluginview.cpp:336
+#: kateprojectpluginview.cpp:337
 #, kde-format
 msgid "Projects Index"
 msgstr "Индекс проектов"
 
-#: kateprojectpluginview.cpp:900 kateprojecttreeviewcontextmenu.cpp:190
+#: kateprojectpluginview.cpp:908 kateprojecttreeviewcontextmenu.cpp:204
 #, kde-format
 msgid "Detecting Git hosting service…"
 msgstr "Определение службы размещения Git…"
 
-#: kateprojectpluginview.cpp:932 kateprojecttreeviewcontextmenu.cpp:203
+#: kateprojectpluginview.cpp:940 kateprojecttreeviewcontextmenu.cpp:217
 #, kde-format
 msgid "Open on %1"
 msgstr "Открыть в %1"
 
-#: kateprojectpluginview.cpp:933 kateprojecttreeviewcontextmenu.cpp:206
+#: kateprojectpluginview.cpp:941 kateprojecttreeviewcontextmenu.cpp:220
 #, kde-format
 msgid "Copy %1 Link"
 msgstr "Копировать ссылку %1"
 
-#: kateprojectpluginview.cpp:998
+#: kateprojectpluginview.cpp:1006
 #, kde-format
 msgid "Choose a directory"
 msgstr "Выбор папки"
 
-#: kateprojecttreeviewcontextmenu.cpp:54
+#: kateprojecttreeviewcontextmenu.cpp:55
 #, kde-format
 msgid "Enter name:"
 msgstr "Введите имя:"
 
-#: kateprojecttreeviewcontextmenu.cpp:119
-#, kde-format
-msgid "Copy Location"
-msgstr "Копировать расположение"
-
-#: kateprojecttreeviewcontextmenu.cpp:126
-#, kde-format
-msgid "New File…"
-msgstr "Создать файл…"
-
-#: kateprojecttreeviewcontextmenu.cpp:127
-#, kde-format
-msgid "New Folder…"
-msgstr "Создать папку…"
-
-#: kateprojecttreeviewcontextmenu.cpp:134
-#, kde-format
-msgid "&Rename"
-msgstr "&Переименовать"
-
-#: kateprojecttreeviewcontextmenu.cpp:145
-#, kde-format
-msgid "Properties"
-msgstr "Свойства"
-
-#: kateprojecttreeviewcontextmenu.cpp:149
-#, kde-format
-msgid "Open With"
-msgstr "Открыть с помощью"
-
-#: kateprojecttreeviewcontextmenu.cpp:157
-#, kde-format
-msgid "Open Internal Terminal Here"
-msgstr "Открыть встроенный терминал в этой папке"
-
-#: kateprojecttreeviewcontextmenu.cpp:169
-#, kde-format
-msgid "Open External Terminal Here"
-msgstr "Открыть внешний терминал в этой папке"
-
-#: kateprojecttreeviewcontextmenu.cpp:175
-#, kde-format
-msgid "&Open Containing Folder"
-msgstr "&Открыть папку с файлом"
-
-#: kateprojecttreeviewcontextmenu.cpp:184
-#, kde-format
-msgid "Show Git History"
-msgstr "Показать журнал Git"
-
-#: kateprojecttreeviewcontextmenu.cpp:280
+#: kateprojecttreeviewcontextmenu.cpp:296
 #, kde-format
 msgid "New File"
 msgstr "Создать файл"
 
-#: kateprojecttreeviewcontextmenu.cpp:285
+#: kateprojecttreeviewcontextmenu.cpp:301
 #, kde-format
 msgid "New Folder"
 msgstr "Создать папку"
+
+#: kateprojecttreeviewcontextmenu.cpp:319
+#, kde-format
+msgid "Copy Location"
+msgstr "Копировать расположение"
+
+#: kateprojecttreeviewcontextmenu.cpp:320
+#, kde-format
+msgid "New File…"
+msgstr "Создать файл…"
+
+#: kateprojecttreeviewcontextmenu.cpp:321
+#, kde-format
+msgid "New Folder…"
+msgstr "Создать папку…"
+
+#: kateprojecttreeviewcontextmenu.cpp:322
+#, kde-format
+msgid "&Rename"
+msgstr "&Переименовать"
+
+#: kateprojecttreeviewcontextmenu.cpp:324
+#, kde-format
+msgid "Properties"
+msgstr "Свойства"
+
+#: kateprojecttreeviewcontextmenu.cpp:325
+#, kde-format
+msgid "Open With"
+msgstr "Открыть с помощью"
+
+#: kateprojecttreeviewcontextmenu.cpp:326
+#, kde-format
+msgid "Open Internal Terminal Here"
+msgstr "Открыть встроенный терминал в этой папке"
+
+#: kateprojecttreeviewcontextmenu.cpp:327
+#, kde-format
+msgid "Open External Terminal Here"
+msgstr "Открыть внешний терминал в этой папке"
+
+#: kateprojecttreeviewcontextmenu.cpp:328
+#, kde-format
+msgid "&Open Containing Folder"
+msgstr "&Открыть папку с файлом"
+
+#: kateprojecttreeviewcontextmenu.cpp:329
+#, kde-format
+msgid "Show Git History"
+msgstr "Показать журнал Git"
+
+#: kateprojecttreeviewcontextmenu.cpp:331
+#, kde-format
+msgid "External Tools"
+msgstr ""
 
 #: kateprojectviewtree.cpp:384
 #, kde-format

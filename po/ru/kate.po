@@ -22,7 +22,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:06+0000\n"
-"PO-Revision-Date: 2026-11-14 08:47+0200\n"
+"PO-Revision-Date: 2026-12-04 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -1438,15 +1438,14 @@ msgstr ""
 "курсора (языковые подсказки, диагностика)"
 
 #: lib/kateconfigdialog.cpp:442 lib/kateconfigdialog.cpp:444
-#, fuzzy, kde-format
-#| msgid "Context"
+#, kde-format
 msgid "Context Menus"
-msgstr "Контекст"
+msgstr "Контекстные меню"
 
 #: lib/kateconfigdialog.cpp:452
 #, kde-format
 msgid "Select which entries should be shown in the context menus:"
-msgstr ""
+msgstr "Выберите пункты, которые будут показываться в контекстных меню:"
 
 #: lib/kateconfigdialog.cpp:485
 #, kde-format
@@ -1456,7 +1455,7 @@ msgstr "Редактирование"
 #: lib/kateconfigdialog.cpp:499
 #, kde-format
 msgid "Open a document to configure the entries of this menu."
-msgstr ""
+msgstr "Откройте документ, чтобы настроить пункты этого меню."
 
 #: lib/kateconfigdialog.cpp:547
 #, kde-format
@@ -2744,10 +2743,9 @@ msgid "Pin Document"
 msgstr "Закрепить документ"
 
 #: lib/kateviewspace.cpp:1342
-#, fuzzy, kde-format
-#| msgid "&Tabs"
+#, kde-format
 msgid "Tab"
-msgstr "&Вкладки"
+msgstr "Вкладка"
 
 #: lib/kateviewspace.cpp:1348
 #, kde-format
@@ -2765,16 +2763,14 @@ msgid "Close All &Tabs"
 msgstr "Закрыть &все вкладки"
 
 #: lib/kateviewspace.cpp:1351
-#, fuzzy, kde-format
-#| msgid "&Reopen Latest Closed Document(s)"
+#, kde-format
 msgid "Reopen Latest Closed Document"
-msgstr "Открыть последние закрытые документы &заново"
+msgstr "Открыть последний закрытый документ заново"
 
 #: lib/kateviewspace.cpp:1352
-#, fuzzy, kde-format
-#| msgid "&Open"
+#, kde-format
 msgid "Open…"
-msgstr "&Открыть"
+msgstr "Открыть…"
 
 #: lib/kateviewspace.cpp:1353
 #, kde-format
@@ -2782,21 +2778,17 @@ msgid "D&etach Document"
 msgstr "Открыть в новом &окне"
 
 #: lib/kateviewspace.cpp:1355
-#, fuzzy, kde-format
-#| msgid "Copy Filename"
+#, kde-format
 msgid "Copy File Name"
 msgstr "Копировать имя файла"
 
 #: lib/kateviewspace.cpp:1356
-#, fuzzy, kde-format
-#| msgid "&Open Containing Folder"
+#, kde-format
 msgid "Open Containing Folder"
-msgstr "&Открыть папку с файлом"
+msgstr "Открыть папку с файлом"
 
 #: lib/kateviewspace.cpp:1358
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Rename..."
+#, kde-format
 msgid "Rename…"
 msgstr "Переименовать…"
 
@@ -2817,10 +2809,9 @@ msgid "Compare with Active Document Using"
 msgstr "Сравнить с активным документом с помощью"
 
 #: lib/kateviewspace.cpp:1363
-#, fuzzy, kde-format
-#| msgid "Unpin Document"
+#, kde-format
 msgid "Pin/Unpin Document"
-msgstr "Открепить документ"
+msgstr "Закрепить/открепить документ"
 
 #: lib/ktexteditor_utils.cpp:254
 #, kde-format

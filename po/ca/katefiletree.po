@@ -1,16 +1,16 @@
 # Translation of katefiletree.po to Catalan
-# Copyright (C) 2014-2025 This_file_is_part_of_KDE
+# Copyright (C) 2014-2026 This_file_is_part_of_KDE
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 #
-# SPDX-FileCopyrightText: 2016-2019, 2021-2025 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2016-2019, 2021-2026 Josep M. Ferrer <txemaq@gmail.com>
 # SPDX-FileCopyrightText: 2014, 2021 Antoni Bella Pérez <antonibella5@yahoo.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:06+0000\n"
-"PO-Revision-Date: 2025-08-21 09:34+0200\n"
+"PO-Revision-Date: 2026-12-04 09:49+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Accelerator-Marker: &\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: katefiletree.cpp:301 katefiletreeconfigpage.cpp:154
 #: katefiletreeplugin.cpp:138 katefiletreeplugin.cpp:145
@@ -68,15 +68,14 @@ msgid "Show Git History"
 msgstr "Mostra l'historial del Git"
 
 #: katefiletree.cpp:312
-#, fuzzy, kde-format
-#| msgid "Unpin Document"
+#, kde-format
 msgid "Pin/Unpin Document"
-msgstr "Deixa de fixar el document"
+msgstr "Fixa/Deixa de fixar el document"
 
 #: katefiletree.cpp:313
 #, kde-format
 msgid "External Tools"
-msgstr ""
+msgstr "Eines externes"
 
 #: katefiletree.cpp:314
 #, kde-format
@@ -99,12 +98,12 @@ msgstr "Tanca els altres"
 #: katefiletree.cpp:317
 #, kde-format
 msgid "Print"
-msgstr ""
+msgstr "Imprimeix"
 
 #: katefiletree.cpp:318
 #, kde-format
 msgid "Print Preview"
-msgstr ""
+msgstr "Vista prèvia d'impressió"
 
 #: katefiletree.cpp:319
 #, kde-format

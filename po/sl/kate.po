@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:06+0000\n"
-"PO-Revision-Date: 2026-11-29 19:09+0100\n"
+"PO-Revision-Date: 2026-12-04 07:47+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -1425,26 +1425,24 @@ msgstr ""
 "(namigi LSP, diagnostika)"
 
 #: lib/kateconfigdialog.cpp:442 lib/kateconfigdialog.cpp:444
-#, fuzzy, kde-format
-#| msgid "Context"
+#, kde-format
 msgid "Context Menus"
-msgstr "Kontekst"
+msgstr "Kontekstni meniji"
 
 #: lib/kateconfigdialog.cpp:452
 #, kde-format
 msgid "Select which entries should be shown in the context menus:"
-msgstr ""
+msgstr "Izberite, kateri vnosi naj bodo prikazani v kontekstnih menijih:"
 
 #: lib/kateconfigdialog.cpp:485
-#, fuzzy, kde-format
-#| msgid "&Edit"
+#, kde-format
 msgid "Editor"
-msgstr "Ur&edi"
+msgstr "Urejevalnik"
 
 #: lib/kateconfigdialog.cpp:499
 #, kde-format
 msgid "Open a document to configure the entries of this menu."
-msgstr ""
+msgstr "Odprite dokument, da konfigurirate vnose v tem meniju."
 
 #: lib/kateconfigdialog.cpp:547
 #, kde-format
@@ -2741,10 +2739,9 @@ msgid "Pin Document"
 msgstr "Pripni dokument"
 
 #: lib/kateviewspace.cpp:1342
-#, fuzzy, kde-format
-#| msgid "&Tabs"
+#, kde-format
 msgid "Tab"
-msgstr "Zavihki"
+msgstr "Zavihek"
 
 #: lib/kateviewspace.cpp:1348
 #, kde-format
@@ -2762,16 +2759,14 @@ msgid "Close All &Tabs"
 msgstr "Zapri vse zavihke"
 
 #: lib/kateviewspace.cpp:1351
-#, fuzzy, kde-format
-#| msgid "&Reopen Latest Closed Document(s)"
+#, kde-format
 msgid "Reopen Latest Closed Document"
-msgstr "Ponovno odpri zadnji/e zaprte dokument(e)"
+msgstr "Ponovno odpri zadnje zaprti dokument"
 
 #: lib/kateviewspace.cpp:1352
-#, fuzzy, kde-format
-#| msgid "&Open"
+#, kde-format
 msgid "Open…"
-msgstr "&Odpri"
+msgstr "Odpri…"
 
 #: lib/kateviewspace.cpp:1353
 #, kde-format
@@ -2779,23 +2774,19 @@ msgid "D&etach Document"
 msgstr "Odpni dokument"
 
 #: lib/kateviewspace.cpp:1355
-#, fuzzy, kde-format
-#| msgid "Copy Filename"
+#, kde-format
 msgid "Copy File Name"
 msgstr "Kopiraj ime datoteke"
 
 #: lib/kateviewspace.cpp:1356
-#, fuzzy, kde-format
-#| msgid "&Open Containing Folder"
+#, kde-format
 msgid "Open Containing Folder"
-msgstr "&Odpri vsebujočo mapo"
+msgstr "Odpri vsebujočo mapo"
 
 #: lib/kateviewspace.cpp:1358
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Rename..."
+#, kde-format
 msgid "Rename…"
-msgstr "P&reimenuj..."
+msgstr "Preimenuj..."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
 #: lib/kateviewspace.cpp:1359 lib/session/katesessionmanagedialog.ui:161
@@ -2814,10 +2805,9 @@ msgid "Compare with Active Document Using"
 msgstr "Primerjaj z aktivnim dokumentom z uporabo"
 
 #: lib/kateviewspace.cpp:1363
-#, fuzzy, kde-format
-#| msgid "Unpin Document"
+#, kde-format
 msgid "Pin/Unpin Document"
-msgstr "Odpni dokument"
+msgstr "Pripni/Odpni dokument"
 
 #: lib/ktexteditor_utils.cpp:254
 #, kde-format

@@ -378,6 +378,21 @@
 </variablelist>
 </sect2>
 
+<sect2 id="config-dialog-context-menu">
+<title
+>Contextmenu's</title>
+
+<para
+>Deze pagina bevat een overzicht van de items in de contextmenu's van &kate;, gegroepeerd per menu: het contextmenu van de editor, van de tabbladen en — indien de bijbehorende plug-ins zijn ingeschakeld — van de hulpmiddelweergaven <guilabel
+>Documenten</guilabel
+> en <guilabel
+>Projecten</guilabel
+>. Schakel een item uit om het te verbergen in het contextmenu. Verborgen items blijven beschikbaar in het hoofdmenu en via hun sneltoetsen.</para>
+
+<para
+>De items in het contextmenu van de bewerker omvatten ook de items die door plug-ins zijn toegevoegd; alleen de items die in het huidige venster beschikbaar zijn, worden weergegeven. Instellingen voor items van plug-ins die momenteel zijn uitgeschakeld, blijven behouden.</para>
+</sect2>
+
 <sect2 id="config-dialog-sessions">
 <title
 >Sessie</title>

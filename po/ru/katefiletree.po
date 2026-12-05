@@ -21,8 +21,8 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:06+0000\n"
-"PO-Revision-Date: 2025-12-04 11:27+0300\n"
-"Last-Translator: Olesya Gerasimenko <goa@altlinux.org>\n"
+"PO-Revision-Date: 2026-12-04 07:46+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -82,10 +82,9 @@ msgid "Show Git History"
 msgstr "Показать журнал Git"
 
 #: katefiletree.cpp:312
-#, fuzzy, kde-format
-#| msgid "Unpin Document"
+#, kde-format
 msgid "Pin/Unpin Document"
-msgstr "Открепить документ"
+msgstr "Закрепить/открепить документ"
 
 #: katefiletree.cpp:313
 #, kde-format
@@ -113,12 +112,12 @@ msgstr "Закрыть другие"
 #: katefiletree.cpp:317
 #, kde-format
 msgid "Print"
-msgstr ""
+msgstr "Печать"
 
 #: katefiletree.cpp:318
 #, kde-format
 msgid "Print Preview"
-msgstr ""
+msgstr "Предварительный просмотр"
 
 #: katefiletree.cpp:319
 #, kde-format

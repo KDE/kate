@@ -918,7 +918,7 @@ action="simul"
 ></option
 > seçeneği ile açarken veya bir oturum, oturum seçicisinden seçilmişse belirtilen oturum, komut satırında belirtilen dosyaların yüklenmesinden önce yüklenir. Komut satırından dosyaları yeni, adsız bir oturum ile açmak için yapılandırma iletişim kutusunun oturum sayfasında &kate;’i varsayılan olarak yeni bir oturum başlatması için yapılandırın veya <option
 >--start</option
-> seçeneğini boş bir diziyle kullanın: <replaceable
+> seçeneğini boş bir dizgeyle kullanın: <replaceable
 >''</replaceable
 >.</para>
 

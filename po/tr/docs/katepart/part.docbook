@@ -385,7 +385,7 @@
 
 
 <para
->&kappname;’de artımlı bir arama çubuğu ve güçlü arama ve değiştirme çubuğu bulunur; bu, birkaç ek seçeneğin yanı sıra yeni bir dizi girme olanağı sunar.</para>
+>&kappname;’de artımlı bir arama çubuğu ve güçlü arama ve değiştirme çubuğu bulunur; bu, birkaç ek seçeneğin yanı sıra yeni bir dizge girme olanağı sunar.</para>
 
 <para
 >Çubuklar şu ortak seçenekleri sunar:</para>
@@ -399,7 +399,7 @@
 ></term>
 <listitem
 ><para
->Arama dizisinin girileceği yer burasıdır. Dizinin yorumlanması aşağıda açıklanan seçeneklerden bazılarına bağlıdır.</para
+>Arama dizgesinin girileceği yer burasıdır. Dizgenin yorumlanması, aşağıda açıklanan seçeneklerden bazılarına bağlıdır.</para
 ></listitem>
 </varlistentry>
 
@@ -428,7 +428,7 @@
 ></term>
 <listitem>
 <para
->Arama dizisinin herhangi bir örneğini eşleştirin.</para>
+>Arama dizgesinin herhangi bir örneğini eşleştirin.</para>
 </listitem>
 </varlistentry>
 
@@ -439,7 +439,7 @@
 ></term>
 <listitem>
 <para
->Seçilirse arama, yalnızca dizi eşleşmesinin her iki ucunda da bir sözcük sınırı varsa eşleşir; bu, abece-sayısal bir karakter anlamına gelmez — başka bir görünür karakter veya satır sonu olabilir.</para>
+>Seçilirse arama, yalnızca dizge eşleşmesinin her iki ucunda da bir sözcük sınırı varsa eşleşir; bu, abece–sayısal bir karakter anlamına gelmez — başka bir görünür karakter veya satır sonu olabilir.</para>
 </listitem>
 </varlistentry>
 
@@ -463,7 +463,7 @@
 ></term>
 <listitem>
 <para
->Seçilirse arama dizisi, düzenli ifade olarak yorumlanır. Metin kutularının bağlam menüsünün altındaki <guibutton
+>Seçilirse arama dizgesi, düzenli ifade olarak yorumlanır. Metin kutularının bağlam menüsünün altındaki <guibutton
 >Ekle</guibutton
 > menü ögesi etkinleştirilir ve arama dizgisine önceden tanımlanmış bir listeden düzenli ifade ögeleri eklemenize olanak tanınır.</para>
 <para
@@ -519,7 +519,7 @@
 <para
 >Bu, düzenleyici penceresinin altındaki artımlı arama çubuğunu açar. Çubuğun sol tarafında, çubuğu kapatmak için bir simgenin bulunduğu bir düğme ve ardından arama dizgisini girmek için küçük bir metin kutusu bulunur.</para>
 <para
->Arama dizginizin karakterlerini girmeye başladığınızda arama hemen başlar. Metinde bir eşleşme varsa bu vurgulanır ve giriş alanının arka plan rengi açık yeşil olarak değişir. Arama dizgisi herhangi bir diziyle eşleşmezse metinde bu, giriş alanının açık kırmızı arka plan rengiyle belirtilir.</para>
+>Arama dizginizin karakterlerini girmeye başladığınızda arama hemen başlar. Metinde bir eşleşme varsa bu vurgulanır ve giriş alanının arka plan rengi açık yeşil olarak değişir. Arama dizgisi herhangi bir dizgeyle eşleşmezse metinde bu, giriş alanının açık kırmızı arka plan rengiyle belirtilir.</para>
 <para
 >Belgedeki önceki veya sonraki eşleşmeye atlamak için <inlinemediaobject
 ><imageobject
@@ -736,7 +736,7 @@
 >Metni Kendiliğinden Kaydırmak</title>
 
 <para
->Bu özellik, metni çok basit bir şekilde biçimlendirmenize olanak tanır: Metin kaydırılır, böylece boşluk olmayan karakterlerden oluşan daha uzun bir dizi olmadığı sürece hiçbir satır, satır başına en çok karakter sayısını aşmaz.</para>
+>Bu özellik, metni çok basit bir şekilde biçimlendirmenize olanak tanır: Metin kaydırılır, böylece boşluk olmayan karakterlerden oluşan daha uzun bir dizge olmadığı sürece hiçbir satır, satır başına en çok karakter sayısını aşmaz.</para>
 
 <para
 >Etkinleştirmek veya devre dışı bırakmak için <link linkend="config-dialog"

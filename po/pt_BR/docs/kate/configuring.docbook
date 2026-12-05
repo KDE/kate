@@ -406,6 +406,21 @@
 </variablelist>
 </sect2>
 
+<sect2 id="config-dialog-context-menu">
+<title
+>Menus de contexto</title>
+
+<para
+>Esta página lista os itens dos menus de contexto do &kate;, agrupados por menu: o menu de contexto do editor, das abas e — caso os respectivos plugins estejam habilitados — das visualizações de ferramentas <guilabel
+>Documentos</guilabel
+> e <guilabel
+>Projetos</guilabel
+>. Desmarque um item para ocultá-lo do menu de contexto. Os itens ocultos permanecem disponíveis no menu principal e por meio de seus atalhos.</para>
+
+<para
+>Os itens do menu de contexto do editor incluem aqueles adicionados por plugins; apenas os itens disponíveis na janela atual são listados. Os itens de plugins que estão desativados no momento mantêm suas configurações.</para>
+</sect2>
+
 <sect2 id="config-dialog-sessions">
 <title
 >Sessão</title>

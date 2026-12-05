@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:06+0000\n"
-"PO-Revision-Date: 2026-11-14 10:41+0100\n"
+"PO-Revision-Date: 2026-12-04 09:51+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -1420,26 +1420,24 @@ msgstr ""
 "cursor (consells LSP, diagnòstics)"
 
 #: lib/kateconfigdialog.cpp:442 lib/kateconfigdialog.cpp:444
-#, fuzzy, kde-format
-#| msgid "Context"
+#, kde-format
 msgid "Context Menus"
-msgstr "Context"
+msgstr "Menús contextuals"
 
 #: lib/kateconfigdialog.cpp:452
 #, kde-format
 msgid "Select which entries should be shown in the context menus:"
-msgstr ""
+msgstr "Seleccioneu quines entrades s'han de mostrar als menús contextuals:"
 
 #: lib/kateconfigdialog.cpp:485
-#, fuzzy, kde-format
-#| msgid "&Edit"
+#, kde-format
 msgid "Editor"
-msgstr "E&dita"
+msgstr "Editor"
 
 #: lib/kateconfigdialog.cpp:499
 #, kde-format
 msgid "Open a document to configure the entries of this menu."
-msgstr ""
+msgstr "Obre un document per a configurar les entrades d'aquest menú."
 
 #: lib/kateconfigdialog.cpp:547
 #, kde-format
@@ -2735,10 +2733,9 @@ msgid "Pin Document"
 msgstr "Fixa el document"
 
 #: lib/kateviewspace.cpp:1342
-#, fuzzy, kde-format
-#| msgid "&Tabs"
+#, kde-format
 msgid "Tab"
-msgstr "Pes&tanyes"
+msgstr "Pestanya"
 
 #: lib/kateviewspace.cpp:1348
 #, kde-format
@@ -2756,16 +2753,14 @@ msgid "Close All &Tabs"
 msgstr "&Tanca totes les pestanyes"
 
 #: lib/kateviewspace.cpp:1351
-#, fuzzy, kde-format
-#| msgid "&Reopen Latest Closed Document(s)"
+#, kde-format
 msgid "Reopen Latest Closed Document"
-msgstr "To&rna a obrir el/s darrer/s document/s tancat/s"
+msgstr "Torna a obrir el darrer document tancat"
 
 #: lib/kateviewspace.cpp:1352
-#, fuzzy, kde-format
-#| msgid "&Open"
+#, kde-format
 msgid "Open…"
-msgstr "&Obre"
+msgstr "Obre…"
 
 #: lib/kateviewspace.cpp:1353
 #, kde-format
@@ -2773,23 +2768,19 @@ msgid "D&etach Document"
 msgstr "S&epara el document"
 
 #: lib/kateviewspace.cpp:1355
-#, fuzzy, kde-format
-#| msgid "Copy Filename"
+#, kde-format
 msgid "Copy File Name"
 msgstr "Copia el nom del fitxer"
 
 #: lib/kateviewspace.cpp:1356
-#, fuzzy, kde-format
-#| msgid "&Open Containing Folder"
+#, kde-format
 msgid "Open Containing Folder"
-msgstr "&Obre la carpeta contenidora"
+msgstr "Obre la carpeta contenidora"
 
 #: lib/kateviewspace.cpp:1358
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Rename..."
+#, kde-format
 msgid "Rename…"
-msgstr "Reanomena..."
+msgstr "Reanomena…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
 #: lib/kateviewspace.cpp:1359 lib/session/katesessionmanagedialog.ui:161
@@ -2808,10 +2799,9 @@ msgid "Compare with Active Document Using"
 msgstr "Compara amb el document actiu emprant"
 
 #: lib/kateviewspace.cpp:1363
-#, fuzzy, kde-format
-#| msgid "Unpin Document"
+#, kde-format
 msgid "Pin/Unpin Document"
-msgstr "Deixa de fixar el document"
+msgstr "Fixa/Deixa de fixar el document"
 
 #: lib/ktexteditor_utils.cpp:254
 #, kde-format

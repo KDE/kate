@@ -24,7 +24,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:06+0000\n"
-"PO-Revision-Date: 2026-11-14 06:25-0300\n"
+"PO-Revision-Date: 2026-12-04 09:17-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -32,7 +32,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1424,26 +1424,24 @@ msgstr ""
 "atual do cursor (dicas de LSP, diagnósticos)"
 
 #: lib/kateconfigdialog.cpp:442 lib/kateconfigdialog.cpp:444
-#, fuzzy, kde-format
-#| msgid "Context"
+#, kde-format
 msgid "Context Menus"
-msgstr "Contexto"
+msgstr "Menus de contexto"
 
 #: lib/kateconfigdialog.cpp:452
 #, kde-format
 msgid "Select which entries should be shown in the context menus:"
-msgstr ""
+msgstr "Selecione quais itens devem ser exibidos nos menus de contexto:"
 
 #: lib/kateconfigdialog.cpp:485
-#, fuzzy, kde-format
-#| msgid "&Edit"
+#, kde-format
 msgid "Editor"
-msgstr "&Editar"
+msgstr "Editor"
 
 #: lib/kateconfigdialog.cpp:499
 #, kde-format
 msgid "Open a document to configure the entries of this menu."
-msgstr ""
+msgstr "Abre um documento para configurar as entradas deste menu."
 
 #: lib/kateconfigdialog.cpp:547
 #, kde-format
@@ -2746,10 +2744,9 @@ msgid "Pin Document"
 msgstr "Fixar documento"
 
 #: lib/kateviewspace.cpp:1342
-#, fuzzy, kde-format
-#| msgid "&Tabs"
+#, kde-format
 msgid "Tab"
-msgstr "&Abas"
+msgstr "Tab"
 
 #: lib/kateviewspace.cpp:1348
 #, kde-format
@@ -2767,16 +2764,14 @@ msgid "Close All &Tabs"
 msgstr "Fechar &todas as abas"
 
 #: lib/kateviewspace.cpp:1351
-#, fuzzy, kde-format
-#| msgid "&Reopen Latest Closed Document(s)"
+#, kde-format
 msgid "Reopen Latest Closed Document"
-msgstr "&Reabir o(s) último(s) documento(s) fechado(s)"
+msgstr "&Reabir o último documento fechado"
 
 #: lib/kateviewspace.cpp:1352
-#, fuzzy, kde-format
-#| msgid "&Open"
+#, kde-format
 msgid "Open…"
-msgstr "&Abrir"
+msgstr "Abrir…"
 
 #: lib/kateviewspace.cpp:1353
 #, kde-format
@@ -2784,23 +2779,19 @@ msgid "D&etach Document"
 msgstr "D&esanexar documento ativo"
 
 #: lib/kateviewspace.cpp:1355
-#, fuzzy, kde-format
-#| msgid "Copy Filename"
+#, kde-format
 msgid "Copy File Name"
 msgstr "Copiar nome do arquivo"
 
 #: lib/kateviewspace.cpp:1356
-#, fuzzy, kde-format
-#| msgid "&Open Containing Folder"
+#, kde-format
 msgid "Open Containing Folder"
-msgstr "Abrir pasta que co&ntém"
+msgstr "Abrir pasta que contém"
 
 #: lib/kateviewspace.cpp:1358
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Rename..."
+#, kde-format
 msgid "Rename…"
-msgstr "Renomear..."
+msgstr "Renomear…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
 #: lib/kateviewspace.cpp:1359 lib/session/katesessionmanagedialog.ui:161
@@ -2819,10 +2810,9 @@ msgid "Compare with Active Document Using"
 msgstr "Comparar com o documento em uso"
 
 #: lib/kateviewspace.cpp:1363
-#, fuzzy, kde-format
-#| msgid "Unpin Document"
+#, kde-format
 msgid "Pin/Unpin Document"
-msgstr "Desafixar documento"
+msgstr "Fixar/desafixar documento"
 
 #: lib/ktexteditor_utils.cpp:254
 #, kde-format

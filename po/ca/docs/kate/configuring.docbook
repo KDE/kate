@@ -378,6 +378,21 @@
 </variablelist>
 </sect2>
 
+<sect2 id="config-dialog-context-menu">
+<title
+>Menús contextuals</title>
+
+<para
+>Aquesta pàgina llista les entrades dels menús contextuals del &kate;, agrupats per menú: el menú contextual de l'editor, de les pestanyes i, si s'activen els connectors corresponents, de les vistes d'eina <guilabel
+>Documents</guilabel
+> i <guilabel
+>Projectes</guilabel
+>. Desmarqueu una entrada per a ocultar-la del menú contextual. Les entrades ocultes romanen disponibles al menú principal i a través de les seves dreceres.</para>
+
+<para
+>Les entrades del menú contextual de l'editor inclouen les afegides pels connectors, només es llisten les entrades disponibles a la finestra actual. Les entrades dels connectors que estan desactivats mantenen la seva configuració.</para>
+</sect2>
+
 <sect2 id="config-dialog-sessions">
 <title
 >Sessió</title>

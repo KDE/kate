@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:06+0000\n"
-"PO-Revision-Date: 2026-11-23 17:57+0300\n"
+"PO-Revision-Date: 2026-12-04 17:23+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1415,26 +1415,24 @@ msgstr ""
 "görüntülemek için bir araç görünümü"
 
 #: lib/kateconfigdialog.cpp:442 lib/kateconfigdialog.cpp:444
-#, fuzzy, kde-format
-#| msgid "Context"
+#, kde-format
 msgid "Context Menus"
-msgstr "Bağlam"
+msgstr "Bağlam Menüleri"
 
 #: lib/kateconfigdialog.cpp:452
 #, kde-format
 msgid "Select which entries should be shown in the context menus:"
-msgstr ""
+msgstr "Bağlam menülerinde hangi girdilerin gösterilmesi gerektiğini seçin:"
 
 #: lib/kateconfigdialog.cpp:485
-#, fuzzy, kde-format
-#| msgid "&Edit"
+#, kde-format
 msgid "Editor"
-msgstr "Dü&zen"
+msgstr "Düzenleyici"
 
 #: lib/kateconfigdialog.cpp:499
 #, kde-format
 msgid "Open a document to configure the entries of this menu."
-msgstr ""
+msgstr "Bu menünün girdilerini yapılandırmak için bir belge açın."
 
 #: lib/kateconfigdialog.cpp:547
 #, kde-format
@@ -2728,10 +2726,9 @@ msgid "Pin Document"
 msgstr "Belgeyi Sabitle"
 
 #: lib/kateviewspace.cpp:1342
-#, fuzzy, kde-format
-#| msgid "&Tabs"
+#, kde-format
 msgid "Tab"
-msgstr "&Sekmeler"
+msgstr "Sekme"
 
 #: lib/kateviewspace.cpp:1348
 #, kde-format
@@ -2749,16 +2746,14 @@ msgid "Close All &Tabs"
 msgstr "Tüm &Sekmeleri Kapat"
 
 #: lib/kateviewspace.cpp:1351
-#, fuzzy, kde-format
-#| msgid "&Reopen Latest Closed Document(s)"
+#, kde-format
 msgid "Reopen Latest Closed Document"
-msgstr "Son Kapatılan Belgeleri &Yeniden Aç"
+msgstr "Son Kapatılan Belgeyi Yeniden Aç"
 
 #: lib/kateviewspace.cpp:1352
-#, fuzzy, kde-format
-#| msgid "&Open"
+#, kde-format
 msgid "Open…"
-msgstr "&Aç"
+msgstr "Aç…"
 
 #: lib/kateviewspace.cpp:1353
 #, kde-format
@@ -2766,21 +2761,17 @@ msgid "D&etach Document"
 msgstr "Bel&geyi Ayır"
 
 #: lib/kateviewspace.cpp:1355
-#, fuzzy, kde-format
-#| msgid "Copy Filename"
+#, kde-format
 msgid "Copy File Name"
 msgstr "Dosya Adını Kopyala"
 
 #: lib/kateviewspace.cpp:1356
-#, fuzzy, kde-format
-#| msgid "&Open Containing Folder"
+#, kde-format
 msgid "Open Containing Folder"
-msgstr "İçeren K&lasörü Aç"
+msgstr "İçeren Klasörü Aç"
 
 #: lib/kateviewspace.cpp:1358
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Rename..."
+#, kde-format
 msgid "Rename…"
 msgstr "Yeniden Adlandır…"
 
@@ -2801,10 +2792,9 @@ msgid "Compare with Active Document Using"
 msgstr "Etkin Belgeyle Şunu Kullanarak Karşılaştır"
 
 #: lib/kateviewspace.cpp:1363
-#, fuzzy, kde-format
-#| msgid "Unpin Document"
+#, kde-format
 msgid "Pin/Unpin Document"
-msgstr "Belgenin Sabitlenmesini Kaldır"
+msgstr "Belgeyi Sabitle/Sabitlemesini Kaldır"
 
 #: lib/ktexteditor_utils.cpp:254
 #, kde-format

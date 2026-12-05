@@ -5,6 +5,9 @@
 #pragma once
 
 #include "kateproject.h"
+
+#include "ktexteditor_utils.h"
+
 #include <kateprojectcodeanalysistool.h>
 
 #include <KTextEditor/Document>
@@ -168,7 +171,7 @@ public:
             return {};
         }
 
-        QUrl uri = QUrl::fromLocalFile(manifest_path.absoluteFilePath(fileName));
+        const QUrl uri = Utils::normalizeUrl(QUrl::fromLocalFile(manifest_path.absoluteFilePath(fileName)));
         if (!uri.isValid()) {
             return {};
         }
@@ -182,7 +185,6 @@ public:
             }
             auto spans = obj.value(u"spans").toArray();
             auto [_, childSpanRange] = sourceLocationFromSpans(spans);
-            QUrl u = uri;
             if (!spans.isEmpty()) {
                 auto rep = spans.first().toObject().value(u"suggested_replacement").toString();
                 if (!rep.isEmpty()) {
@@ -195,7 +197,7 @@ public:
             if (!childSpanRange.isValid()) {
                 childSpanRange = diag.range;
             }
-            diag.relatedInformation.push_back(DiagnosticRelatedInformation{.location = {.uri = u, .range = childSpanRange}, .message = msg});
+            diag.relatedInformation.push_back(DiagnosticRelatedInformation{.location = {.uri = uri, .range = childSpanRange}, .message = msg});
         }
 
         // qDebug() << uri << diag.message << diag.range;

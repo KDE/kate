@@ -218,7 +218,7 @@ void GitAnnotationModelTest::popupShowsChange()
     std::unique_ptr<KTextEditor::View> view(doc->createView(nullptr));
     view->resize(600, 400);
     view->show();
-    QVERIFY(QTest::qWaitForWindowExposed(view.get()));
+    QTRY_VERIFY(view->isVisible());
 
     GitAnnotationModel model(nullptr);
     model.setDiff(header() + QStringLiteral("@@ -1,4 +1,3 @@\n a\n-b\n-c\n+B\n d\n"));

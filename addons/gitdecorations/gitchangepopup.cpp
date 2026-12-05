@@ -333,8 +333,9 @@ void showGitChangePopup(KTextEditor::View *view, int line, const QList<GitAnnota
         linePos = view->mapFromGlobal(QCursor::pos());
     }
     // Leave the gutter and the line numbers visible, start where the gutter of the popup lines up with the text
+    auto *scrollBar = view->verticalScrollBar();
+    const int scrollBarExtent = scrollBar->isVisible() ? scrollBar->width() : 0;
     const int left = std::max(0, linePos.x() - edit->gutterWidth() - 1);
-    const int scrollBarExtent = popup->style()->pixelMetric(QStyle::PM_ScrollBarExtent, nullptr, popup);
     const int width = std::max(view->width() - left - scrollBarExtent, std::min(view->width(), 400));
 
     const int textHeight = static_cast<int>(rows.size()) * fm.lineSpacing() + 2 * static_cast<int>(edit->document()->documentMargin());

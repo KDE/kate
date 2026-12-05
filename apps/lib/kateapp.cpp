@@ -619,6 +619,7 @@ bool KateApp::startupKate()
         activeKateMainWindow()->viewManager()->activateView(doc);
     }
 
+    m_pendingActivateWindow.clear();
     return true;
 }
 
@@ -691,7 +692,13 @@ KTextEditor::Document *KateApp::openDocUrl(const QUrl &url, const QString &encod
     if (noDir) {
         KateDocumentInfo docInfo;
         docInfo.startCursor = c;
+        const qsizetype prevWindowCount = m_mainWindows.size();
         doc = mainWindow->viewManager()->openUrl(url, encoding, activateView, isTempFile, &docInfo);
+        if (m_mainWindows.size() > prevWindowCount) {
+            m_pendingActivateWindow = m_mainWindows.constLast();
+        } else if (doc) {
+            m_pendingActivateWindow.clear();
+        }
     } else {
         KMessageBox::error(mainWindow, i18n("The file '%1' could not be opened: it is not a normal file, it is a folder.", url.url()));
     }
@@ -869,9 +876,9 @@ KateMainWindow *KateApp::activeKateMainWindow()
         return m_mainWindows[n];
     }
 
-    for (qsizetype i = m_mainWindows.size() - 1; i >= 0; --i) {
-        if (!m_mainWindows[i]->isMinimized()) {
-            return m_mainWindows[i];
+    for (KateMainWindow *win : std::as_const(m_mainWindows)) {
+        if (!win->isMinimized()) {
+            return win;
         }
     }
 
@@ -1024,7 +1031,8 @@ qint64 KateApp::lastActivationChange() const
 
 void KateApp::activate(const QString &token)
 {
-    KateMainWindow *win = activeKateMainWindow();
+    KateMainWindow *win = m_pendingActivateWindow ? m_pendingActivateWindow.data() : activeKateMainWindow();
+    m_pendingActivateWindow.clear();
     if (win) {
         win->activate(token);
     }

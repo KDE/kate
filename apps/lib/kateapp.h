@@ -17,6 +17,7 @@
 #include "katestashmanager.h"
 
 #include <QList>
+#include <QPointer>
 
 class KAboutData;
 class KConfig;
@@ -533,4 +534,9 @@ private:
      * initial PATH env var before we did apply our extra settings
      */
     const QByteArray m_initialPathEnvVar;
+
+    /**
+     * newly created window from the most recent openDocUrl() call (e.g. in SDI mode)
+     */
+    QPointer<KateMainWindow> m_pendingActivateWindow;
 };

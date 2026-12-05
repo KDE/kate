@@ -12,6 +12,9 @@
 
 #include <QClipboard>
 #include <QCommandLineParser>
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QJsonObject>
 #include <QPlainTextEdit>
 #include <QPointer>
 #include <QSignalSpy>
@@ -840,6 +843,14 @@ void KateViewManagementTests::testSDIModeDoesNotRestoreMinimizedWindow()
     QVERIFY(mw->isMinimized());
     QVERIFY(!newWin->isMinimized());
     QCOMPARE(app->activeKateMainWindow(), newWin);
+
+    const QUrl file3 = QUrl::fromLocalFile(d.absoluteFilePath(QStringLiteral("File3")));
+    const QJsonObject msg{
+        {QStringLiteral("urls"), QJsonArray{QJsonObject{{QStringLiteral("url"), file3.toString()}}}},
+    };
+    app->remoteMessageReceived(0, QJsonDocument(msg).toJson(QJsonDocument::Compact));
+    QCOMPARE(app->mainWindowsCount(), 3);
+    QVERIFY(mw->isMinimized());
 }
 
 void KateViewManagementTests::testTabbarContextMenu()

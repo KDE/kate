@@ -38,7 +38,7 @@
 
 <sect1 id="highlight">
 <title
->Sözdizim Vurgulama ile çalışmak</title>
+>Söz Dizimi Vurgulama ile çalışmak</title>
 
 <sect2 id="highlight-overview">
 
@@ -46,18 +46,18 @@
 >Genel Bakış</title>
 
 <para
->Sözdizim Vurgulama, dosyanın amacına göre dizinin işlevine bağlı olarak düzenleyicinin metni kendiliğinden farklı stillerde/renklerde görüntülemesini sağlayan şeydir. Örneğin program kaynak kodunda, denetim ifadeleri kalın harflerle gösterilebilirken, veri türleri ve yorumlar metnin geri kalanından farklı renkler alır. Bu, metnin okunabilirliğini büyük ölçüde artırır ve böylece yazarın daha verimli ve üretken olmasına yardımcı olur.</para>
+>Söz Dizimi Vurgulama, dosyanın amacına göre dizgenin işlevine bağlı olarak düzenleyicinin metni kendiliğinden farklı stillerde/renklerde görüntülemesini sağlayan şeydir. Örneğin program kaynak kodunda, denetim ifadeleri kalın harflerle gösterilebilirken, veri türleri ve yorumlar metnin geri kalanından farklı renkler alır. Bu, metnin okunabilirliğini büyük ölçüde artırır ve böylece yazarın daha verimli ve üretken olmasına yardımcı olur.</para>
 
 <mediaobject>
 <imageobject
 ><imagedata format="PNG" fileref="highlighted.png"/></imageobject>
 <textobject
 ><phrase
->Sözdizim vurgulama ile gösterilen bir C++ işlevi.</phrase
+>Söz dizimi vurgulama ile gösterilen bir C++ işlevi.</phrase
 ></textobject>
 <caption
 ><para
->Sözdizim vurgulama ile gösterilen bir C++ işlevi.</para>
+>Söz dizimi vurgulama ile gösterilen bir C++ işlevi.</para>
 </caption>
 </mediaobject>
 
@@ -78,10 +78,10 @@
 >İki örnekten hangisini okuması daha kolay?</para>
 
 <para
->&kappname;, sözdizim vurgulaması yapmak için esnek, yapılandırılabilir ve yetenekli bir sistemle birlikte gelir ve standart dağıtım, çok çeşitli programlama, komut dosyası yazma ve işaretleme dilleri ve diğer metin dosyası biçimleri için tanımlar sağlar. Ayrıca basit &XML; dosyalarında kendi tanımlarınızı da sağlayabilirsiniz.</para>
+>&kappname;, söz dizimi vurgulaması yapmak için esnek, yapılandırılabilir ve yetenekli bir sistemle birlikte gelir ve standart dağıtım, çok çeşitli programlama, komut dosyası yazma ve işaretleme dilleri ve diğer metin dosyası biçimleri için tanımlar sağlar. Ayrıca basit &XML; dosyalarında kendi tanımlarınızı da sağlayabilirsiniz.</para>
 
 <para
->&kappname;, bir dosyayı açtığınızda onun doğru sözdizim kurallarını sırasıyla &MIME; türü, dosya uzantısı veya bunlardan ikisi de yoksa içeriğine bakarak algılayacaktır. Yanlış bir seçimle karşı karşıya kalırsanız <menuchoice
+>&kappname;, bir dosyayı açtığınızda onun doğru söz dizimi kurallarını sırasıyla &MIME; türü, dosya uzantısı veya bunlardan ikisi de yoksa içeriğine bakarak algılayacaktır. Yanlış bir seçimle karşı karşıya kalırsanız <menuchoice
 ><guimenu
 >Araçlar</guimenu
 ><guisubmenu
@@ -90,7 +90,7 @@
 > menüsünden elle bir vurgulama türü seçebilirsiniz.</para>
 
 <para
->Sözdizim vurgulamaları tarafından kullanılan stiller ve renkler <link linkend="config-dialog"
+>Söz dizimi vurgulamaları tarafından kullanılan stiller ve renkler <link linkend="config-dialog"
 >yapılandırma iletişim kutusunun</link
 > <link linkend="prefcolors-highlighting-text-styles"
 >Vurgulanan Metin Stilleri</link
@@ -100,7 +100,7 @@
 
 <note>
 <para
->Sözdizim vurgulama, doğru metnin okunabilirliğini artırmak için vardır; ancak metninizi doğrulamak için ona güvenemezsiniz. Kullandığınız biçime bağlı olarak metni sözdizimi için işaretlemek zordur ve bazı durumlarda sözdizimi kurallarının yazarları metnin %98’i doğru şekilde oluşturulursa gurur duyacaktır; ancak çoğunlukla yanlış %2’yi görmek için nadir bir stile gereksiniminiz vardır.</para>
+>Söz dizimi vurgulama, doğru metnin okunabilirliğini artırmak için vardır; ancak metninizi doğrulamak için ona güvenemezsiniz. Kullandığınız biçime bağlı olarak metni söz dizimi için işaretlemek zordur ve bazı durumlarda söz dizimi kurallarının yazarları metnin %98’i doğru şekilde oluşturulursa gurur duyacaktır; ancak çoğunlukla yanlış %2’yi görmek için nadir bir stile gereksiniminiz vardır.</para>
 </note>
 
 </sect2>
@@ -108,10 +108,10 @@
 <sect2 id="katehighlight-system">
 
 <title
->&kappname; Sözdizim Vurgulama Sistemi</title>
+>&kappname; Söz Dizimi Vurgulama Sistemi</title>
 
 <para
->Bu bölümde &kappname; sözdizim vurgulama mekanizmasını daha ayrıntılı olarak ele alacağız. Bu konuda bilgi sahibi olmak istiyor ve sözdizim tanımlarını değiştirmek veya yeni bir tane oluşturmak istiyorsanız tam size göre.</para>
+>Bu bölümde &kappname; söz dizimi vurgulama mekanizmasını daha ayrıntılı olarak ele alacağız. Bu konuda bilgi sahibi olmak istiyor ve söz dizimi tanımlarını değiştirmek veya yeni bir tane oluşturmak istiyorsanız tam size göredir.</para>
 
 <sect3 id="katehighlight-howitworks">
 
@@ -119,13 +119,13 @@
 >Nasıl Çalışır</title>
 
 <para
->Bir dosyayı açtığınızda &kappname; düzenleyicisinin yaptığı ilk şeylerden biri, dosya için hangi sözdizim tanımının kullanılacağını algılamaktır. Dosya metnini okurken ve siz dosyaya bir şeyler yazarken, sözdizim vurgulama sistemi, sözdizim tanımıyla tanımlanan kuralları kullanarak metni çözümleyecek ve farklı bağlamların ve biçimlerin başladığı ve bittiği yerleri imleyecektir.</para>
+>Bir dosyayı açtığınızda &kappname; düzenleyicisinin yaptığı ilk şeylerden biri, dosya için hangi söz dizim tanımının kullanılacağını algılamaktır. Dosya metnini okurken ve siz dosyaya bir şeyler yazarken, söz dizim vurgulama sistemi, söz dizim tanımıyla tanımlanan kuralları kullanarak metni çözümleyecek ve farklı bağlamların ve biçimlerin başladığı ve bittiği yerleri imleyecektir.</para>
 
 <para
 >Belgeye bir şeyler yazdığınızda, yeni metin anında çözümlenir ve imlenir; böylece, bir bağlamın başlangıcı veya sonu olarak imlenen bir karakteri silerseniz çevreleyen metnin stili buna göre değişir.</para>
 
 <para
->&kappname; Sözdizim Vurgulama Sistemi tarafından kullanılan sözdizim tanımları &XML; dosyalarıdır ve şunları içerir: <itemizedlist>
+>&kappname; Söz Dizimi Vurgulama Sistemi tarafından kullanılan söz dizimi tanımları &XML; dosyalarıdır ve şunları içerir: <itemizedlist>
 <listitem
 ><para
 >Bağlam blokları halinde düzenlenmiş metnin rolünü algılamaya yönelik kurallar</para
@@ -142,7 +142,7 @@
 </para>
 
 <para
->Metin çözümlenirken algılama kuralları tanımlandıkları sıraya göre değerlendirilir ve geçerli dizinin başlangıcı bir kuralla eşleşiyorsa ilgili bağlam kullanılır. Metindeki başlangıç noktası, kuralın eşleştiği son noktaya taşınır ve eşleşen kural tarafından belirlenen bağlamdan başlayarak yeni bir kurallar döngüsü başlar.</para>
+>Metin çözümlenirken algılama kuralları tanımlandıkları sıraya göre değerlendirilir ve geçerli dizgenin başlangıcı bir kuralla eşleşiyorsa ilgili bağlam kullanılır. Metindeki başlangıç noktası, kuralın eşleştiği son noktaya taşınır ve eşleşen kural tarafından belirlenen bağlamdan başlayarak yeni bir kurallar döngüsü başlar.</para>
 
 </sect3>
 
@@ -151,12 +151,12 @@
 >Kurallar</title>
 
 <para
->Algılama kuralları, vurgulama algılama sisteminin kalbidir. Kural, çözümlenen metinle eşleştirilecek bir dizi, karakter veya <link linkend="regular-expressions"
+>Algılama kuralları, vurgulama algılama sisteminin kalbidir. Kural, çözümlenen metinle eşleştirilecek bir dizge, karakter veya <link linkend="regular-expressions"
 >düzenli ifadedir</link
 >. Metnin eşleşen kısmı için hangi stilin kullanılacağı hakkında bilgi içerir. Sistemin çalışma bağlamını ya açıkça belirtilen bir bağlama ya da metin tarafından kullanılan önceki bağlama çevirebilir.</para>
 
 <para
->Kurallar bağlam gruplarında düzenlenir. Bir bağlam grubu, biçim içindeki ana metin kavramları için kullanılır; örneğin, alıntılanan metin dizileri veya program kaynak kodundaki yorum blokları. Bu, vurgulama sisteminin gerekli olmadığında tüm kurallar arasında döngü yapmasına gerek kalmamasını ve metindeki bazı karakter dizilerinin geçerli bağlama bağlı olarak farklı şekilde ele alınabilmesini sağlar. </para>
+>Kurallar bağlam gruplarında düzenlenir. Bir bağlam grubu, biçim içindeki ana metin kavramları için kullanılır; örneğin, alıntılanan metin dizgeleri veya program kaynak kodundaki yorum blokları. Bu, vurgulama sisteminin gerekli olmadığında tüm kurallar arasında döngü yapmasına gerek kalmamasını ve metindeki bazı dizgelerin geçerli bağlama bağlı olarak farklı şekilde ele alınabilmesini sağlar. </para>
 
 <para
 >Örneklere özgü verinin kurallarda kullanılmasına izin vermek için bağlamlar devingen olarak oluşturulabilir.</para>
@@ -168,13 +168,13 @@
 >Bağlam Stilleri ve Anahtar Sözcükler</title>
 
 <para
->Bazı programlama dillerinde tam sayılar, derleyici (kaynak kodunu ikili yürütülebilir dosyaya dönüştüren program) tarafından kayan noktalı sayılardan farklı şekilde ele alınır ve tırnak içine alınan bir dizi içinde özel bir anlama sahip karakterler olabilir. Bu gibi durumlarda, metni okurken kolayca tespit edilebilmeleri için onları çevreden farklı kılmak mantıklıdır. Dolayısıyla, özel bağlamları temsil etmeseler bile sözdizim vurgulama sistemi tarafından bu şekilde görülebilirler, böylece farklı sunum için imlenebilirler.</para>
+>Bazı programlama dillerinde tam sayılar, derleyici (kaynak kodunu ikili yürütülebilir dosyaya dönüştüren program) tarafından kayan noktalı sayılardan farklı şekilde ele alınır ve tırnak içine alınan bir dizge içinde özel bir anlama sahip karakterler olabilir. Bu gibi durumlarda, metni okurken kolayca tespit edilebilmeleri için onları çevreden farklı kılmak mantıklıdır. Dolayısıyla, özel bağlamları temsil etmeseler bile söz dizimi vurgulama sistemi tarafından bu şekilde görülebilirler, böylece farklı sunum için imlenebilirler.</para>
 
 <para
->Bir sözdizim tanımı, kullanıldığı biçimin kavramlarını kapsayacak kadar çok sayıda stil içerebilir.</para>
+>Bir söz dizimi tanımı, kullanıldığı biçimin kavramlarını kapsayacak kadar çok sayıda stil içerebilir.</para>
 
 <para
->Pek çok biçimde belirli bir kavramı temsil eden sözcük listeleri bulunur. Örneğin, programlama dillerinde, denetim ifadeleri bir kavramdır, veri türü adları başka bir kavramdır ve dilin yerleşik işlevleri üçüncüsüdür. &kappname; Sözdizim Vurgulama Sistemi, metin biçimlerinin kavramlarını vurgulamak amacıyla metindeki sözcükleri tespit etmek ve imlemek için bu tür listeleri kullanabilir.</para>
+>Pek çok biçimde belirli bir kavramı temsil eden sözcük listeleri bulunur. Örneğin, programlama dillerinde, denetim ifadeleri bir kavramdır, veri türü adları başka bir kavramdır ve dilin yerleşik işlevleri üçüncüsüdür. &kappname; Söz Dizimi Vurgulama Sistemi, metin biçimlerinin kavramlarını vurgulamak amacıyla metindeki sözcükleri tespit etmek ve imlemek için bu tür listeleri kullanabilir.</para>
 
 </sect3>
 
@@ -183,14 +183,14 @@
 >Varsayılan Stiller</title>
 
 <para
->&kappname;’de bir C++ kaynak dosyası, bir &Java; kaynak dosyası ve bir &HTML; belgesi açarsanız biçimler farklı olsa ve dolayısıyla özel işlem için farklı sözcükler seçilse bile, kullanılan renklerin aynı olduğunu göreceksiniz. Bunun nedeni, &kappname;’in ayrı ayrı sözdizimi tanımları tarafından kullanılan, önceden tanımlanmış bir Varsayılan Stiller listesine sahip olmasıdır.</para>
+>&kappname;’de bir C++ kaynak dosyası, bir &Java; kaynak dosyası ve bir &HTML; belgesi açarsanız biçimler farklı olsa ve dolayısıyla özel işlem için farklı sözcükler seçilse bile, kullanılan renklerin aynı olduğunu göreceksiniz. Bunun nedeni, &kappname;’in ayrı ayrı söz dizimi tanımları tarafından kullanılan, önceden tanımlanmış bir Varsayılan Stiller listesine sahip olmasıdır.</para>
 
 <para
 >Bu, farklı metin biçimlerindeki benzer kavramların tanınmasını kolaylaştırır. Örneğin, yorumlar hemen hemen her programlama, komut dosyası veya biçimlendirme dilinde bulunur ve tüm dillerde aynı stil kullanılarak oluşturulduklarında, bunları metin içinde bunların ne olduğunu tanımlamaya çalışmakla vakit kaybetmezsiniz.</para>
 
 <tip>
 <para
->Bir sözdizim tanımındaki tüm stiller, varsayılan stillerden birini kullanır. Birkaç sözdizim tanımı, varsayılanlardan daha çok stil kullanır; bu nedenle, bir biçimi sık sık kullanıyorsanız bazı kavramların aynı stili kullanıp kullanmadığını görmek için yapılandırma iletişim kutusunu açmanız faydalı olabilir. Örneğin, diziler için yalnızca bir varsayılan stil vardır; ancak Perl programlama dili iki tür diziyle çalıştığından, bunları biraz farklı olacak şekilde yapılandırarak vurgulamayı geliştirebilirsiniz. Tüm <link linkend="kate-highlight-default-styles"
+>Bir söz dizimi tanımındaki tüm stiller, varsayılan stillerden birini kullanır. Birkaç söz dizimi tanımı, varsayılanlardan daha çok stil kullanır; bu nedenle, bir biçimi sık sık kullanıyorsanız bazı kavramların aynı stili kullanıp kullanmadığını görmek için yapılandırma iletişim kutusunu açmanız faydalı olabilir. Örneğin, dizgeler için yalnızca bir varsayılan stil vardır; ancak Perl programlama dili iki tür dizgeyle çalıştığından, bunları biraz farklı olacak şekilde yapılandırarak vurgulamayı geliştirebilirsiniz. Tüm <link linkend="kate-highlight-default-styles"
 >kullanılabilir varsayılan stiller</link
 > daha sonra açıklanacaktır.</para>
 </tip>
@@ -217,10 +217,10 @@
 ><acronym
 >XSD</acronym
 > olarak da bilinen resmî tanım, <ulink url="https://commits.kde.org/syntax-highlighting?path=data/schema"
->Sözdizim Vurgulama</ulink
+>Söz Dizim Vurgulama</ulink
 > deposundaki <filename
 >language.xsd</filename
-> dosyasında bulunabilir </para>
+> dosyasında bulunabilir. </para>
 
 <para
 ><filename class="extension"
@@ -409,7 +409,7 @@
 <para
 ><userinput
 >license</userinput
->, lisansı içerir. Yeni sözdizim vurgulama dosyaları için genelde MIT lisansıdır.</para>
+>, lisansı içerir. Yeni söz dizimi vurgulama dosyaları için genelde MIT lisansıdır.</para>
 <para
 ><userinput
 >style</userinput
@@ -482,7 +482,7 @@
 >somename</emphasis
 > adındaki bir kuralla eşleşen anahtar sözcükler ve bir tırnağı algılayıp bağlamı <emphasis
 >string</emphasis
-> yapan başka bir tanesi. Kurallar hakkında daha fazla bilgi almak için sonraki fasılı okuyun.</para>
+> yapan başka bir tanesi. Kurallar hakkında daha fazla bilgi almak için sonraki faslı okuyun.</para>
 <para
 >Üçüncü kısımsa <userinput
 >itemDatas</userinput
@@ -535,7 +535,7 @@
 <para
 ><userinput
 >comment</userinput
-> bölümü, tek bir satırlık bir yorumun hangi diziye konulduğunu tanımlar. Ayrıca, ek <emphasis
+> bölümü, tek bir satırlık bir yorumun hangi dizgeye konulduğunu tanımlar. Ayrıca, ek <emphasis
 >end</emphasis
 > özniteliği ile <emphasis
 >multiLine</emphasis
@@ -828,7 +828,7 @@
 <para
 ><userinput
 >start</userinput
->, bir yorum başlatmak için kullanılan diziyi tanımlar. C++ için bu, çoklu satır yorumlarda &quot;/*&quot; olur. Bu öznitelik, <emphasis
+>, bir yorum başlatmak için kullanılan dizgeyi tanımlar. C++ için bu, çoklu satır yorumlarda &quot;/*&quot; olur. Bu öznitelik, <emphasis
 >multiLine</emphasis
 > ve <emphasis
 >singleLine</emphasis
@@ -836,7 +836,7 @@
 <para
 ><userinput
 >end</userinput
->, bir yorum kapatmak için kullanılan diziyi tanımlar. C++ için bu, çoklu satır yorumlarda &quot;*/&quot; olur. Bu öznitelik, yalnızca <emphasis
+>, bir yorum kapatmak için kullanılan dizgeyi tanımlar. C++ için bu, çoklu satır yorumlarda &quot;*/&quot; olur. Bu öznitelik, yalnızca <emphasis
 >multiLine</emphasis
 > türü yorumlar için kullanılabilir ve onun için zorunludur.</para>
 <para
@@ -902,7 +902,7 @@
 <para
 ><userinput
 >regexpr</userinput
->, boş bir satır olarak davranılacak bir düzenli ifade tanımlar. Varsayılan olarak, boş satırlar hiçbir karakter içermezler, dolayısıyla, bu ek boş satırlar ekler; örneğin, boşluklar içeren satırların da boş satırlar olarak kabul edilmesini istiyorsanız yararlıdır. Çoğu sözdizim tanımında bu özniteliği ayarlamanız gerekmez.</para>
+>, boş bir satır olarak davranılacak bir düzenli ifade tanımlar. Varsayılan olarak, boş satırlar hiçbir karakter içermezler, dolayısıyla, bu ek boş satırlar ekler; örneğin, boşluklar içeren satırların da boş satırlar olarak kabul edilmesini istiyorsanız yararlıdır. Çoğu söz dizimi tanımında bu özniteliği ayarlamanız gerekmez.</para>
 </listitem>
 </varlistentry>
 
@@ -925,9 +925,9 @@
 >string</userinput
 >, yazım denetimindeki <emphasis
 >char</emphasis
-> karakteri olarak kodlanacak karakterler dizisidir. Örneğin, LaTeX için <userinput
+> karakteri olarak kodlanacak karakterler dizgesidir. Örneğin, LaTeX için <userinput
 >\&quot;{A}</userinput
-> dizisi <userinput
+> dizgesi, <userinput
 >&#196;</userinput
 > karakterini temsil eder.</para>
 </listitem>
@@ -996,7 +996,7 @@
 
 <varlistentry>
 <term
->Dizi ile ilgili varsayılan stiller:</term>
+>Dizge ile ilgili varsayılan stiller:</term>
 <listitem>
 <para
 ><userinput
@@ -1005,15 +1005,15 @@
 <para
 ><userinput
 >dsSpecialChar</userinput
->, kaçışlar, yer değiştirmeler, veya düzenli ifade işleçleri gibi özel anlama sahip diziler.</para>
+>; kaçışlar, yer değiştirmeler, veya düzenli ifade işleçleri gibi özel anlama sahip dizgelerdir.</para>
 <para
 ><userinput
 >dsString</userinput
->, "merhaba dünya" gibi diziler.</para>
+>, “merhaba dünya” gibi dizgelerdir.</para>
 <para
 ><userinput
 >dsVerbatimString</userinput
->, Perl, CoffeeScript ve kabuklardaki ’raw \backlash’ ve Python’daki r’\raw’ gibi gerçek veya ham diziler.</para>
+>, Perl, CoffeeScript ve kabuklardaki ’raw \backlash’ ve Python’daki r’\raw’ gibi gerçek veya ham dizgelerdir.</para>
 <para
 ><userinput
 >dsSpecialString</userinput
@@ -1098,7 +1098,7 @@
 <para
 ><userinput
 >dsError</userinput
->, hata vurgulaması ve yanlış sözdizim.</para>
+>, hata vurgulaması ve yanlış söz dizimi.</para>
 <para
 ><userinput
 >dsOthers</userinput
@@ -1116,10 +1116,10 @@
 >Vurgu Algılama Kuralları</title>
 
 <para
->Bu bölüm, sözdizim algılama kurallarını tanımlar.</para>
+>Bu bölüm, söz dizimi algılama kurallarını tanımlar.</para>
 
 <para
->Her kural, sınandıkları dizinin başlangıcındaki sıfır veya daha fazla karakterle eşleşebilir. Kural eşleşirse eşleşen karakterlere kural tarafından tanımlanan stil veya <emphasis
+>Her kural, sınandıkları dizgenin başlangıcındaki sıfır veya daha fazla karakterle eşleşebilir. Kural eşleşirse eşleşen karakterlere kural tarafından tanımlanan stil veya <emphasis
 >öznitelik</emphasis
 > atanır ve bir kural, geçerli bağlamın değiştirilmesini isteyebilir.</para>
 
@@ -1154,7 +1154,7 @@
 >order</emphasis
 >, işletkeye geçerli bağlamda kalmasını  (<userinput
 >#stay</userinput
->) veya dizide kullanılan bir önceki bağlama geri gitmesini (<userinput
+>) veya dizgede kullanılan bir önceki bağlama geri gitmesini (<userinput
 >#pop</userinput
 >) söyler. Boş veya var olmayan bir bağlam <userinput
 >#stay</userinput
@@ -1196,7 +1196,7 @@
 >tanımlayıcı</emphasis
 >, bir dil tanımının adıdır. Bu adlandırma, <userinput
 >IncludeRules</userinput
-> kurallarında kullanılana benzerdir ve başka bir sözdizim vurgulama tanımında kullanılan bağlama geçiş yapmanıza olanak tanır; örneğin, <userinput
+> kurallarında kullanılana benzerdir ve başka bir söz dizimi vurgulama tanımında kullanılan bağlama geçiş yapmanıza olanak tanır; örneğin, <userinput
 >SomeContext##JavaScript</userinput
 >. </para>
 </listitem>
@@ -1257,7 +1257,7 @@
 <para
 ><emphasis
 >firstNonSpace</emphasis
->: Dizi, satırdaki ilk boşluk olmayan karakterse eşleşir. Varsayılan: <emphasis
+>: Dizge, satırdaki ilk boşluk olmayan karakterse eşleşir. Varsayılan: <emphasis
 >false</emphasis
 >.</para>
 </listitem>
@@ -1551,7 +1551,7 @@
 <para
 >Belirli bir karakter kümesinden tek bir karakteri algılar.</para>
 <programlisting
->&lt;AnyChar String=&quot;(dizi)&quot; (ortak öznitelikler) /&gt;</programlisting>
+>&lt;AnyChar String=&quot;(dizge)&quot; (ortak öznitelikler) /&gt;</programlisting>
 <para
 ><userinput
 >String</userinput
@@ -1564,17 +1564,17 @@
 >StringDetect</term>
 <listitem>
 <para
->Kesin bir diziyi algılar.</para>
+>Kesin bir dizgeyi algılar.</para>
 <programlisting
->&lt;StringDetect String=&quot;(dizi)&quot; [insensitive=&quot;true|false&quot;] (ortak öznitelikler) (devingen) /&gt;</programlisting>
+>&lt;StringDetect String=&quot;(dizge)&quot; [insensitive=&quot;true|false&quot;] (ortak öznitelikler) (devingen) /&gt;</programlisting>
 <para
 ><userinput
 >String</userinput
-> özniteliği, eşleştirilecek diziyi tanımlar. <userinput
+> özniteliği, eşleştirilecek dizgeyi tanımlar. <userinput
 >insensitive</userinput
 > özniteliği varsayılan olarak <emphasis
 >false</emphasis
->’tur ve dizi karşılaştırma işlevine geçirilir. Değer <emphasis
+>’tur ve dizge karşılaştırma işlevine geçirilir. Değer <emphasis
 >true</emphasis
 > ise duyarsız karşılaştırma kullanılır.</para>
 </listitem>
@@ -1585,7 +1585,7 @@
 >WordDetect</term>
 <listitem>
 <para
->Tam bir diziyi algılar; ancak sözcük başlangıcında ve sonunda <userinput
+>Tam bir dizgeyi algılar; ancak sözcük başlangıcında ve sonunda <userinput
 >'.'</userinput
 > veya boşluk gibi sözcük sınırlarına gereksinim duyar. Bir düzenli ifade kapsamında <userinput
 >\b&lt;string&gt;\b</userinput
@@ -1593,15 +1593,15 @@
 >RegExpr</userinput
 > kuralından daha hızlıdır.</para>
 <programlisting
->&lt;SözcükAlgıla String=&quot;(dizi)&quot; [insensitive=&quot;true|false&quot;] (ortak öznitelikler) (yerel sınırlandırıcılar) /&gt;</programlisting>
+>&lt;SözcükAlgıla String=&quot;(dizge)&quot; [insensitive=&quot;true|false&quot;] (ortak öznitelikler) (yerel sınırlandırıcılar) /&gt;</programlisting>
 <para
 ><userinput
 >String</userinput
-> özniteliği, eşleştirilecek diziyi tanımlar. <userinput
+> özniteliği, eşleştirilecek dizgeyi tanımlar. <userinput
 >insensitive</userinput
 > özniteliği varsayılan olarak <emphasis
 >false</emphasis
->’tur ve dizi karşılaştırma işlevine geçirilir. Değer <emphasis
+>’tur ve dizge karşılaştırma işlevine geçirilir. Değer <emphasis
 >true</emphasis
 > ise duyarsız karşılaştırma kullanılır.</para>
 <para
@@ -1616,7 +1616,7 @@
 <para
 >Bir düzenli ifade ile eşleşir.</para>
 <programlisting
->&lt;RegExpr String=&quot;(dizi)&quot; [insensitive=&quot;true|false&quot;] [minimal=&quot;true|false&quot;] (ortak öznitelikler) (devingen) /&gt;</programlisting>
+>&lt;RegExpr String=&quot;(dizge)&quot; [insensitive=&quot;true|false&quot;] [minimal=&quot;true|false&quot;] (ortak öznitelikler) (devingen) /&gt;</programlisting>
 <para
 ><userinput
 >String</userinput
@@ -1634,7 +1634,7 @@
 >false</emphasis
 >’tur ve düzenli ifade işletkesine geçirilir.</para>
 <para
->Kurallar her zaman geçerli dizinin başlangıcına göre eşleştirildiğinden, şapka (<literal
+>Kurallar her zaman geçerli dizgenin başlangıcına göre eşleştirildiğinden, şapka (<literal
 >^</literal
 >) ile başlayan düzenli ifade, kuralın yalnızca satırın başlangıcına göre eşleştirilmesi gerektiğini belirtir.</para>
 <para
@@ -1795,7 +1795,7 @@
 <para
 >Bir kesme işareti çifti içine alınmış C karakterleriyle eşleşir (Örnek: <userinput
 >'c'</userinput
->). Kesme işaretleri normal bir karakter veya kaçırılmış bir karakter olabilir. Eşleştirilen kaçırılmış karakter dizileri hakkında daha fazla bilgi için  HlCStringChar bölümüne bakın.</para>
+>). Kesme işaretleri normal bir karakter veya kaçırılmış bir karakter olabilir. Eşleştirilen kaçırılmış karakter dizgeleri hakkında daha fazla bilgi için HlCStringChar bölümüne bakın.</para>
 
 </listitem>
 </varlistentry>
@@ -1805,7 +1805,7 @@
 >RangeDetect</term>
 <listitem>
 <para
->Tanımlı bir başlangıç ve bitiş karakterleri olan bir diziyi algılar.</para>
+>Tanımlı bir başlangıç ve bitiş karakterleri olan bir dizgeyi algılar.</para>
 <programlisting
 >&lt;RangeDetect char=&quot;(karakter)&quot;  char1=&quot;(karakter)&quot; (ortak öznitelikler) /&gt;</programlisting>
 <para
@@ -1815,7 +1815,7 @@
 >char1</userinput
 > ise bitiren karakteri tanımlar.</para>
 <para
->Örneğin küçük alıntılanmış dizileri ve benzerlerini algılamak için kullanışlıdır; ancak vurgulama işletkesi her kerede bir satır üzerinde çalıştığından, bunun bir satır sonu boyunca uzanan dizileri bulmayacağını unutmayın.</para>
+>Örneğin küçük alıntılanmış dizgeleri ve benzerlerini algılamak için kullanışlıdır; ancak vurgulama işletkesi her kerede bir satır üzerinde çalıştığından, bunun bir satır sonu boyunca uzanan dizgeleri bulmayacağını unutmayın.</para>
 </listitem>
 </varlistentry>
 
@@ -1834,7 +1834,7 @@
 >'\'</userinput
 >). &kde; 4.13 sürümünden bu yana eklidir.</para>
 <para
->Bu kural, satırın sonunda bağlamı değiştirmek için kullanışlıdır. Bu, örneğin C/C++’da makroları veya dizileri sürdürmek için gereklidir.</para>
+>Bu kural, satırın sonunda bağlamı değiştirmek için kullanışlıdır. Bu, örneğin C/C++’da makroları veya dizgeleri sürdürmek için gereklidir.</para>
 </listitem>
 </varlistentry>
 
@@ -1852,12 +1852,12 @@
 >context</userinput
 > özniteliği, hangi bağlamın içerileceğini tanımlar.</para>
 <para
->Basit bir diziyse tanımlı tüm kuralları geçerli bağlama içerir; örneğin: <programlisting
+>Basit bir dizgeyse tanımlı tüm kuralları geçerli bağlama içerir; örneğin: <programlisting
 >&lt;IncludeRules context=&quot;anotherContext&quot; /&gt;</programlisting
 ></para>
 
 <para
->Dizi bir <userinput
+>Dizge bir <userinput
 >##</userinput
 > içeriyorsa vurgu sistemi, verilen adda başka bir dilden bir bağlam arar; örneğin, <programlisting
 >&lt;IncludeRules context=&quot;String##C++&quot; /&gt;</programlisting
@@ -1898,7 +1898,7 @@
 >DetectIdentifier</term>
 <listitem>
 <para
->Tanımlayıcı dizilerini algılar (şu düzenli ifade gibi: <userinput
+>Tanımlayıcı dizgeleri algılar (şu düzenli ifade gibi: <userinput
 >[a-zA-Z_][a-zA-Z0-9_]*</userinput
 >).</para>
 <programlisting
@@ -1907,7 +1907,7 @@
 <para
 >Bu kuralın belirli bir özniteliği yoktur.</para>
 <para
->Birden çok kuralla sınamak ve eşleşme olmaması nedeniyle birer birer atlamak yerine, bir dizi sözcük karakterini aynı anda atlamak için bu kuralı kullanın.</para>
+>Birden çok kuralla sınamak ve eşleşme olmaması nedeniyle birer birer atlamak yerine, bir dizge sözcük karakterini aynı anda atlamak için bu kuralı kullanın.</para>
 </listitem>
 </varlistentry>
 
@@ -1962,9 +1962,9 @@
 <para
 >Karakterleri işlemeden bağlamlar arasında geçiş yapabilirsiniz. <userinput
 >*/</userinput
-> dizisiyle karşılaştığınızda bağlamı değiştirmek istediğinizi; ancak bu diziyi bir sonraki bağlamda işlemeniz gerektiğini varsayalım. Aşağıdaki kural eşleşecektir ve <userinput
+> dizgesiyle karşılaştığınızda bağlamı değiştirmek istediğinizi; ancak bu dizgeyi bir sonraki bağlamda işlemeniz gerektiğini varsayalım. Aşağıdaki kural eşleşecektir ve <userinput
 >lookAhead</userinput
-> özelliği, vurgulayıcının eşleşen diziyi bir sonraki bağlam için tutmasını sağlar. <programlisting
+> özelliği, vurgulayıcının eşleşen dizgeyi bir sonraki bağlam için tutmasını sağlar. <programlisting
 >&lt;StringDetect attribute=&quot;Comment&quot; context=&quot;#pop&quot; String=&quot;*/&quot; lookAhead=&quot;true&quot; /&gt;</programlisting>
 </para>
 </listitem>
@@ -1997,7 +1997,7 @@
 > komutunu kullanarak tüm &XML; dosyalarını doğrulayabilirsiniz. <filename
 >validatehl.sh</filename
 > dosyası, her ikisi de <ulink url="https://commits.kde.org/syntax-highlighting?path=data/schema"
->Sözdizim Vurgulaması</ulink
+>Söz Dizimi Vurgulama</ulink
 > deposunda bulunabilen <filename
 >language.xsd</filename
 > dosyalarını kullanır. </para>
@@ -2025,11 +2025,11 @@
 >F7</userinput
 >) ve <command
 >reload-highlighting</command
-> komutunu kullanarak sözdizimleri yenileyebilirsiniz.</para>
+> komutunu kullanarak söz dizimlerini yenileyebilirsiniz.</para>
 </listitem>
 <listitem>
 <para
->Bir sözdizimi sınamak ve stili ve metnin her bir kısmıyla ilgili bölgeleri görüntülemek için <userinput
+>Bir söz dizimini sınamak ve stili ve metnin her bir kısmıyla ilgili bölgeleri görüntülemek için <userinput
 >ksyntaxhighlighter6</userinput
 > (eski sürümlerde <userinput
 >kate-syntax-highlighter</userinput
@@ -2078,13 +2078,13 @@
 >Renk temaları, <link linkend="kate-part"
 >metin düzenleme alanının</link
 > ve <link linkend="highlight"
->sözdizim vurgulamanın</link
+>söz dizimi vurgulamanın</link
 > renklerini tanımlar. Bir renk teması, aşağıdakileri içerir: <itemizedlist>
 <listitem
 ><para
 ><emphasis
 >Varsayılan stiller öznitelikleri</emphasis
-> ile sözdizim vurgulamada kullanılan metin stili. Örneğin, metin rengi ve seçili metin rengi.</para
+> ile söz dizimi vurgulamada kullanılan metin stili. Örneğin, metin rengi ve seçili metin rengi.</para
 ></listitem>
 <listitem
 ><para
@@ -2137,7 +2137,7 @@
 ><phrase
 ><quote
 >C++</quote
-> sözdizim vurgulamasında <quote
+> söz dizimi vurgulamasında <quote
 >Esinti Açık</quote
 > ve <quote
 >Esinti Koyu</quote
@@ -2147,7 +2147,7 @@
 ><para
 ><quote
 >C++</quote
-> sözdizim vurgulamasında <quote
+> söz dizimi vurgulamasında <quote
 >Esinti Açık</quote
 > ve <quote
 >Esinti Koyu</quote
@@ -2166,7 +2166,7 @@
 ><ulink url="https://api.kde.org/frameworks/syntax-highlighting/html/"
 >KSyntaxHighlighting</ulink
 > <link linkend="highlight"
->sözdizim vurgulaması</link
+>söz dizimi vurgulaması</link
 > işletkesi, <userinput
 >renk temalarını sağlayan ve yöneten</userinput
 > çatıdır. Bu, &kde; &frameworks;’ün bir parçasıdır ve <ulink url="https://apps.kde.org/en/kate"
@@ -2398,7 +2398,7 @@
 <listitem
 ><para
 >Adına <quote
->diziliş</quote
+>dizi</quote
 > dediğimiz ve <userinput
 >[ ]</userinput
 > ile gruplanan sıralı değerler listeleri.</para
@@ -2414,7 +2414,7 @@
 >, <quote
 >nesne</quote
 > ve <quote
->diziliş</quote
+>dizi</quote
 > ögeleri kullanılacaktır. &JSON; dosyalarıyla ilk tanışmanız ise onları anlamanın en kolay yolu aşağıdaki örneklere bakmaktır. </para>
 
 </sect3>
@@ -2450,7 +2450,7 @@
 ><para
 ><userinput
 >text-styles</userinput
->: Zorunlu. Değer, sözdizim vurgulamanın <emphasis
+>: Zorunlu. Değer, söz dizimi vurgulamanın <emphasis
 >varsayılan metin stili</emphasis
 > öznitelikleriyle bir nesnedir. Her bir öznitelik; örneğin, kendi <emphasis
 >metin rengini</emphasis
@@ -2461,7 +2461,7 @@
 > veya <emphasis
 >yatık</emphasis
 > olup olmadığını tanımlar. Metin stillerine <link linkend="kate-highlight-default-styles"
->&XML; sözdizim vurgulama dosyalarından</link
+>&XML; söz dizimi vurgulama dosyalarından</link
 > başvurulabilir.</para>
 <para
 >Ayrıntılı bilgi için <xref linkend="color-themes-text-styles"/> bölümüne bakın.</para>
@@ -2471,7 +2471,7 @@
 ><para
 ><userinput
 >custom-styles</userinput
->: İsteğe bağlı. Belirli sözdizim vurgulama tanımlarının öznitelekleri için metin stillerini tanımları. Örneğin, <userinput
+>: İsteğe bağlı. Belirli söz dizimi vurgulama tanımlarının öznitelikleri için metin stillerini tanımları. Örneğin, <userinput
 >Python</userinput
 > veya <userinput
 >Markdown</userinput
@@ -2486,7 +2486,7 @@
 <para
 >&JSON; dili yorumları desteklemez. Ancak, yorumlar yazmak için kök nesnede isteğe bağlı <userinput
 >_comments</userinput
-> anahtarını kullanabilirsiniz. Bu örneğin, önceden var olan bir temayı uyarlıyorsanız özgün deponun URL’sini buraya koyabilirsiniz. En pratik yolu, diziler içeren dizilişler kullanmaktır. </para>
+> anahtarını kullanabilirsiniz. Bu örneğin, önceden var olan bir temayı uyarlıyorsanız özgün deponun URL’sini buraya koyabilirsiniz. En pratik yolu, dizgeler içeren diziler kullanmaktır. </para>
 
 <para
 >Aşağıda <quote
@@ -2592,7 +2592,7 @@
 ><userinput
 >name</userinput
 >: Dilin adını ayarlayan bir <emphasis
->dizidir</emphasis
+>dizgedir</emphasis
 >. Daha sonra menülerde ve iletişim kutularında görünür. Bu, zorunludur.</para
 ></listitem>
 
@@ -2614,7 +2614,7 @@
 > <userinput
 >SPDX-License-Identifier</userinput
 > tanımlayıcısını kullanarak belirten bir <emphasis
->dizidir</emphasis
+>dizgedir</emphasis
 >. İsteğe bağlıdır.</para>
 <para
 >SPDX lisans tanımlayıcılarının tam listesini <ulink url="https://spdx.org/licenses/"
@@ -2631,9 +2631,9 @@
 > <userinput
 >SPDX-License-Identifier</userinput
 > tanımlayıcısını kullanarak belirten bir <emphasis
->diziler</emphasis
+>dizgeler</emphasis
 > <emphasis
->dizilişidir</emphasis
+>dizisidir</emphasis
 >. İsteğe bağlıdır.</para
 ></listitem>
 </itemizedlist>
@@ -2685,7 +2685,7 @@
 >, değerleri ise <quote
 >#00B5CF</quote
 > gibi onaltılık renk değerlerine sahip <userinput
->dizilerdir</userinput
+>dizgelerdir</userinput
 >. </para>
 
 <para
@@ -3302,7 +3302,7 @@
 <note>
 <para
 >Bu metin stillerine, <link linkend="highlight"
->sözdizim vurgulama</link
+>söz dizimi vurgulama</link
 > &XML; tanım dosyalarında kullanılan <userinput
 >varsayılan stillerden</userinput
 > başvurulabilir; örneğin, <quote
@@ -3313,7 +3313,7 @@
 >DataType</quote
 > ise <quote
 >dsDataType</quote
->’a eşdeğerdir. Daha fazla bilgi için sözdizim vurgulama belgelendirmesindeki <xref linkend="kate-highlight-default-styles"/> bölümüne bakın. </para>
+>’a eşdeğerdir. Daha fazla bilgi için söz dizimi vurgulama belgelendirmesindeki <xref linkend="kate-highlight-default-styles"/> bölümüne bakın. </para>
 </note>
 
 <tip>
@@ -3332,7 +3332,7 @@
 >text-styles</userinput
 > anahtarının değeri bir <emphasis
 >object</emphasis
->’e sahiptir; burada her anahtar, sözdizim vurgulama tanımlarında kullanılanlara eşdeğer olan bir <emphasis
+>’e sahiptir; burada her anahtar, söz dizimi vurgulama tanımlarında kullanılanlara eşdeğer olan bir <emphasis
 >varsayılan metin stilinin</emphasis
 > adına karşılık gelir. Burada, zorunlu olan <userinput
 >kullanılabilir tüm metin stili anahtarları</userinput
@@ -3382,7 +3382,7 @@
 ><userinput
 >text-color</userinput
 >: Metin renginin onaltılık bir renk kodunda olduğu bir <emphasis
->dizidir</emphasis
+>dizgedir</emphasis
 >. Bu anahtar/değer zorunludur.</para>
 
 <para
@@ -3395,7 +3395,7 @@
 >’nin <link linkend="variable-pref-colors-selected-text"
 >TextSelection</link
 > değeriyle belirlenir, bundan dolayı, metnin iyi bir karşıtlığa sahip olduğundan ve bu arka planla okunabilir olduğundan emin olun. Değer, onaltılık renk koduna sahip bir <emphasis
->dizidir</emphasis
+>dizgedir</emphasis
 > ve zorunludur.</para>
 
 <para
@@ -3438,14 +3438,14 @@
 ><userinput
 >background-color</userinput
 >: Metnin arka planının belirler; örneğin, yorumlardaki uyarılar için kullanılır. Değer, onaltılık renk koduna sahip bir <emphasis
->dizidir</emphasis
+>dizgedir</emphasis
 >. Bu anahtar isteğe bağlıdır ve varsayılan olarak bir arka plan yoktur.</para>
 
 <para
 ><userinput
 >selected-background-color</userinput
 >: Metnin seçiliyken arka planının belirler. Değer, onaltılık renk koduna sahip bir <emphasis
->dizidir</emphasis
+>dizgedir</emphasis
 >. Bu anahtar isteğe bağlıdır ve varsayılan olarak bir arka plan yoktur.</para>
 
 </listitem>
@@ -3633,7 +3633,7 @@
 <varlistentry>
 <term
 ><guilabel
->Diziler ve Karakterler</guilabel
+>Dizgeler ve Karakterler</guilabel
 ></term>
 <listitem>
 <para
@@ -3650,11 +3650,11 @@
 >SpecialChar</userinput
 > (<guilabel
 >Özel Karakter</guilabel
->): Dizilerde kaçırılan karakterler; örneğin, <quote
+>): Dizgelerde kaçırılan karakterler; örneğin, <quote
 ><userinput
 >esenlikler\n</userinput
 ></quote
-> ve değiştirmeler veya düzenli ifade işleçleri gibi özel anlamlı diğer karakterler için metin stili.</para>
+> ve değiştirmeler veya düzenli ifade işleçleri gibi özel anlamlı diğer karakterler için metin stilidir.</para>
 
 <para
 ><userinput
@@ -3663,25 +3663,25 @@
 ><userinput
 >merhaba dünya</userinput
 ></quote
-> gibi diziler için metin stili.</para>
+> gibi dizgeler için metin stilidir.</para>
 
 <para
 ><userinput
 >VerbatimString</userinput
 > (<guilabel
->Gerçek Dizi</guilabel
->): Gerçek veya ham diziler için metin stili; örneğin, Perl, CoffeeScript belgelerindeki gibi <userinput
+>Gerçek Dizge</guilabel
+>): Gerçek veya ham dizgeler için metin stili; örneğin, Perl, CoffeeScript belgelerindeki gibi <userinput
 >'ham \ters eğik çizgi'</userinput
 > veya Python veya HERE belgelerindeki <userinput
 >r'\ham'</userinput
-> gibi diziler.</para>
+> gibi dizgeler.</para>
 
 <para
 ><userinput
 >SpecialString</userinput
 > (<guilabel
->Özel Dizi</guilabel
->): Özel diziler için metin stili; örneğin, ECMAScript düzenli ifadeleri, &latex; matematik kipi, SQL, vb.</para>
+>Özel Dizge</guilabel
+>): Özel dizgeler için metin stili; örneğin, ECMAScript düzenli ifadeleri, &latex; matematik kipi, SQL, vb.</para>
 
 <para
 ><userinput
@@ -3781,7 +3781,7 @@
 <para
 ><userinput
 >Error</userinput
->: Hata vurgulaması ve yanlış sözdizimi belirten metin stili.</para>
+>: Hata vurgulaması ve yanlış söz dizimi belirten metin stilidir.</para>
 
 <para
 ><userinput
@@ -3803,18 +3803,18 @@
 >önceki bölümde</link
 > açıklanan <userinput
 >varsayılan metin stilini</userinput
-> geçersiz kılarak, belirli bir sözdizim vurgulama tanımı için metin stilleri oluşturabilirsiniz. </para>
+> geçersiz kılarak, belirli bir söz dizimi vurgulama tanımı için metin stilleri oluşturabilirsiniz. </para>
 
 <para
 ><link linkend="color-themes-json"
 >&JSON; tema dosyasında</link
 > bu, değeri her alt şema anahtarının <userinput
->bir sözdizimi vurgulama tanımının adına</userinput
+>bir söz dizimi vurgulama tanımının adına</userinput
 > karşılık geldiği bir <emphasis
 >nesne</emphasis
 > olan <userinput
 >custom-styles</userinput
-> anahtarına karşılık gelir. Onun değeri, her bir anahtarın sözdizim tanımlama &XML; dosyasının <link linkend="kate-highlight-sections"
+> anahtarına karşılık gelir. Onun değeri, her bir anahtarın söz dizimi tanımlama &XML; dosyasının <link linkend="kate-highlight-sections"
 ><userinput
 >itemData</userinput
 > ögesinde</link
@@ -3847,7 +3847,7 @@
 <para
 >Örneğin bu kod parçasında, <quote
 >ISO C++</quote
-> sözdizim vurgulama tanımında <quote
+> söz dizimi vurgulama tanımında <quote
 >Type Modifiers</quote
 > ve <quote
 >Standard Classes</quote
@@ -3883,12 +3883,12 @@
 
 <listitem>
 <para
->Bu metin stillerinin, &XML; dosyalarını vurgulayan sözdizimde tanımlanan öznitelik adlarıyla ilişkili olduğunu dikkate almalısınız. Bir XML dosyası güncellenirse ve bazı nitelikler yeniden adlandırılırsa veya kaldırılırsa temada tanımlanan özel stil artık geçerli olmayacaktır.</para>
+>Bu metin stillerinin, &XML; dosyalarını vurgulayan söz diziminde tanımlanan öznitelik adlarıyla ilişkili olduğunu dikkate almalısınız. Bir XML dosyası güncellenirse ve bazı nitelikler yeniden adlandırılırsa veya kaldırılırsa temada tanımlanan özel stil artık geçerli olmayacaktır.</para>
 </listitem>
 
 <listitem>
 <para
->Sözdizim vurgulama tanımları genellikle başka tanımları da içerir. Örneğin, <quote
+>Söz dizimi vurgulama tanımları genellikle başka tanımları da içerir. Örneğin, <quote
 >QML</quote
 > vurgulayıcısı, <quote
 >JavaScript</quote
@@ -4168,12 +4168,12 @@
 <sect3 id="color-themes-tips-and-tricks-consistency">
 
 <title
->Sözdizim Vurgulamada Tutarlılık Önerileri</title>
+>Söz Dizimi Vurgulamada Tutarlılık Önerileri</title>
 
 <para
 >KSyntaxHighlighting, <ulink url="https://kate-editor.org/syntax/"
->300’den fazla sözdizimi vurgulama tanımı</ulink
-> içerir, bu nedenle yeni temanızın tüm sözdizim vurgulama tanımlarında iyi göründüğünden emin olmanız idealdir. Yerleşik renk temaları, tüm sözdizim vurgulama tanımlarının doğru bir şekilde görüntülenmesini sağlamak için takip edilmesi önerilen (ancak zorunlu olmayan) aşağıdaki benzerliklere sahiptir:</para>
+>300’den fazla söz dizimi vurgulama tanımı</ulink
+> içerir, bu nedenle yeni temanızın tüm söz dizimi vurgulama tanımlarında iyi göründüğünden emin olmanız idealdir. Yerleşik renk temaları, tüm söz dizimi vurgulama tanımlarının doğru bir şekilde görüntülenmesini sağlamak için takip edilmesi önerilen (ancak zorunlu olmayan) aşağıdaki benzerliklere sahiptir:</para>
 
 <itemizedlist>
 <listitem
@@ -4200,7 +4200,7 @@
 </itemizedlist>
 
 <para
->Çoğu sözdizim vurgulayıcı, varsayılan <quote
+>Çoğu söz dizimi vurgulayıcısı, varsayılan <quote
 >Esinti Açık</quote
 > ve <quote
 >Esinti Koyu</quote
@@ -4336,9 +4336,9 @@ var katescript = {
 ><para
 ><literal
 >required-syntax-style</literal
-> [isteğe bağlı]: Sözdizim vurgulama dosyalarında belirtilen <literal
+> [isteğe bağlı]: Söz dizimi vurgulama dosyalarında belirtilen <literal
 >stil</literal
-> ile eşleşen gerekli sözdizim stili. Bu, belgedeki belirli vurgulama bilgilerine dayanan girintileyiciler için önemlidir. Gerekli bir sözdizim stili belirtilirse girintileyici yalnızca uygun vurgulayıcı etkin olduğunda kullanılabilir. Bu, girintileyicinin beklenen vurgulama şeması olmadan kullanılmasından kaynaklanan <quote
+> ile eşleşen gerekli söz dizimi stili. Bu, belgedeki belirli vurgulama bilgilerine dayanan girintileyiciler için önemlidir. Gerekli bir söz dizimi stili belirtilirse girintileyici yalnızca uygun vurgulayıcı etkin olduğunda kullanılabilir. Bu, girintileyicinin beklenen vurgulama şeması olmadan kullanılmasından kaynaklanan <quote
 >tanımsız davranışı</quote
 > önler. Örneğin, Ruby girintileyicisi bunu, <filename
 >ruby.js</filename
@@ -4350,7 +4350,7 @@ var katescript = {
 ><para
 ><literal
 >indent-languages</literal
-> [isteğe bağlı]: Girintileyicinin düzgünce girintileyebildiği sözdizim stillerinin &JSON; dizilişi; &eg;: <literal
+> [isteğe bağlı]: Girintileyicinin düzgünce girintileyebildiği söz dizimi stillerinin &JSON; dizisi; &eg;: <literal
 >["c++", "java"]</literal
 >. </para
 ></listitem>
@@ -4598,13 +4598,13 @@ var katescript = {
 ><para
 ><literal
 >functions</literal
-> [zorunlu]: Betikteki komutların &JSON; dizilişi.</para
+> [zorunlu]: Betikteki komutların &JSON; dizisi.</para
 ></listitem>
 <listitem
 ><para
 ><literal
 >actions</literal
-> [isteğe bağlı]: Uygulama menüsünde görünen eylemleri tanımlayan &JSON; nesnelerinin &JSON; dizilişi. Ayrıntılı bilgi, <link linkend="advanced-editing-tools-commandline"
+> [isteğe bağlı]: Uygulama menüsünde görünen eylemleri tanımlayan &JSON; nesnelerinin &JSON; dizisi. Ayrıntılı bilgi, <link linkend="advanced-editing-tools-commandline"
 >Kısayolları Bağıntılamak</link
 > bölümünde sağlanmıştır.</para
 ></listitem>
@@ -4614,7 +4614,7 @@ var katescript = {
 <para
 ><literal
 >functions</literal
-> değeri bir &JSON; dizilişi olduğundan, tek bir betik istediğiniz kadar komut satırı komutu içerebilir. Her bir işlev, &kappname; uygulamasının <link linkend="advanced-editing-tools-commandline"
+> değeri bir &JSON; dizisi olduğundan, tek bir betik istediğiniz kadar komut satırı komutu içerebilir. Her bir işlev, &kappname; uygulamasının <link linkend="advanced-editing-tools-commandline"
 >yerleşik komut satırından</link
 > kullanılabilir. </para>
 </sect3>
@@ -4628,7 +4628,7 @@ var katescript = {
 >sort</command
 > ve <command
 >moveLinesDown</command
-> işlevlerini uygulaması gerekir. Tüm işlevler aşağıdaki sözdizimine sahiptir: <programlisting
+> işlevlerini uygulaması gerekir. Tüm işlevler aşağıdaki söz dizimine sahiptir: <programlisting
 >// zorunlu katepart js kitaplıkları; &eg;, Range require ("range.js"); kullanıyorsanız range.js
 
 function &lt;name&gt;(arg1, arg2, …)
@@ -4662,7 +4662,7 @@ function help(cmd)
 > ile çağırır; &ie;, <parameter
 >cmd == "sort"</parameter
 >. &kappname; sonrasında döndürülen metni kullanıcıya belgelendirme olarak sunar. <link linkend="dev-scripting-api-i18n"
->Dizileri başka dillere</link
+>Dizgeleri başka dillere</link
 > çevrilebilir yaptığınızdan emin olun. </para>
 
 <para
@@ -5061,7 +5061,7 @@ require ("range.js");
 ><literal
 >Cursor(satır, sütun)</literal
 ></quote
-> biçiminde bir dizi olarak döndürür. </para
+> biçiminde bir dizge olarak döndürür. </para
 ></listitem>
 </varlistentry
 ></variablelist>
@@ -5479,7 +5479,7 @@ require ("range.js");
 ><literal
 >Cursor(satır, sütun)</literal
 ></quote
-> biçiminde bir dizi olarak döndürür. </para
+> biçiminde bir dizge olarak döndürür. </para
 ></listitem>
 </varlistentry
 ></variablelist>
@@ -5515,7 +5515,7 @@ require ("range.js");
 >dosya</replaceable
 >’yı <literal
 >katepart5/script/files</literal
-> dizinine göreceli olarak arar ve içeriğini bir dizi olarak döndürür. </para
+> dizinine göreceli olarak arar ve içeriğini bir dizge olarak döndürür. </para
 ></listitem>
 </varlistentry
 ></variablelist>
@@ -5583,7 +5583,7 @@ require ("range.js");
 >Çeviri</title>
 
 <para
->Tam yerelleştirmeyi desteklemek için betiklerdeki dizileri çevirmek üzere birkaç işlev bulunur; bunlar, <literal
+>Tam yerelleştirmeyi desteklemek için betiklerdeki dizgeleri çevirmek üzere birkaç işlev bulunur; bunlar, <literal
 >i18n</literal
 >, <literal
 >i18nc</literal
@@ -5596,7 +5596,7 @@ require ("range.js");
 > gibi davranırlar. </para>
 
 <para
->Çeviri işlevleri, sarılmış dizileri &kde;’nin çeviri sistemi aracılığıyla uygulamada kullanılan dile çevirir. Resmî &kappname; kaynaklarında geliştirilen komut dosyalarındaki dizeler otomatik olarak çıkarılır ve çevrilebilir. Başka bir deyişle, bir &kappname; geliştiricisi olarak ileti çıkarma ve çeviri ile uğraşmanıza gerek yoktur. Bununla birlikte, çevirinin yalnızca &kde; altyapısı içinde çalıştığını, yani &kde; dışında geliştirilen 3. taraf betiklerdeki yeni dizilerin çevrilmediğini de belirtmek gerekir. Bu nedenle, doğru çevirinin olabilmesi için lütfen betiklerinizle &kate;’e katkıda bulunmayı düşünün. </para>
+>Çeviri işlevleri, sarılmış dizgeleri &kde;’nin çeviri sistemi aracılığıyla uygulamada kullanılan dile çevirir. Resmî &kappname; kaynaklarında geliştirilen komut dosyalarındaki dizgeler otomatik olarak çıkarılır ve çevrilebilir. Başka bir deyişle, bir &kappname; geliştiricisi olarak ileti çıkarma ve çeviri ile uğraşmanıza gerek yoktur. Bununla birlikte, çevirinin yalnızca &kde; altyapısı içinde çalıştığını, yani &kde; dışında geliştirilen 3. taraf betiklerdeki yeni dizgelerin çevrilmediğini de belirtmek gerekir. Bu nedenle, doğru çevirinin olabilmesi için lütfen betiklerinizle &kate;’e katkıda bulunmayı düşünün. </para>
 
 <variablelist
 ><varlistentry>
@@ -5896,7 +5896,7 @@ void view.setVirtualCursorPosition(<parameter
 ></term>
 <listitem
 ><para
->Seçilen metni döndürür. Hiçbir metin seçilmezse döndürülen dizi boştur. </para
+>Seçilen metni döndürür. Hiçbir metin seçilmezse döndürülen dizge boştur. </para
 ></listitem>
 </varlistentry>
 
@@ -6182,7 +6182,7 @@ void view.setVirtualCursorPosition(<parameter
 ></term>
 <listitem
 ><para
->Kaydedilmemiş metin arabellekleri için belgenin dosya adını veya boş bir diziyi döndürür. </para
+>Kaydedilmemiş metin arabellekleri için belgenin dosya adını veya boş bir dizgeyi döndürür. </para
 ></listitem>
 </varlistentry>
 
@@ -6195,7 +6195,7 @@ void view.setVirtualCursorPosition(<parameter
 ></term>
 <listitem
 ><para
->Belgenin tam URL’sini veya kaydedilmemiş metin arabellekleri için boş bir diziyi döndürür. </para
+>Belgenin tam URL’sini veya kaydedilmemiş metin arabellekleri için boş bir dizgeyi döndürür. </para
 ></listitem>
 </varlistentry>
 
@@ -6263,7 +6263,7 @@ void view.setVirtualCursorPosition(<parameter
 ></term>
 <listitem
 ><para
->Bu belgeye gömülü bir dizi vurgulama modunu döndürür. </para
+>Bu belgeye gömülü bir dizi vurgulama kipini döndürür. </para
 ></listitem>
 </varlistentry>
 
@@ -6292,7 +6292,7 @@ void view.setVirtualCursorPosition(<parameter
 ></term>
 <listitem
 ><para
->Belgenin tüm içeriğini tek bir metin dizisinde döndürür. Yeni satırlar, <quote
+>Belgenin tüm içeriğini tek bir metin dizgesinde döndürür. Yeni satırlar, <quote
 ><literal
 >\n</literal
 ></quote
@@ -6356,7 +6356,7 @@ String document.text(<parameter
 ></term>
 <listitem
 ><para
->Verilen metin satırını dizi olarak döndürür. İstenen satır erim dışıysa dizi boştur. </para
+>Verilen metin satırını dizge olarak döndürür. İstenen satır erim dışıysa dizge boştur. </para
 ></listitem>
 </varlistentry>
 
@@ -6455,7 +6455,7 @@ String document.charAt(<parameter
 ><para
 >Verilen <replaceable
 >satırdaki</replaceable
-> boşluk olmayan ilk karakteri döndürür. İlk karakter 0 sütunundadır. Satır boşsa veya yalnızca boşluk karakterleri içeriyorsa döndürülen dizi boştur. </para
+> boşluk olmayan ilk karakteri döndürür. İlk karakter 0 sütunundadır. Satır boşsa veya yalnızca boşluk karakterleri içeriyorsa döndürülen dizge boştur. </para
 ></listitem>
 </varlistentry>
 
@@ -6474,7 +6474,7 @@ String document.charAt(<parameter
 ><para
 >Verilen <replaceable
 >satırdaki</replaceable
-> boşluk olmayan son karakteri döndürür. Satır boşsa veya yalnızca boşluk karakterleri içeriyorsa döndürülen dizi boştur. </para
+> boşluk olmayan son karakteri döndürür. Satır boşsa veya yalnızca boşluk karakterleri içeriyorsa döndürülen dizge boştur. </para
 ></listitem>
 </varlistentry>
 
@@ -7453,7 +7453,7 @@ String document.attributeName(<parameter
 ></term>
 <listitem
 ><para
->Öznitelik adını insanlar tarafından okunabilir metin olarak döndürür. Bu, sözdizim vurgulama dosyalarındaki <literal
+>Öznitelik adını insanlar tarafından okunabilir metin olarak döndürür. Bu, söz dizimi vurgulama dosyalarındaki <literal
 >itemData</literal
 > adına eşittir. </para
 ></listitem>
@@ -7514,7 +7514,7 @@ bool document.isAttributeName(<parameter
 ><para
 >İstenen belge değişkeni <replaceable
 >anahtar</replaceable
->’ın değerini döndürür. Belge değişkeni yoksa dönüş değeri boş bir dizidir. </para
+>’ın değerini döndürür. Belge değişkeni yoksa dönüş değeri boş bir dizgedir. </para
 ></listitem>
 </varlistentry>
 

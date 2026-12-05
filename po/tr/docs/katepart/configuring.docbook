@@ -1579,7 +1579,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ></term>
 <listitem
 ><para
->Bu dizi, &kappname; değişkenlerini kullanarak bu &MIME; türü tarafından seçili dosyalar için &kappname; ayarlarını yapılandırmanıza olanak tanır. Vurgulama, girinti kipi vb. gibi neredeyse tüm yapılandırma seçeneklerini ayarlayabilirsiniz.</para>
+>Bu dizge, &kappname; değişkenlerini kullanarak bu &MIME; türü tarafından seçili dosyalar için &kappname; ayarlarını yapılandırmanıza olanak tanır. Vurgulama, girinti kipi vb. gibi neredeyse tüm yapılandırma seçeneklerini ayarlayabilirsiniz.</para>
 <para
 >Kullanılabilir tüm değişkenlerin ve bunların açıklamalarının bir listesini görmek için <guibutton
 >Düzenle</guibutton
@@ -1622,7 +1622,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ><para
 >Joker maskeleri, dosyaları dosya adına göre seçmenize olanak tanır. Tipik bir maske, bir yıldız işareti ve dosya uzantısını kullanır; örneğin, <filename
 >*.txt; *.text</filename
->. Dizi, noktalı virgülle ayrılan bir maske listesidir.</para
+>. Dizge, noktalı virgülle ayrılan bir maske listesidir.</para
 ></listitem>
 </varlistentry>
 
@@ -1751,7 +1751,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ></listitem>
 <listitem
 ><para
->STRING — başka herhangi bir şey</para
+>DİZGE — başka herhangi bir şey</para
 ></listitem>
 </itemizedlist>
 </para>
@@ -1800,7 +1800,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ><command
 >background-color</command
 ><arg
->STRING</arg
+>DİZGE</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -1866,7 +1866,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ><command
 >bracket-highlight-color</command
 ><arg
->STRING</arg
+>DİZGE</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -1883,7 +1883,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ><command
 >current-line-color</command
 ><arg
->STRING</arg
+>DİZGE</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -1900,7 +1900,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ><command
 >default-dictionary</command
 ><arg
->STRING</arg
+>DİZGE</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -1934,7 +1934,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ><command
 >eol | end-of-line</command
 ><arg
->STRING</arg
+>DİZGE</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -2002,7 +2002,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ><command
 >font</command
 ><arg
->STRING</arg
+>DİZGE</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -2019,12 +2019,12 @@ Remove selected Add new mapping Import from vimrc file-->
 ><command
 >hl | syntax</command
 ><arg
->STRING</arg
+>DİZGE</arg
 ></cmdsynopsis
 ></term>
 <listitem
 ><para
->Sözdizimi vurgulamasını ayarlayın. Geçerli diziler, menüde kullanılabilir olan tüm adlardır. Örneğin, C++ için yalnızca <userinput
+>Söz dizimi vurgulamasını ayarlayın. Geçerli dizgeler, menüde kullanılabilir olan tüm adlardır. Örneğin, C++ için yalnızca <userinput
 >C++</userinput
 > yazın.</para
 ></listitem>
@@ -2036,7 +2036,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ><command
 >icon-bar-color</command
 ><arg
->STRING</arg
+>DİZGE</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -2068,7 +2068,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ><command
 >indent-mode</command
 ><arg
->STRING</arg
+>DİZGE</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -2242,7 +2242,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ><command
 >remove-trailing-spaces</command
 ><arg
->STRING</arg
+>DİZGE</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -2321,12 +2321,12 @@ Remove selected Add new mapping Import from vimrc file-->
 ><command
 >scheme</command
 ><arg
->STRING</arg
+>DİZGE</arg
 ></cmdsynopsis
 ></term>
 <listitem
 ><para
->Renk şemasını ayarlayın. Herhangi bir etki yaratabilmesi için dizinin, yapılandırmanızda bulunan renk şemasının adı olması gerekir.</para
+>Renk şemasını ayarlayın. Herhangi bir etki yaratabilmesi için dizgenin, yapılandırmanızda bulunan renk şemasının adı olması gerekir.</para
 ></listitem>
 </varlistentry>
 
@@ -2336,7 +2336,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ><command
 >selection-color</command
 ><arg
->STRING</arg
+>DİZGE</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -2449,7 +2449,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ><command
 >word-wrap-marker-color</command
 ><arg
->STRING</arg
+>DİZGE</arg
 ></cmdsynopsis
 ></term>
 <listitem

@@ -58,7 +58,7 @@ doğrudan uyumlu değildir.</synopsis>
 <para
 ><emphasis
 >Düzenli İfadeler</emphasis
->, bize bir metin dizisinin kimi olası içeriğini küçük bir yazılım parçası tarafından anlaşılacak şekilde tanımlamanın bir yolunu sağlar, böylece bir metnin eşleşip eşleşmediğini görebilir ve bazı gelişmiş durumlarda belirli parçaları veya eşleşen metni kaydedebiliriz.</para>
+>, bize bir metin dizgesinin kimi olası içeriğini küçük bir yazılım parçası tarafından anlaşılacak şekilde tanımlamanın bir yolunu sağlar, böylece bir metnin eşleşip eşleşmediğini görebilir ve bazı gelişmiş durumlarda belirli parçaları veya eşleşen metni kaydedebiliriz.</para>
 
 <para
 >Örnek: Bir metni, içinde <quote
@@ -88,7 +88,7 @@ doğrudan uyumlu değildir.</synopsis>
 >Düzenli İfadeler sayesinde bu görev tek bir aramayla ve daha büyük bir doğrulukla gerçekleştirilebilir.</para>
 
 <para
->Bunu başarmak için Düzenli İfadeler, eşleşecek bir dizinin genelleştirilmesini ayrıntılı olarak ifade etmeye yönelik kuralları tanımlar. Sözcüğü tam anlamıyla şu şekilde ifade edebiliriz: <quote
+>Bunu başarmak için Düzenli İfadeler, eşleşecek bir dizgenin genelleştirilmesini ayrıntılı olarak ifade etmeye yönelik kuralları tanımlar. Sözcüğü tam anlamıyla şu şekilde ifade edebiliriz: <quote
 >Ya <quote
 >Henrik</quote
 > ya da <quote
@@ -131,7 +131,7 @@ doğrudan uyumlu değildir.</synopsis>
 <para
 >İfadeyi başlatan şapka (<literal
 >^</literal
->) bir savdır ve yalnızca aşağıdaki eşleşen dizi bir satırın başındaysa doğrudur.</para>
+>) bir savdır ve yalnızca aşağıdaki eşleşen dizge bir satırın başındaysa doğrudur.</para>
 
 <para
 ><literal
@@ -148,25 +148,25 @@ doğrudan uyumlu değildir.</synopsis>
 >Pernille</literal
 > ile eşleşen bir alt dizgi ve <literal
 > sa</literal
-> dizisiyle tam olarak eşleşen bir parçadır ve son olarak ya <literal
+> dizgesiyle tam olarak eşleşen bir parçadır ve son olarak ya <literal
 >ys</literal
 > <emphasis
 >ya da</emphasis
 > <literal
 >id</literal
-> ile eşleşen bir alt dizgidir</para>
+> ile eşleşen bir alt dizgidir.</para>
 
 <para
 ><literal
 >{0,4}</literal
-> dizisi, <quote
+> dizgesi, <quote
 >öncekinin 0’dan 4’e kadar herhangi bir yer</quote
 > olan bir niceleyicidir.</para>
 
 <para
 ><emphasis
 >Geriye başvurular</emphasis
-> kavramını destekleyen düzenli ifade yazılımı, dizinin eşleşen kısmının tümünü ve parantez içine alınmış alt dizgileri kaydettiği için bu başvurulara bazı erişim araçları verildiğinde, ya eşleşmenin tümünü (düzenli bir ifadeyle bir düzenleyicide bir metin belgesi aranırken, bu genellikle seçilmiş olarak işaretlenir) ya da bulunan ad ya da yüklemin son kısmını ele alabiliriz.</para>
+> kavramını destekleyen düzenli ifade yazılımı, dizgenin eşleşen kısmının tümünü ve parantez içine alınmış alt dizgileri kaydettiği için bu başvurulara bazı erişim araçları verildiğinde, ya eşleşmenin tümünü (düzenli bir ifadeyle bir düzenleyicide bir metin belgesi aranırken, bu genellikle seçilmiş olarak işaretlenir) ya da bulunan ad ya da yüklemin son kısmını ele alabiliriz.</para>
 
 <para
 >Tümü birlikte, ifade nerede eşleşmesini istiyorsak yalnızca orada eşleşir.</para>
@@ -182,7 +182,7 @@ doğrudan uyumlu değildir.</synopsis>
 >Dizgiler</title>
 
 <para
->Dizgiler, değişmez dizilerden ve karakter sınıflarından oluşur. Dizgiler, parantez içine alınmış dizgiler olan alt dizgiler içerebilir.</para>
+>Dizgiler, düz dizgelerden ve karakter sınıflarından oluşur. Dizgiler, parantez içine alınmış dizgiler olan alt dizgiler içerebilir.</para>
 
 <sect2>
 <title
@@ -647,7 +647,7 @@ doğrudan uyumlu değildir.</synopsis>
 >\w+</literal
 > alt dizgisi bir sözcük karakterleri parçası bulur ve ifadenin tümü onlardan sonra bir virgül, 0 veya birden çok boşluk ve aynı miktarda sözcük karakteri geliyorsa eşleşir. (<literal
 >\1</literal
-> dizisi, <emphasis
+> dizgesi, <emphasis
 >paranteze alınmış ilk alt dizgiye</emphasis
 > başvurur.)</para>
 
@@ -707,7 +707,7 @@ doğrudan uyumlu değildir.</synopsis>
 <para
 ><quote
 >Bill</quote
-> dizisi ile yalnızca ardından <quote
+> dizgesi ile yalnızca ardından <quote
 > Gates</quote
 > gelmiyorsa eşleşmek istiyorsanız şu ifadeyi kullanabilirsiniz: <userinput
 >Bill(?! Gates)</userinput
@@ -741,7 +741,7 @@ doğrudan uyumlu değildir.</synopsis>
 <para
 >Arka sav, ileri sav ile aynı etkiye sahiptir; ancak geriye doğru çalışır. Örneğin, <quote
 >fruit</quote
-> gerçek dizisiyle yalnızca önünde <quote
+> düz dizgesiyle yalnızca önünde <quote
 >grape</quote
 > yoksa eşleşmek istiyorsanız <userinput
 >(?&lt;!grape)fruit</userinput
@@ -784,7 +784,7 @@ doğrudan uyumlu değildir.</synopsis>
 > (şapka)</term>
 <listitem
 ><para
->Dizinin başını bildirir.</para
+>Dizgenin başını bildirir.</para
 ></listitem>
 </varlistentry>
 
@@ -795,7 +795,7 @@ doğrudan uyumlu değildir.</synopsis>
 ></term>
 <listitem
 ><para
->Dizinin sonunu bildirir.</para
+>Dizgenin sonunu bildirir.</para
 ></listitem>
 </varlistentry>
 
@@ -1016,7 +1016,7 @@ doğrudan uyumlu değildir.</synopsis>
 >Açgözlülük</title>
 
 <para
->En çok değere sahip olmayan niceleyiciler kullanılırken, düzenli ifadeler aranan dizinin olabildiğince büyük bölümüyle eşleşmeye varsayılandır, buna genellikle <emphasis
+>En çok değere sahip olmayan niceleyiciler kullanılırken, düzenli ifadeler aranan dizgenin olabildiğince büyük bölümüyle eşleşmeye varsayılandır, buna genellikle <emphasis
 >açgözlü</emphasis
 > davranış denir.</para>
 
@@ -1124,10 +1124,10 @@ doğrudan uyumlu değildir.</synopsis>
 <para
 >Bir savın eşleşecek bir karaktere gereksinimi yoktur; olası bir eşleşmeyi onaylamadan önce çevreyi araştırır. Örneğin, <emphasis
 >sözcük sınırı</emphasis
-> savı, konumunda bir sözcüğün karşısında sözcük olmayan bir karakter bulmaya çalışmaz, bunun yerine bir sözcük karakterinin bulunmadığından emin olur. Bu, hiçbir karakterin olmadığı durumda iddianın eşleşebileceği anlamına gelir; örneğin aranan bir dizinin sonunda.</para>
+> savı, konumunda bir sözcüğün karşısında sözcük olmayan bir karakter bulmaya çalışmaz, bunun yerine bir sözcük karakterinin bulunmadığından emin olur. Bu, hiçbir karakterin olmadığı durumda iddianın eşleşebileceği anlamına gelir; örneğin aranan bir dizgenin sonunda.</para>
 
 <para
->Bazı savların aslında eşleşecek bir dizgisi vardır; ancak dizi eşleşmesinin parçası, tam ifade eşleşmesinin sonucunun bir parçası olmayacaktır.</para>
+>Bazı savların aslında eşleşecek bir dizgisi vardır; ancak dizge eşleşmesinin parçası, tam ifade eşleşmesinin sonucunun bir parçası olmayacaktır.</para>
 
 <para
 >Burada belgelenen düzenli ifadeler aşağıdaki savları destekler: <variablelist>
@@ -1136,20 +1136,20 @@ doğrudan uyumlu değildir.</synopsis>
 <term
 ><userinput
 >^</userinput
-> (şapka: dizinin başı)</term>
+> (şapka: dizgenin başı)</term>
 <listitem
 ><para
->Aranan dizinin başlangıcıyla eşleşir.</para
+>Aranan dizgenin başlangıcıyla eşleşir.</para
 > <para
 ><userinput
 >^Peter</userinput
 > ifadesi, <quote
 >Peter, hey!</quote
-> dizisindeki <quote
+> dizgesindeki <quote
 >Peter</quote
 > ile eşleşir; ancak <quote
 >Hey, Peter!</quote
-> ile eşleşmez </para
+> ile eşleşmez. </para
 > </listitem>
 </varlistentry>
 
@@ -1157,19 +1157,19 @@ doğrudan uyumlu değildir.</synopsis>
 <term
 ><userinput
 >$</userinput
-> (dizi sonu)</term>
+> (dizge sonu)</term>
 <listitem
 ><para
->Aranan dizinin sonuyla eşleşir.</para>
+>Aranan dizgenin sonuyla eşleşir.</para>
 
 <para
 ><userinput
 >you\?$</userinput
 > ifadesi, <quote
 >You didn’t do that, did you?</quote
-> dizisindeki son you ile eşleşir; ancak <quote
+> dizgesindeki son you ile eşleşir; ancak <quote
 >You didn’t do that, right?</quote
-> ile eşleşmez</para>
+> ile eşleşmez.</para>
 
 </listitem>
 </varlistentry>
@@ -1187,7 +1187,7 @@ doğrudan uyumlu değildir.</synopsis>
 >\bin\b</userinput
 > ifadesi, <quote
 >He came in through the window</quote
-> dizisindeki <quote
+> dizgesindeki <quote
 >in</quote
 > ile eşleşir; ancak <quote
 >window</quote
@@ -1228,9 +1228,9 @@ doğrudan uyumlu değildir.</synopsis>
 > (pozitif ileri bakış)</term>
 <listitem
 ><para
->İleriye bakan bir sav, dizinin olası bir eşleşmeyi takip eden kısmına bakar. Olası eşleşmeyi takip eden metin savın <emphasis
+>İleriye bakan bir sav, dizgenin olası bir eşleşmeyi takip eden kısmına bakar. Olası eşleşmeyi takip eden metin savın <emphasis
 >DİZGİ</emphasis
->’siyle eşleşmezse pozitif bakış dizinin eşleşmesini engeller; ancak bununla eşleşen metin sonuçta içerilmez.</para>
+>’siyle eşleşmezse pozitif bakış dizgenin eşleşmesini engeller; ancak bununla eşleşen metin sonuçta içerilmez.</para>
 <para
 ><userinput
 >handy(?=\w)</userinput
@@ -1252,7 +1252,7 @@ doğrudan uyumlu değildir.</synopsis>
 
 <listitem
 ><para
->Negatif bakış, aranan dizinin aşağıdaki bölümünün <emphasis
+>Negatif bakış, aranan dizgenin aşağıdaki bölümünün <emphasis
 >DİZGİ</emphasis
 > ile eşleşmesi durumunda olası bir eşleşmenin onaylanmasını önler.</para>
 <para
@@ -1279,9 +1279,9 @@ doğrudan uyumlu değildir.</synopsis>
 > (pozitif geri bakış)</term>
 <listitem
 ><para
->Arkaya bakma, ileriye bakmayla aynı etkiye sahiptir; ancak geriye doğru çalışır. Geriye doğru bir bakış, dizinin olası bir eşleşmeden önceki kısmına bakar. Pozitif geriye bakış, yalnızca savın <emphasis
+>Arkaya bakma, ileriye bakmayla aynı etkiye sahiptir; ancak geriye doğru çalışır. Geriye doğru bir bakış, dizgenin olası bir eşleşmeden önceki kısmına bakar. Pozitif geriye bakış, yalnızca savın <emphasis
 >DİZGİ</emphasis
->’sinden önce geliyorsa bir diziyle eşleşir; ancak bununla eşleşen metin sonuçta içerilmez.</para>
+>’sinden önce geliyorsa bir dizgeyle eşleşir; ancak bununla eşleşen metin sonuçta içerilmez.</para>
 <para
 ><userinput
 >(?&lt;=cup)cake</userinput
@@ -1306,7 +1306,7 @@ doğrudan uyumlu değildir.</synopsis>
 > (negatif geri bakış)</term>
 <listitem
 ><para
->Negatif geriye bakış, aranan dizinin önceki kısmı <emphasis
+>Negatif geriye bakış, aranan dizgenin önceki kısmı <emphasis
 >DİZGİ</emphasis
 > ile eşleşmiyorsa olası bir eşleşmenin onaylanmasını önler.</para>
 <para
@@ -1316,7 +1316,7 @@ doğrudan uyumlu değildir.</synopsis>
 >=123</quote
 > ve <quote
 >-123</quote
-> dizilerindeki <quote
+> dizgelerindeki <quote
 >123</quote
 > ile eşleşir; ancak <quote
 >.123</quote

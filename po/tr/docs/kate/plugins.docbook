@@ -537,7 +537,7 @@
 ><userinput
 >Date:&lt;value&gt;</userinput
 >: Geçerli tarih (<ulink url="https://doc.qt.io/qt-5/qdate.html#toString"
->QDate biçim dizisi</ulink
+>QDate biçim dizgesi</ulink
 >)</para>
 <para
 ><userinput
@@ -551,7 +551,7 @@
 ><userinput
 >Time:&lt;value&gt;</userinput
 >: Geçerli zaman (<ulink url="https://doc.qt.io/qt-5/qtime.html#toString"
->QTime biçim dizisi</ulink
+>QTime biçim dizgesi</ulink
 >)</para>
 <para
 ><userinput
@@ -1206,7 +1206,7 @@
 ></term>
 <listitem
 ><para
->Bir hedef kümedeki ilk satırın ikinci sütunu, komutları derlemek ve çalıştırmak için kullanılan çalışma dizinini yapılandırmak için kullanılır. Proje eklentisi etkinleştirilirse çalışma dizini dizesi proje temel dizin yolu için yer tutucular da içerebilir: <guilabel
+>Bir hedef kümedeki ilk satırın ikinci sütunu, komutları derlemek ve çalıştırmak için kullanılan çalışma dizinini yapılandırmak için kullanılır. Proje eklentisi etkinleştirilirse çalışma dizini dizgesi, proje temel dizin yolu için yer tutucular da içerebilir: <guilabel
 >%B</guilabel
 > ve ad: <guilabel
 >%b</guilabel
@@ -1339,7 +1339,7 @@
 ></term>
 <listitem
 ><para
->Hedef seçim süzgeci, Hedef Ayarları sekmesine odaklanmıştır. Bir ad yazmak, yazılan diziyle eşleşmeyen hedefleri süzer. Hedef ağacında gezinmek için ok düğmelerini kullanmak da olanaklıdır. İstenen hedef seçildiğinde, <guilabel
+>Hedef seçim süzgeci, Hedef Ayarları sekmesine odaklanmıştır. Bir ad yazmak, yazılan dizgeyle eşleşmeyen hedefleri süzer. Hedef ağacında gezinmek için ok düğmelerini kullanmak da olanaklıdır. İstenen hedef seçildiğinde, <guilabel
 >Dönüş</guilabel
 > veya <guilabel
 >Giriş</guilabel
@@ -2312,7 +2312,7 @@ folder if possible.</para
 >*</userinput
 > kullanın.</para>
 <para
->Süzgeç girdisi, oturumlar arasında girilen son 10 süzgeci kaydeder. Birini kullanmak için girdinin sağındaki ok düğmesine basın ve istediğiniz süzgeç dizisini seçin. Kendiliğinden tamamlama ok düğmesinin solundaki <guibutton
+>Süzgeç girdisi, oturumlar arasında girilen son 10 süzgeci kaydeder. Birini kullanmak için girdinin sağındaki ok düğmesine basın ve istediğiniz süzgeç dizgesini seçin. Kendiliğinden tamamlama ok düğmesinin solundaki <guibutton
 >Metni temizle</guibutton
 > düğmesine basarak süzgeci devre dışı bırakabilirsiniz.</para>
 </listitem>
@@ -3294,10 +3294,10 @@ folder if possible.</para
 
 <screen
 >{
-    // bu ayrıca bir nesne dizilişi olabilir
+    // bu ayrıca bir nesne dizisi olabilir
     "exec": {
         "hostname": "foobar"
-        // komut da ayrıca bir dizi dizilişi olabilir
+        // komut da ayrıca bir dizge dizisi olabilir
         "prefix": "podman exec -i foobarcontainer",
         "mapRemoteRoot": true,
         "pathMappings": [
@@ -4591,7 +4591,7 @@ Projects Replicode run / stop-->
 >“highlightingModeRegex”, &kate; tarafından kullanılan vurgulama kipini sunucunun dil kimliğine eşlemek için kullanılır. Düzenli ifade verilmezse dil kimliğinin kendisi kullanılır. Bir “documentLanguageId” girişi false olarak ayarlanırsa belgeyi açarken sunucuya herhangi bir dil kimliği sağlanmaz. Bu, belge türünü belirlemede Kate kipine dayalı olarak yapmaktan daha hassas olan bazı sunucular için daha iyi sonuçlara sahip olabilir. </para>
 
 <para
->Yukarıdaki örnekte ana düşünce açıktır. Ek olarak, her sunucu girdi nesnesi, “initialize” yönteminin bir parçası olarak sunucuya iletilen bir “initializationOptions” girdisine de sahip olabilir. Varsa “workspace/didChangeConfiguration” bildirimi aracılığıyla sunucuya bir “settings” girdisi iletilir. “completionTriggerCharacters” veya “signatureTriggerCharacters” dizileri üyeleri “exclude” ve/veya “include” olan bir JSON nesnesi olarak belirtilebilir. Bunlar, sunucu tarafından sağlanan ilgili tetikleyici kümesine bazı karakterleri sırasıyla dışlamak veya eklemek için kullanılacaktır. </para>
+>Yukarıdaki örnekte ana düşünce açıktır. Ek olarak, her sunucu girdi nesnesi, “initialize” yönteminin bir parçası olarak sunucuya iletilen bir “initializationOptions” girdisine de sahip olabilir. Varsa “workspace/didChangeConfiguration” bildirimi aracılığıyla sunucuya bir “settings” girdisi iletilir. “completionTriggerCharacters” veya “signatureTriggerCharacters” dizge üyeleri “exclude” ve/veya “include” olan bir JSON nesnesi olarak belirtilebilir. Bunlar, sunucu tarafından sağlanan ilgili tetikleyici kümesine bazı karakterleri sırasıyla dışlamak veya eklemek için kullanılacaktır. </para>
 
 <para
 >Üzerine yazma veya birleştirmenin çeşitli aşamaları uygulanır; <itemizedlist>
@@ -4786,10 +4786,10 @@ exec myserver
 
 <screen
 >{
-    // bu ayrıca bir nesne dizilişi olabilir
+    // bu ayrıca bir nesne dizisi olabilir
     "exec": {
         "hostname": "foobar"
-        // komut da ayrıca bir dizi dizilişi olabilir
+        // komut da ayrıca bir dizge dizisi olabilir
         "prefix": "podman exec -i foobarcontainer",
         "mapRemoteRoot": true,
         "pathMappings": [
@@ -5829,7 +5829,7 @@ when finished.</para
 >}</userinput
 >, alan için varsayılan bir değer ayarlar. <replaceable
 >default</replaceable
-> bir &javascript; ifadesidir. Varsayılan değer olarak sabit bir dizi belirtmek için tırnak işaretleri (<userinput
+> bir &javascript; ifadesidir. Varsayılan değer olarak sabit bir dizge belirtmek için tırnak işaretleri (<userinput
 >${<replaceable
 >field_name</replaceable
 >=<replaceable
@@ -5870,7 +5870,7 @@ when finished.</para
 <para
 >Bu kod bir <userinput
 >dönüş</userinput
-> ifadesi içeriyorsa döndürülen dizi, geçerli imleç konumuna yerleştirilir. Ayrıca belgeyi doğrudan düzenlemek için <ulink url="help:/katepart/dev-scripting.html#dev-scripting-api"
+> ifadesi içeriyorsa döndürülen dizge, geçerli imleç konumuna yerleştirilir. Ayrıca belgeyi doğrudan düzenlemek için <ulink url="help:/katepart/dev-scripting.html#dev-scripting-api"
 >&kate; betik yazımı API’sini</ulink
 > de kullanabilirsiniz.</para>
 <para
@@ -7718,6 +7718,12 @@ VALUES ("<replaceable
 ><para
 >Perl — <command
 >perltidy</command
+></para
+></listitem>
+<listitem
+><para
+>Markdown — <command
+>prettier</command
 ></para
 ></listitem>
 

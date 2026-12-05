@@ -616,7 +616,7 @@
 >BLOK</guilabel
 > olduğunda, durum çubuğu <guilabel
 >[BLOK]</guilabel
-> dizisini içerir ve dikey seçimler yapabilirsiniz; &eg;, 9’dan 15’e kadar olan satırlarda 5’ten 10’a kadar olan sütunları seçebilirsiniz.</para>
+> dizgesini içerir ve dikey seçimler yapabilirsiniz; &eg;, 9’dan 15’e kadar olan satırlarda 5’ten 10’a kadar olan sütunları seçebilirsiniz.</para>
 </listitem>
 </varlistentry>
 
@@ -688,7 +688,7 @@
 <para
 >Bu, düzenleyici penceresinin altındaki artımlı arama çubuğunu açar. Çubuğun sol tarafında, çubuğu kapatmak için bir simgenin bulunduğu bir düğme ve ardından arama dizgisini girmek için küçük bir metin kutusu bulunur.</para>
 <para
->Arama dizginizin karakterlerini girmeye başladığınızda arama hemen başlar. Metinde bir eşleşme varsa bu vurgulanır ve giriş alanının arka plan rengi açık yeşile döner. Arama modeli metindeki herhangi bir diziyle eşleşmiyorsa bu durum giriş alanının açık kırmızı arka plan rengiyle gösterilir.</para>
+>Arama dizginizin karakterlerini girmeye başladığınızda arama hemen başlar. Metinde bir eşleşme varsa bu vurgulanır ve giriş alanının arka plan rengi açık yeşile döner. Arama modeli metindeki herhangi bir dizgeyle eşleşmiyorsa bu durum giriş alanının açık kırmızı arka plan rengiyle gösterilir.</para>
 <para
 >Belgedeki önceki veya sonraki eşleşmeye atlamak için <inlinemediaobject
 ><imageobject

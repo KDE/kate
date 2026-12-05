@@ -179,10 +179,10 @@
 
 <varlistentry>
 <term
->DİZİ</term>
+>DİZGE</term>
 <listitem
 ><para
->Boşluk içerdiğinde tek tırnak (') veya çift tırnak (") ile çevrelenen bir dizi.</para
+>Boşluk içerdiğinde tek tırnak (') veya çift tırnak (") ile çevrelenen bir dizge.</para
 ></listitem>
 </varlistentry>
 
@@ -446,7 +446,7 @@
 ><command
 >set-indent-mode</command
 ><arg choice="req"
->DİZİ ad</arg
+>DİZGE ad</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -480,7 +480,7 @@
 ><command
 >set-highlight</command
 ><arg choice="req"
->DİZİ vurgu</arg
+>DİZGE vurgu</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -516,7 +516,7 @@
 ><command
 >set-mode</command
 ><arg choice="req"
->DİZİ kip</arg
+>DİZGE kip</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -531,9 +531,9 @@
 ><command
 >nn[oremap]</command
 ><arg choice="req"
->DİZGİ özgün</arg
+>DİZGE özgün</arg
 > <arg choice="req"
->DİZİ eşlemlenen</arg
+>DİZGE eşlemlenen</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -642,9 +642,9 @@
 ><command
 >replace</command
 ><arg choice="req"
-> DİZİ dizgi</arg
+> DİZGE dizgi</arg
 > <arg choice="req"
->DİZİ değişim</arg
+>DİZGE değişim</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -713,7 +713,7 @@
 ></term>
 <listitem
 ><para
->Düzenli ifade araması yapın. Ayarlıysa N değiştirme dizisindeki yakalamaları temsil etmek üzere bir numara olması için <userinput
+>Düzenli ifade araması yapın. Ayarlıysa N değiştirme dizgesindeki yakalamaları temsil etmek üzere bir numara olması için <userinput
 >\N</userinput
 > kullanabilirsiniz.</para
 ></listitem>
@@ -764,7 +764,7 @@
 ><command
 >date</command
 ><arg choice="req"
->DİZİ biçim</arg
+>DİZGE biçim</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -773,7 +773,7 @@
 >biçim</userinput
 > veya yoksa <quote
 >yyyy‒MM‒dd hh:mm:ss</quote
-> biçimi ile bir tarih/zaman dizisi ekler. <userinput
+> biçimi ile bir tarih/zaman dizgesi ekler. <userinput
 >biçim</userinput
 > yorumlanırken aşağıdaki çeviriler kullanılır: <informaltable
 > <tgroup cols="2"
@@ -952,7 +952,7 @@
 ><command
 >char</command
 ><arg choice="req"
->DİZİ tanımlayıcı</arg
+>DİZGE tanımlayıcı</arg
 ></cmdsynopsis
 ></term>
 <listitem>
@@ -1015,7 +1015,7 @@
 >arama dizgisi</emphasis
 > ile eşleşen metin aranır ve bir eşleşme bulunduğunda metnin eşleşen kısmı, ikinci ve son eğik çizgi arasındaki ifadeyle değiştirilir. Arama dizgisindeki parantezler <emphasis
 >geriye başvurular</emphasis
-> oluşturur; yani komut, parantez içinde eşleşen dizinin hangi bölümünün anımsanacağını bilir; bu diziler, ilk parantez kümesi için <userinput
+> oluşturur; yani komut, parantez içinde eşleşen dizgenin hangi bölümünün anımsanacağını bilir; bu dizgeler, ilk parantez kümesi için <userinput
 >\1</userinput
 >, ikinci parantez kümesi için <userinput
 >\2</userinput
@@ -1274,7 +1274,7 @@
 ><command
 >join</command
 ><arg choice="opt"
->DİZİ ayırıcı</arg
+>DİZGE ayırıcı</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -1348,7 +1348,7 @@
 ><command
 >each</command
 ><arg choice="req"
->DİZİ betik</arg
+>DİZGE betik</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -1386,7 +1386,7 @@
 ><command
 >filter</command
 ><arg choice="req"
->DİZİ betik</arg
+>DİZGE betik</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -1424,7 +1424,7 @@
 ><command
 >map</command
 ><arg choice="req"
->DİZİ betik</arg
+>DİZGE betik</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -1511,7 +1511,7 @@
 ><command
 >grep</command
 > <arg choice="req"
->DİZİ dizgi</arg
+>DİZGE dizgi</arg
 > </cmdsynopsis
 ></term>
 <listitem
@@ -1528,7 +1528,7 @@
 ><command
 >find</command
 ><arg choice="req"
->DİZİ dizgi</arg
+>DİZGE dizgi</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -1591,7 +1591,7 @@
 ></term>
 <listitem
 ><para
->Düzenli ifade araması yapın. Ayarlıysa N değiştirme dizisindeki yakalamaları temsil etmek üzere bir numara olması için <userinput
+>Düzenli ifade araması yapın. Ayarlıysa N değiştirme dizgesindeki yakalamaları temsil etmek üzere bir numara olması için <userinput
 >\N</userinput
 > kullanabilirsiniz.</para
 ></listitem>
@@ -1630,7 +1630,7 @@
 ><command
 >ifind</command
 ><arg choice="req"
->DİZİ dizgi</arg
+>DİZGE dizgi</arg
 ></cmdsynopsis
 ></term>
 <listitem

@@ -534,7 +534,7 @@
 <para
 >Bu, düzenleyici penceresinin altındaki artımlı arama çubuğunu açar. Çubuğun sol tarafında, çubuğu kapatmak için bir simgenin bulunduğu bir düğme ve ardından arama dizgisini girmek için küçük bir metin kutusu bulunur.</para>
 <para
->Arama dizginizin karakterlerini girmeye başladığınızda arama hemen başlar. Metinde bir eşleşme varsa bu vurgulanır ve giriş alanının arka plan rengi açık yeşile döner. Arama dizgisi metindeki herhangi bir diziyle eşleşmiyorsa bu durum giriş alanının açık kırmızı arka plan rengiyle gösterilir.</para>
+>Arama dizginizin karakterlerini girmeye başladığınızda arama hemen başlar. Metinde bir eşleşme varsa bu vurgulanır ve giriş alanının arka plan rengi açık yeşile döner. Arama dizgisi metindeki herhangi bir dizgeyle eşleşmiyorsa bu durum giriş alanının açık kırmızı arka plan rengiyle gösterilir.</para>
 <para
 >Belgedeki önceki veya sonraki eşleşmeye atlamak için <inlinemediaobject
 ><imageobject
@@ -802,7 +802,7 @@
 >BLOK</guilabel
 > olduğunda, durum çubuğu <guilabel
 >[BLOK]</guilabel
-> dizisini gösterir ve dikey seçimler yapabilirsiniz; örneğin, 9’dan 15’e kadar olan satırlarda 5’ten 10’a kadar olan sütunları seçebilirsiniz.</para>
+> dizgesini gösterir ve dikey seçimler yapabilirsiniz; örneğin, 9’dan 15’e kadar olan satırlarda 5’ten 10’a kadar olan sütunları seçebilirsiniz.</para>
 </listitem>
 </varlistentry>
 
@@ -2114,7 +2114,7 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 ></term>
 <listitem
 ><para
->Seçili metni, seçimi kodlanmış metinle değiştirerek, bir &URL;’deki sorgu dizisinin parçası olarak kullanılabilecek şekilde kodlar. </para
+>Seçili metni, seçimi kodlanmış metinle değiştirerek, bir &URL;’deki sorgu dizgesinin parçası olarak kullanılabilecek şekilde kodlar. </para
 ></listitem>
 </varlistentry>
 
@@ -2133,7 +2133,7 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 ></term>
 <listitem
 ><para
->Bir &URL;’nin sorgu dizisinin bir kısmı seçilirse bu, onun kodunu çözer ve seçimi özgün ham metinle değiştirir. </para
+>Bir &URL;’nin sorgu dizgesinin bir kısmı seçilirse bu, onun kodunu çözer ve seçimi özgün ham metinle değiştirir. </para
 ></listitem>
 </varlistentry>
 

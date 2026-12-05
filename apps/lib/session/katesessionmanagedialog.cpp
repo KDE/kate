@@ -44,14 +44,15 @@ KateSessionManageDialog::KateSessionManageDialog(QWidget *parent)
         m_filterBox->setFocus(Qt::ShortcutFocusReason);
         m_filterBox->selectAll();
     });
-    m_filterBox->setPlaceholderText(i18nc("@info:placeholder", "Filter Sessions (%1)", QKeySequence(QKeySequence::Find).toString(QKeySequence::NativeText)));
+    m_filterBox->setPlaceholderText(
+        i18nc("@info:placeholder %1 is a keyboard shortcut", "Filter Sessions (%1)", QKeySequence(QKeySequence::Find).toString(QKeySequence::NativeText)));
 
-    m_newButton->setShortcut(QKeySequence::New);
+    new QShortcut(QKeySequence::New, this, m_newButton, &QPushButton::click);
     connect(m_newButton, &QPushButton::clicked, this, &KateSessionManageDialog::openNewSession);
 
     KGuiItem::assign(m_openButton, KStandardGuiItem::open());
     m_openButton->setDefault(true);
-    m_openButton->setShortcut(QKeySequence::Open);
+    new QShortcut(QKeySequence::Open, this, m_openButton, &QPushButton::click);
     connect(m_openButton, &QPushButton::clicked, this, &KateSessionManageDialog::openSession);
 
     connect(m_templateButton, &QPushButton::clicked, this, &KateSessionManageDialog::openSessionAsTemplate);
@@ -63,7 +64,7 @@ KateSessionManageDialog::KateSessionManageDialog(QWidget *parent)
     connect(m_deleteButton, &QPushButton::clicked, this, &KateSessionManageDialog::updateDeleteList);
 
     KGuiItem::assign(m_closeButton, KStandardGuiItem::close());
-    m_closeButton->setShortcut(QKeySequence::Close);
+    new QShortcut(QKeySequence::Close, this, m_closeButton, &QPushButton::click);
     connect(m_closeButton, &QPushButton::clicked, this, &KateSessionManageDialog::closeDialog);
 
     connect(KateApp::self()->sessionManager(), &KateSessionManager::sessionListChanged, this, &KateSessionManageDialog::updateSessionList);

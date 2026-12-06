@@ -54,7 +54,7 @@
 > komutları, düzenlediğiniz metnin biçimi izin veriyorsa seçime veya seçili metin yoksa geçerli satıra yorum imleyicileri eklemenize veya kaldırmanıza olanak tanır.</para>
 
 <para
->Yorumlamanın nasıl yapıldığına ilişkin kurallar sözdizim tanımlarında tanımlanmıştır, dolayısıyla sözdizim vurgulama kullanılmazsa yorum yapma/yorumları kaldırma olanaklı değildir. </para>
+>Yorumlamanın nasıl yapıldığına ilişkin kurallar söz dizimi tanımlarında tanımlanmıştır, dolayısıyla söz dizimi vurgulama kullanılmazsa yorum yapma/yorumları kaldırma olanaklı değildir. </para>
 
 <para
 >Bazı biçimler tek satırlı yorum imleyicilerini, bazıları çok satırlıları ve bazıları da her ikisini birden tanımlar. Çok satırlı imleyiciler kullanılamıyorsa son satırını tam olarak içermeyen bir seçimin yorumlanması olanaklı değildir.</para>
@@ -485,7 +485,7 @@
 ></term>
 <listitem
 ><para
->Belgenin sözdizim vurgulama sistemini ayarlar. Argüman, <menuchoice
+>Belgenin söz dizimi vurgulama sistemini ayarlar. Argüman, <menuchoice
 ><guimenu
 >Araçlar</guimenu
 ><guisubmenu
@@ -606,7 +606,7 @@
 ></term>
 <listitem
 ><para
->Seçimi veya seçili satırları veya geçerli satırı, belgenin sözdizim vurgulama tanımıyla tanımlandığı şekilde metin biçimine göre bir yorum haline getirmek için yorum imleyicileri ekler.</para
+>Seçimi veya seçili satırları veya geçerli satırı, belgenin söz dizimi vurgulama tanımıyla tanımlandığı şekilde metin biçimine göre bir yorum haline getirmek için yorum imleyicileri ekler.</para
 ></listitem>
 </varlistentry>
 
@@ -619,7 +619,7 @@
 ></term>
 <listitem
 ><para
->Belgenin sözdizim vurgulama tanımıyla tanımlanan metin biçimine göre seçimden veya seçili satırlardan veya geçerli satırdan yorum imleyicilerini kaldırır.</para
+>Belgenin söz dizimi vurgulama tanımıyla tanımlanan metin biçimine göre seçimden veya seçili satırlardan veya geçerli satırdan yorum imleyicilerini kaldırır.</para
 ></listitem>
 </varlistentry>
 
@@ -1909,7 +1909,7 @@
 >Kod Katlamayı Kullanmak</title>
 
 <para
->Kod katlama, bir belgenin bölümlerini düzenleyicide gizlemenize olanak tanıyarak büyük belgelere genel bakışı kolaylaştırır. &kappname;’de katlanabilir bölgeler, sözdizim vurgulama tanımlarında tanımlanan kurallar kullanılarak hesaplanır ve bu nedenle yalnızca bazı biçimlerde kullanılabilir — tipik olarak program kaynak kodu, XML işaretlemesi ve benzeri. Kod katlamayı destekleyen çoğu vurgu tanımı, genellikle <userinput
+>Kod katlama, bir belgenin bölümlerini düzenleyicide gizlemenize olanak tanıyarak büyük belgelere genel bakışı kolaylaştırır. &kappname;’de katlanabilir bölgeler, söz dizimi vurgulama tanımlarında tanımlanan kurallar kullanılarak hesaplanır ve bu nedenle yalnızca bazı biçimlerde kullanılabilir — tipik olarak program kaynak kodu, XML işaretlemesi ve benzeri. Kod katlamayı destekleyen çoğu vurgu tanımı, genellikle <userinput
 >BEGIN</userinput
 > ve <userinput
 >END</userinput

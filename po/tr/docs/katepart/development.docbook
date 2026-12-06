@@ -4441,7 +4441,7 @@ function indent(line, indentWidth, ch)
 >: &gt;=0 sayıları, boşluk türünden girintileme derinliğini belirtir</para
 ></listitem
 ></itemizedlist
->Alternatif olarak, iki ögeli bir diziliş döndürülebilir:<itemizedlist
+>Alternatif olarak, iki ögeli bir dizi döndürülebilir:<itemizedlist
 ><listitem
 ><para
 ><literal

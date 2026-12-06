@@ -106,7 +106,7 @@
 <para
 >Ayrıca &kate;, &kwrite; adı altında çeşitli uygulamalar için bir düzenleyici de sağlamaktadır.</para>
 <para
->&kate;’in özellikleri arasında; C, C++, &HTML; ve bash betikleri de bulunan uzun bir dil listesi için yapılandırılabilir sözdizim vurgulaması, proje oluşturma ve sürdürme yeteneği, çoklu belge arayüzü (<acronym
+>&kate;’in özellikleri arasında; C, C++, &HTML; ve bash betikleri de bulunan uzun bir dil listesi için yapılandırılabilir söz dizimi vurgulaması, proje oluşturma ve sürdürme yeteneği, çoklu belge arayüzü (<acronym
 >MDI</acronym
 >) ve kendi içinde yerleşik bir uçbirim öykünücüsü bulunur. </para>
 

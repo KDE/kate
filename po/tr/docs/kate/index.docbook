@@ -154,7 +154,7 @@
 >Giriş</title>
 
 <para
->&kate; uygulamasına hoş geldiniz. &kate;, &kde; için geliştiricilere yönelik metin düzenleyicisidir. &kate; içerisinde yapılandırılabilecek özelliklerin bazıları şunlardır: C ve C++ dillerinden &HTML; ve bash betiklerine kadar sözdizim vurgulaması, proje oluşturma ve geliştirme, çoklu belge arayüzü (<acronym
+>&kate; uygulamasına hoş geldiniz. &kate;, &kde; için geliştiricilere yönelik metin düzenleyicisidir. &kate; içerisinde yapılandırılabilecek özelliklerin bazıları şunlardır: C ve C++ dillerinden &HTML; ve bash betiklerine kadar söz dizimi vurgulaması, proje oluşturma ve geliştirme, çoklu belge arayüzü (<acronym
 >MDI</acronym
 >) ve içsel uçbirim öykünücüsüdür. </para>
 
@@ -235,7 +235,7 @@
 >&Anders.Lund; &Anders.Lund.mail;</term>
 <listitem
 ><para
->Çekirdek Geliştirici, Perl sözdizim vurgulaması, belgelendirme</para
+>Çekirdek Geliştirici, Perl söz dizimi vurgulaması, belgelendirme</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -243,7 +243,7 @@
 >&Joseph.Wenninger; &Joseph.Wenninger.mail;</term>
 <listitem
 ><para
->Çekirdek Geliştirici, sözdizim vurgulaması</para
+>Çekirdek Geliştirici, söz dizimi vurgulaması</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -347,7 +347,7 @@
 ></term>
 <listitem
 ><para
->&kwrite; &XML; sözdizim renklendirmesi desteği</para
+>&kwrite; &XML; söz dizimi renklendirmesi desteği</para
 ></listitem>
 </varlistentry>
 <varlistentry>

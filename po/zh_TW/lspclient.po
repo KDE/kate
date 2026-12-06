@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 01:17+0000\n"
+"POT-Creation-Date: 2026-12-06 01:12+0000\n"
 "PO-Revision-Date: 2026-01-02 08:03+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -446,13 +446,13 @@ msgstr "無法解析「%1」伺服器設定：%2"
 msgid "Failed to read server configuration: %1"
 msgstr "無法讀取伺服器設定：%1"
 
-#: lspclientsymbolhighlighter.cpp:30
+#: lspclientsymbolhighlighter.cpp:33
 #, kde-format
 msgctxt "@action"
 msgid "Go to next symbol highlight"
 msgstr "前往下一個符號突顯"
 
-#: lspclientsymbolhighlighter.cpp:32
+#: lspclientsymbolhighlighter.cpp:35
 #, kde-format
 msgctxt "@action"
 msgid "Go to previous symbol highlight"

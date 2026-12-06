@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 01:17+0000\n"
+"POT-Creation-Date: 2026-12-06 01:12+0000\n"
 "PO-Revision-Date: 2026-03-04 12:36+0000\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -444,13 +444,13 @@ msgstr "Parcurgerea configurației „%1” a serverului a eșuat: %2"
 msgid "Failed to read server configuration: %1"
 msgstr "Citirea configurației serverului a eșuat: %1"
 
-#: lspclientsymbolhighlighter.cpp:30
+#: lspclientsymbolhighlighter.cpp:33
 #, kde-format
 msgctxt "@action"
 msgid "Go to next symbol highlight"
 msgstr "Mergi la următorul simbol evidențiat"
 
-#: lspclientsymbolhighlighter.cpp:32
+#: lspclientsymbolhighlighter.cpp:35
 #, kde-format
 msgctxt "@action"
 msgid "Go to previous symbol highlight"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 01:17+0000\n"
+"POT-Creation-Date: 2026-12-06 01:12+0000\n"
 "PO-Revision-Date: 2023-01-08 08:44+0100\n"
 "Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>\n"
 "Language-Team: Vietnamese <kde-l10n-vi@kde.org>\n"
@@ -450,13 +450,13 @@ msgstr "Phân tách cấu hình trình chủ '%1' thất bại: %2"
 msgid "Failed to read server configuration: %1"
 msgstr "Đọc cấu hình trình chủ thất bại: %1"
 
-#: lspclientsymbolhighlighter.cpp:30
+#: lspclientsymbolhighlighter.cpp:33
 #, kde-format
 msgctxt "@action"
 msgid "Go to next symbol highlight"
 msgstr ""
 
-#: lspclientsymbolhighlighter.cpp:32
+#: lspclientsymbolhighlighter.cpp:35
 #, kde-format
 msgctxt "@action"
 msgid "Go to previous symbol highlight"

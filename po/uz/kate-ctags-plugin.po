@@ -1,0 +1,463 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kate-ctags-plugin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-07 00:47+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: CTagsGlobalConfig.ui:9
+#, kde-format
+msgid "Session-global index targets"
+msgstr "Seans böyiça umumiy indekslaş nişonlari"
+
+#. i18n: ectx: property (text), widget (QPushButton, addButton)
+#: CTagsGlobalConfig.ui:33 kate_ctags.ui:119
+#, kde-format
+msgid "Add"
+msgstr "Qöşiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, delButton)
+#: CTagsGlobalConfig.ui:40 kate_ctags.ui:126
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, updateDB)
+#: CTagsGlobalConfig.ui:54
+#, kde-format
+msgid "Update"
+msgstr "Yangilaş"
+
+#. i18n: ectx: property (text), widget (QLabel, cmdLabel)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: CTagsGlobalConfig.ui:66 kate_ctags.ui:182
+#, kde-format
+msgid "CTags command"
+msgstr "CTags buyruği"
+
+#: ctagskinds.cpp:24
+msgctxt "Tag Type"
+msgid "define"
+msgstr "taʼrif (define)"
+
+#: ctagskinds.cpp:25 ctagskinds.cpp:67
+msgctxt "Tag Type"
+msgid "label"
+msgstr "yorliq"
+
+#: ctagskinds.cpp:26 ctagskinds.cpp:40 ctagskinds.cpp:86
+msgctxt "Tag Type"
+msgid "macro"
+msgstr "makros"
+
+#: ctagskinds.cpp:29 ctagskinds.cpp:31 ctagskinds.cpp:42 ctagskinds.cpp:64
+#: ctagskinds.cpp:84 ctagskinds.cpp:88 ctagskinds.cpp:92 ctagskinds.cpp:94
+#: ctagskinds.cpp:99 ctagskinds.cpp:103 ctagskinds.cpp:105 ctagskinds.cpp:107
+#: ctagskinds.cpp:111
+msgctxt "Tag Type"
+msgid "function"
+msgstr "funksiya"
+
+#: ctagskinds.cpp:29 ctagskinds.cpp:72 ctagskinds.cpp:90 ctagskinds.cpp:96
+msgctxt "Tag Type"
+msgid "subroutine"
+msgstr "qism-dastur"
+
+#: ctagskinds.cpp:33
+msgctxt "Tag Type"
+msgid "fragment definition"
+msgstr "fragment taʼrifi"
+
+#: ctagskinds.cpp:34
+msgctxt "Tag Type"
+msgid "any pattern"
+msgstr "har qanday namuna"
+
+#: ctagskinds.cpp:35
+msgctxt "Tag Type"
+msgid "slot"
+msgstr "slot"
+
+#: ctagskinds.cpp:36
+msgctxt "Tag Type"
+msgid "pattern"
+msgstr "namuna"
+
+#: ctagskinds.cpp:39 ctagskinds.cpp:56 ctagskinds.cpp:77 ctagskinds.cpp:92
+#: ctagskinds.cpp:94 ctagskinds.cpp:98
+msgctxt "Tag Type"
+msgid "class"
+msgstr "sinf"
+
+#: ctagskinds.cpp:41
+msgctxt "Tag Type"
+msgid "enumerator"
+msgstr "sanovçi"
+
+#: ctagskinds.cpp:43
+msgctxt "Tag Type"
+msgid "enumeration"
+msgstr "sanaş (enum)"
+
+#: ctagskinds.cpp:44
+msgctxt "Tag Type"
+msgid "member"
+msgstr "aʼzo"
+
+#: ctagskinds.cpp:45 ctagskinds.cpp:107
+msgctxt "Tag Type"
+msgid "namespace"
+msgstr "nomlar fazosi"
+
+#: ctagskinds.cpp:46
+msgctxt "Tag Type"
+msgid "prototype"
+msgstr "prototip"
+
+#: ctagskinds.cpp:47
+msgctxt "Tag Type"
+msgid "struct"
+msgstr "tuzilma (struct)"
+
+#: ctagskinds.cpp:48
+msgctxt "Tag Type"
+msgid "typedef"
+msgstr "typedef"
+
+#: ctagskinds.cpp:49
+msgctxt "Tag Type"
+msgid "union"
+msgstr "birlaşma (union)"
+
+#: ctagskinds.cpp:50 ctagskinds.cpp:74
+msgctxt "Tag Type"
+msgid "variable"
+msgstr "Karib orollari"
+
+#: ctagskinds.cpp:51
+msgctxt "Tag Type"
+msgid "external variable"
+msgstr "taşqi özgaruvçi"
+
+#: ctagskinds.cpp:54
+msgctxt "Tag Type"
+msgid "paragraph"
+msgstr "paragraf"
+
+#: ctagskinds.cpp:57
+msgctxt "Tag Type"
+msgid "feature"
+msgstr "xususiyat"
+
+#: ctagskinds.cpp:58
+msgctxt "Tag Type"
+msgid "local entity"
+msgstr "mahalliy mohiyat"
+
+#: ctagskinds.cpp:61
+msgctxt "Tag Type"
+msgid "block"
+msgstr "blok"
+
+#: ctagskinds.cpp:62
+msgctxt "Tag Type"
+msgid "common"
+msgstr "umumiy"
+
+#: ctagskinds.cpp:63
+msgctxt "Tag Type"
+msgid "entry"
+msgstr "yozuv"
+
+#: ctagskinds.cpp:65 ctagskinds.cpp:79
+msgctxt "Tag Type"
+msgid "interface"
+msgstr "interfeys"
+
+#: ctagskinds.cpp:66
+msgctxt "Tag Type"
+msgid "type component"
+msgstr "tur komponenti"
+
+#: ctagskinds.cpp:68
+msgctxt "Tag Type"
+msgid "local"
+msgstr "mahalliy"
+
+#: ctagskinds.cpp:69
+msgctxt "Tag Type"
+msgid "module"
+msgstr "modul"
+
+#: ctagskinds.cpp:70
+msgctxt "Tag Type"
+msgid "namelist"
+msgstr "nomlar röyxati"
+
+#: ctagskinds.cpp:71
+msgctxt "Tag Type"
+msgid "program"
+msgstr "dastur"
+
+#: ctagskinds.cpp:73
+msgctxt "Tag Type"
+msgid "type"
+msgstr "Turi"
+
+#: ctagskinds.cpp:78
+msgctxt "Tag Type"
+msgid "field"
+msgstr "maydon"
+
+#: ctagskinds.cpp:80
+msgctxt "Tag Type"
+msgid "method"
+msgstr "usul (metod)"
+
+#: ctagskinds.cpp:81
+msgctxt "Tag Type"
+msgid "package"
+msgstr "paket"
+
+#: ctagskinds.cpp:88 ctagskinds.cpp:109
+msgctxt "Tag Type"
+msgid "procedure"
+msgstr "Davom etiş"
+
+#: ctagskinds.cpp:100
+msgctxt "Tag Type"
+msgid "mixin"
+msgstr "mixin"
+
+#: ctagskinds.cpp:103
+msgctxt "Tag Type"
+msgid "set"
+msgstr "töplam"
+
+#: gotosymbolmodel.cpp:67
+#, kde-format
+msgid "CTags executable not found."
+msgstr "CTags bajariluvçi fayli topilmadi."
+
+#: gotosymbolmodel.cpp:80
+#, kde-format
+msgid "CTags executable failed to execute."
+msgstr "CTags bajariluvçi faylini işga tuşirib bölmadi."
+
+#: gotosymbolmodel.cpp:148
+#, kde-format
+msgid "CTags was unable to parse this file."
+msgstr "CTags uşbu faylni tahlil qila olmadi."
+
+#: gotosymbolwidget.cpp:252
+#, kde-format
+msgid ""
+"Tags file not found. Please generate one manually or using the CTags plugin"
+msgstr ""
+"Teglar fayli topilmadi. Iltimos, uni qölda yoki CTags plagini orqali yarating"
+
+#: gotosymbolwidget.cpp:321
+#, kde-format
+msgid "File for '%1' not found."
+msgstr "'%1' uçun fayl topilmadi."
+
+#. i18n: ectx: attribute (title), widget (QWidget, widget)
+#: kate_ctags.ui:36
+#, kde-format
+msgid "Lookup"
+msgstr "Qidiriş (Lookup)"
+
+#. i18n: ectx: property (text), widget (QPushButton, updateButton)
+#. i18n: ectx: property (text), widget (QPushButton, updateButton2)
+#: kate_ctags.ui:61 kate_ctags.ui:146
+#, kde-format
+msgid "Update Index"
+msgstr "Indeksni yangilaş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, tagTreeWidget)
+#: kate_ctags.ui:75
+#, kde-format
+msgid "Tag"
+msgstr "Teg"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, tagTreeWidget)
+#: kate_ctags.ui:80
+#, kde-format
+msgid "Type"
+msgstr "Turi"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, tagTreeWidget)
+#: kate_ctags.ui:85
+#, kde-format
+msgid "File"
+msgstr "Fayl"
+
+#. i18n: ectx: attribute (title), widget (QWidget, targets)
+#: kate_ctags.ui:94
+#, kde-format
+msgid "Index Targets"
+msgstr "Indekslaş nişonlari"
+
+#. i18n: ectx: attribute (title), widget (QWidget, database)
+#: kate_ctags.ui:154
+#, kde-format
+msgid "Database"
+msgstr "Maʼlumot bazasi"
+
+#. i18n: ectx: property (text), widget (QLabel, fileLabel)
+#: kate_ctags.ui:172
+#, kde-format
+msgid "CTags database file"
+msgstr "CTags maʼlumotlar bazasi fayli"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, resetCMD)
+#: kate_ctags.ui:215
+#, kde-format
+msgid "Revert to the default command"
+msgstr "Standart buyruqqa qaytariş"
+
+#. i18n: ectx: property (text), widget (QToolButton, resetCMD)
+#: kate_ctags.ui:218
+#, kde-format
+msgid "..."
+msgstr "Tanlaş"
+
+#: kate_ctags_plugin.cpp:75 kate_ctags_view.cpp:117
+#, kde-format
+msgid "Add a directory to index."
+msgstr "Indekslaş uçun jild qöşiş."
+
+#: kate_ctags_plugin.cpp:78 kate_ctags_view.cpp:120
+#, kde-format
+msgid "Remove a directory."
+msgstr "Jildni olib taşlaş."
+
+#: kate_ctags_plugin.cpp:81
+#, kde-format
+msgid "(Re-)generate the common CTags database."
+msgstr "Umumiy CTags maʼlumotlar bazasini (qayta) yaratiş."
+
+#: kate_ctags_plugin.cpp:99 kate_ctags_view.cpp:54 kate_ctags_view.cpp:61
+#: kate_ctags_view.cpp:104 kate_ctags_view.cpp:142 kate_ctags_view.cpp:550
+#: kate_ctags_view.cpp:563 kate_ctags_view.cpp:576 kate_ctags_view.cpp:580
+#, kde-format
+msgid "CTags"
+msgstr "CTags"
+
+#: kate_ctags_plugin.cpp:105
+#, kde-format
+msgid "CTags Settings"
+msgstr "CTags sozlamalari"
+
+#: kate_ctags_plugin.cpp:228 kate_ctags_view.cpp:561
+#, kde-format
+msgid "Failed to run. Error: %1, exit code: %2"
+msgstr "Bajarib bölmadi. Xato: %1, çiqiş kodi: %2"
+
+#: kate_ctags_plugin.cpp:239
+#, kde-format
+msgid "The CTags executable crashed."
+msgstr "CTags bajariluvçi fayli halokatga uçradi."
+
+#: kate_ctags_plugin.cpp:241
+#, kde-format
+msgid "The CTags command exited with code %1"
+msgstr "CTags buyruği %1 kodi bilan çiqdi"
+
+#: kate_ctags_view.cpp:65
+#, kde-format
+msgid "Jump back one step"
+msgstr "Bir qadam orqaga sakraş"
+
+#: kate_ctags_view.cpp:69
+#, kde-format
+msgid "Go to Declaration"
+msgstr "Deklaratsiyaga ötiş"
+
+#: kate_ctags_view.cpp:73
+#, kde-format
+msgid "Go to Definition"
+msgstr "Taʼrifga (definition) ötiş"
+
+#: kate_ctags_view.cpp:77
+#, kde-format
+msgid "Lookup Current Text"
+msgstr "Joriy matnni qidiriş"
+
+#: kate_ctags_view.cpp:81
+#, kde-format
+msgid "Configure ..."
+msgstr "Sozlaş ..."
+
+#: kate_ctags_view.cpp:96
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure CTags Plugin"
+msgstr "CTags plaginini sozlaş"
+
+#: kate_ctags_view.cpp:107 kate_ctags_view.cpp:196
+#, kde-format
+msgid "Go to Declaration: %1"
+msgstr "Deklaratsiyaga ötiş: %1"
+
+#: kate_ctags_view.cpp:108 kate_ctags_view.cpp:197
+#, kde-format
+msgid "Go to Definition: %1"
+msgstr "Taʼrifga ötiş: %1"
+
+#: kate_ctags_view.cpp:109 kate_ctags_view.cpp:198
+#, kde-format
+msgid "Lookup: %1"
+msgstr "Qidiriş: %1"
+
+#: kate_ctags_view.cpp:123 kate_ctags_view.cpp:126
+#, kde-format
+msgid "(Re-)generate the session specific CTags database."
+msgstr "Seansga xos CTags maʼlumotlar bazasini (qayta) yaratiş."
+
+#: kate_ctags_view.cpp:131
+#, kde-format
+msgid "Select new or existing database file."
+msgstr "Yangi yoki mavjud maʼlumotlar bazasi faylini tanlang."
+
+#: kate_ctags_view.cpp:147
+#, kde-format
+msgid "Go To Local Symbol"
+msgstr "Mahalliy belgiga ötiş"
+
+#: kate_ctags_view.cpp:152
+#, kde-format
+msgid "Go To Global Symbol"
+msgstr "Global belgiga ötiş"
+
+#: kate_ctags_view.cpp:325 kate_ctags_view.cpp:358
+#, kde-format
+msgid "No hits found"
+msgstr "Mosliklar topilmadi"
+
+#: kate_ctags_view.cpp:550
+#, kde-format
+msgid "No folders or files to index"
+msgstr "Indekslaş uçun jild yoki fayllar yöq"
+
+#: kate_ctags_view.cpp:576
+#, kde-format
+msgid "The CTags executable crashed"
+msgstr "CTags bajariluvçi fayli halokatga uçradi"
+
+#: kate_ctags_view.cpp:578
+#, kde-format
+msgid "The CTags program exited with code %2: %1"
+msgstr "CTags dasturi %2 kodi bilan çiqdi: %1"

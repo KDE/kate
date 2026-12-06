@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 01:17+0000\n"
+"POT-Creation-Date: 2026-12-06 01:12+0000\n"
 "PO-Revision-Date: 2026-02-19 15:25+0000\n"
 "Last-Translator: charlotte <altronic25@protonmail.com>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -443,13 +443,13 @@ msgstr "Theip ar chumraíocht an fhreastalaí '%1' a pharsáil: %2"
 msgid "Failed to read server configuration: %1"
 msgstr "Theip ar chumraíocht an fhreastalaí a léamh: %1"
 
-#: lspclientsymbolhighlighter.cpp:30
+#: lspclientsymbolhighlighter.cpp:33
 #, kde-format
 msgctxt "@action"
 msgid "Go to next symbol highlight"
 msgstr "Téigh go dtí an chéad aibhsiú siombaile eile"
 
-#: lspclientsymbolhighlighter.cpp:32
+#: lspclientsymbolhighlighter.cpp:35
 #, kde-format
 msgctxt "@action"
 msgid "Go to previous symbol highlight"

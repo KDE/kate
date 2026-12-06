@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lspclient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 01:17+0000\n"
+"POT-Creation-Date: 2026-12-06 01:12+0000\n"
 "PO-Revision-Date: 2023-02-05 17:53+0100\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
 "Language-Team: Slovak <opensuse-translation@opensuse.org>\n"
@@ -446,13 +446,13 @@ msgstr "Nepodarilo sa spracovať nastavenia serveru '%1': %2"
 msgid "Failed to read server configuration: %1"
 msgstr "Nepodarilo sa prečítať nastavenia serveru: %1"
 
-#: lspclientsymbolhighlighter.cpp:30
+#: lspclientsymbolhighlighter.cpp:33
 #, kde-format
 msgctxt "@action"
 msgid "Go to next symbol highlight"
 msgstr "Prejsť na ďalšie zvýraznenie symbolu"
 
-#: lspclientsymbolhighlighter.cpp:32
+#: lspclientsymbolhighlighter.cpp:35
 #, kde-format
 msgctxt "@action"
 msgid "Go to previous symbol highlight"

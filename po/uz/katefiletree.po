@@ -1,0 +1,441 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: katefiletree\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: katefiletree.cpp:301 katefiletreeconfigpage.cpp:154
+#: katefiletreeplugin.cpp:138 katefiletreeplugin.cpp:145
+#, kde-format
+msgid "Documents"
+msgstr "Hujjatlar"
+
+#: katefiletree.cpp:305
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open With"
+msgstr "Bilan oçiş"
+
+#: katefiletree.cpp:306
+#, kde-format
+msgid "Open..."
+msgstr "Oçiş..."
+
+#: katefiletree.cpp:307
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Location"
+msgstr "Manzilni nusxalaş"
+
+#: katefiletree.cpp:308
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Rename..."
+msgstr "Nomini özgartiriş..."
+
+#: katefiletree.cpp:309
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: katefiletree.cpp:310
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reloa&d"
+msgstr "&Qaytadan yuklaş"
+
+#: katefiletree.cpp:311
+#, kde-format
+msgid "Show Git History"
+msgstr "Git tarixini körsatiş"
+
+#: katefiletree.cpp:312
+#, kde-format
+msgid "Pin/Unpin Document"
+msgstr "Hujjatni qadaş/boşatiş"
+
+#: katefiletree.cpp:313
+#, kde-format
+msgid "External Tools"
+msgstr "Taşqi vositalar"
+
+#: katefiletree.cpp:314
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Containing Folder"
+msgstr "Saqlovçi jildni oçiş"
+
+#: katefiletree.cpp:315
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close"
+msgstr "Yopiş"
+
+#: katefiletree.cpp:316
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close Other"
+msgstr "Boşqasini yopiş"
+
+#: katefiletree.cpp:317
+#, kde-format
+msgid "Print"
+msgstr "Çop etiş"
+
+#: katefiletree.cpp:318
+#, kde-format
+msgid "Print Preview"
+msgstr "Çop etişdan oldin köriş"
+
+#: katefiletree.cpp:319
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Expand Recursively"
+msgstr "Rekursiv yoyiş"
+
+#: katefiletree.cpp:320
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Collapse Recursively"
+msgstr "Rekursiv yiğiş"
+
+#: katefiletree.cpp:321
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "View Mode"
+msgstr "Köriniş rejimi"
+
+#: katefiletree.cpp:322
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Sort By"
+msgstr "Saralaş"
+
+#: katefiletree.cpp:323
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Clear History"
+msgstr "Tarixni tozalaş"
+
+#: katefiletree.cpp:372
+#, kde-format
+msgid "Open File"
+msgstr "Faylni oçiş"
+
+#: katefiletree.cpp:379
+#, kde-format
+msgid "Reload selected document(s) from disk."
+msgstr "Tanlangan hujjat(lar)ni diskdan qayta yuklaş."
+
+#: katefiletree.cpp:380
+#, kde-format
+msgid "Close the current document."
+msgstr "Joriy hujjatni yopiş."
+
+#: katefiletree.cpp:382
+#, kde-format
+msgid "Expand the file list sub tree recursively."
+msgstr "Fayllar röyxati daraxtini rekursiv yoyiş."
+
+#: katefiletree.cpp:384
+#, kde-format
+msgid "Collapse the file list sub tree recursively."
+msgstr "Fayllar röyxati daraxtini rekursiv yiğiş."
+
+#: katefiletree.cpp:386
+#, kde-format
+msgid "Close other documents in this folder."
+msgstr "Uşbu jilddagi boşqa hujjatlarni yopiş."
+
+#: katefiletree.cpp:388
+#, kde-format
+msgid "Open the folder this file is located in."
+msgstr "Uşbu fayl joylaşgan jildni oçiş."
+
+#: katefiletree.cpp:389
+#, kde-format
+msgid "Copy path and filename to the clipboard."
+msgstr "Yöl va fayl nomini vaqtinçalik xotiraga nusxalaş."
+
+#: katefiletree.cpp:390
+#, kde-format
+msgid "Rename the selected file."
+msgstr "Tanlangan fayl nomini özgartiriş."
+
+#: katefiletree.cpp:391
+#, kde-format
+msgid "Close and delete selected file from storage."
+msgstr "Tanlangan faylni yopiş va xotiradan öçiriş."
+
+#: katefiletree.cpp:395
+#, kde-format
+msgid "Print selected document."
+msgstr "Tanlangan hujjatni çop etiş."
+
+#: katefiletree.cpp:399
+#, kde-format
+msgid "Show print preview of current document"
+msgstr "Joriy hujjatni bosib çiqariş."
+
+#: katefiletree.cpp:407
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Tree Mode"
+msgstr "Daraxt rejimi"
+
+#: katefiletree.cpp:408
+#, kde-format
+msgid "Set view style to Tree Mode"
+msgstr "Köriniş uslubini Daraxt rejimiga örnatiş"
+
+#: katefiletree.cpp:414
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "List Mode"
+msgstr "Röyxat rejimi"
+
+#: katefiletree.cpp:415
+#, kde-format
+msgid "Set view style to List Mode"
+msgstr "Köriniş uslubini Röyxat rejimiga örnatiş"
+
+#: katefiletree.cpp:422
+#, kde-format
+msgctxt "@action:inmenu sorting option"
+msgid "Document Name"
+msgstr "Hujjatning nomi"
+
+#: katefiletree.cpp:423
+#, kde-format
+msgid "Sort by Document Name"
+msgstr "Hujjatning nomi"
+
+#: katefiletree.cpp:428
+#, kde-format
+msgctxt "@action:inmenu sorting option"
+msgid "Document Path"
+msgstr "Hujjatlar röyxati"
+
+#: katefiletree.cpp:428
+#, kde-format
+msgid "Sort by Document Path"
+msgstr "Hujjat yöli böyiça saralaş"
+
+#: katefiletree.cpp:432
+#, kde-format
+msgctxt "@action:inmenu sorting option"
+msgid "Opening Order"
+msgstr "Oçiş tartibi"
+
+#: katefiletree.cpp:433
+#, kde-format
+msgid "Sort by Opening Order"
+msgstr "Oçiş tartibi"
+
+#: katefiletree.cpp:436 katefiletreeconfigpage.cpp:72
+#, kde-format
+msgid "Custom Sorting"
+msgstr "Maxsus saralaş"
+
+#: katefiletree.cpp:453
+#, kde-format
+msgid "Clear edit/view history."
+msgstr "Tahrirlaş/köriş tarixini tozalaş."
+
+#: katefiletree.cpp:487
+#, kde-format
+msgid "Unpin Document"
+msgstr "Hujjatni böşatiş"
+
+#: katefiletree.cpp:489
+#, kde-format
+msgid "Pin Document"
+msgstr "Hujjatni qadaş"
+
+#: katefiletreeconfigpage.cpp:43
+#, kde-format
+msgid "Background Shading"
+msgstr "Fonni soyalaş"
+
+#: katefiletreeconfigpage.cpp:50
+#, kde-format
+msgid "&Viewed documents' shade:"
+msgstr "&Körilgan hujjatlar soyasi:"
+
+#: katefiletreeconfigpage.cpp:56
+#, kde-format
+msgid "&Modified documents' shade:"
+msgstr "&Özgartirilgan hujjatlar soyasi:"
+
+#: katefiletreeconfigpage.cpp:64
+#, kde-format
+msgid "&Sort by:"
+msgstr "&Saralaş:"
+
+#: katefiletreeconfigpage.cpp:69
+#, kde-format
+msgid "Opening Order"
+msgstr "Oçiş tartibi"
+
+#: katefiletreeconfigpage.cpp:70
+#, kde-format
+msgid "Document Name"
+msgstr "Hujjatning nomi"
+
+#: katefiletreeconfigpage.cpp:71
+#, kde-format
+msgid "Url"
+msgstr "Url"
+
+#: katefiletreeconfigpage.cpp:77
+#, kde-format
+msgid "&View Mode:"
+msgstr "&Köriş rejimi:"
+
+#: katefiletreeconfigpage.cpp:82
+#, kde-format
+msgid "Tree View"
+msgstr "Daraxt körinişi"
+
+#: katefiletreeconfigpage.cpp:83
+#, kde-format
+msgid "List View"
+msgstr "Oy körinişi"
+
+#: katefiletreeconfigpage.cpp:88
+#, kde-format
+msgid "&Show Full Path"
+msgstr "&Töliq yölni körsatiş"
+
+#: katefiletreeconfigpage.cpp:93
+#, kde-format
+msgid "Show &Toolbar"
+msgstr "&Asboblar panelini körsatiş"
+
+#: katefiletreeconfigpage.cpp:96
+#, kde-format
+msgid "Show Close Button On Hovering"
+msgstr "Kursor keltirilganda yopiş tugmasini körsatiş"
+
+#: katefiletreeconfigpage.cpp:99
+#, kde-format
+msgid "Middle Click To Close Documents"
+msgstr "Hujjatlarni yopiş uçun siçqonçaning örta tugmasini bosing"
+
+#: katefiletreeconfigpage.cpp:105
+#, kde-format
+msgid ""
+"When background shading is enabled, documents that have been viewed or "
+"edited within the current session will have a shaded background. The most "
+"recent documents have the strongest shade."
+msgstr ""
+"Fonni soyalaş yoqilganda, joriy seansda körilgan yoki tahrirlangan hujjatlar "
+"soyali fonga ega böladi."
+
+#: katefiletreeconfigpage.cpp:108
+#, kde-format
+msgid "Set the color for shading viewed documents."
+msgstr "Körilgan hujjatlarni soyalaş rangini belgilaş."
+
+#: katefiletreeconfigpage.cpp:110
+#, kde-format
+msgid ""
+"Set the color for modified documents. This color is blended into the color "
+"for viewed files. The most recently edited documents get most of this color."
+msgstr "Özgartirilgan hujjatlar uçun rangni belgilaş."
+
+#: katefiletreeconfigpage.cpp:115
+#, kde-format
+msgid ""
+"When enabled, in tree mode, top level folders will show up with their full "
+"path rather than just the last folder name."
+msgstr ""
+"Yoqilganda, daraxt rejimida yuqori darajadagi jildlar töliq yöli bilan "
+"körsatiladi."
+
+#: katefiletreeconfigpage.cpp:118
+#, kde-format
+msgid ""
+"When enabled, a toolbar with actions like “Save” are displayed above the "
+"list of documents."
+msgstr ""
+"Yoqilganda, hujjatlar röyxati ustida “Saqlaş” kabi amallarga ega asboblar "
+"paneli körsatiladi."
+
+#: katefiletreeconfigpage.cpp:159
+#, kde-format
+msgid "Configure Documents"
+msgstr "Joriy hujjat"
+
+#: katefiletreemodel.cpp:498
+#, kde-format
+msgctxt ""
+"Open here is a description, i.e. 'list of widgets that are open' not a verb"
+msgid "Open Widgets"
+msgstr "Vidjetlarni oçiş"
+
+#: katefiletreemodel.cpp:649
+#, kde-format
+msgctxt "%1 is the full path"
+msgid ""
+"<p><b>%1</b></p><p>The document has been modified by another application.</p>"
+msgstr "<p><b>%1</b></p><p>Hujjat boşqa ilova tomonidan özgartirilgan.</p>"
+
+#: katefiletreeplugin.cpp:181
+#, kde-format
+msgid "Filter…"
+msgstr "Filtrlaş…"
+
+#: katefiletreeplugin.cpp:253
+#, kde-format
+msgid "Previous Document"
+msgstr "Oldingi hujjat"
+
+#: katefiletreeplugin.cpp:259
+#, kde-format
+msgid "Next Document"
+msgstr "Keyingi hujjat"
+
+#: katefiletreeplugin.cpp:265
+#, kde-format
+msgid "&Show Active Document"
+msgstr "&Faol hujjatni körsatiş"
+
+#: katefiletreeplugin.cpp:271
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#: katefiletreeplugin.cpp:272
+#, kde-format
+msgid "Save the current document"
+msgstr "Joriy hujjatni saqlaş"
+
+#: katefiletreeplugin.cpp:277
+#, kde-format
+msgid "Save As"
+msgstr "Boşqaça saqlaş"
+
+#: katefiletreeplugin.cpp:278
+#, kde-format
+msgid "Save the current document under a new name"
+msgstr "Joriy hujjatni yangi nom bilan saqlaş"
+
+#. i18n: ectx: Menu (go)
+#: ui.rc:7
+#, kde-format
+msgid "&Go"
+msgstr "&Ötiş"

@@ -1,0 +1,52 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: rbqlplugin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-07 00:47+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: RBQLPlugin.cpp:32
+#, kde-format
+msgid "RBQL"
+msgstr "RBQL"
+
+#: RBQLWidget.cpp:53
+#, kde-format
+msgid "Enter RBQL query"
+msgstr "RBQL sörovini kiriting"
+
+#: RBQLWidget.cpp:55
+#, kde-format
+msgid "Add new tab"
+msgstr "Yangi varaq qöşiş"
+
+#: RBQLWidget.cpp:57
+#, kde-format
+msgid "Execute query"
+msgstr "Sörovni bajariş"
+
+#: RBQLWidget.cpp:72
+#, kde-format
+msgid "File has header"
+msgstr "Faylda sarlavha bor"
+
+#: RBQLWidget.cpp:112
+#, kde-format
+msgid "Failed to get separator for current document. Not a CSV/TSV doc?"
+msgstr "Joriy hujjat uçun ajratuvçini olib bölmadi. CSV/TSV hujjati emasmi?"
+
+#: RBQLWidget.cpp:121
+#, kde-format
+msgid "Document is empty"
+msgstr "Hujjat böş"

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:06+0000\n"
-"PO-Revision-Date: 2026-11-25 15:19+0100\n"
+"POT-Creation-Date: 2026-12-06 01:12+0000\n"
+"PO-Revision-Date: 2026-12-05 06:29+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -1405,26 +1405,24 @@ msgstr ""
 "საჩვენებლად (LSP მინიშნებები, დიაგნოსტიკა)"
 
 #: lib/kateconfigdialog.cpp:442 lib/kateconfigdialog.cpp:444
-#, fuzzy, kde-format
-#| msgid "Context"
+#, kde-format
 msgid "Context Menus"
-msgstr "კონტექსტი"
+msgstr "კონტექსტური მენიუები"
 
 #: lib/kateconfigdialog.cpp:452
 #, kde-format
 msgid "Select which entries should be shown in the context menus:"
-msgstr ""
+msgstr "აირჩიეთ, რომელი პუნქტები უნდა გამოჩნდეს კონტექსტურ მენიუებში:"
 
 #: lib/kateconfigdialog.cpp:485
-#, fuzzy, kde-format
-#| msgid "&Edit"
+#, kde-format
 msgid "Editor"
-msgstr "&ჩასწორება"
+msgstr "რედაქტორი"
 
 #: lib/kateconfigdialog.cpp:499
 #, kde-format
 msgid "Open a document to configure the entries of this menu."
-msgstr ""
+msgstr "ამ მენიუს პუნქტების მოსარგებად გახსენით დოკუმენტი."
 
 #: lib/kateconfigdialog.cpp:547
 #, kde-format
@@ -2713,10 +2711,9 @@ msgid "Pin Document"
 msgstr "დოკუმენტის ამაგრება"
 
 #: lib/kateviewspace.cpp:1342
-#, fuzzy, kde-format
-#| msgid "&Tabs"
+#, kde-format
 msgid "Tab"
-msgstr "&ჩანართები"
+msgstr "ჩანართი"
 
 #: lib/kateviewspace.cpp:1348
 #, kde-format
@@ -2734,16 +2731,14 @@ msgid "Close All &Tabs"
 msgstr "ყველა ჩანართის და&ხურვა"
 
 #: lib/kateviewspace.cpp:1351
-#, fuzzy, kde-format
-#| msgid "&Reopen Latest Closed Document(s)"
+#, kde-format
 msgid "Reopen Latest Closed Document"
-msgstr "უკანასკნელი დახუ&რული დოკუმენტ(ებ)-ის თავიდან გახსნა"
+msgstr "უკანასკნელი დახურული დოკუმენტის თავიდან გახსნა"
 
 #: lib/kateviewspace.cpp:1352
-#, fuzzy, kde-format
-#| msgid "&Open"
+#, kde-format
 msgid "Open…"
-msgstr "&გახსნა"
+msgstr "გახსნა…"
 
 #: lib/kateviewspace.cpp:1353
 #, kde-format
@@ -2751,26 +2746,21 @@ msgid "D&etach Document"
 msgstr "&დოკუმენტის მოხსნა"
 
 #: lib/kateviewspace.cpp:1355
-#, fuzzy, kde-format
-#| msgid "Copy Filename"
+#, kde-format
 msgid "Copy File Name"
 msgstr "ფაილის სახელის კოპირება"
 
 #: lib/kateviewspace.cpp:1356
-#, fuzzy, kde-format
-#| msgid "&Open Containing Folder"
+#, kde-format
 msgid "Open Containing Folder"
-msgstr "შემცველი საქაღალდის &გახსნა"
+msgstr "შემცველი საქაღალდის გახსნა"
 
 #: lib/kateviewspace.cpp:1358
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Rename..."
+#, kde-format
 msgid "Rename…"
-msgstr "სახელის გადარქმევა..."
+msgstr "სახელის გადარქმევა…"
 
-#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
-#: lib/kateviewspace.cpp:1359 lib/session/katesessionmanagedialog.ui:161
+#: lib/kateviewspace.cpp:1359
 #, kde-format
 msgid "Delete"
 msgstr "წაშლა"
@@ -2786,10 +2776,9 @@ msgid "Compare with Active Document Using"
 msgstr "აქტიურ დოკუმენტთან შედარება გამოყენებით"
 
 #: lib/kateviewspace.cpp:1363
-#, fuzzy, kde-format
-#| msgid "Unpin Document"
+#, kde-format
 msgid "Pin/Unpin Document"
-msgstr "დოკუმენტის ჩამოხსნა"
+msgstr "დოკუმენტის ჩამოხსნა/ამაგრება"
 
 #: lib/ktexteditor_utils.cpp:254
 #, kde-format
@@ -2875,90 +2864,103 @@ msgstr "საქაღალდის სახელების დამთ�
 msgid "Project: %1"
 msgstr "პროექტი: %1"
 
-#: lib/session/katesessionmanagedialog.cpp:28
+#: lib/session/katesessionmanagedialog.cpp:29
 #, kde-format
 msgid "Manage Sessions"
 msgstr "სესიების მართვა"
 
-#: lib/session/katesessionmanagedialog.cpp:68
+#: lib/session/katesessionmanagedialog.cpp:48
+#, fuzzy, kde-format
+#| msgid "Filter Sessions"
+msgctxt "@info:placeholder %1 is a keyboard shortcut"
+msgid "Filter Sessions (%1)"
+msgstr "ფილტრის სესიები"
+
+#: lib/session/katesessionmanagedialog.cpp:78
 #, kde-format
 msgid "Session Chooser"
 msgstr "სესიის ამომრჩევი"
 
-#: lib/session/katesessionmanagedialog.cpp:151
-#, kde-format
-msgid "Restore"
+#: lib/session/katesessionmanagedialog.cpp:161
+#, fuzzy, kde-format
+#| msgid "Restore"
+msgid "Re&store"
 msgstr "აღდგენა"
 
-#: lib/session/katesessionmanagedialog.cpp:315
+#: lib/session/katesessionmanagedialog.cpp:325
 #, kde-format
 msgid "Session will be deleted on dialog close"
 msgstr "ფანჯრის დახურვისას სესია წაიშლება"
 
-#. i18n: ectx: property (placeholderText), widget (QLineEdit, m_filterBox)
-#: lib/session/katesessionmanagedialog.ui:30
-#, kde-format
-msgid "Filter Sessions"
-msgstr "ფილტრის სესიები"
-
 #. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
-#: lib/session/katesessionmanagedialog.ui:55
+#: lib/session/katesessionmanagedialog.ui:52
 #, kde-format
 msgid "Session Name"
 msgstr "სესიის სახელი"
 
 #. i18n: The number of open documents
 #. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
-#: lib/session/katesessionmanagedialog.ui:60
+#: lib/session/katesessionmanagedialog.ui:57
 #, kde-format
 msgid "Files"
 msgstr "ფაილები"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
-#: lib/session/katesessionmanagedialog.ui:68
+#: lib/session/katesessionmanagedialog.ui:65
 #, kde-format
 msgid "Last opened"
 msgstr "ბოლოს გახსნილი"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_openButton)
-#: lib/session/katesessionmanagedialog.ui:87
+#: lib/session/katesessionmanagedialog.ui:84
 #, kde-format
 msgid "&Open"
 msgstr "&გახსნა"
 
-#. i18n: ectx: property (text), widget (QPushButton, buttonNewSession)
 #. i18n: ectx: property (text), widget (QPushButton, m_newButton)
-#: lib/session/katesessionmanagedialog.ui:97 lib/welcomeview/welcomeview.ui:363
-#, kde-format
-msgid "New Session"
-msgstr "ახალი სესია"
+#: lib/session/katesessionmanagedialog.ui:94
+#, fuzzy, kde-format
+#| msgctxt "Menu entry Session->New Session"
+#| msgid "&New Session"
+msgid "&New Session"
+msgstr "&ახალი სესია"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_templateButton)
-#: lib/session/katesessionmanagedialog.ui:107
-#, kde-format
-msgid "Open as Template"
+#: lib/session/katesessionmanagedialog.ui:104
+#, fuzzy, kde-format
+#| msgid "Open as Template"
+msgid "Open as &Template"
 msgstr "გახსნა, როგორც შაბლონის"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_dontAskCheckBox)
-#: lib/session/katesessionmanagedialog.ui:114
-#, kde-format
-msgid "Don't ask again"
+#: lib/session/katesessionmanagedialog.ui:111
+#, fuzzy, kde-format
+#| msgid "Don't ask again"
+msgid "Don't &ask again"
 msgstr "აღარ მკითხო"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_copyButton)
-#: lib/session/katesessionmanagedialog.ui:134
-#, kde-format
-msgid "Duplicate..."
+#: lib/session/katesessionmanagedialog.ui:131
+#, fuzzy, kde-format
+#| msgid "Duplicate..."
+msgid "D&uplicate..."
 msgstr "დუბლირება..."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_renameButton)
-#: lib/session/katesessionmanagedialog.ui:141
+#: lib/session/katesessionmanagedialog.ui:138
 #, kde-format
 msgid "&Rename..."
 msgstr "&სახელის გადარქმევა..."
 
+#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
+#: lib/session/katesessionmanagedialog.ui:158
+#, fuzzy, kde-format
+#| msgid "Delete"
+msgid "&Delete"
+msgstr "წაშლა"
+
 #. i18n: ectx: property (text), widget (QPushButton, m_closeButton)
-#: lib/session/katesessionmanagedialog.ui:183
+#: lib/session/katesessionmanagedialog.ui:180
 #, kde-format
 msgid "Close"
 msgstr "დახურვა"
@@ -3278,6 +3280,12 @@ msgstr "სახელმძღვანელოს წაკითხვა"
 #, kde-format
 msgid "Saved Sessions"
 msgstr "შენახული სესიები"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonNewSession)
+#: lib/welcomeview/welcomeview.ui:363
+#, kde-format
+msgid "New Session"
+msgstr "ახალი სესია"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonManageSessions)
 #: lib/welcomeview/welcomeview.ui:389

@@ -3555,7 +3555,7 @@ folder if possible.</para
 </screen>
 
 <para
->Dosya içeriği, &JSON; sözdizimi ile yazılır. Proje adı <quote
+>Dosya içeriği, &JSON; söz dizimi ile yazılır. Proje adı <quote
 >Kate</quote
 >’dir ve içerdiği dosyalar &git; ile okunmalıdır. </para>
 
@@ -3681,13 +3681,13 @@ kate /klasöre/olan/yol
 >Yapı Eklentisi</link
 >’nde görünür. <code
 >"targets"</code
-> dizilişi belirtilmişse <code
+> dizisi belirtilmişse <code
 >"build"</code
 >, <code
 >"clean"</code
 > ve <code
 >"install"</code
-> yok sayılır. Dizilişteki her bir öge bir hedef belirtir. <code
+> yok sayılır. Dizideki her bir öge bir hedef belirtir. <code
 >"name"</code
 >, hedefin adıdır; <code
 >"build_cmd"</code
@@ -3992,7 +3992,7 @@ context menu Project->Lookup:xxx
 ></term>
 <listitem
 ><para
->Projeyle ilgili joker dizgileri içeren isteğe bağlı bir diziliş. Eğik çizgi içermeyen bir dizgi herhangi bir yol bileşeniyle eşleşir; bundan dolayı <literal
+>Projeyle ilgili joker dizgileri içeren isteğe bağlı bir dizi. Eğik çizgi içermeyen bir dizgi herhangi bir yol bileşeniyle eşleşir; bundan dolayı <literal
 >build</literal
 >, o adlı herhangi bir derinlikteki dizinleri veya dosyaları dışlar. Bir eğik çizgi içeren dizgiler, <literal
 >localRoot</literal
@@ -4578,7 +4578,7 @@ Projects Replicode run / stop-->
 </screen>
 
 <para
->“disabled” özniteliğini “true” olarak ayarlayarak bir sunucuyu etkin olarak devre dışı bırakabilirsiniz. Bu, varsayılan ayarlarla gönderilen sunucuların devre dışı bırakılmasına olanak tanır. Birden fazla sunucu belirtilirse önceliklerine ve adlarına göre başlatılacaklardır. En yüksek öncelik kazanacaktır; herhangi bir “priority” tam sayı özniteliği ayarlanmadıysa varsayılan öncelik 0’dır. “command” bir diziliş olacaktır ve ilk ögenin yürütülecek ikili dosya olduğu kabul edilecektir. İsteğe bağlı olarak, komut dizilişlerinden oluşan “fallbackCommands” (ve “fallbackCommandsDebug”) dizilişleri de belirtilebilir; birincil ikili dosya bulunamadığı takdirde, bu yedek komutlar sırasıyla denenir. Ayrıca, üst düzey bir “global” giriş (“server”ın yanında) da dikkate alınır (aşağıya bakınız). Belirtilen ikili dosya olağan şekilde aranır, ör. <literal
+>“disabled” özniteliğini “true” olarak ayarlayarak bir sunucuyu etkin olarak devre dışı bırakabilirsiniz. Bu, varsayılan ayarlarla gönderilen sunucuların devre dışı bırakılmasına olanak tanır. Birden fazla sunucu belirtilirse önceliklerine ve adlarına göre başlatılacaklardır. En yüksek öncelik kazanacaktır; herhangi bir “priority” tam sayı özniteliği ayarlanmadıysa varsayılan öncelik 0’dır. “command” bir dizi olacaktır ve ilk ögenin yürütülecek ikili dosya olduğu kabul edilecektir. İsteğe bağlı olarak, komut dizilerinden oluşan “fallbackCommands” (ve “fallbackCommandsDebug”) dizileri de belirtilebilir; birincil ikili dosya bulunamadığı takdirde, bu yedek komutlar sırasıyla denenir. Ayrıca, üst düzey bir “global” giriş (“server”ın yanında) da dikkate alınır (aşağıya bakınız). Belirtilen ikili dosya olağan şekilde aranır, ör. <literal
 >PATH</literal
 > kullanarak. Özel bir konuma kurulursa ikincisinin genişletilmesi gerekebilir. Veya alternatif olarak, olağan <literal
 >PATH</literal
@@ -4617,7 +4617,7 @@ Projects Replicode run / stop-->
 >projectBase</quote
 >’e görelidir (<link linkend="kate-application-plugin-projects"
 >Proje Eklentisi</link
-> tarafından belirlendiği üzere) varsa veya belgenin dizinine göre değilse. Belirtilmemişse ve “rootIndicationFileNames” dosya adı olarak bir dizilişse bu tür bir dosyayı içeren geçerli belgenin ana dizini seçilir. Alternatif olarak, “root” belirtilmemişse ve “rootIndicationFilePatterns” bir dosya dizgileri dizilişiyse geçerli belgenin dosya dizgisiyle eşleşen bir üst dizini seçilir. Son çare olarak ana dizin “root” olarak seçilir. Herhangi bir belge için ortaya çıkan “root”, ayrı bir örneğin gerekli olup olmadığını belirler. Eğer öyleyse “root” rootUri/rootPath olarak iletilir. </para>
+> tarafından belirlendiği üzere) varsa veya belgenin dizinine göre değilse. Belirtilmemişse ve “rootIndicationFileNames” dosya adı olarak bir diziyse bu tür bir dosyayı içeren geçerli belgenin ana dizini seçilir. Alternatif olarak, “root” belirtilmemişse ve “rootIndicationFilePatterns” bir dosya dizgileri dizisiyse geçerli belgenin dosya dizgisiyle eşleşen bir üst dizini seçilir. Son çare olarak ana dizin “root” olarak seçilir. Herhangi bir belge için ortaya çıkan “root”, ayrı bir örneğin gerekli olup olmadığını belirler. Eğer öyleyse “root” rootUri/rootPath olarak iletilir. </para>
 
 <para
 >Genel olarak, bir sunucu için o kadar da önemli olmadığından kökü belirtmeden bırakmanız önerilir (ancak sizin için aynı durum geçerli olmayabilir). Daha az sayıda sunucu örneği açıkça daha verimlidir ve aynı zamanda birçok ayrı örneğin görünümünden “daha geniş” bir görünüme sahiptirler. </para>
@@ -4739,7 +4739,7 @@ exec myserver
 </screen>
 
 <para
->Her (geçerli) kuralın rastgele bir adı vardır ve 2 veya 3 uzunluğunda bir dizilişle tanımlanır. Bunlar; (tam) dosya adıyla eşleşecek bir düzenli ifade, tanıyla (metin) eşleşecek bir düzenli ifade ve tanının geçerli olduğu metinle (kaynak kodu aralığı) eşleşen isteğe bağlı bir düzenli ifade. </para>
+>Her (geçerli) kuralın rastgele bir adı vardır ve 2 veya 3 uzunluğunda bir diziyle tanımlanır. Bunlar; (tam) dosya adıyla eşleşecek bir düzenli ifade, tanıyla (metin) eşleşecek bir düzenli ifade ve tanının geçerli olduğu metinle (kaynak kodu aralığı) eşleşen isteğe bağlı bir düzenli ifade. </para>
 
 <para
 >Yukarıdaki ayrıntılı yapılandırmaya ek olarak, tanı sekmesindeki bağlam menüsü aynı zamanda genel olarak (herhangi bir dosya) veya yerel olarak (söz konusu belirli dosya) belirli bir tanıyla (metinle) tam olarak eşleşen gizlemelerin eklenmesini/kaldırılmasını da destekler. Bu susturma, oturum yapılandırmasında saklanır ve buradan yüklenir. </para>
@@ -6807,7 +6807,7 @@ VALUES ("<replaceable
 <member
 >Belge değişikliklerinde kendiliğinden güncelle</member>
 <member
->Kod ayrıştırma, &kde-frameworks; içindeki sözdizim vurgulama çatısı temellidir</member>
+>Kod ayrıştırma, &kde-frameworks; içindeki söz dizimi vurgulama çatısı temellidir.</member>
 </simplelist>
 
 </sect2>

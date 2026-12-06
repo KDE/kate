@@ -1,0 +1,826 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: kate\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"PO-Revision-Date: 2026-12-05 12:12+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: acpchatmessagewidget.cpp:288
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Selection"
+msgstr "Tanlangan qismni nusxalaş"
+
+#: acpchatmessagewidget.cpp:295
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Message Text"
+msgstr "Xabar matnini nusxalaş"
+
+#: acpchatmessagewidget.cpp:300
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Message Markdown"
+msgstr "Xabar Markdown ini nusxalaş"
+
+#: acpchatmessagewidget.cpp:312
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Cancel Queued Message"
+msgstr "Navbatdagi xabarni bekor qiliş"
+
+#: acpchatmessagewidget.cpp:377
+#, kde-format
+msgctxt "@title the file a tool created"
+msgid "New file: %1"
+msgstr "Yangi fayl: %1"
+
+#: acpchatmessagewidget.cpp:378
+#, kde-format
+msgctxt "@title the file a tool changed"
+msgid "Changes to %1"
+msgstr "%1 dagi özgarişlar"
+
+#: acpchatmessagewidget.cpp:450 acpchatmessagewidget.cpp:1386
+#, kde-format
+msgid "Allow"
+msgstr "Ruxsat beriş"
+
+#: acpchatmessagewidget.cpp:453 acpchatmessagewidget.cpp:1394
+#, kde-format
+msgid "Reject"
+msgstr "Rad etiş"
+
+#: acpchatmessagewidget.cpp:1080
+#, kde-format
+msgid "Waiting for the agent…"
+msgstr "Agent kutilmoqda…"
+
+#: acpchatmessagewidget.cpp:1093
+#, kde-format
+msgid "Reasoning"
+msgstr "Mulohaza"
+
+#: acpchatmessagewidget.cpp:1202
+#, kde-format
+msgid "Input"
+msgstr "Kiriş"
+
+#: acpchatmessagewidget.cpp:1223 acpchatmessagewidget.cpp:1248
+#, kde-format
+msgid "Output"
+msgstr "Çiqiş"
+
+#: acpchatmessagewidget.cpp:1269
+#, kde-format
+msgid "Usage:"
+msgstr "Foydalaniş:"
+
+#: acpchatmessagewidget.cpp:1329 acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Command"
+msgstr "Buyruq"
+
+#: acpchatmessagewidget.cpp:1456
+#, kde-format
+msgid "User"
+msgstr "Foydalanuvçi"
+
+#: acpchatmessagewidget.cpp:1458 acpclientchatwidget.cpp:694
+#: acpclientchatwidget.cpp:1660 acpclientchatwidget.cpp:1682
+#: acpclientchatwidget.cpp:1719 acpclientchatwidget.cpp:1757
+#: acpclientchatwidget.cpp:1836 acpclientchatwidget.cpp:1934
+#, kde-format
+msgid "Agent"
+msgstr "Agent"
+
+#. i18n: ectx: property (text), widget (QToolButton, showThinkingButton)
+#: acpchatmessagewidget.cpp:1460 acpclientchat.ui:86
+#, kde-format
+msgid "Thinking"
+msgstr "Öylamoqda"
+
+#: acpchatmessagewidget.cpp:1462
+#, kde-format
+msgid "Working"
+msgstr "Işlamoqda"
+
+#: acpchatmessagewidget.cpp:1464
+#, kde-format
+msgid "Cancelled"
+msgstr "Bekor qilindi"
+
+#: acpchatmessagewidget.cpp:1464
+#, kde-format
+msgid "Queued"
+msgstr "Navbatda"
+
+#: acpchatmessagewidget.cpp:1466
+#, kde-format
+msgid "System"
+msgstr "Tizim"
+
+#: acpchatmessagewidget.cpp:1468
+#, kde-format
+msgid "Plan"
+msgstr "Reja"
+
+#: acpchatmessagewidget.cpp:1470
+#, kde-format
+msgid "Tool Call"
+msgstr "Vosita çiqirişi"
+
+#: acpchatmessagewidget.cpp:1472
+#, kde-format
+msgid "Tool Update"
+msgstr "Vosita yangilanişi"
+
+#: acpchatmessagewidget.cpp:1474
+#, kde-format
+msgid "Usage"
+msgstr "Sarf"
+
+#: acpchatmessagewidget.cpp:1476
+#, kde-format
+msgid "Permission Request"
+msgstr "Ruxsat sörövi"
+
+#: acpchatmessagewidget.cpp:1478 acpserverlistwidget.cpp:141
+#, kde-format
+msgid "Error"
+msgstr "Xato"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ACPChatWidget)
+#: acpclientchat.ui:14 acpclientpluginview.cpp:109
+#, kde-format
+msgid "ACP Chat"
+msgstr "ACP suhbati"
+
+#. i18n: ectx: property (text), widget (QLabel, sessionLabel)
+#: acpclientchat.ui:31 acpclientchatwidget.cpp:2426
+#, kde-format
+msgid "ACP Chat: No active session"
+msgstr "ACP suhbati: faol seans yöq"
+
+#. i18n: ectx: property (text), widget (QPushButton, newSessionButton)
+#: acpclientchat.ui:57 acpsessionlistwidget.cpp:46
+#, kde-format
+msgid "New Session"
+msgstr "Yangi seans"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, newSessionButton)
+#: acpclientchat.ui:63
+#, kde-format
+msgid "Start a new ACP chat session"
+msgstr "Yangi ACP suhbat seansini boşlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, endSessionButton)
+#: acpclientchat.ui:70
+#, kde-format
+msgid "End Session"
+msgstr "Seansni yakunlaş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, endSessionButton)
+#: acpclientchat.ui:76
+#, kde-format
+msgid "End the current ACP session"
+msgstr "Joriy ACP seansini yakunlaş"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, showThinkingButton)
+#: acpclientchat.ui:92
+#, kde-format
+msgid "Show the reasoning of the agent expanded instead of collapsed"
+msgstr "Agent mulohazasini yigilgan holda emas, yoyilgan holda körsatiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, clearChatButton)
+#: acpclientchat.ui:108
+#, kde-format
+msgid "Clear"
+msgstr "Tozalaş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, clearChatButton)
+#: acpclientchat.ui:114
+#, kde-format
+msgid "Clear the chat history"
+msgstr "Suhbat tarixini tozalaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, loadEarlierButton)
+#: acpclientchat.ui:150
+#, kde-format
+msgid "Load earlier messages"
+msgstr "Avvalgi xabarlarni yuklaş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, loadEarlierButton)
+#: acpclientchat.ui:156
+#, kde-format
+msgid ""
+"Display more of the conversation, which is only built as far back as needed"
+msgstr ""
+"Suhbatning faqat kerakli darajada orqaga tuzilgan köproq qismini körsatiş"
+
+#. i18n: ectx: property (placeholderText), widget (QTextEdit, messageInput)
+#: acpclientchat.ui:202 acpclientchatwidget.cpp:157
+#, kde-format
+msgid ""
+"Type your message here... (Ctrl+Enter to send, Shift+Enter for new line)"
+msgstr ""
+"Xabaringizni şu yerga yozing... (yuboriş uçun Ctrl+Enter, yangi satr uçun "
+"Shift+Enter)"
+
+#. i18n: ectx: property (text), widget (QToolButton, commandsButton)
+#: acpclientchat.ui:230
+#, kde-format
+msgid "/ Commands"
+msgstr "/ Buyruqlar"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, commandsButton)
+#: acpclientchat.ui:233
+#, kde-format
+msgid "Insert a slash command"
+msgstr "Sleş buyruğini kiritiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, sendButton)
+#: acpclientchat.ui:258
+#, kde-format
+msgid "Send"
+msgstr "Yuboriş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, sendButton)
+#: acpclientchat.ui:264
+#, kde-format
+msgid "Send message (Ctrl+Enter)"
+msgstr "Xabarni yuboriş (Ctrl+Enter)"
+
+#. i18n: ectx: property (text), widget (QPushButton, cancelPromptButton)
+#: acpclientchat.ui:283 acpserverlistwidget.cpp:113
+#, kde-format
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, cancelPromptButton)
+#: acpclientchat.ui:289
+#, kde-format
+msgid "Stop the agent working on the current prompt"
+msgstr "Joriy söröv ustida işlayotgan agentni töxtatiş"
+
+#: acpclientchatwidget.cpp:211 acpclientchatwidget.cpp:288
+#: acpclientchatwidget.cpp:1487
+#, kde-format
+msgid "No ACP server manager available"
+msgstr "ACP server boşqaruvçisi mavjud emas"
+
+#: acpclientchatwidget.cpp:217 acpclientchatwidget.cpp:294
+#, kde-format
+msgid "No active ACP server. Please connect to an agent first."
+msgstr "Faol ACP serveri yöq. Iltimos, avval agentga ulaning."
+
+#: acpclientchatwidget.cpp:239
+#, kde-format
+msgid "New ACP session started: %1"
+msgstr "Yangi ACP seansi boşlandi: %1"
+
+#: acpclientchatwidget.cpp:245
+#, kde-format
+msgid "Creating new ACP session..."
+msgstr "Yangi ACP seansi yaratilmoqda..."
+
+#: acpclientchatwidget.cpp:308
+#, kde-format
+msgid "Using session: %1"
+msgstr "Işlatilayotgan seans: %1"
+
+#: acpclientchatwidget.cpp:321 acpclientchatwidget.cpp:431
+#: acpclientchatwidget.cpp:1448 acpclientchatwidget.cpp:1823
+#, kde-format
+msgid "You"
+msgstr "Siz"
+
+#: acpclientchatwidget.cpp:614
+#, kde-format
+msgctxt "@action:button"
+msgid "Load earlier message (%1 hidden)"
+msgid_plural "Load earlier messages (%1 hidden)"
+msgstr[0] "Avvalgi xabarni yuklaş (%1 tasi yaşirilgan)"
+msgstr[1] "Avvalgi xabarlarni yuklaş (%1 tasi yaşirilgan)"
+
+#: acpclientchatwidget.cpp:1196 acpclientchatwidget.cpp:1570
+#: acpclientchatwidget.cpp:1572 acpclientchatwidget.cpp:1575
+#: acpclientchatwidget.cpp:1577 acpclientchatwidget.cpp:1590
+#, kde-format
+msgid "ACP Agent"
+msgstr "ACP agenti"
+
+#: acpclientchatwidget.cpp:1249 acpclientservermanager.cpp:626
+#, kde-format
+msgid "Server disconnected"
+msgstr "Server uzildi"
+
+#: acpclientchatwidget.cpp:1311
+#, kde-format
+msgid "Session loaded: %1"
+msgstr "Seans yuklandi: %1"
+
+#: acpclientchatwidget.cpp:1322
+#, kde-format
+msgid "Session resumed: %1"
+msgstr "Seans davom ettirildi: %1"
+
+#: acpclientchatwidget.cpp:1379
+#, kde-format
+msgid "The agent rejected the prompt"
+msgstr "Agent sörövni rad etdi"
+
+#: acpclientchatwidget.cpp:1379
+#, kde-format
+msgid "The agent rejected the prompt: %1"
+msgstr "Agent sörövni rad etdi: %1"
+
+#: acpclientchatwidget.cpp:1461
+#, kde-format
+msgid "No active session. Please start a new session first."
+msgstr "Faol seans yöq. Iltimos, avval yangi seans boşlang."
+
+#: acpclientchatwidget.cpp:1492
+#, kde-format
+msgid "No active session to end"
+msgstr "Yakunlaş uçun faol seans yöq"
+
+#: acpclientchatwidget.cpp:1520
+#, kde-format
+msgid "Error [%1]: %2"
+msgstr "Xato [%1]: %2"
+
+#: acpclientchatwidget.cpp:1577
+#, kde-format
+msgid "Error: %1"
+msgstr "Xato: %1"
+
+#: acpclientchatwidget.cpp:2066
+#, kde-format
+msgid "Tokens: %1 / %2"
+msgstr "Tokenlar: %1 / %2"
+
+#: acpclientchatwidget.cpp:2111
+#, kde-format
+msgctxt "@label:listbox name of a session setting"
+msgid "%1:"
+msgstr "%1:"
+
+#: acpclientchatwidget.cpp:2199
+#, kde-format
+msgctxt "@label:listbox the mode the agent operates in"
+msgid "Agent"
+msgstr "Agent"
+
+#: acpclientchatwidget.cpp:2200
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the agent mode, for example build or plan"
+msgstr "Agent rejimini tanlang, masalan, build yoki plan"
+
+#: acpclientchatwidget.cpp:2214
+#, kde-format
+msgctxt "@label:listbox the model the agent uses"
+msgid "Model"
+msgstr "Model"
+
+#: acpclientchatwidget.cpp:2215
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the model used by the agent"
+msgstr "Agent tomonidan işlatiladigan modelni tanlang"
+
+#: acpclientchatwidget.cpp:2329
+#, kde-format
+msgid "Input: %1"
+msgstr "Kiriş: %1"
+
+#: acpclientchatwidget.cpp:2429
+#, kde-format
+msgid "ACP Chat: Session %1"
+msgstr "ACP suhbati: %1-seans"
+
+#: acpclientchatwidget.cpp:2471
+#, kde-format
+msgctxt "@action:button add the message to the queue"
+msgid "Queue"
+msgstr "Navbatga qöyiş"
+
+#: acpclientchatwidget.cpp:2472
+#, kde-format
+msgctxt "@action:button send the message to the agent"
+msgid "Send"
+msgstr "Yuboriş"
+
+#: acpclientchatwidget.cpp:2473
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Queue message, it is sent when the agent is done (Ctrl+Enter)"
+msgstr "Xabarni navbatga qöyiş, agent işini tugatganda yuboriladi (Ctrl+Enter)"
+
+#: acpclientchatwidget.cpp:2474
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Send message (Ctrl+Enter)"
+msgstr "Xabarni yuboriş (Ctrl+Enter)"
+
+#: acpclientchatwidget.cpp:2483
+#, kde-format
+msgctxt "@info the agent was asked to stop"
+msgid "⏳ Stopping…"
+msgstr "⏳ Töxtatilmoqda…"
+
+#: acpclientchatwidget.cpp:2485
+#, kde-format
+msgctxt "@info the agent is working on a prompt"
+msgid "⏳ Working…"
+msgstr "⏳ Işlamoqda…"
+
+#: acpclientchatwidget.cpp:2487
+#, kde-format
+msgctxt "@info the agent is idle and waits for a prompt"
+msgid "✓ Ready"
+msgstr "✓ Tayyor"
+
+#: acpclientchatwidget.cpp:2492
+#, kde-format
+msgctxt ""
+"@info the state of the agent and how much is waiting for it, e.g. 'Working…, "
+"2 messages queued'"
+msgid "%1, %2 message queued"
+msgid_plural "%1, %2 messages queued"
+msgstr[0] "%1, %2 ta xabar navbatda"
+msgstr[1] "%1, %2 ta xabar navbatda"
+
+#: acpclientchatwidget.cpp:2507
+#, kde-format
+msgid "Copy All"
+msgstr "Barçasini nusxalaş"
+
+#: acpclientconfigpage.cpp:33
+#, kde-format
+msgid "User Server Settings"
+msgstr "Foydalanuvçi serveri sozlamalari"
+
+#: acpclientconfigpage.cpp:34
+#, kde-format
+msgid "Default Server Settings"
+msgstr "Standart server sozlamalari"
+
+#. i18n: ectx: Menu (acp_client)
+#: acpclientconfigpage.cpp:53 acpclientplugin.cpp:87 ui.rc:7
+#, kde-format
+msgid "ACP Client"
+msgstr "ACP mijozi"
+
+#: acpclientconfigpage.cpp:58
+#, kde-format
+msgid "Agent Client Protocol Client Configuration"
+msgstr "Agent Client Protocol mijozi moslamasi"
+
+#: acpclientpluginview.cpp:34
+#, kde-format
+msgid "Agent Client Protocol"
+msgstr "Agent Client Protocol"
+
+#: acpclientpluginview.cpp:84
+#, kde-format
+msgctxt "@info"
+msgid "ACP: %1"
+msgstr "ACP: %1"
+
+#: acpclientpluginview.cpp:84
+#, kde-format
+msgctxt "@info"
+msgid "ACP Client"
+msgstr "ACP mijozi"
+
+#: acpclientpluginview.cpp:118
+#, kde-format
+msgid "Servers"
+msgstr "Serverlar"
+
+#: acpclientpluginview.cpp:123 acpsessionlistwidget.cpp:37
+#, kde-format
+msgid "Sessions"
+msgstr "Seanslar"
+
+#: acpclientpluginview.cpp:128
+#, kde-format
+msgid "Chat"
+msgstr "Suhbat"
+
+#: acpclientserver.cpp:52
+#, kde-format
+msgid "Stopping agent process"
+msgstr "Agent jarayoni töxtatilmoqda"
+
+#: acpclientserver.cpp:56
+#, kde-format
+msgid "Agent process did not terminate, killing it"
+msgstr "Agent jarayoni yakunlanmadi, u majburan töxtatilmoqda"
+
+#: acpclientserver.cpp:111
+#, kde-format
+msgid "Agent started with process id %1"
+msgstr "Agent %1 jarayon ID si bilan işga tuşdi"
+
+#: acpclientserver.cpp:119
+#, kde-format
+msgid "Starting agent: %1"
+msgstr "Agent işga tuşirilmoqda: %1"
+
+#: acpclientserver.cpp:158
+#, kde-format
+msgid "Failed to parse initialize response"
+msgstr "Boşlangiç javobni tahlil qilib bölmadi"
+
+#: acpclientserver.cpp:166
+#, kde-format
+msgid "Failed to send initialize request"
+msgstr "Boşlangiç sörövni yuborib bölmadi"
+
+#: acpclientserver.cpp:270
+#, kde-format
+msgid "Failed to start agent: %1"
+msgstr "Agentni işga tuşirib bölmadi: %1"
+
+#: acpclientserver.cpp:272
+#, kde-format
+msgid "Agent process error: %1"
+msgstr "Agent jarayoni xatosi: %1"
+
+#: acpclientserver.cpp:295
+#, kde-format
+msgid "Agent process crashed"
+msgstr "Agent jarayoni favqulodda yakunlandi"
+
+#: acpclientserver.cpp:297
+#, kde-format
+msgid "Agent process exited with code %1"
+msgstr "Agent jarayoni %1 kodi bilan çiqdi"
+
+#: acpclientservermanager.cpp:53
+#, kde-format
+msgid "Failed to parse server configuration '%1': no JSON object"
+msgstr "'%1' server moslamasini tahlil qilib bölmadi: JSON obyekti yöq"
+
+#: acpclientservermanager.cpp:56
+#, kde-format
+msgid "Failed to parse server configuration '%1': %2"
+msgstr "'%1' server moslamasini tahlil qilib bölmadi: %2"
+
+#: acpclientservermanager.cpp:60
+#, kde-format
+msgid "Failed to read server configuration: %1"
+msgstr "Server moslamasini öqib bölmadi: %1"
+
+#: acpclientservermanager.cpp:301 acpclientservermanager.cpp:327
+#: acpclientservermanager.cpp:353 acpclientservermanager.cpp:379
+#: acpclientservermanager.cpp:405 acpclientservermanager.cpp:436
+#: acpclientservermanager.cpp:451 acpclientservermanager.cpp:468
+#: acpclientservermanager.cpp:485 acpclientservermanager.cpp:528
+#: acpclientservermanager.cpp:553 acpclientservermanager.cpp:570
+#, kde-format
+msgid "No active ACP server available"
+msgstr "Faol ACP serveri mavjud emas"
+
+#: acpclientservermanager.cpp:428
+#, kde-format
+msgid "Failed to send prompt to agent"
+msgstr "Agentga söröv yuborib bölmadi"
+
+#: acpclientservermanager.cpp:695
+#, kde-format
+msgid "Failed to create session: %1"
+msgstr "Seans yaratib bölmadi: %1"
+
+#: acpclientservermanager.cpp:710
+#, kde-format
+msgid "Failed to load session: %1"
+msgstr "Seansni yuklab bölmadi: %1"
+
+#: acpclientservermanager.cpp:729
+#, kde-format
+msgid "Failed to close session: %1"
+msgstr "Seansni yopib bölmadi: %1"
+
+#: acpclientservermanager.cpp:737
+#, kde-format
+msgid "Failed to delete session: %1"
+msgstr "Seansni öçirib bölmadi: %1"
+
+#: acpcollapsibletextwidget.cpp:236
+#, kde-format
+msgctxt "@action:button size of a text block"
+msgid "%1 line"
+msgid_plural "%1 lines"
+msgstr[0] "%1 satr"
+msgstr[1] "%1 satr"
+
+#: acpcollapsibletextwidget.cpp:237
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Click to collapse the text"
+msgstr "Matnni yigiş uçun bosing"
+
+#: acpcollapsibletextwidget.cpp:237
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Click to show the whole text"
+msgstr "Butun matnni körsatiş uçun bosing"
+
+#: acpcollapsibletextwidget.cpp:264
+#, kde-format
+msgctxt "@action:button"
+msgid "… %1 more line …"
+msgid_plural "… %1 more lines …"
+msgstr[0] "… yana %1 satr …"
+msgstr[1] "… yana %1 satr …"
+
+#: acpcollapsibletextwidget.cpp:269
+#, kde-format
+msgctxt "@action:button"
+msgid "… %1 more character …"
+msgid_plural "… %1 more characters …"
+msgstr[0] "… yana %1 belgi …"
+msgstr[1] "… yana %1 belgi …"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ACPConfigWidget)
+#: acpconfigwidget.ui:14
+#, kde-format
+msgid "ACP Client Configuration"
+msgstr "ACP mijozi moslamasi"
+
+#. i18n: ectx: attribute (title), widget (QWidget, clientSettingsTab)
+#: acpconfigwidget.ui:36
+#, kde-format
+msgid "Client Settings"
+msgstr "Mijoz sozlamalari"
+
+#. i18n: ectx: property (text), widget (QLabel, descriptionLabel)
+#: acpconfigwidget.ui:54
+#, kde-format
+msgid "Configure Agent Client Protocol (ACP) agents for Kate."
+msgstr "Kate uçun Agent Client Protocol (ACP) agentlarini sozlaş."
+
+#. i18n: ectx: property (text), widget (QLabel, toolCallPermissionLabel)
+#: acpconfigwidget.ui:66
+#, kde-format
+msgid "Tool call permission:"
+msgstr "Vosita çiqirişi ruxsati:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, toolCallPermissionComboBox)
+#: acpconfigwidget.ui:74
+#, kde-format
+msgid "Ask each time"
+msgstr "Har safar söraş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, toolCallPermissionComboBox)
+#: acpconfigwidget.ui:79
+#, kde-format
+msgid "Allow all"
+msgstr "Barçasiga ruxsat beriş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, toolCallPermissionComboBox)
+#: acpconfigwidget.ui:84
+#, kde-format
+msgid "Deny all"
+msgstr "Barçasini rad etiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, logMessagesCheckBox)
+#: acpconfigwidget.ui:107
+#, kde-format
+msgid "Log ACP messages to the output view"
+msgstr "ACP xabarlarini çiqiş körinişiga yozib boriş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, logMessagesCheckBox)
+#: acpconfigwidget.ui:110
+#, kde-format
+msgid ""
+"Write every message exchanged with an agent, and the startup, exit and error "
+"output of the agent process, to Kate's output view."
+msgstr ""
+"Agent bilan almaşiladigan har bir xabarni hamda agent jarayonining işga "
+"tuşiş, çiqiş va xato maʼlumotlarini Kate çiqiş körinişiga yozadi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, prettyPrintLogCheckBox)
+#: acpconfigwidget.ui:117
+#, kde-format
+msgid "Pretty print the logged JSON"
+msgstr "Jurnalga yozilgan JSON ni çiroyli şaklda çiqariş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, prettyPrintLogCheckBox)
+#: acpconfigwidget.ui:120
+#, kde-format
+msgid "Log messages indented over several lines instead of on a single line."
+msgstr ""
+"Xabarlarni bitta satrda emas, bir neçta satrga çekiniş bilan jurnalga yozadi."
+
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Actions"
+msgstr "Amallar"
+
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Status"
+msgstr "Holat"
+
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#: acpserverlistwidget.cpp:83
+#, kde-format
+msgid "No servers available"
+msgstr "Serverlar mavjud emas"
+
+#: acpserverlistwidget.cpp:111
+#, kde-format
+msgid "Start"
+msgstr "Boşlaş"
+
+#: acpserverlistwidget.cpp:129
+#, kde-format
+msgid "Disconnected"
+msgstr "Uzilgan"
+
+#: acpserverlistwidget.cpp:132
+#, kde-format
+msgid "Connecting..."
+msgstr "Ulanmoqda..."
+
+#: acpserverlistwidget.cpp:135
+#, kde-format
+msgid "Initializing..."
+msgstr "Tayyorlanmoqda..."
+
+#: acpserverlistwidget.cpp:138
+#, kde-format
+msgid "Connected"
+msgstr "Ulangan"
+
+#: acpserverlistwidget.cpp:144
+#, kde-format
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: acpsessionlistwidget.cpp:52
+#, kde-format
+msgid "Reload session list"
+msgstr "Seanslar röyxatini qayta yuklaş"
+
+#: acpsessionlistwidget.cpp:69
+#, kde-format
+msgid "Updated"
+msgstr "Yangilangan"
+
+#: acpsessionlistwidget.cpp:69
+#, kde-format
+msgid "Title"
+msgstr "Sarlavha"
+
+#: acpsessionlistwidget.cpp:69
+#, kde-format
+msgid "Working Directory"
+msgstr "Işçi katalog"
+
+#: acpsessionlistwidget.cpp:112
+#, kde-format
+msgid "No sessions available"
+msgstr "Seanslar mavjud emas"
+
+#: acpsessionlistwidget.cpp:227
+#, kde-format
+msgid "Resume Session"
+msgstr "Seansni davom ettiriş"
+
+#: acpsessionlistwidget.cpp:232
+#, kde-format
+msgid "Delete Session"
+msgstr "Seansni öçiriş"

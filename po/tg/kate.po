@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"POT-Creation-Date: 2026-12-06 01:12+0000\n"
 "PO-Revision-Date: 2019-09-25 17:04+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -2705,8 +2705,7 @@ msgstr "&Кушодани ҷузвадони марбут"
 msgid "Rename…"
 msgstr "Номро иваз кардан..."
 
-#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
-#: lib/kateviewspace.cpp:1359 lib/session/katesessionmanagedialog.ui:161
+#: lib/kateviewspace.cpp:1359
 #, kde-format
 msgid "Delete"
 msgstr "Нест кардан"
@@ -2806,90 +2805,97 @@ msgstr "Газполои тоза"
 msgid "Project: %1"
 msgstr "&Ҳуҷҷат"
 
-#: lib/session/katesessionmanagedialog.cpp:28
+#: lib/session/katesessionmanagedialog.cpp:29
 #, kde-format
 msgid "Manage Sessions"
 msgstr ""
 
-#: lib/session/katesessionmanagedialog.cpp:68
+#: lib/session/katesessionmanagedialog.cpp:48
+#, fuzzy, kde-format
+msgctxt "@info:placeholder %1 is a keyboard shortcut"
+msgid "Filter Sessions (%1)"
+msgstr "Сессия"
+
+#: lib/session/katesessionmanagedialog.cpp:78
 #, kde-format
 msgid "Session Chooser"
 msgstr ""
 
-#: lib/session/katesessionmanagedialog.cpp:151
+#: lib/session/katesessionmanagedialog.cpp:161
 #, kde-format
-msgid "Restore"
+msgid "Re&store"
 msgstr ""
 
-#: lib/session/katesessionmanagedialog.cpp:315
+#: lib/session/katesessionmanagedialog.cpp:325
 #, kde-format
 msgid "Session will be deleted on dialog close"
 msgstr ""
 
-#. i18n: ectx: property (placeholderText), widget (QLineEdit, m_filterBox)
-#: lib/session/katesessionmanagedialog.ui:30
-#, kde-format
-msgid "Filter Sessions"
-msgstr ""
-
 #. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
-#: lib/session/katesessionmanagedialog.ui:55
+#: lib/session/katesessionmanagedialog.ui:52
 #, kde-format
 msgid "Session Name"
 msgstr ""
 
 #. i18n: The number of open documents
 #. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
-#: lib/session/katesessionmanagedialog.ui:60
+#: lib/session/katesessionmanagedialog.ui:57
 #, kde-format
 msgid "Files"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
-#: lib/session/katesessionmanagedialog.ui:68
+#: lib/session/katesessionmanagedialog.ui:65
 #, kde-format
 msgid "Last opened"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, m_openButton)
-#: lib/session/katesessionmanagedialog.ui:87
+#: lib/session/katesessionmanagedialog.ui:84
 #, kde-format
 msgid "&Open"
 msgstr "&Кушодан"
 
-#. i18n: ectx: property (text), widget (QPushButton, buttonNewSession)
 #. i18n: ectx: property (text), widget (QPushButton, m_newButton)
-#: lib/session/katesessionmanagedialog.ui:97 lib/welcomeview/welcomeview.ui:363
-#, kde-format
-msgid "New Session"
-msgstr ""
+#: lib/session/katesessionmanagedialog.ui:94
+#, fuzzy, kde-format
+#| msgid "&Save Session"
+msgid "&New Session"
+msgstr "&Нигоҳ доштани ҷаласа"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_templateButton)
-#: lib/session/katesessionmanagedialog.ui:107
-#, kde-format
-msgid "Open as Template"
-msgstr ""
+#: lib/session/katesessionmanagedialog.ui:104
+#, fuzzy, kde-format
+msgid "Open as &Template"
+msgstr "Қолиб:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_dontAskCheckBox)
-#: lib/session/katesessionmanagedialog.ui:114
-#, kde-format
-msgid "Don't ask again"
-msgstr ""
+#: lib/session/katesessionmanagedialog.ui:111
+#, fuzzy, kde-format
+msgid "Don't &ask again"
+msgstr "Сессия"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_copyButton)
-#: lib/session/katesessionmanagedialog.ui:134
+#: lib/session/katesessionmanagedialog.ui:131
 #, kde-format
-msgid "Duplicate..."
+msgid "D&uplicate..."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, m_renameButton)
-#: lib/session/katesessionmanagedialog.ui:141
+#: lib/session/katesessionmanagedialog.ui:138
 #, kde-format
 msgid "&Rename..."
 msgstr "&Номро иваз кардан..."
 
+#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
+#: lib/session/katesessionmanagedialog.ui:158
+#, fuzzy, kde-format
+#| msgid "Delete"
+msgid "&Delete"
+msgstr "Нест кардан"
+
 #. i18n: ectx: property (text), widget (QPushButton, m_closeButton)
-#: lib/session/katesessionmanagedialog.ui:183
+#: lib/session/katesessionmanagedialog.ui:180
 #, kde-format
 msgid "Close"
 msgstr "Пӯшидан"
@@ -3211,6 +3217,12 @@ msgstr ""
 msgid "Saved Sessions"
 msgstr "&Нигоҳ доштани ҷаласа"
 
+#. i18n: ectx: property (text), widget (QPushButton, buttonNewSession)
+#: lib/welcomeview/welcomeview.ui:363
+#, kde-format
+msgid "New Session"
+msgstr ""
+
 #. i18n: ectx: property (text), widget (QPushButton, buttonManageSessions)
 #: lib/welcomeview/welcomeview.ui:389
 #, fuzzy, kde-format
@@ -3314,10 +3326,6 @@ msgstr ""
 #~| msgid "Close the current document."
 #~ msgid "C&lose Current Document"
 #~ msgstr "Ҳуҷҷати ҳозира пӯшидан "
-
-#, fuzzy
-#~ msgid "Do not ask again"
-#~ msgstr "Сессия"
 
 #, fuzzy
 #~ msgid "Clone session settings"
@@ -4315,10 +4323,6 @@ msgstr ""
 #~ msgstr "Ҳуҷҷати ҳозира барои таҳрир кушодан"
 
 #, fuzzy
-#~ msgid "Create Template"
-#~ msgstr "Қолиб:"
-
-#, fuzzy
 #~ msgid "Save Failed"
 #~ msgstr "&Нақшаи Нигоҳ доштан"
 
@@ -4423,10 +4427,6 @@ msgstr ""
 
 #~ msgid "Grep Tool Error"
 #~ msgstr "Хатогии Асбоби Grep"
-
-#, fuzzy
-#~ msgid "Session (%1)"
-#~ msgstr "Сессия"
 
 #, fuzzy
 #~ msgid ""

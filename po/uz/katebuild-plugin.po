@@ -1,0 +1,586 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: katebuild-plugin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-14 00:51+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#. i18n: ectx: attribute (title), widget (QWidget, buildOutput)
+#: build.ui:36
+#, kde-format
+msgid "Output"
+msgstr "Çiqiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, buildAgainButton)
+#: build.ui:56
+#, kde-format
+msgid "Build Again"
+msgstr "Qayta quriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, cancelBuildButton)
+#: build.ui:66
+#, kde-format
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: buildconfig.cpp:53
+#, kde-format
+msgid "Build & Run"
+msgstr "Yiğiş va işga tuşiriş"
+
+#: buildconfig.cpp:59
+#, kde-format
+msgid "Build & Run Settings"
+msgstr "Quriş va işga tuşiriş sozlamalari"
+
+#: buildconfig.cpp:112
+#, kde-format
+msgid "Delete selected entries"
+msgstr "Tanlangan yozuvlarni öçiriş"
+
+#: buildconfig.cpp:117
+#, kde-format
+msgid "Delete all entries"
+msgstr "Barça yozuvlarni öçiriş"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: buildconfigwidget.ui:33
+#, kde-format
+msgid "General Settings"
+msgstr "Umumiy sozlamalar"
+
+#. i18n: ectx: property (text), widget (QCheckBox, useDiagnosticsCB)
+#: buildconfigwidget.ui:50
+#, kde-format
+msgid "Add errors and warnings to Diagnostics"
+msgstr "Xatolar va ogohlantirişlarni Diagnostikaga qöşiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, autoSwitchToOutput)
+#: buildconfigwidget.ui:57
+#, kde-format
+msgid "Automatically switch to output pane on executing the selected target"
+msgstr "Tanlangan nişon bajarilganda avtomatik çiqiş paneliga ötiş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, u_showProgressCB)
+#: buildconfigwidget.ui:77
+#, no-c-format, kde-format
+msgid ""
+"If the output lines start with [ # / ## ] or [ ## % ], display the latest as "
+"a message."
+msgstr ""
+"Agar çiqiş qatorlari [ # / ## ] yoki [ ## % ] bilan boşlansa, oxirgisini "
+"xabar sifatida körsatiş."
+
+#. i18n: ectx: property (text), widget (QCheckBox, u_showProgressCB)
+#: buildconfigwidget.ui:80
+#, kde-format
+msgid "Show build progress as a message when the output pane is hidden"
+msgstr "Çiqiş paneli yaşirilganda quriş jarayonini xabar sifatida körsatiş"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_4)
+#: buildconfigwidget.ui:106
+#, kde-format
+msgid "Allowed && Blocked Commands"
+msgstr "Ruxsat berilgan va bloklangan buyruqlar"
+
+#: plugin_katebuild.cpp:266 plugin_katebuild.cpp:273 plugin_katebuild.cpp:757
+#: plugin_katebuild.cpp:1003 plugin_katebuild.cpp:1016
+#, kde-format
+msgid "Build"
+msgstr "Quriş"
+
+#: plugin_katebuild.cpp:276
+#, kde-format
+msgid "Select Target..."
+msgstr "Nişonni tanlaş..."
+
+#: plugin_katebuild.cpp:281
+#, kde-format
+msgid "Build Selected Target"
+msgstr "Tanlangan nişonni quriş"
+
+#: plugin_katebuild.cpp:286
+#, kde-format
+msgid "Build and Run Selected Target"
+msgstr "Tanlangan nişonni quriş va işga tuşiriş"
+
+#: plugin_katebuild.cpp:291
+#, kde-format
+msgid "Compile Current File"
+msgstr "Joriy faylni kompilyatsiya qiliş"
+
+#: plugin_katebuild.cpp:292
+#, kde-format
+msgid "Try to compile the current file by searching a compile_commands.json"
+msgstr ""
+"compile_commands.json qidiriş orqali joriy faylni kompilyatsiya qilişga "
+"uriniş"
+
+#: plugin_katebuild.cpp:297
+#, kde-format
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: plugin_katebuild.cpp:302
+#, kde-format
+msgid "Load targets from CMake Build Dir"
+msgstr "CMake quriş jildidan nişonlarni yuklaş"
+
+#: plugin_katebuild.cpp:306
+#, kde-format
+msgctxt "Left is also left in RTL mode"
+msgid "Focus Next Tab to the Left"
+msgstr "Çapdagi keyingi varaqqa ötiş"
+
+#: plugin_katebuild.cpp:326
+#, kde-format
+msgctxt "Right is right also in RTL mode"
+msgid "Focus Next Tab to the Right"
+msgstr "Öngdagi keyingi varaqqa ötiş"
+
+#: plugin_katebuild.cpp:359
+#, kde-format
+msgctxt "Tab label"
+msgid "Target Settings"
+msgstr "Nişon sozlamalari"
+
+#: plugin_katebuild.cpp:408
+#, kde-format
+msgid ""
+"<b>File not found:</b> %1<br><b>Search paths:</b><br>%2<br>Try adding a "
+"search path to the \"Working Directory\""
+msgstr ""
+"<b>Fayl topilmadi:</b> %1<br><b>Qidiruv yöllari:</b><br>%2<br>\"Işçi jild"
+"\"ga qidiruv yölini qöşib köring"
+
+#: plugin_katebuild.cpp:505
+#, kde-format
+msgid "Build Information"
+msgstr "Quriş maʼlumotlari"
+
+#: plugin_katebuild.cpp:764
+#, kde-format
+msgid "There is no file or directory specified for building."
+msgstr "Quriş uçun heç qanday fayl yoki jild körsatilmagan."
+
+#: plugin_katebuild.cpp:768
+#, kde-format
+msgid ""
+"The file \"%1\" is not a local file. Non-local files cannot be compiled."
+msgstr ""
+"\"%1\" fayli mahalliy fayl emas. Mahalliy bölmagan fayllarni kompilyatsiya "
+"qilib bölmaydi."
+
+#: plugin_katebuild.cpp:844
+#, kde-format
+msgid "Create directory"
+msgstr "Jild yaratiş"
+
+#: plugin_katebuild.cpp:847
+#, kde-format
+msgid ""
+"The configured working directory <b>%1</b> for the targetset <b>%2</b> does "
+"not exist.<br><br>Create the directory?"
+msgstr ""
+"<b>%2</b> nişonlar töplami uçun sozlangan <b>%1</b> işçi jildi mavjud emas."
+"<br><br>Jild yaratilsinmi?"
+
+#: plugin_katebuild.cpp:855
+#, kde-format
+msgid "Failed to create the directory <b>%1</b>"
+msgstr "<b>%1</b> jildini yaratib bölmadi"
+
+#: plugin_katebuild.cpp:880
+#, kde-format
+msgid "Failed to run \"%1\". exitStatus = %2"
+msgstr "\"%1\" ni işga tuşirib bölmadi. Çiqiş holati = %2"
+
+#: plugin_katebuild.cpp:896
+#, kde-format
+msgid "Building <b>%1: %2</b> cancelled"
+msgstr "<b>%1: %2</b> qurilişi bekor qilindi"
+
+#: plugin_katebuild.cpp:1002
+#, kde-format
+msgid "Did not find a compile_commands.json for file \"%1\". "
+msgstr "\"%1\" fayli uçun compile_commands.json topilmadi. "
+
+#: plugin_katebuild.cpp:1015
+#, kde-format
+msgid "Did not find a compile command for file \"%1\" in \"%2\". "
+msgstr "\"%2\" içida \"%1\" fayli uçun kompilyatsiya buyruği topilmadi. "
+
+#: plugin_katebuild.cpp:1034
+#, kde-format
+msgid ""
+"Cannot make \"%f\" substitution. No open file or the current file is "
+"untitled!"
+msgstr ""
+"\"%f\" almaştirişini bajarib bölmadi. Oçiq fayl yöq yoki joriy fayl nomsiz!"
+
+#: plugin_katebuild.cpp:1038
+#, kde-format
+msgid ""
+"Cannot make \"%d\" substitution. No open file or the current file is "
+"untitled!"
+msgstr ""
+"\"%d\" almaştirişini bajarib bölmadi. Oçiq fayl yöq yoki joriy fayl nomsiz!"
+
+#: plugin_katebuild.cpp:1042
+#, kde-format
+msgid ""
+"Cannot make \"%n\" substitution. No open file or the current file is "
+"untitled!"
+msgstr ""
+"\"%n\" almaştirişini bajarib bölmadi. Oçiq fayl yöq yoki joriy fayl nomsiz!"
+
+#: plugin_katebuild.cpp:1053
+#, kde-format
+msgid "Cannot make project substitution (%B). No open project!"
+msgstr "Loyiha almaştirişini (%B) bajarib bölmadi. Oçiq loyiha yöq!"
+
+#: plugin_katebuild.cpp:1066
+#, kde-format
+msgid "Already building..."
+msgstr "Quriş allaqaçon bormoqda..."
+
+#: plugin_katebuild.cpp:1104
+#, kde-format
+msgid ""
+"Cannot execute: %1: %2 No working directory set.\n"
+"There is no local file or directory specified for building."
+msgstr ""
+"Bajarib bölmaydi: %1: %2 Işçi jild belgilanmagan.\n"
+"Yiğiş uçun lokal fayl yoki jild körsatilmagan."
+
+#: plugin_katebuild.cpp:1225
+#, kde-format
+msgid "Building target <b>%1: %2</b> ..."
+msgstr "<b>%1: %2</b> nişoni qurilmoqda ..."
+
+#: plugin_katebuild.cpp:1262
+#, kde-format
+msgid ""
+"Cannot load targets, the file %1 does not contain a proper CMAKE_COMMAND "
+"entry !"
+msgstr "Nişonlarni yuklab bölmadi, %1 faylida töğri CMAKE_COMMAND yozuvi yöq!"
+
+#: plugin_katebuild.cpp:1275
+#, kde-format
+msgid "Could not write CMake File API query files for build directory %1 !"
+msgstr "%1 quriş jildi uçun CMake File API sörov fayllarini yozib bölmadi!"
+
+#: plugin_katebuild.cpp:1281
+#, kde-format
+msgid "Could not run CMake (%2) for build directory %1 !"
+msgstr "%1 quriş jildi uçun CMake (%2) ni işga tuşirib bölmadi!"
+
+#: plugin_katebuild.cpp:1290
+#, kde-format
+msgid ""
+"Generating CMake File API reply files for build directory %1 failed (using "
+"%2) !"
+msgstr ""
+"%1 quriş jildi uçun CMake File API javob fayllarini yaratiş muvaffaqiyatsiz "
+"tugadi (%2 yordamida)!"
+
+#: plugin_katebuild.cpp:1415
+#, kde-format
+msgid "Build plugin wants to execute program"
+msgstr "Quriş plagini dasturni işga tuşirmoqçi"
+
+#: plugin_katebuild.cpp:1418
+#, kde-format
+msgid ""
+"The Kate build plugin needs to execute an external command to read the "
+"targets from the build tree.<br><br>The full command line is:<br><br><b>%1</"
+"b><br><br>Proceed and allow to run this command ?<br><br>The choice can be "
+"altered via the config page of the plugin."
+msgstr ""
+"Kate quriş plagini quriş daraxtidan nişonlarni öqiş uçun taşqi buyruqni "
+"bajarişi kerak.<br><br>Töliq buyruq qatori:<br><br><b>%1</b><br><br>Davom "
+"etilsin va uşbu buyruqni işga tuşirişga ruxsat berilsinmi?<br><br>Tanlovni "
+"plaginning sozlamalar sahifasi orqali özgartiriş mumkin."
+
+#: plugin_katebuild.cpp:1450
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<title>Build Finished:</title>%1"
+msgstr "<title>Quriş yakunlandi:</title>%1"
+
+#: plugin_katebuild.cpp:1513
+#, kde-format
+msgid "Build <b>%1: %2</b> completed. %3 error(s), %4 warning(s), %5 note(s)"
+msgstr ""
+"<b>%1: %2</b> qurilişi yakunlandi. %3 ta xato, %4 ta ogohlantiriş, %5 ta "
+"eslatma"
+
+#: plugin_katebuild.cpp:1525
+#, kde-format
+msgid "Found one error."
+msgid_plural "Found %1 errors."
+msgstr[0] "Bitta xato topildi."
+msgstr[1] "%1 ta xato topildi."
+
+#: plugin_katebuild.cpp:1529
+#, kde-format
+msgid "Found one warning."
+msgid_plural "Found %1 warnings."
+msgstr[0] "Bitta ogohlantiriş topildi."
+msgstr[1] "%1 ta ogohlantiriş topildi."
+
+#: plugin_katebuild.cpp:1532
+#, kde-format
+msgid "Found one note."
+msgid_plural "Found %1 notes."
+msgstr[0] "Bitta eslatma topildi."
+msgstr[1] "%1 ta eslatma topildi."
+
+#: plugin_katebuild.cpp:1536
+#, kde-format
+msgid "Build canceled."
+msgstr "Quriş bekor qilindi."
+
+#: plugin_katebuild.cpp:1540
+#, kde-format
+msgid "Build failed."
+msgstr "Quriş muvaffaqiyatsiz tugadi."
+
+#: plugin_katebuild.cpp:1542
+#, kde-format
+msgid "Build completed without problems."
+msgstr "Quriş muammosiz yakunlandi."
+
+#: plugin_katebuild.cpp:1546
+#, kde-format
+msgid "Build <b>%1: %2 canceled</b>. %3 error(s), %4 warning(s), %5 note(s)"
+msgstr ""
+"<b>%1: %2 qurilişi bekor qilindi</b>. %3 ta xato, %4 ta ogohlantiriş, %5 ta "
+"eslatma"
+
+#: plugin_katebuild.cpp:1831
+#, kde-format
+msgctxt "The same word as 'gcc' uses for an error."
+msgid "error"
+msgstr "xato"
+
+#: plugin_katebuild.cpp:1834
+#, kde-format
+msgctxt "The same word as 'gcc' uses for a warning."
+msgid "warning"
+msgstr "ogohlantiriş"
+
+#: plugin_katebuild.cpp:1837
+#, kde-format
+msgctxt "The same words as 'gcc' uses for note or info."
+msgid "note|info"
+msgstr "eslatma|maʼlumot"
+
+#: plugin_katebuild.cpp:1840
+#, kde-format
+msgctxt "The same word as 'ld' uses to mark an ..."
+msgid "undefined reference"
+msgstr "aniqlanmagan havola"
+
+#: plugin_katebuild.cpp:2144
+#, kde-format
+msgid "Cannot save build targets in: %1"
+msgstr "Quriş nişonlarini şu yerga saqlab bölmadi: %1"
+
+#: TargetHtmlDelegate.cpp:48
+#, kde-format
+msgctxt "T as in Target set"
+msgid "<B>T:</B> %1"
+msgstr "<B>T:</B> %1"
+
+#: TargetHtmlDelegate.cpp:50
+#, kde-format
+msgctxt "Dir as in working Directory"
+msgid "<B>Dir:</B> %1"
+msgstr "<B>Jild:</B> %1"
+
+#: TargetHtmlDelegate.cpp:95
+#, kde-format
+msgid ""
+"Leave empty to use the directory of the current document.\n"
+"Add search directories by adding paths separated by ';'"
+msgstr ""
+"Joriy hujjat jildidan foydalaniş uçun böş qoldiring.\n"
+"';' bilan ajratilgan yölaklarni qöşib qidiruv jildlarini qöşing"
+
+#: TargetHtmlDelegate.cpp:102
+#, kde-format
+msgid ""
+"Use:\n"
+"\"%B\" for project base directory\n"
+"\"%b\" for name of project base directory"
+msgstr ""
+"Işlating:\n"
+"\"%B\" loyiha asosiy jildi uçun\n"
+"\"%b\" loyiha asosiy jildi nomi uçun"
+
+#: TargetHtmlDelegate.cpp:106
+#, kde-format
+msgid ""
+"Use:\n"
+"\"%f\" for current file\n"
+"\"%d\" for directory of current file\n"
+"\"%n\" for current file name without suffix\n"
+"\"%B\" for current project's base directory\n"
+"\"%w\" for the working directory of the target"
+msgstr ""
+"Işlating:\n"
+"\"%f\" joriy fayl uçun\n"
+"\"%d\" joriy fayl jildi uçun\n"
+"\"%n\" kengaytmasiz joriy fayl nomi uçun\n"
+"\"%B\" joriy loyihaning asosiy jildi uçun\n"
+"\"%w\" maqsadning işçi jildi uçun"
+
+#: TargetModel.cpp:315 TargetModel.cpp:327 targets.cpp:254
+#, kde-format
+msgid "Target Set"
+msgstr "Nişonlar töplami"
+
+#: TargetModel.cpp:566
+#, kde-format
+msgid "Projects"
+msgstr "Loyihalar"
+
+#: TargetModel.cpp:566
+#, kde-format
+msgid "Session"
+msgstr "Seans"
+
+#: TargetModel.cpp:678
+#, kde-format
+msgid "Command/Target-set Name"
+msgstr "Buyruq/Nişonlar töplami nomi"
+
+#: TargetModel.cpp:681
+#, kde-format
+msgid "Build Command / Working Directory"
+msgstr "Quriş buyruği / Işçi jild"
+
+#: TargetModel.cpp:684
+#, kde-format
+msgid "Run Command"
+msgstr "Işga tuşiriş buyruği"
+
+#: targets.cpp:28
+#, kde-format
+msgid "Filter targets, use arrow keys to select, Enter to execute"
+msgstr ""
+"Nişonlarni filtrlang, tanlaş uçun yönaliş tugmalaridan, bajariş uçun Enter "
+"tugmasidan foydalaning"
+
+#: targets.cpp:32
+#, kde-format
+msgid "Create new set of targets"
+msgstr "Yangi nişonlar töplamini yaratiş"
+
+#: targets.cpp:36
+#, kde-format
+msgid "Clone command or target set"
+msgstr "Buyruq yoki nişonlar töplamidan nusxa oliş"
+
+#: targets.cpp:40
+#, kde-format
+msgid "Delete current target or current set of targets"
+msgstr "Joriy nişon yoki joriy nişonlar töplamini öçiriş"
+
+#: targets.cpp:45
+#, kde-format
+msgid "Add new target"
+msgstr "Yangi nişon qöşiş"
+
+#: targets.cpp:49
+#, kde-format
+msgid "Build selected target"
+msgstr "Tanlangan nişonni quriş"
+
+#: targets.cpp:53
+#, kde-format
+msgid "Build and run selected target"
+msgstr "Tanlangan nişonni quriş va işga tuşiriş"
+
+#: targets.cpp:57
+#, kde-format
+msgid "Move selected target up"
+msgstr "Tanlangan nişonni yuqoriga köçiriş"
+
+#: targets.cpp:61
+#, kde-format
+msgid "Move selected target down"
+msgstr "Tanlangan nişonni pastga köçiriş"
+
+#: targets.cpp:203
+#, kde-format
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: targets.cpp:207
+#, kde-format
+msgid "Cut"
+msgstr "Kesiş"
+
+#: targets.cpp:211
+#, kde-format
+msgid "Paste after"
+msgstr "Keyin joylaştiriş"
+
+#: targets.cpp:229 targets.cpp:256
+#, kde-format
+msgctxt "Name/Label for a compilation or build command"
+msgid "Build Command"
+msgstr "Quriş buyruği"
+
+#: targets.cpp:255
+#, kde-format
+msgctxt "Name/Label for a command to configure a build"
+msgid "Configure"
+msgstr "Sozlaş"
+
+#. i18n: ectx: Menu (Build Menubar)
+#: ui.rc:6
+#, kde-format
+msgid "&Build"
+msgstr "&Quriş"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: ui.rc:23
+#, kde-format
+msgid "Build Plugin Toolbar"
+msgstr "Quriş plagini asboblar paneli"
+
+#: UrlInserter.cpp:31
+#, kde-format
+msgid "Insert path"
+msgstr "Yölni kiritiş"
+
+#: UrlInserter.cpp:50
+#, kde-format
+msgid "Select directory to insert"
+msgstr "Kiritiş uçun jildni tanlang"

@@ -1113,7 +1113,7 @@
 ></term>
 <listitem
 ><para
->Etkinleştirilirse yerleşik kendiliğinden tamamlama, sözdizim vurgulamasıyla tanımlanan anahtar sözcükleri kullanır. </para
+>Etkinleştirilirse yerleşik kendiliğinden tamamlama, söz dizimi vurgulamasıyla tanımlanan anahtar sözcükleri kullanır. </para
 ></listitem>
 </varlistentry>
 
@@ -1683,7 +1683,7 @@ Remove selected Add new mapping Import from vimrc file-->
 >.kateconfig</filename
 > adlı bir dosyaya yerleştirilebilir ve yapılandırılan ayarlar, dizindeki ve alt dizinlerindeki her dosyaya kip satırları girilmiş gibi uygulanacaktır. Belge değişkenleri, <filename
 >.kateconfig</filename
-> dosyasındaki kip satırları ile aynı sözdizimini kullanır; ancak <link linkend="kateconfig-extended-options"
+> dosyasındaki kip satırları ile aynı söz dizimini kullanır; ancak <link linkend="kateconfig-extended-options"
 >genişletilmiş seçeneklerle</link
 >.</para>
 

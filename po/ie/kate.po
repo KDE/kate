@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"POT-Creation-Date: 2026-12-06 01:12+0000\n"
 "PO-Revision-Date: 2022-10-28 19:12+0700\n"
 "Last-Translator: OIS <mistresssilvara@hotmail.com>\n"
 "Language-Team: Interlingue <kde-i18n-doc@kde.org>\n"
@@ -2698,8 +2698,7 @@ msgstr "Aperter li contenent fólder"
 msgid "Rename…"
 msgstr "Renominar..."
 
-#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
-#: lib/kateviewspace.cpp:1359 lib/session/katesessionmanagedialog.ui:161
+#: lib/kateviewspace.cpp:1359
 #, kde-format
 msgid "Delete"
 msgstr "Remover"
@@ -2799,90 +2798,100 @@ msgstr ""
 msgid "Project: %1"
 msgstr "Omni projectes"
 
-#: lib/session/katesessionmanagedialog.cpp:28
+#: lib/session/katesessionmanagedialog.cpp:29
 #, fuzzy, kde-format
 msgid "Manage Sessions"
 msgstr "Sessiones"
 
-#: lib/session/katesessionmanagedialog.cpp:68
+#: lib/session/katesessionmanagedialog.cpp:48
+#, fuzzy, kde-format
+msgctxt "@info:placeholder %1 is a keyboard shortcut"
+msgid "Filter Sessions (%1)"
+msgstr "Sessiones"
+
+#: lib/session/katesessionmanagedialog.cpp:78
 #, fuzzy, kde-format
 msgid "Session Chooser"
 msgstr "<b>Selector de session</b>"
 
-#: lib/session/katesessionmanagedialog.cpp:151
-#, kde-format
-msgid "Restore"
+#: lib/session/katesessionmanagedialog.cpp:161
+#, fuzzy, kde-format
+#| msgid "Restore"
+msgid "Re&store"
 msgstr "Restituer"
 
-#: lib/session/katesessionmanagedialog.cpp:315
+#: lib/session/katesessionmanagedialog.cpp:325
 #, fuzzy, kde-format
 msgid "Session will be deleted on dialog close"
 msgstr "&Cluder li session"
 
-#. i18n: ectx: property (placeholderText), widget (QLineEdit, m_filterBox)
-#: lib/session/katesessionmanagedialog.ui:30
-#, fuzzy, kde-format
-msgid "Filter Sessions"
-msgstr "Sessiones"
-
 #. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
-#: lib/session/katesessionmanagedialog.ui:55
+#: lib/session/katesessionmanagedialog.ui:52
 #, kde-format
 msgid "Session Name"
 msgstr "Nómine de session"
 
 #. i18n: The number of open documents
 #. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
-#: lib/session/katesessionmanagedialog.ui:60
+#: lib/session/katesessionmanagedialog.ui:57
 #, kde-format
 msgid "Files"
 msgstr "Files"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
-#: lib/session/katesessionmanagedialog.ui:68
+#: lib/session/katesessionmanagedialog.ui:65
 #, fuzzy, kde-format
 msgid "Last opened"
 msgstr "Aperter un nov carte in li ultim fenestre con li predefinit profil"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_openButton)
-#: lib/session/katesessionmanagedialog.ui:87
+#: lib/session/katesessionmanagedialog.ui:84
 #, kde-format
 msgid "&Open"
 msgstr "&Aperter"
 
-#. i18n: ectx: property (text), widget (QPushButton, buttonNewSession)
 #. i18n: ectx: property (text), widget (QPushButton, m_newButton)
-#: lib/session/katesessionmanagedialog.ui:97 lib/welcomeview/welcomeview.ui:363
-#, kde-format
-msgid "New Session"
-msgstr "Nov session"
+#: lib/session/katesessionmanagedialog.ui:94
+#, fuzzy, kde-format
+msgid "&New Session"
+msgstr "_Nov session"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_templateButton)
-#: lib/session/katesessionmanagedialog.ui:107
-#, kde-format
-msgid "Open as Template"
+#: lib/session/katesessionmanagedialog.ui:104
+#, fuzzy, kde-format
+#| msgid "Open as Template"
+msgid "Open as &Template"
 msgstr "Aperter quam un modelle"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_dontAskCheckBox)
-#: lib/session/katesessionmanagedialog.ui:114
-#, kde-format
-msgid "Don't ask again"
+#: lib/session/katesessionmanagedialog.ui:111
+#, fuzzy, kde-format
+#| msgid "Don't ask again"
+msgid "Don't &ask again"
 msgstr "Ne questionar denov"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_copyButton)
-#: lib/session/katesessionmanagedialog.ui:134
-#, kde-format
-msgid "Duplicate..."
+#: lib/session/katesessionmanagedialog.ui:131
+#, fuzzy, kde-format
+#| msgid "Duplicate..."
+msgid "D&uplicate..."
 msgstr "Duplicar…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_renameButton)
-#: lib/session/katesessionmanagedialog.ui:141
+#: lib/session/katesessionmanagedialog.ui:138
 #, kde-format
 msgid "&Rename..."
 msgstr "&Renominar..."
 
+#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
+#: lib/session/katesessionmanagedialog.ui:158
+#, fuzzy, kde-format
+#| msgid "Delete"
+msgid "&Delete"
+msgstr "Remover"
+
 #. i18n: ectx: property (text), widget (QPushButton, m_closeButton)
-#: lib/session/katesessionmanagedialog.ui:183
+#: lib/session/katesessionmanagedialog.ui:180
 #, kde-format
 msgid "Close"
 msgstr "Cluder"
@@ -3192,6 +3201,12 @@ msgstr "Leer li manuale"
 #, fuzzy, kde-format
 msgid "Saved Sessions"
 msgstr "Gardat _sessiones"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonNewSession)
+#: lib/welcomeview/welcomeview.ui:363
+#, kde-format
+msgid "New Session"
+msgstr "Nov session"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonManageSessions)
 #: lib/welcomeview/welcomeview.ui:389

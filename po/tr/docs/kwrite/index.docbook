@@ -86,7 +86,7 @@
 >Giriş</title>
 
 <para
->&kwrite;, &kde; tarafından sağlanan bir metin düzenleyicisinden daha fazlasıdır. Bir programcının düzenleyicisi olması amaçlanmıştır ve daha güçlü düzenleyicilere en azından kısımsal bir alternatif olarak düşünülebilir. Farklı dillerdeki kaynak dosyalarını taramak için en iyi şekilde &konqueror; veya &dolphin; ile birlikte kullanılabilir. &kwrite; aynı zamanda basit bir metin düzenleyicisi olarak da çok iyi çalışır. &kwrite;’ın ana özelliklerinden biri; C/C++, &Java;, Perl, Bash, Modula 2, &HTML;, Ada ve Python gibi birçok farklı programlama dili için özelleştirilmiş, renklendirilmiş sözdizimidir. &kwrite;, her pencerede aynı anda bir dosyayı düzenlemenize olanak tanıyan tek bir belge arayüzüne (<acronym
+>&kwrite;, &kde; tarafından sağlanan bir metin düzenleyicisinden daha fazlasıdır. Bir programcının düzenleyicisi olması amaçlanmıştır ve daha güçlü düzenleyicilere en azından kısımsal bir alternatif olarak düşünülebilir. Farklı dillerdeki kaynak dosyalarını taramak için en iyi şekilde &konqueror; veya &dolphin; ile birlikte kullanılabilir. &kwrite; aynı zamanda basit bir metin düzenleyicisi olarak da çok iyi çalışır. &kwrite;’ın ana özelliklerinden biri; C/C++, &Java;, Perl, Bash, Modula 2, &HTML;, Ada ve Python gibi birçok farklı programlama dili için özelleştirilmiş, renklendirilmiş söz dizimidir. &kwrite;, her pencerede aynı anda bir dosyayı düzenlemenize olanak tanıyan tek bir belge arayüzüne (<acronym
 >SDI</acronym
 >) sahiptir. </para>
 

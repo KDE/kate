@@ -1,0 +1,282 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: katekeyboardmacros\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-20 00:56+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: keyboardmacrosplugin.cpp:66 keyboardmacrosplugin.cpp:102
+#, kde-format
+msgid "Could not open file ‘%1’."
+msgstr "‘%1’ faylini oçib bölmadi."
+
+#: keyboardmacrosplugin.cpp:72
+#, kde-format
+msgctxt "%2 is an error message"
+msgid "Malformed JSON file ‘%1’: %2"
+msgstr "Notöğri JSON fayli ‘%1’: %2"
+
+#: keyboardmacrosplugin.cpp:80
+#, kde-format
+msgctxt "%1 is the name of a keyboard macro"
+msgid "Could not load ‘%1’: malformed macro; wiping it."
+msgstr "‘%1’ yuklab bölmadi: buzuq makros; öçirilmoqda."
+
+#. i18n: ectx: ToolBar (keyboardmacros)
+#: keyboardmacrosplugin.cpp:120 keyboardmacrospluginview.cpp:30
+#: keyboardmacrospluginview.cpp:289 keyboardmacrospluginview.cpp:323 ui.rc:12
+#, kde-format
+msgid "Keyboard Macros"
+msgstr "Klaviatura makroslari"
+
+#: keyboardmacrosplugin.cpp:129
+#, kde-format
+msgid "<b>Keyboard Macros:</b> %1"
+msgstr "<b>Klaviatura makroslari:</b> %1"
+
+#: keyboardmacrosplugin.cpp:170
+#, kde-format
+msgid "Can’t save macro during recording. Please end recording first"
+msgstr "Yozib oliş vaqtida makrosni saqlab bölmaydi. Avval yozişni tugating"
+
+#: keyboardmacrosplugin.cpp:241
+#, kde-format
+msgctxt "@info:progress Macro is being recorded right now"
+msgid "Recording…"
+msgstr "Yozib olinmoqda…"
+
+#: keyboardmacrosplugin.cpp:277
+#, kde-format
+msgid "Recording ended"
+msgstr "Yozib oliş tugadi"
+
+#: keyboardmacrosplugin.cpp:277
+#, kde-format
+msgid "Recording canceled"
+msgstr "Yozib oliş bekor qilindi"
+
+#: keyboardmacrosplugin.cpp:327
+#, kde-format
+msgctxt "%1 is the name of a keyboard macro"
+msgid "Saved ‘%1’"
+msgstr "‘%1’ saqlandi"
+
+#: keyboardmacrosplugin.cpp:347
+#, kde-format
+msgctxt "%1 is the name of a keyboard macro"
+msgid "Loaded ‘%1’"
+msgstr "‘%1’ yuklandi"
+
+#: keyboardmacrosplugin.cpp:365
+#, kde-format
+msgctxt "%1 is the name of a keyboard macro"
+msgid "Wiped ‘%1’"
+msgstr "‘%1’ tozalandi"
+
+#: keyboardmacrosplugincommands.cpp:27
+#, kde-format
+msgid "Usage: %1 <name>."
+msgstr "Foydalaniş: %1 <nomi>."
+
+#: keyboardmacrosplugincommands.cpp:41 keyboardmacrosplugincommands.cpp:56
+#: keyboardmacrosplugincommands.cpp:62
+#, kde-format
+msgid "No keyboard macro named '%1' found."
+msgstr "'%1' nomli klaviatura makrosi topilmadi."
+
+#: keyboardmacrosplugincommands.cpp:50
+#, kde-format
+msgid "Cannot save empty keyboard macro."
+msgstr "Böş klaviatura makrosini saqlab bölmaydi."
+
+#: keyboardmacrosplugincommands.cpp:82
+#, kde-format
+msgid ""
+"<qt><p>Usage: <code>kmsave &lt;name&gt;</code></p><p>Save current keyboard "
+"macro as <code>&lt;name&gt;</code>.</p>%1</qt>"
+msgstr ""
+"<qt><p>Foydalaniş: <code>kmsave &lt;nomi&gt;</code></p><p>Joriy klaviatura "
+"makrosini <code>&lt;nomi&gt;</code> sifatida saqlaydi.</p>%1</qt>"
+
+#: keyboardmacrosplugincommands.cpp:85
+#, kde-format
+msgid ""
+"<qt><p>Usage: <code>kmload &lt;name&gt;</code></p><p>Load saved keyboard "
+"macro <code>&lt;name&gt;</code> as current macro.</p>%1</qt>"
+msgstr ""
+"<qt><p>Foydalaniş: <code>kmload &lt;nomi&gt;</code></p><p>Saqlangan "
+"<code>&lt;nomi&gt;</code> klaviatura makrosini joriy makros sifatida "
+"yuklaydi.</p>%1</qt>"
+
+#: keyboardmacrosplugincommands.cpp:89
+#, kde-format
+msgid ""
+"<qt><p>Usage: <code>kmplay &lt;name&gt;</code></p><p>Play saved keyboard "
+"macro <code>&lt;name&gt;</code> without loading it.</p>%1</qt>"
+msgstr ""
+"<qt><p>Foydalaniş: <code>kmplay &lt;nomi&gt;</code></p><p>Saqlangan "
+"<code>&lt;nomi&gt;</code> klaviatura makrosini yuklamasdan ijro etadi.</p>"
+"%1</qt>"
+
+#: keyboardmacrosplugincommands.cpp:93
+#, kde-format
+msgid ""
+"<qt><p>Usage: <code>kmwipe &lt;name&gt;</code></p><p>Wipe saved keyboard "
+"macro <code>&lt;name&gt;</code>.</p>%1</qt>"
+msgstr ""
+"<qt><p>Foydalaniş: <code>kmwipe &lt;nomi&gt;</code></p><p>Saqlangan "
+"<code>&lt;nomi&gt;</code> klaviatura makrosini öçiradi.</p>%1</qt>"
+
+#: keyboardmacrospluginview.cpp:33
+#, kde-format
+msgid "&Keyboard Macros"
+msgstr "&Klaviatura makroslari"
+
+#: keyboardmacrospluginview.cpp:36
+#, kde-format
+msgid "Record and play keyboard macros."
+msgstr "Klaviatura makroslarini yozib oliş va ijro etiş."
+
+#: keyboardmacrospluginview.cpp:41 keyboardmacrospluginview.cpp:163
+#, kde-format
+msgid "&Record Macro…"
+msgstr "&Makros yoziş…"
+
+#: keyboardmacrospluginview.cpp:43
+#, kde-format
+msgid "Start/stop recording a macro (i.e., keyboard action sequence)."
+msgstr "Makros yozişni boşlaş/töxtatiş."
+
+#: keyboardmacrospluginview.cpp:52
+#, kde-format
+msgid "&Cancel Macro Recording"
+msgstr "&Makros yozişni bekor qiliş"
+
+#: keyboardmacrospluginview.cpp:54
+#, kde-format
+msgid ""
+"Cancel ongoing recording (and keep the previous macro as the current one)."
+msgstr ""
+"Davom etayotgan yozişni bekor qiliş (va oldingi makrosni joriy sifatida "
+"saqlaş)."
+
+#: keyboardmacrospluginview.cpp:64
+#, kde-format
+msgid "&Play Macro"
+msgstr "&Makrosni ijro etiş"
+
+#: keyboardmacrospluginview.cpp:66
+#, kde-format
+msgid ""
+"Play current macro (i.e., execute the last recorded keyboard action "
+"sequence)."
+msgstr "Joriy makrosni ijro etiş (oxirgi yozilgan harakatlar ketma-ketligi)."
+
+#: keyboardmacrospluginview.cpp:76
+#, kde-format
+msgid "&Save Current Macro"
+msgstr "&Joriy makrosni saqlaş"
+
+#: keyboardmacrospluginview.cpp:78
+#, kde-format
+msgid "Give a name to the current macro and persistently save it."
+msgstr "Joriy makrosga nom bering va uni saqlang."
+
+#: keyboardmacrospluginview.cpp:90
+#, kde-format
+msgid "&Load Named Macro…"
+msgstr "&Nomlangan makrosni yuklaş…"
+
+#: keyboardmacrospluginview.cpp:93
+#, kde-format
+msgid "Load a named macro as the current one."
+msgstr "Nomlangan makrosni joriy sifatida yuklaş."
+
+#: keyboardmacrospluginview.cpp:98
+#, kde-format
+msgid "&Play Named Macro…"
+msgstr "&Nomlangan makrosni ijro etiş…"
+
+#: keyboardmacrospluginview.cpp:101
+#, kde-format
+msgid "Play a named macro without loading it."
+msgstr "Nomlangan makrosni yuklamasdan ijro etiş."
+
+#: keyboardmacrospluginview.cpp:106
+#, kde-format
+msgid "&Wipe Named Macro…"
+msgstr "&Nomlangan makrosni tozalaş…"
+
+#: keyboardmacrospluginview.cpp:109
+#, kde-format
+msgid "Wipe a named macro."
+msgstr "Nomlangan makrosni tozalaş."
+
+#: keyboardmacrospluginview.cpp:155
+#, kde-format
+msgid "End Macro &Recording"
+msgstr "Makros &yozişni tugatiş"
+
+#: keyboardmacrospluginview.cpp:180
+#, kde-format
+msgctxt "%1 is the name of a keyboard macro"
+msgid "Load %1"
+msgstr "%1 ni yuklaş"
+
+#: keyboardmacrospluginview.cpp:181
+#, kde-format
+msgctxt "%1 is the name of a keyboard macro"
+msgid "Load the ‘%1’ macro as the current one."
+msgstr "‘%1’ makrosini joriy sifatida yuklaş."
+
+#: keyboardmacrospluginview.cpp:193
+#, kde-format
+msgctxt "%1 is the name of a keyboard macro"
+msgid "Play %1"
+msgstr "%1 ni ijro etiş"
+
+#: keyboardmacrospluginview.cpp:194
+#, kde-format
+msgctxt "%1 is the name of a keyboard macro"
+msgid "Play the ‘%1’ macro without loading it."
+msgstr "‘%1’ makrosini yuklamasdan ijro etiş."
+
+#: keyboardmacrospluginview.cpp:208
+#, kde-format
+msgctxt "%1 is the name of a keyboard macro"
+msgid "Wipe %1"
+msgstr "%1 ni tozalaş"
+
+#: keyboardmacrospluginview.cpp:209
+#, kde-format
+msgctxt "%1 is the name of a keyboard macro"
+msgid "Wipe the ‘%1’ macro."
+msgstr "‘%1’ makrosini tozalaş."
+
+#: keyboardmacrospluginview.cpp:289
+#, kde-format
+msgid "Save current macro as?"
+msgstr "Joriy makros qanday nom bilan saqlansin?"
+
+#: keyboardmacrospluginview.cpp:323
+#, kde-format
+msgctxt "%1 is the name of a keyboard macro"
+msgid "Wipe the ‘%1’ macro?"
+msgstr "‘%1’ makrosini tozalaşni xohlaysizmi?"
+
+#. i18n: ectx: Menu (tools)
+#: ui.rc:6
+#, kde-format
+msgid "&Tools"
+msgstr "&Asboblar"

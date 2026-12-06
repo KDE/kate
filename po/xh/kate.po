@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"POT-Creation-Date: 2026-12-06 01:12+0000\n"
 "PO-Revision-Date: 2002-11-15 12:44+0200\n"
 "Last-Translator: Thelma Lungcuzo <thelma@translate.org.za>\n"
 "Language-Team: Xhosa <xhosa@translate.org.za>\n"
@@ -2730,8 +2730,7 @@ msgstr "Vula Ifayile"
 msgid "Rename…"
 msgstr "&Iposi..."
 
-#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
-#: lib/kateviewspace.cpp:1359 lib/session/katesessionmanagedialog.ui:161
+#: lib/kateviewspace.cpp:1359
 #, fuzzy, kde-format
 msgid "Delete"
 msgstr "&Template:"
@@ -2831,90 +2830,95 @@ msgstr " Ulwelo Lokucima"
 msgid "Project: %1"
 msgstr "Umqokeleli ndawonye Weprojekti"
 
-#: lib/session/katesessionmanagedialog.cpp:28
+#: lib/session/katesessionmanagedialog.cpp:29
 #, fuzzy, kde-format
 msgid "Manage Sessions"
 msgstr "Intlanganiso"
 
-#: lib/session/katesessionmanagedialog.cpp:68
+#: lib/session/katesessionmanagedialog.cpp:48
+#, fuzzy, kde-format
+msgctxt "@info:placeholder %1 is a keyboard shortcut"
+msgid "Filter Sessions (%1)"
+msgstr "Intlanganiso"
+
+#: lib/session/katesessionmanagedialog.cpp:78
 #, fuzzy, kde-format
 msgid "Session Chooser"
 msgstr "Intlanganiso"
 
-#: lib/session/katesessionmanagedialog.cpp:151
+#: lib/session/katesessionmanagedialog.cpp:161
 #, kde-format
-msgid "Restore"
+msgid "Re&store"
 msgstr ""
 
-#: lib/session/katesessionmanagedialog.cpp:315
+#: lib/session/katesessionmanagedialog.cpp:325
 #, kde-format
 msgid "Session will be deleted on dialog close"
 msgstr ""
 
-#. i18n: ectx: property (placeholderText), widget (QLineEdit, m_filterBox)
-#: lib/session/katesessionmanagedialog.ui:30
-#, fuzzy, kde-format
-msgid "Filter Sessions"
-msgstr "Intlanganiso"
-
 #. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
-#: lib/session/katesessionmanagedialog.ui:55
+#: lib/session/katesessionmanagedialog.ui:52
 #, fuzzy, kde-format
 msgid "Session Name"
 msgstr "Intlanganiso"
 
 #. i18n: The number of open documents
 #. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
-#: lib/session/katesessionmanagedialog.ui:60
+#: lib/session/katesessionmanagedialog.ui:57
 #, fuzzy, kde-format
 msgid "Files"
 msgstr "&Iifayile:"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
-#: lib/session/katesessionmanagedialog.ui:68
+#: lib/session/katesessionmanagedialog.ui:65
 #, kde-format
 msgid "Last opened"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, m_openButton)
-#: lib/session/katesessionmanagedialog.ui:87
+#: lib/session/katesessionmanagedialog.ui:84
 #, fuzzy, kde-format
 msgid "&Open"
 msgstr "&Enye..."
 
-#. i18n: ectx: property (text), widget (QPushButton, buttonNewSession)
 #. i18n: ectx: property (text), widget (QPushButton, m_newButton)
-#: lib/session/katesessionmanagedialog.ui:97 lib/welcomeview/welcomeview.ui:363
+#: lib/session/katesessionmanagedialog.ui:94
 #, fuzzy, kde-format
-msgid "New Session"
+msgid "&New Session"
 msgstr "Intlanganiso"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_templateButton)
-#: lib/session/katesessionmanagedialog.ui:107
+#: lib/session/katesessionmanagedialog.ui:104
 #, fuzzy, kde-format
-msgid "Open as Template"
+msgid "Open as &Template"
 msgstr "&Template:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_dontAskCheckBox)
-#: lib/session/katesessionmanagedialog.ui:114
-#, kde-format
-msgid "Don't ask again"
-msgstr ""
+#: lib/session/katesessionmanagedialog.ui:111
+#, fuzzy, kde-format
+msgid "Don't &ask again"
+msgstr "Intlanganiso"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_copyButton)
-#: lib/session/katesessionmanagedialog.ui:134
+#: lib/session/katesessionmanagedialog.ui:131
 #, kde-format
-msgid "Duplicate..."
+msgid "D&uplicate..."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, m_renameButton)
-#: lib/session/katesessionmanagedialog.ui:141
+#: lib/session/katesessionmanagedialog.ui:138
 #, fuzzy, kde-format
 msgid "&Rename..."
 msgstr "&Iposi..."
 
+#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
+#: lib/session/katesessionmanagedialog.ui:158
+#, fuzzy, kde-format
+msgid "&Delete"
+msgstr "&Template:"
+
 #. i18n: ectx: property (text), widget (QPushButton, m_closeButton)
-#: lib/session/katesessionmanagedialog.ui:183
+#: lib/session/katesessionmanagedialog.ui:180
 #, fuzzy, kde-format
 #| msgid "Clos&e All"
 msgid "Close"
@@ -3238,6 +3242,12 @@ msgstr ""
 msgid "Saved Sessions"
 msgstr "Intlanganiso"
 
+#. i18n: ectx: property (text), widget (QPushButton, buttonNewSession)
+#: lib/welcomeview/welcomeview.ui:363
+#, fuzzy, kde-format
+msgid "New Session"
+msgstr "Intlanganiso"
+
 #. i18n: ectx: property (text), widget (QPushButton, buttonManageSessions)
 #: lib/welcomeview/welcomeview.ui:389
 #, fuzzy, kde-format
@@ -3392,10 +3402,6 @@ msgstr "Yenza uxwebhu olutsha"
 #~| msgid "Close the current document."
 #~ msgid "C&lose Current Document"
 #~ msgstr "Vala uxwebhu lwangoku."
-
-#, fuzzy
-#~ msgid "Do not ask again"
-#~ msgstr "Intlanganiso"
 
 #, fuzzy
 #~ msgid "Clone session settings"

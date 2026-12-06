@@ -43,6 +43,7 @@
         "Description[sv]": "Bygg, tolka utmatning och kör program",
         "Description[tr]": "Uygulamaları yapın, çıktıyı ayrıştırın ve uygulamaları çalıştırın",
         "Description[uk]": "Збирає, обробляє виведені дані і запускає програми",
+        "Description[uz]": "Ilovalarni yiğiş, natijalarni tahlil qiliş va işga tuşiriş",
         "Description[zh_CN]": "构建，解析输出并运行应用程序",
         "Description[zh_TW]": "編譯、剖析輸出、執行應用程式",
         "Name": "Build & Run",
@@ -90,6 +91,7 @@
         "Name[tr]": "Yap ve Çalıştır",
         "Name[ug]": "ھاسىللا ۋە ئىجرا قىل",
         "Name[uk]": "Зібрати і запустити",
+        "Name[uz]": "Yiğiş va işga tuşiriş",
         "Name[zh_CN]": "构建并运行",
         "Name[zh_TW]": "編譯與執行"
     }

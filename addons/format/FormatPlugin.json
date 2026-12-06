@@ -36,6 +36,7 @@
         "Description[sv]": "Formatera med ett externt verktyg när filen sparas",
         "Description[tr]": "Dosya kaydedildiğinde dış bir araç kullanarak biçimlendirin",
         "Description[uk]": "Форматування за допомогою зовнішнього інструмента при збереженні файла",
+        "Description[uz]": "Fayl saqlanganda taşqi vosita orqali formatlaş",
         "Description[zh_CN]": "使用外部工具时保存文件的格式",
         "Description[zh_TW]": "儲存檔案時用外部工具格式化",
         "Name": "Formatting",
@@ -84,6 +85,7 @@
         "Name[tr]": "Biçimlendirme",
         "Name[ug]": "فورمات",
         "Name[uk]": "Форматування",
+        "Name[uz]": "Sanani körinişi",
         "Name[vi]": "Định dạng",
         "Name[zh_CN]": "格式",
         "Name[zh_TW]": "格式化"

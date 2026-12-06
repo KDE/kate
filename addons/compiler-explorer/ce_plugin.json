@@ -45,6 +45,7 @@
         "Description[sv]": "Vy av genererade assembler för C/C++ kod",
         "Description[tr]": "C/C++ kodu için oluşturulmuş ASM görüntüleyin",
         "Description[uk]": "Перегляд створеного коду асемблера для коду C/C++",
+        "Description[uz]": "C/C++ kodi uçun hosil qilingan assembler kodini köriş",
         "Description[vi]": "Xem hợp ngữ được sinh cho mã C/C++",
         "Description[zh_CN]": "查看 C/C++ 代码生成的 asm",
         "Description[zh_TW]": "檢視 C/C++ 程式碼產生的組合語言",
@@ -93,6 +94,7 @@
         "Name[sv]": "Kompilatorutforskare",
         "Name[tr]": "Derleyici Gezgini",
         "Name[uk]": "Засіб аналізу компілятора",
+        "Name[uz]": "Kompilyator tadqiqotçisi",
         "Name[vi]": "Trình khảo sát trình biên dịch",
         "Name[zh_CN]": "编译器浏览器",
         "Name[zh_TW]": "編譯器探索工具"

@@ -37,6 +37,7 @@
         "Description[sv]": "Kodkomplettering för CMake-filer",
         "Description[tr]": "CMake dosyaları için kod tamamlama",
         "Description[uk]": "Автодоповнення коду для файлів CMake",
+        "Description[uz]": "CMake fayllari uçun kodni töldiriş",
         "Description[zh_CN]": "CMake 文件的代码补全",
         "Description[zh_TW]": "CMake 檔案用的程式碼補完",
         "Name": "CMake Completion",
@@ -77,6 +78,7 @@
         "Name[sv]": "CMake-komplettering",
         "Name[tr]": "CMake Tamamlama",
         "Name[uk]": "Автодоповнення CMake",
+        "Name[uz]": "CMake avto-töldiriş",
         "Name[zh_CN]": "CMake 代码补全",
         "Name[zh_TW]": "CMake 補完"
     }

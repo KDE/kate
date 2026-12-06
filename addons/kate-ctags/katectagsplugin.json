@@ -45,6 +45,7 @@
         "Description[sv]": "Slå upp definitioner och deklarationer med Ctags",
         "Description[tr]": "CTags ile tanımlara/beyanlara bakın",
         "Description[uk]": "Пошук визначень і оголошень за допомогою CTags",
+        "Description[uz]": "CTags yordamida taʼriflar/eʼlonlarni qidiriş",
         "Description[vi]": "Tra định nghĩa / khai báo với CTags",
         "Description[zh_CN]": "使用 CTags 查找定义/声明",
         "Description[zh_TW]": "用 CTags 查詢定義/宣告",
@@ -94,6 +95,7 @@
         "Name[sv]": "CTags",
         "Name[tr]": "CTags",
         "Name[uk]": "CTags",
+        "Name[uz]": "CTags",
         "Name[vi]": "CTags",
         "Name[zh_CN]": "CTags",
         "Name[zh_TW]": "CTags"

@@ -46,6 +46,7 @@
         "Description[ta]": "xmllint கொண்டு XML கோப்புகளை சரிபார்க்கும்",
         "Description[tr]": "XML dosyalarını xmllint kullanarak doğrular",
         "Description[uk]": "Перевіряє файли XML за допомогою xmllint",
+        "Description[uz]": "xmllint yordamida XML fayllarini tekşiradi",
         "Description[vi]": "Kiểm nhận các tệp XML bằng xmllint",
         "Description[zh_CN]": "使用 xmllint 校验 XML 文件",
         "Description[zh_TW]": "用 xmllint 檢驗 XML 檔案",
@@ -95,6 +96,7 @@
         "Name[ta]": "XML சரிபார்ப்பு",
         "Name[tr]": "XML Doğrulama",
         "Name[uk]": "Перевірка XML",
+        "Name[uz]": "XML tekşiruvi (validatsiya)",
         "Name[vi]": "Kiểm nhận XML",
         "Name[zh_CN]": "XML 验证",
         "Name[zh_TW]": "XML 檢驗"

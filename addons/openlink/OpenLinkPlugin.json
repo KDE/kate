@@ -36,6 +36,7 @@
         "Description[sv]": "Markera och öppna länkar (med Ctrl+klick)",
         "Description[tr]": "Bağlantıları vurgulayın ve açın (Kontrol+tık ile)",
         "Description[uk]": "Підсвічування і відкриття посилань (за допомогою CTRL-клацання)",
+        "Description[uz]": "Havolalarni ajratib körsatiş va oçiş (CTRL+bosiş orqali)",
         "Description[zh_CN]": "高亮和打开链接 (通过 Ctrl+点击)",
         "Description[zh_TW]": "突顯與開啟連結（透過 Ctrl+點擊）",
         "Name": "Open Link",
@@ -84,6 +85,7 @@
         "Name[tr]": "Bağlantı Aç",
         "Name[ug]": "ئۇلانما ئاچ",
         "Name[uk]": "Відкрити посилання",
+        "Name[uz]": "Havolani oçiş",
         "Name[zh_CN]": "打开链接",
         "Name[zh_TW]": "開啟連結"
     },

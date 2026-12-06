@@ -89,6 +89,7 @@
         "Description[sv]": "Replicode (konstruktivistiskt AI-språk och körprogram)",
         "Description[tr]": "Replicode (yapıcı yapay zekâ dili ve çalışma zamanı)",
         "Description[uk]": "Replicode (конструктивістська мова та середовище виконання ШІ)",
+        "Description[uz]": "Replicode (konstruktivistik SI tili va işga tuşiriş muhiti)",
         "Description[vi]": "Replicode (ngôn ngữ và môi trường chạy AI theo xu hướng tạo dựng)",
         "Description[zh_CN]": "Replicode (构建主义的 AI 语言和运行时)",
         "Description[zh_TW]": "Replicode（建構式 AI 程式語言與執行環境）",
@@ -137,6 +138,7 @@
         "Name[sv]": "Replicode",
         "Name[tr]": "Replicode",
         "Name[uk]": "Replicode",
+        "Name[uz]": "Replicode",
         "Name[vi]": "Replicode",
         "Name[zh_CN]": "Replicode",
         "Name[zh_TW]": "Replicode"

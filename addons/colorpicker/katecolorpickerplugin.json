@@ -44,6 +44,7 @@
         "Description[sv]": "Lägger till en färggranskare/färghämtare på plats i texten (t.ex. #FFFFFF, vit)",
         "Description[tr]": "Metindeki renklere satır içi renk ön izleyici/seçici ekler (örn. #FFFFFF, beyaz)",
         "Description[uk]": "Додає вбудовану панель попереднього перегляду і піпетку для кольорів у тексті (наприклад, #FFFFFF, білого)",
+        "Description[uz]": "Matndagi ranglar uçun satr içida rangni oldindan köriş/tanlaş vositasini qöşadi (masalan, #FFFFFF, white)",
         "Description[vi]": "Thêm một bộ xem thử / nhặt màu tại chỗ cho các màu trong văn bản (vd. #FFFFFF, trắng)",
         "Description[zh_CN]": "在文本中添加内联的颜色预览/拾色器 (例如 #FFFFFF, 白色)",
         "Description[zh_TW]": "為文內的顏色（如 #FFFFFF 或 white）加上行內的顏色預覽/取色工具",
@@ -94,6 +95,7 @@
         "Name[tr]": "Renk Seçicisi",
         "Name[ug]": "رەڭ ئالغۇچ",
         "Name[uk]": "Піпетка",
+        "Name[uz]": "Rang tanlagiç",
         "Name[vi]": "Trình nhặt màu",
         "Name[zh_CN]": "拾色器",
         "Name[zh_TW]": "取色工具"

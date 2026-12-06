@@ -35,6 +35,7 @@
         "Description[sv]": "Ett GPG-insticksprogram för att dekryptera och kryptera textfiler",
         "Description[tr]": "Metin dosyalarını şifrelemek ve şifrelerini çözmek için bir GPG eklentisi",
         "Description[uk]": "Додаток GPG для розшифровування та шифрування текстових файлів",
+        "Description[uz]": "Matnli fayllarni şifrlaş va şifrdan çiqariş uçun GPG plagini",
         "Description[zh_CN]": "用于解密和加密文本文件的 GPG 插件",
         "Description[zh_TW]": "GPG 外掛程式，用來解密或加密文字檔案",
         "Name": "GPG Plugin",
@@ -73,6 +74,7 @@
         "Name[tr]": "GPG Eklentisi",
         "Name[ug]": "GPG قىستۇرمىسى",
         "Name[uk]": "Додаток GPG",
+        "Name[uz]": "GPG plagini",
         "Name[zh_CN]": "GPG 插件",
         "Name[zh_TW]": "GPG 外掛程式"
     }

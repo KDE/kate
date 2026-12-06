@@ -46,6 +46,7 @@
         "Description[ta]": "திறந்துள்ள கோப்புகளை கிளைப்படமாக காட்டும்",
         "Description[tr]": "Açık belgeleri bir dosya ağacında görüntüler",
         "Description[uk]": "Показує відкриті документи у ієрархії файлів",
+        "Description[uz]": "Oçiq hujjatlarni daraxtsimon röyxatda körsatadi",
         "Description[vi]": "Hiển thị các tài liệu đang mở trong một cây tệp",
         "Description[zh_CN]": "在文件树中显示打开的文档",
         "Description[zh_TW]": "以檔案樹狀圖顯示開啟的文件",
@@ -94,6 +95,7 @@
         "Name[ta]": "ஆவண கிளைப்படம்",
         "Name[tr]": "Belgeler Ağacı",
         "Name[uk]": "Ієрархія документів",
+        "Name[uz]": "Hujjatlar daraxti",
         "Name[vi]": "Cây tài liệu",
         "Name[zh_CN]": "文档树",
         "Name[zh_TW]": "文件樹狀圖"

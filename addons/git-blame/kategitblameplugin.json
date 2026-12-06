@@ -45,6 +45,7 @@
         "Description[ta]": "ஒவ்வொரு வரியின் முடிவிலும் git-blame விவரங்களைக் காட்டும்",
         "Description[tr]": "Satır sonuna bir satır içi git-blame ön izleyicisi ekler",
         "Description[uk]": "Додає вбудований перегляд даних git-blame наприкінці рядка",
+        "Description[uz]": "Satr oxirida satr içidagi git-blame körinişini qöşadi",
         "Description[vi]": "Thêm một phần xem thử git-blame tại chỗ ở cuối dòng",
         "Description[zh_CN]": "在行尾添加行内 git-blame 预览",
         "Description[zh_TW]": "在行尾加上行內的 git-blame 預覽",
@@ -93,6 +94,7 @@
         "Name[sv]": "Git klandra",
         "Name[tr]": "Git Blame",
         "Name[uk]": "Git Blame",
+        "Name[uz]": "Git Blame",
         "Name[vi]": "Git Blame",
         "Name[zh_CN]": "Git Blame",
         "Name[zh_TW]": "Git Blame"

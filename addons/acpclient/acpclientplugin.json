@@ -16,6 +16,7 @@
         "Description[sl]": "Odjemalec Agent Client Protocola",
         "Description[tr]": "Aracı İstemci Protokolü istemcisi",
         "Description[uk]": "Клієнт протоколу клієнтів агентів",
+        "Description[uz]": "Agent Client Protocol mijozi",
         "Description[zh_CN]": "智能体客户端协议客户端",
         "Name": "ACP Client",
         "Name[ar]": "عميل ACP",
@@ -33,6 +34,7 @@
         "Name[sl]": "Odjemalec ACP",
         "Name[tr]": "ACP İstemcisi",
         "Name[uk]": "Клієнт ACP",
+        "Name[uz]": "ACP mijozi",
         "Name[zh_CN]": "ACP 客户端"
     }
 }

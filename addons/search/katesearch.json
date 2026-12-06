@@ -45,6 +45,7 @@
         "Description[ta]": "கோப்புகளிலும் அடைவுகளிலும் திட்டப்பணிகளிலும் தேடி மாற்றலாம்",
         "Description[tr]": "Projelerde, klasörlerde ve belgelerde bulun ve değiştirin",
         "Description[uk]": "Пошук з заміною у відкритих документах,теках або проєктах",
+        "Description[uz]": "Hujjatlar, jildlar yoki loyihalarda qidiriş va almaştiriş",
         "Description[vi]": "Tìm kiếm và thay thế trong tài liệu, thư mục, hay dự án",
         "Description[zh_CN]": "在文档、文件夹或项目中查找内容并替换",
         "Description[zh_TW]": "在文件、資料夾或專案中進行搜尋與取代",
@@ -95,6 +96,7 @@
         "Name[tr]": "Ara ve Değiştir",
         "Name[ug]": "ئىزدە ۋە ئالماشتۇر",
         "Name[uk]": "Пошук з заміною",
+        "Name[uz]": "Qidiriş va almaştiriş",
         "Name[vi]": "Tìm kiếm & thay thế",
         "Name[zh_CN]": "搜索和替换",
         "Name[zh_TW]": "搜尋與取代"

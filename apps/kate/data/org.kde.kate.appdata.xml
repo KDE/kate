@@ -57,6 +57,7 @@
   <name xml:lang="ta">கேட்</name>
   <name xml:lang="tr">Kate</name>
   <name xml:lang="uk">Kate</name>
+  <name xml:lang="uz">Kate</name>
   <name xml:lang="vi">Kate</name>
   <name xml:lang="zh-CN">Kate 文本编辑器</name>
   <name xml:lang="zh-TW">Kate</name>
@@ -101,6 +102,7 @@
   <summary xml:lang="ta">மேம்பட்ட உரைத்திருத்தி</summary>
   <summary xml:lang="tr">Gelişmiş metin düzenleyicisi</summary>
   <summary xml:lang="uk">Потужний текстовий редактор</summary>
+  <summary xml:lang="uz">Kengaytirilgan matn muharriri</summary>
   <summary xml:lang="zh-CN">多功能文本编辑器</summary>
   <summary xml:lang="zh-TW">進階文字編輯器</summary>
   <description>
@@ -142,8 +144,9 @@
     <p xml:lang="sr-ijekavian">Кејт је брз уређивач текста за програмере, из КДЕ‑а, са више докумената и више приказа. Међу његовим могућностима су подршка за ЛСП (протокол језичког сервера), пројекти, више курсора и избора, уклапање Гита, претрага кроз цијеле фасцикле, водоравна и усправна подјела, Вијев режим, истицање синтаксе за преко 300 језика, уграђени терминал, динамички прелом редова и још много тога. Доступан је за Линукс, БСД, Виндоуз и МекОС.</p>
     <p xml:lang="sr-ijekavianlatin">Kate je brz uređivač teksta za programere, iz KDE‑a, sa više dokumenata i više prikaza. Među njegovim mogućnostima su podrška za LSP (protokol jezičkog servera), projekti, više kursora i izbora, uklapanje Gita, pretraga kroz cijele fascikle, vodoravna i uspravna podjela, Vijev režim, isticanje sintakse za preko 300 jezika, ugrađeni terminal, dinamički prelom redova i još mnogo toga. Dostupan je za Linux, BSD, Windows i MacOS.</p>
     <p xml:lang="sv">Kate är en snabb texteditor med flera dokument och vyer för programmerare av KDE. Den innehåller saker som stöd för LSP (Language Server Protocol)x, projekt, flera markörer och markeringar, integrering med git, katalogsökning, horisontell och vertikal uppdelning, vi-läge, syntaxmarkering för över 300 språk, inbyggd terminal, dynamisk radbrytning och mycket mer. Den är tillgänglig på Linux, BSD, Windows och MacOS.</p>
-    <p xml:lang="tr">Kate, KDE tarafından programcılar için yapılan hızlı bir çok belgeli, çok görünümlü bir metin düzenleyicisidir. LSP (Dil Sunucusu Protokolü) desteği, projeler, çoklu imleç ve seçim, Git tümleştirmesi, klasör çapında arama, yatay ve dikey bölmeler, vi(1) kipi, 300’den fazla dil için sözdizim vurgulaması, yerleşik uçbirim, devingen sözcük kaydırma ve çok daha fazlası gibi özelliklere sahiptir. Linux, BSD, Windows ve macOS üzerinde kullanılabilirdir.</p>
+    <p xml:lang="tr">Kate, KDE tarafından programcılar için yapılan hızlı bir çok belgeli, çok görünümlü bir metin düzenleyicisidir. LSP (Dil Sunucusu Protokolü) desteği, projeler, çoklu imleç ve seçim, Git tümleştirmesi, klasör çapında arama, yatay ve dikey bölmeler, vi(1) kipi, 300’den fazla dil için söz dizimi vurgulaması, yerleşik uçbirim, devingen sözcük kaydırma ve çok daha fazlası gibi özelliklere sahiptir. Linux, BSD, Windows ve macOS üzerinde kullanılabilirdir.</p>
     <p xml:lang="uk">Kate — швидкий текстовий редактор із підтримкою режиму декількох документів та панелей перегляду від KDE. У програмі передбачено підтримку LSP (Language Server Protocol), проєктів, декількох курсорів та областей позначення, інтеграцію з git, пошук за теками, поділ вікна на горизонтальні і вертикальні панелі, режим vi, підсвічування синтаксису понад 300 мов, вбудований термінал, динамічне перенесення рядків і багато іншого. Програмою можна користуватися у Linux, BSD, Windows і MacOS.</p>
+    <p xml:lang="uz">Kate — KDE tomonidan dasturçilar uçun yaratilgan tezkor, köp hujjatli va köp körinişli matn muharriri. U LSP (Language Server Protocol) qöllab-quvvatlovi, loyihalar, köp kursor va tanlovlar, Git integratsiyasi, jild böylab qidiruv, gorizontal va vertikal böliniş, vi rejimi, 300 dan ortiq tillar uçun sintaksisni ajratib körsatiş, örnatilgan terminal, dinamik satr köçiriş va boşqa köplab imkoniyatlarga ega. U Linux, BSD, Windows va macOS tizimlarida mavjud.</p>
     <p xml:lang="zh-CN">Kate 是 KDE 为程序员量身定制的一款轻快的多文档、多视图文本编辑器。它的功能丰富，支持 LSP (Language Server Protocol, 语言服务器协议)、项目、多光标、多个选择对象、Git 集成、文件夹内搜索、水平和垂直视图拆分、Vi 模式、300 多种语言的语法高亮、内置终端、动态换行等。它可在 Linux、BSD、Windows 和 macOS 上使用。</p>
     <p xml:lang="zh-TW">Kate 是一個快速的多文件、多檢視文字編輯器，適合程式設計師，由 KDE 所做。它提供許多功能，像是 LSP（語言伺服器協定）支援、專案支援、多重游標與多重選取功能、Git 整合、資料夾內搜尋、水平與垂直的分割視窗、Vi 模式、超過 300 種語言的語法突顯、內建終端機、動態折行等等。它可在 Linux、BSD、Windows 及 MacOS 上使用。</p>
     <p>Features:</p>
@@ -199,6 +202,7 @@
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
     <p xml:lang="uk">Можливості:</p>
+    <p xml:lang="uz">Xususiyatlari:</p>
     <p xml:lang="vi">Tính năng:</p>
     <p xml:lang="zh-CN">功能特性：</p>
     <p xml:lang="zh-TW">功能：</p>
@@ -252,6 +256,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="sv">Flerfönster, fönsterdelning, fönsterflikar</li>
       <li xml:lang="tr">MDI, pencere bölme, sekmeli pencereler</li>
       <li xml:lang="uk">Інтерфейс для одночасної роботи з багатьма документами, поділ вікна програми, можливість роботи із вкладками.</li>
+      <li xml:lang="uz">Köp oynali rejim, oynani böliş, içki varaqlar</li>
       <li xml:lang="vi">MDI (Giao diện đa tài liệu - Multiple Document Interface), chia cửa sổ, tạo thẻ trong cửa sổ</li>
       <li xml:lang="zh-CN">多文档界面 (MDI)、窗口拆分、标签页</li>
       <li xml:lang="zh-TW">MDI，視窗分割，視窗分頁</li>
@@ -308,6 +313,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="tr">Yazım denetimi</li>
       <li xml:lang="ug">ئىملا تەكشۈرۈش</li>
       <li xml:lang="uk">Перевірка правопису.</li>
+      <li xml:lang="uz">Imlo tekşiruvi</li>
       <li xml:lang="vi">Kiểm tra đánh vần</li>
       <li xml:lang="zh-CN">拼写检查</li>
       <li xml:lang="zh-TW">拼字檢查</li>
@@ -361,6 +367,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">CR, CRLF, LF போன்ற வரிமுடிவுகளை ஆதரிக்கும்</li>
       <li xml:lang="tr">CR, CRLF, LF yenisatır desteği</li>
       <li xml:lang="uk">Підтримка форматів розриву рядків CR, CRLF та LF.</li>
+      <li xml:lang="uz">CR, CRLF, LF yangi satr belgilarini qöllab-quvvatlaş</li>
       <li xml:lang="vi">Hỗ trợ dòng mới kiểu CR, CRLF, LF</li>
       <li xml:lang="zh-CN">CR、CRLF、LF 换行支持</li>
       <li xml:lang="zh-TW">CR, CRLF, LF 等換行符號支援</li>
@@ -414,6 +421,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">குறியாக்க ஆதரவு (utf-8, utf-16, ascii etc.)</li>
       <li xml:lang="tr">Kodlama desteği (utf-8, utf-16, ascii vb.)</li>
       <li xml:lang="uk">Підтримка різноманітних кодувань (utf-8, utf-16, ascii тощо).</li>
+      <li xml:lang="uz">Kodlaşni qöllab-quvvatlaş (utf-8, utf-16, ascii va h.k.)</li>
       <li xml:lang="vi">Hỗ trợ mã hoá (utf-8, utf-16, ascii, v.v.)</li>
       <li xml:lang="zh-CN">编码支持 (UTF-8、UTF-16、ASCII 等)</li>
       <li xml:lang="zh-TW">編碼支援（UTF-8，UTF-16，ASCII 等）</li>
@@ -468,6 +476,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">குறியாக்க மாற்றம்</li>
       <li xml:lang="tr">Kodlama dönüştürme</li>
       <li xml:lang="uk">Підтримка можливості перетворення даних у різних кодуваннях.</li>
+      <li xml:lang="uz">Kodlaşni özgartiriş</li>
       <li xml:lang="vi">Chuyển đổi mã hoá</li>
       <li xml:lang="zh-CN">编码转换</li>
       <li xml:lang="zh-TW">編碼轉換</li>
@@ -519,6 +528,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="sv">Sök och ersätt baserad på reguljära uttryck</li>
       <li xml:lang="tr">Bul ve değiştir için düzenli ifade desteği</li>
       <li xml:lang="uk">Пошук і заміна фрагментів тексту на основі формальних виразів.</li>
+      <li xml:lang="uz">Muntazam ifodalar asosida qidiriş va almaştiriş</li>
       <li xml:lang="vi">Tìm &amp; thay thế dựa trên biểu thức chính quy</li>
       <li xml:lang="zh-CN">基于正则表达式的查找和替换</li>
       <li xml:lang="zh-TW">搜尋與取代支援正則表達式</li>
@@ -559,8 +569,9 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="sr-ijekavianlatin">isticanje sintakse za preko 300 jezika</li>
       <li xml:lang="sv">Syntaxfärgläggning för över 300 språk</li>
       <li xml:lang="ta">300-க்கும் மேற்பட்ட நிரலாக்க மொழிகளுக்கான இலக்கணசார் முன்னிலைப்படுத்தல்</li>
-      <li xml:lang="tr">300+ dil için sözdizim vurgulaması</li>
+      <li xml:lang="tr">300+ dil için söz dizimi vurgulaması</li>
       <li xml:lang="uk">Підсвічування синтаксису понад 300 мовами</li>
+      <li xml:lang="uz">300 dan ortiq dasturlaş tillari uçun sintaksisni ajratib körsatiş</li>
       <li xml:lang="zh-CN">300 多种语言的语法高亮</li>
       <li xml:lang="zh-TW">超過 300 種語言的語法突顯</li>
       <li>Code and text folding</li>
@@ -614,6 +625,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">உரை மற்றும் குறிமொழி மடிப்பு</li>
       <li xml:lang="tr">Kod ve metin katlama</li>
       <li xml:lang="uk">Засоби згортання коду та тексту.</li>
+      <li xml:lang="uz">Kod va matn bloklarini yiğiş (folding)</li>
       <li xml:lang="vi">Gập mã và văn bản</li>
       <li xml:lang="zh-CN">代码和文本折叠</li>
       <li xml:lang="zh-TW">程式碼與文字封裝</li>
@@ -656,6 +668,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">ஒரே நேரத்தில் பல இடஞ்சுட்டிகளும் தேர்வுகளும்</li>
       <li xml:lang="tr">Birden çok imleç ve seçim olanağı</li>
       <li xml:lang="uk">Використання декількох курсорів і позначних областей</li>
+      <li xml:lang="uz">Bir neçta kursorlar va bir neçta tanlovlar</li>
       <li xml:lang="zh-CN">多光标和多个选择对象</li>
       <li xml:lang="zh-TW">多重游標與多重選取</li>
       <li>Block selection mode</li>
@@ -708,6 +721,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">பாளம் பாளமாக தேர்ந்தெடுக்கும் பயன்முறை</li>
       <li xml:lang="tr">Blok seçim kipi</li>
       <li xml:lang="uk">Режим прямокутного вибору.</li>
+      <li xml:lang="uz">Blokli tanlaş rejimi</li>
       <li xml:lang="vi">Chế độ chọn khối</li>
       <li xml:lang="zh-CN">块选择模式</li>
       <li xml:lang="zh-TW">區塊選擇模式</li>
@@ -762,6 +776,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">தானியக்க முன்னிடைவெளி</li>
       <li xml:lang="tr">Otomatik girintileme</li>
       <li xml:lang="uk">Автовідступ.</li>
+      <li xml:lang="uz">Avtomatik xatboşi taşlaş (indentatsiya)</li>
       <li xml:lang="vi">Thụt lề tự động</li>
       <li xml:lang="zh-CN">自动缩进</li>
       <li xml:lang="zh-TW">自動縮排</li>
@@ -815,6 +830,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">தானியக்க உரைநிறைவு</li>
       <li xml:lang="tr">Otomatik tamamlama desteği</li>
       <li xml:lang="uk">Підтримка автодоповнення.</li>
+      <li xml:lang="uz">Avtomatik töldiriş imkoniyati</li>
       <li xml:lang="vi">Hỗ trợ hoàn tất tự động</li>
       <li xml:lang="zh-CN">自动补全支持</li>
       <li xml:lang="zh-TW">自動補完支援</li>
@@ -868,6 +884,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">முனைய ஒருங்கிணைப்பு</li>
       <li xml:lang="tr">Kabuk tümleştirmesi</li>
       <li xml:lang="uk">Інтеграція з командною оболонкою.</li>
+      <li xml:lang="uz">Qobiq (shell) integratsiyasi</li>
       <li xml:lang="vi">Tích hợp hệ vỏ</li>
       <li xml:lang="zh-CN">系统外壳程序集成</li>
       <li xml:lang="zh-TW">Shell 整合</li>
@@ -917,6 +934,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">பல நெறிமுறைகளை ஆதரிக்கும் (http, ftp, ssh, webdav போன்றவை.) </li>
       <li xml:lang="tr">Geniş protokol desteği (http, ftp, ssh, webdav vb.)</li>
       <li xml:lang="uk">Широка підтримка протоколів (http, ftp, ssh, webdav тощо)</li>
+      <li xml:lang="uz">Keng protokol qöllab-quvvatlovi (http, ftp, ssh, webdav va h.k.)</li>
       <li xml:lang="vi">Hỗ trợ nhiều giao thức (http, ftp, ssh, webdav, v.v.)</li>
       <li xml:lang="zh-CN">支持多种类型的协议 (HTTP、FTP、SSH、WebDAV 等)</li>
       <li xml:lang="zh-TW">廣泛的協定支援（http, ftp, ssh, webdav 等等）</li>
@@ -959,6 +977,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">செருகுநிரல்களால் மேம்படுத்தக்கூடியது</li>
       <li xml:lang="tr">Eklentilerle genişletilebilir</li>
       <li xml:lang="uk">Можливість розширення за допомогою додатків</li>
+      <li xml:lang="uz">Plaginlar orqali kengaytiriş imkoniyati</li>
       <li xml:lang="zh-CN">可通过插件扩展</li>
       <li xml:lang="zh-TW">可透過外掛程式擴充</li>
       <li>Integrated terminal</li>
@@ -1001,6 +1020,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">உள்ளமைந்த முனையம்</li>
       <li xml:lang="tr">Tümleşik uçbirim</li>
       <li xml:lang="uk">Інтегрований термінал</li>
+      <li xml:lang="uz">Örnatilgan terminal</li>
       <li xml:lang="zh-CN">集成终端</li>
       <li xml:lang="zh-TW">內建終端機</li>
       <li>Scriptable using JavaScript</li>
@@ -1052,6 +1072,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">ஜாவாஸ்கிறிப்டு மூலம் மாற்றியமைக்கலாம்</li>
       <li xml:lang="tr">JavaScript kullanılarak betikleştirilebilir</li>
       <li xml:lang="uk">Можливість керування програмою за допомогою скриптів мовою JavaScript.</li>
+      <li xml:lang="uz">JavaScript yordamida skriptlaş imkoniyati</li>
       <li xml:lang="vi">Lập kịch bản được bằng JavaScript</li>
       <li xml:lang="zh-CN">基于 JavaScript 实现的脚本编程</li>
       <li xml:lang="zh-TW">可使用 JavaScript</li>
@@ -1096,6 +1117,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">Vi பயன்முறை</li>
       <li xml:lang="tr">vi(1) kipi</li>
       <li xml:lang="uk">Режим vi</li>
+      <li xml:lang="uz">Vi (Vim) rejimi</li>
       <li xml:lang="zh-CN">Vi 模式</li>
       <li xml:lang="zh-TW">Vi 模式</li>
       <li>Intellisense support using LSP (Language Server Protocol)</li>
@@ -1136,6 +1158,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="sv">Stöd för Intellisense med LSP (Language Server Protocol)</li>
       <li xml:lang="tr">LSP (Dil Sunucusu Protokolü) kullanarak Intellisense desteği</li>
       <li xml:lang="uk">Підтримка Intellisense з використанням LSP (Language Server Protocol або протоколу сервера мов)</li>
+      <li xml:lang="uz">LSP yordamida intellektual kod töldiriş (IntelliSense)</li>
       <li xml:lang="zh-CN">Intellisense 支持 (基于 LSP/Language Server Protocol/语言服务器协议)</li>
       <li xml:lang="zh-TW">透過 LSP（語言伺服器協定）實現的 Intellisense 支援</li>
       <li>DAP (Debug Adapter Protocol) support</li>
@@ -1177,6 +1200,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="sv">Stöd för DAP (Debug Adapter Protocol)</li>
       <li xml:lang="tr">DAP (Hata Ayıklama Bağdaştırıcısı Protokolü) desteği</li>
       <li xml:lang="uk">Підтримка DAP (Debug Adapter Protocol або протоколу адаптації діагностики)</li>
+      <li xml:lang="uz">DAP (Debug Adapter Protocol) qöllab-quvvatlovi</li>
       <li xml:lang="zh-CN">DAP (Debug Adapter Protocol/调试适配器协议) 支持</li>
       <li xml:lang="zh-TW">DAP（除錯配接協定）支援</li>
       <li>Vertical tabs/document list</li>
@@ -1219,6 +1243,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">செங்குத்தான கீற்று/ஆவண பட்டியல்</li>
       <li xml:lang="tr">Dikey sekme/belge listesi</li>
       <li xml:lang="uk">Вертикальний список вкладок або документів</li>
+      <li xml:lang="uz">Vertikal varaqlar/hujjatlar röyxati</li>
       <li xml:lang="zh-CN">垂直标签页/文档列表</li>
       <li xml:lang="zh-TW">垂直的分頁/文件列表</li>
       <li>Lightweight project support. Kate can open folders as projects</li>
@@ -1260,6 +1285,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">எளிய திட்டப்பணி ஆதரவு. அடைவுகளை திட்டப்பணிகளாக கேட்டில் திறக்கலாம்</li>
       <li xml:lang="tr">Hafif proje desteği. Kate, klasörleri proje olarak açabilir</li>
       <li xml:lang="uk">Проста підтримка проєктів. Kate може відкривати теки як проєкти</li>
+      <li xml:lang="uz">Yengil loyiha qöllab-quvvatlovi. Kate jildlarni loyiha sifatida oça oladi</li>
       <li xml:lang="zh-CN">轻量级项目支持。Kate 能够将文件夹作为项目打开</li>
       <li xml:lang="zh-TW">輕量專案支援。Kate 可以把任何資料夾當作專案打開</li>
       <li>Code formatting using native formatters such as clang-format, prettier etc</li>
@@ -1300,6 +1326,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="sv">Kodformatering med inbyggda formateringsverktyg såsom clang-format, prettier, etc.</li>
       <li xml:lang="tr">clang-format, prettier vb. gibi yerel biçimlendiricileri kullanarak kod biçimlendirmesi</li>
       <li xml:lang="uk">Форматування коду з використанням відповідних засобів форматування, зокрема clang-format, prettier тощо</li>
+      <li xml:lang="uz">clang-format, prettier kabi mahalliy formatlagiçlar yordamida kodni formatlaş</li>
       <li xml:lang="zh-CN">使用本地格式化工具 (如clang-format、prettier等) 对代码进行格式化。</li>
       <li xml:lang="zh-TW">利用原生格式工具（如 clang-format、prettier 等等）進行程式碼格式美化</li>
       <li>Built in filesystem browser</li>
@@ -1342,6 +1369,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">உள்ளமை கோப்பு முறைமை உலாவி</li>
       <li xml:lang="tr">Yerleşik dosya sistemi tarayıcısı</li>
       <li xml:lang="uk">Вбудований навігатор файловою системою</li>
+      <li xml:lang="uz">Örnatilgan fayl tizimi brauzeri</li>
       <li xml:lang="zh-CN">内建在文件系统浏览器中</li>
       <li xml:lang="zh-TW">內建檔案系統瀏覽器</li>
       <li>CTags support</li>
@@ -1384,6 +1412,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">CTags ஆதரவு</li>
       <li xml:lang="tr">CTags desteği</li>
       <li xml:lang="uk">Підтримка CTags</li>
+      <li xml:lang="uz">CTags qöllab-quvvatlovi</li>
       <li xml:lang="zh-CN">CTags 支持</li>
       <li xml:lang="zh-TW">CTags 支援</li>
       <li>Project wide and folder wide search</li>
@@ -1426,6 +1455,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">திட்டப்பணி அல்லது அடைவு முழுவதிலும் தேடலாம்</li>
       <li xml:lang="tr">Proje çapı ve klasör çapı arama</li>
       <li xml:lang="uk">Пошук у межах проєкту та теки</li>
+      <li xml:lang="uz">Loyiha va jild böylab qidiruv</li>
       <li xml:lang="zh-CN">查找整个项目和整个文件夹中的内容</li>
       <li xml:lang="zh-TW">專案內與資料夾內的搜尋</li>
       <li>Git integration</li>
@@ -1469,6 +1499,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ta">Git ஒருங்கிணைப்பு</li>
       <li xml:lang="tr">Git tümleştirmesi</li>
       <li xml:lang="uk">Інтеграція з git</li>
+      <li xml:lang="uz">Git bilan integratsiya</li>
       <li xml:lang="zh-CN">Git 集成</li>
       <li xml:lang="zh-TW">Git 整合</li>
     </ul>
@@ -1532,6 +1563,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <caption xml:lang="ta">கேட்டில் நிரல்தொடரை திருத்துவது</caption>
       <caption xml:lang="tr">Kate ile kod düzenleme</caption>
       <caption xml:lang="uk">Редагування коду за допомогою Kate</caption>
+      <caption xml:lang="uz">Kate bilan kod tahrirlaş</caption>
       <caption xml:lang="vi">Chỉnh sửa mã bằng Kate</caption>
       <caption xml:lang="zh-CN">使用 Kate 编辑代码</caption>
       <caption xml:lang="zh-TW">使用 Kate 編輯程式碼</caption>
@@ -1582,6 +1614,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <caption xml:lang="ta">Git திட்டப்பணியில் கேட்</caption>
       <caption xml:lang="tr">Git tabanlı bir proje ile Kate</caption>
       <caption xml:lang="uk">Kate із заснованим на Git проєктом</caption>
+      <caption xml:lang="uz">Git asosidagi loyiha bilan Kate</caption>
       <caption xml:lang="zh-CN">Kate 正在打开某个基于 Git 的项目</caption>
       <caption xml:lang="zh-TW">正在檢視某個 Git 專案的 Kate</caption>
       <image>https://cdn.kde.org/screenshots/kate/kate-windows-light.png</image>
@@ -1631,6 +1664,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <caption xml:lang="ta">பிரிந்த காட்சிமுறையுடன் கேட்</caption>
       <caption xml:lang="tr">Bölünmüş görünüm ile Kate</caption>
       <caption xml:lang="uk">Kate із розділеним переглядом</caption>
+      <caption xml:lang="uz">Oynasi bölingan holdagi Kate</caption>
       <caption xml:lang="zh-CN">Kate 正在显示拆分视图</caption>
       <caption xml:lang="zh-TW">分割檢視下的 Kate</caption>
       <image>https://cdn.kde.org/screenshots/kate/kate-windows-light2.png</image>
@@ -1680,6 +1714,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <caption xml:lang="ta">கருமையான நிறத்திட்டத்துடன் கேட்</caption>
       <caption xml:lang="tr">Koyu kipte Kate</caption>
       <caption xml:lang="uk">Kate у темному режимі</caption>
+      <caption xml:lang="uz">Qoronği mavzudagi Kate</caption>
       <caption xml:lang="zh-CN">Kate 的深色模式</caption>
       <caption xml:lang="zh-TW">使用暗色模式的 Kate</caption>
       <image>https://cdn.kde.org/screenshots/kate/kate-windows-dark.png</image>
@@ -1728,6 +1763,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <caption xml:lang="ta">கேட்டால் புதிய git கிளையை உருவாக்குவது</caption>
       <caption xml:lang="tr">Kate ile yeni bir Git dalı oluştur</caption>
       <caption xml:lang="uk">Створення нової гілки Git за допомогою Kate</caption>
+      <caption xml:lang="uz">Kate bilan yangi Git tarmoğini yaratiş</caption>
       <caption xml:lang="zh-CN">用 Kate 创建一个新的 Git 分支</caption>
       <caption xml:lang="zh-TW">用 Kate 建立新的 Git 分支</caption>
       <image>https://cdn.kde.org/screenshots/kate/kate-windows-dark2.png</image>
@@ -1774,6 +1810,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="sr-ijekavianlatin">Prikaz dodatih, izmijenjenih i uklonjenih redova na marginama uređivača, pomoću novog priključka za git oznake.</li>
           <li xml:lang="tr">Yeni Git Dekorasyonları eklentisi ile, düzenleyici kenar boşluklarında eklenen, değişiklik yapılan ve kaldırılan satırları görün.</li>
           <li xml:lang="uk">Реалізовано перегляд доданих, змінених та вилучених рядків на полях редактора за допомогою нового додатка декорування Git.</li>
+          <li xml:lang="uz">Yangi Git bezaklari plagini yordamida muharrir çetlarida qöşilgan, özgartirilgan va olib taşlangan satrlarni köring.</li>
           <li xml:lang="zh-CN">通过全新的 Git 装饰插件，在编辑器边距中查看新增、修改和删除的代码行。</li>
           <li>Upload files, folders, or entire projects over SFTP with the new Deployment plugin, with transfer progress and a sidebar for browsing and editing remote files.</li>
           <li xml:lang="ar">ارفع الملفات والمجلدات أو المشاريع كاملة عبر SFTP باستخدام ملحق النشر الجديد، مع تقدّم النقل وشريط جانبي لتصفح الملفات البعيدة وتحريرها.</li>
@@ -1799,6 +1836,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="sr-ijekavianlatin">Otpremanje fajlova, fascikli ili cijelih projekata preko SFTP‑a, pomoću novog priključka za razvijanje, uz napredak prenosa i bočnu traku za pregledanje i uređivanje udaljenih fajlova.</li>
           <li xml:lang="tr">Yeni Konuşlandırma eklentisi ile SFTP üzerinden dosyalar, klasörler veya bütün bir halde projeleri karşıya yükleyin; uzak dosyalara göz atmak ve onları düzenlemek için kenar çubuğunu kullanın ve aktarım ilerlemelerini görün.</li>
           <li xml:lang="uk">Реалізовано вивантаження файлів, тек або цілих проєктів за допомогою SFTP і нового додатка розгортання; доступний показ поступу передавання, а також бічна панель для перегляду і редагування віддалених файлів.</li>
+          <li xml:lang="uz">Yangi Joylaştiriş (Deployment) plagini bilan SFTP orqali fayllar, jildlar yoki butun loyihalarni yuklang; uzatiş jarayoni va masofaviy fayllarni köriş hamda tahrirlaş uçun yon panel mavjud.</li>
           <li xml:lang="zh-CN">通过全新的部署插件，使用 SFTP 上传文件、文件夹或整个项目，支持传输进度显示，并可通过侧边栏浏览和编辑远程文件。</li>
           <li>Open files and selected lines on GitHub, GitLab, or Forgejo, or copy their links, with support for custom Git host mappings globally and per project.</li>
           <li xml:lang="ar">افتح الملفات والأسطر المحددة على GitHub أو GitLab أو Forgejo، أو انسخ روابطها، مع دعم تعيينات مضيفي Git المخصصة عالميًا ولكل مشروع.</li>
@@ -1824,6 +1862,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="sr-ijekavianlatin">Otvaranje fajlova i izabranih redova na servisima GitHub, GitLab i Forgejo, ili kopiranje veza do njih, uz podršku za posebna preslikavanja git domaćina, globalno i po projektu.</li>
           <li xml:lang="tr">Dosyaları ve seçili satırları Github, GitLab veya Forgejo ile açın veya onların bağlantılarını kopyalayın. Global ve proje başına özel Git makine eşlemleri desteklenir.</li>
           <li xml:lang="uk">Реалізовано відкриття файлів і вибраних рядків на GitHub, GitLab або Forgejo — або копіювання посилань на них; передбачено підтримку нетипових прив'язок для Git-вузлів як на загальному рівні, так і для окремих проєктів.</li>
+          <li xml:lang="uz">Fayllar va tanlangan satrlarni GitHub, GitLab yoki Forgejo da oçing yoxud ularning havolalarini nusxalang; global va har bir loyiha uçun maxsus Git xost xaritalari qöllab-quvvatlanadi.</li>
           <li xml:lang="zh-CN">在 GitHub、GitLab 或 Forgejo 上打开文件和选定的代码行，或复制其链接，支持全局及按项目自定义 Git 托管平台映射。</li>
           <li>Follow relative file links with the Open Link plugin, now enabled by default, with improved recognition of file paths and URLs.</li>
           <li xml:lang="ar">اتبع روابط الملفات النسبية باستخدام ملحق فتح الرابط، المفعّل مبدئيًا الآن، مع تحسين التعرف على مسارات الملفات وعناوين URL.</li>
@@ -1849,6 +1888,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="sr-ijekavianlatin">Praćenje relativnih veza ka fajlovima pomoću priključka za otvaranje veza, koji je sada podrazumijevano uključen, uz bolje prepoznavanje putanja fajlova i URL‑ova.</li>
           <li xml:lang="tr">Bağlantı Aç eklentisi ile göreceli dosya bağlantılarını açın; varsayılan olarak etkindir ve dosya yollarını ve URL’leri daha iyi tanır.</li>
           <li xml:lang="uk">Реалізовано перехід за відносними посиланнями на файли за допомогою додатка відкриття посилань (тепер типово увімкненого), у якому покращено розпізнавання шляхів до файлів і адрес.</li>
+          <li xml:lang="uz">Endi sukut böyiça yoqilgan Havolani oçiş plagini orqali nisbiy fayl havolalariga öting; fayl yöllari va URL manzillarini aniqlaş yaxşilangan.</li>
           <li xml:lang="zh-CN">默认启用“打开链接”插件，通过它跟随相对文件链接，并增强了对文件路径和 URL 的识别能力。</li>
           <li>Keep the editor responsive during project code completion by looking up matches in the background.</li>
           <li xml:lang="ar">حافظ على استجابة المحرر أثناء إكمال شيفرة المشروع بالبحث عن المطابقات في الخلفية.</li>
@@ -1874,6 +1914,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="sr-ijekavianlatin">Odzivan uređivač tokom dopune koda u projektu, jer se poklapanja traže u pozadini.</li>
           <li xml:lang="tr">Eşleşmelere arka planda erişerek, kod tamamlama sırasında düzenleyiciyi daha yanıt verir bir durumda tutun.</li>
           <li xml:lang="uk">Забезпечено стабільну швидкодію редактора під час автодоповнення коду в проєкті шляхом виконання пошуку збігів у фоновому режимі.</li>
+          <li xml:lang="uz">Mosliklarni orqa fonda qidiriş orqali loyiha kodini töldiriş vaqtida muharrirning tezkor işlaşini taʼminlang.</li>
           <li xml:lang="zh-CN">在项目代码补全时，通过后台查找匹配项，保持编辑器的响应速度。</li>
           <li>Format Perl files with perltidy and CMake files with gersemi.</li>
           <li xml:lang="ar">نسّق ملفات Perl باستخدام perltidy وملفات CMake باستخدام gersemi.</li>
@@ -1900,6 +1941,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="sr-ijekavianlatin">Formatiranje fajlova Perla pomoću perltidy i fajlova CMakea pomoću gersemi.</li>
           <li xml:lang="tr">Perl dosyalarını perltidy ve CMake dosyalarını da gersemi ile biçimlendirin.</li>
           <li xml:lang="uk">Реалізовано форматування файлів Perl за допомогою perltidy, а файли CMake — за допомогою gersemi.</li>
+          <li xml:lang="uz">Perl fayllarini perltidy bilan, CMake fayllarini esa gersemi bilan formatlang.</li>
           <li xml:lang="zh-CN">使用 perltidy 格式化 Perl 文件，使用 gersemi 格式化 CMake 文件。</li>
         </ul>
       </description>

@@ -976,6 +976,32 @@ QString extractCommandFromToolCall(const QJsonObject &toolCall)
         }
     }
 
+    // unpack stuff like this from zeroclaw
+    // "toolCall": {
+    //     "content": [
+    //         {
+    //             "content": {
+    //                 "text": "approved: false, command: ls -F",
+    //                 "type": "text"
+    //             },
+    //             "type": "content"
+    //         }
+    //     ],
+    //     "kind": "execute",
+    //     "rawInput": {
+    //         "tool": "shell"
+    //     },
+    //     "status": "pending",
+    //     "title": "Approve shell?",
+    //     "toolCallId": "approval-141abeeb-ccd6-44db-917d-6b09ad3282f5"
+    // }
+    if (const auto contentArray = toolCall[u"content"].toArray(); !contentArray.isEmpty()) {
+        auto nextObj = contentArray[0].toObject();
+        if (const auto text = nextObj[u"content"][u"text"].toString(); !text.isEmpty()) {
+            return text;
+        }
+    }
+
     return {};
 }
 

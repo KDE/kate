@@ -70,9 +70,6 @@ void ACPClientServer::stop()
 
 bool ACPClientServer::sendMessage(const QJsonDocument &message)
 {
-    QByteArray data = message.toJson(QJsonDocument::Compact);
-    qCDebug(ACPCLIENT) << "Sending message:" << data;
-
     // A request registered as pending must actually have been sent, otherwise
     // no response would ever come back for it
     if (!m_process || m_process->state() != QProcess::Running || !m_process->isWritable()) {
@@ -80,8 +77,13 @@ bool ACPClientServer::sendMessage(const QJsonDocument &message)
         return false;
     }
 
+    // output the JSON data in some readable way
+    qCDebug(ACPCLIENT, "Sending message:\n%s\n", message.toJson(QJsonDocument::Indented).constData());
+
+    // write data to channel
+    const QByteArray data = message.toJson(QJsonDocument::Compact);
     const QByteArray payload = data + "\n";
-    if (m_process->write(payload) < 0) {
+    if (m_process->write(payload) != payload.size()) {
         qCWarning(ACPCLIENT) << "Failed to write message to server:" << m_info.name;
         return false;
     }
@@ -303,7 +305,8 @@ void ACPClientServer::onProcessFinished(int exitCode, QProcess::ExitStatus exitS
 
 void ACPClientServer::handleMessage(const QJsonDocument &doc)
 {
-    qCDebug(ACPCLIENT) << "Handling message:\n" << doc.toJson(QJsonDocument::Indented) << "\n\n";
+    // output the JSON data in some readable way
+    qCDebug(ACPCLIENT, "Handling message:\n%s\n", doc.toJson(QJsonDocument::Indented).constData());
 
     ACP::ACPMessage message;
     if (ACP::ACPProtocol::parseMessage(doc, message)) {

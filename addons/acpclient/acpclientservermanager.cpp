@@ -649,7 +649,7 @@ void ACPClientServerManager::onServerMessageReceived(const QJsonDocument &messag
 
     // Check for session/request_permission method
     if (obj.contains(u"method") && obj[u"method"].toString() == ACP::methodSessionRequestPermission()) {
-        qCDebug(ACPCLIENT) << "Received permission request:" << message.toJson();
+        qCDebug(ACPCLIENT) << "Received permission request";
         handlePermissionRequest(message);
         return;
     }
@@ -854,7 +854,7 @@ void ACPClientServerManager::handlePermissionRequest(const QJsonDocument &doc)
 
 void ACPClientServerManager::handleSessionUpdate(const QJsonDocument &doc)
 {
-    qCDebug(ACPCLIENT) << "Handling session update:" << doc.toJson();
+    qCDebug(ACPCLIENT) << "Handling session update";
 
     QJsonObject obj = doc.object();
     if (!obj.contains(u"params") || !obj[u"params"].isObject()) {

@@ -1,13 +1,13 @@
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the kate package.
-# Tommi Nieminen <translator@legisign.org>, 2020, 2021.
+# SPDX-FileCopyrightText: 2020, 2021, 2026 Tommi Nieminen <translator@legisign.org>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-19 00:50+0000\n"
-"PO-Revision-Date: 2021-03-16 22:27+0200\n"
+"PO-Revision-Date: 2026-11-05 14:43+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -15,6 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: colorpickerconfigpage.cpp:34
 #, kde-format
@@ -22,18 +23,14 @@ msgid "Show preview for known color names"
 msgstr "Näytä tunnettujen värinimien esikatselut"
 
 #: colorpickerconfigpage.cpp:36
-#, fuzzy, kde-format
-#| msgid ""
-#| "Also show the color picker for known color names (e.g. skyblue).\n"
-#| "See https://www.w3.org/TR/SVG11/types.html#ColorKeywords for the list of "
-#| "colors."
+#, kde-format
 msgid ""
 "Also show the color picker for known color names (e.g. skyblue).\n"
 "See https://www.w3.org/TR/css-color-4/#named-colors for the list of colors."
 msgstr ""
 "Näytä värivalitsin myös tunnetuille värinimille (esim. ”skyblue”).\n"
-"Väriluettelo löytyy osoitteesta https://www.w3.org/TR/SVG11/types."
-"html#ColorKeywords."
+"Väriluettelo löytyy osoitteesta https://www.w3.org/TR/css-color-4/#named-"
+"colors."
 
 #: colorpickerconfigpage.cpp:39
 #, kde-format

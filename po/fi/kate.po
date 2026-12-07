@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:12+0000\n"
-"PO-Revision-Date: 2026-10-30 12:16+0200\n"
+"PO-Revision-Date: 2026-11-05 14:49+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -1431,7 +1431,8 @@ msgid "Select which entries should be shown in the context menus:"
 msgstr ""
 
 #: lib/kateconfigdialog.cpp:485
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Editor"
 msgid "Editor"
 msgstr "Editori"
 
@@ -1560,6 +1561,8 @@ msgid ""
 "File \"%1\" is already open in another document. Please close that document "
 "first if you want to overwrite it or choose a different name."
 msgstr ""
+"Tiedosto ”%1” on jo auki toisessa asiakirjassa. Sulje se asiakirja ensin, "
+"jos haluat korvata sen, tai valitse toinen nimi."
 
 #: lib/katefileactions.cpp:130
 #, kde-format
@@ -1712,10 +1715,9 @@ msgid "Copy Filename"
 msgstr "Kopioi tiedostonimi"
 
 #: lib/katemainwindow.cpp:478
-#, fuzzy, kde-format
-#| msgid "Copies the file path of the current file to clipboard."
+#, kde-format
 msgid "Copies the file name of the current file to clipboard."
-msgstr "Kopioi nykyisen tiedoston sijainnin leikepöydälle."
+msgstr "Kopioi nykyisen tiedoston nimen leikepöydälle."
 
 #: lib/katemainwindow.cpp:482 lib/welcomeview/welcomeview.cpp:275
 #, kde-format
@@ -1723,10 +1725,9 @@ msgid "&Open Containing Folder"
 msgstr "&Avaa tiedostosijainti"
 
 #: lib/katemainwindow.cpp:487
-#, fuzzy, kde-format
-#| msgid "Open new tabs to the right of the current tab"
+#, kde-format
 msgid "Opens containing folder of the current file."
-msgstr "Avaa uudet välilehdet nykyisestä oikealle"
+msgstr "Avaa nykyisen tiedoston yläkansion."
 
 #: lib/katemainwindow.cpp:491
 #, kde-format

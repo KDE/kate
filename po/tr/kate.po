@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:12+0000\n"
-"PO-Revision-Date: 2026-12-05 20:48+0300\n"
+"PO-Revision-Date: 2026-12-06 10:30+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -2886,11 +2886,10 @@ msgid "Manage Sessions"
 msgstr "Oturumları Yönet"
 
 #: lib/session/katesessionmanagedialog.cpp:48
-#, fuzzy, kde-format
-#| msgid "Filter Sessions"
+#, kde-format
 msgctxt "@info:placeholder %1 is a keyboard shortcut"
 msgid "Filter Sessions (%1)"
-msgstr "Oturumları Süz"
+msgstr "Oturumları süz (%1)…"
 
 #: lib/session/katesessionmanagedialog.cpp:78
 #, kde-format
@@ -2898,10 +2897,9 @@ msgid "Session Chooser"
 msgstr "Oturum Seçicisi"
 
 #: lib/session/katesessionmanagedialog.cpp:161
-#, fuzzy, kde-format
-#| msgid "Restore"
+#, kde-format
 msgid "Re&store"
-msgstr "Geri Yükle"
+msgstr "&Geri Yükle"
 
 #: lib/session/katesessionmanagedialog.cpp:325
 #, kde-format
@@ -2935,32 +2933,27 @@ msgstr "&Aç"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_newButton)
 #: lib/session/katesessionmanagedialog.ui:94
-#, fuzzy, kde-format
-#| msgctxt "Menu entry Session->New Session"
-#| msgid "&New Session"
+#, kde-format
 msgid "&New Session"
-msgstr "Y&eni Oturum"
+msgstr "&Yeni Oturum"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_templateButton)
 #: lib/session/katesessionmanagedialog.ui:104
-#, fuzzy, kde-format
-#| msgid "Open as Template"
+#, kde-format
 msgid "Open as &Template"
-msgstr "Şablon Olarak Aç"
+msgstr "Şa&blon Olarak &ç"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_dontAskCheckBox)
 #: lib/session/katesessionmanagedialog.ui:111
-#, fuzzy, kde-format
-#| msgid "Don't ask again"
+#, kde-format
 msgid "Don't &ask again"
-msgstr "Bir daha sorma"
+msgstr "Bir &daha sorma"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_copyButton)
 #: lib/session/katesessionmanagedialog.ui:131
-#, fuzzy, kde-format
-#| msgid "Duplicate..."
+#, kde-format
 msgid "D&uplicate..."
-msgstr "Çoğalt…"
+msgstr "Ç&oğalt…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_renameButton)
 #: lib/session/katesessionmanagedialog.ui:138
@@ -2970,10 +2963,9 @@ msgstr "Yeniden Adlandı&r…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
 #: lib/session/katesessionmanagedialog.ui:158
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgid "&Delete"
-msgstr "Sil"
+msgstr "&Sil"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_closeButton)
 #: lib/session/katesessionmanagedialog.ui:180

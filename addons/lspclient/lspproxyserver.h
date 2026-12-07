@@ -39,7 +39,7 @@ public:
     QList<LSPTextDocumentContentChangeEvent> changes;
 
     struct ServerInfo {
-        int gid;
+        LSPServerId gid;
         std::shared_ptr<LSPClientServer> server;
         QJsonObject config;
         bool open : 1;
@@ -70,11 +70,11 @@ public:
     /**
      * Find a server by its offset or return nullptr
      */
-    virtual std::shared_ptr<LSPClientServer> findRunning(int gid) = 0;
+    virtual std::shared_ptr<LSPClientServer> findRunning(const std::optional<LSPServerId> &gid) const = 0;
     /**
-     * Find an attached server and return its position in the group
+     * Find an attached server and return its instance id
      */
-    virtual std::optional<int> find(const LSPClientServer *server) const = 0;
+    virtual std::optional<LSPServerId> find(const LSPClientServer *server) const = 0;
     /**
      * Return the current semantic token legend.
      */
@@ -82,7 +82,7 @@ public:
     /**
      * Set document open
      */
-    virtual void setDocumentOpen(int gid, bool value) = 0;
+    virtual void setDocumentOpen(const LSPServerId &gid, bool value) = 0;
     /**
      * Notify that the document has been closed.
      */

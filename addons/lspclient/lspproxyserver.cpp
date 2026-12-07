@@ -16,10 +16,15 @@
 
 static constexpr char PARCEL_PROVIDER[] = "_parcel_provider";
 
-const ErrorReplyHandler make_error_handler(const ErrorReplyHandler &eh, std::function<std::pair<int, int>(bool)> removeHandler)
+struct ReqInfo {
+    int request;
+    int order;
+};
+
+const ErrorReplyHandler make_error_handler(const ErrorReplyHandler &eh, std::function<ReqInfo(bool)> removeHandler)
 {
     return [removeHandler, eh](const auto &response) {
-        /* [req, order] */ removeHandler(false);
+        /* ReqInfo = */ removeHandler(false);
         if (eh) {
             eh(response);
         }
@@ -27,7 +32,7 @@ const ErrorReplyHandler make_error_handler(const ErrorReplyHandler &eh, std::fun
 }
 
 template<typename Collection>
-bool updateParcel(int gid, int order, const Collection &items)
+bool updateParcel(const LSPServerId &gid, int order, const Collection &items)
 {
     bool validOrder = order >= 0;
     if (validOrder) {
@@ -66,27 +71,20 @@ public:
                });
     }
 
-    std::optional<int> find(const LSPClientServer *server) const override
+    std::optional<LSPServerId> find(const LSPClientServer *server) const override
     {
-        if (!server) {
-            return std::nullopt;
-        }
-        for (auto &member : m_servers) {
-            if (member.server.get() == server) {
-                return member.gid;
-            }
+        const auto it_info = _find(server);
+        if (it_info != m_servers.end()) {
+            return it_info->gid;
         }
         return std::nullopt;
     }
 
-    std::shared_ptr<LSPClientServer> findRunning(int groupId) override
+    std::shared_ptr<LSPClientServer> findRunning(const std::optional<LSPServerId> &groupId) const override
     {
-        if ((groupId < 0) || (static_cast<size_t>(groupId) >= m_servers.size())) {
-            return nullptr;
-        }
-        auto &server = m_servers[groupId].server;
-        if (server && (server->state() == State::Running)) {
-            return server;
+        const auto it = _find(groupId);
+        if ((it != m_servers.end()) && it->server && (it->server->state() == State::Running)) {
+            return it->server;
         }
         return nullptr;
     }
@@ -110,7 +108,7 @@ public:
 
         qCDebug(LSPCLIENT) << debugGroup() << "attach server " << server->toolId();
 
-        const int gid = m_servers.size();
+        const auto gid = server->instanceId();
         // merge capabilites
         updateServerCapabilities(server, gid);
 
@@ -520,7 +518,7 @@ public:
     {
         qCDebug(LSPCLIENT) << debugGroup() << "documentCompletion";
         return requestAllCapableServers(
-            [document, pos, context, h, eh](auto &server, int gid, auto removeHandler) {
+            [document, pos, context, h, eh](auto &server, const LSPServerId &gid, auto removeHandler) {
                 return server.documentCompletion(
                     document,
                     pos,
@@ -570,19 +568,23 @@ public:
         qCDebug(LSPCLIENT) << debugGroup() << "documentDiagnostic";
         resetBatchOrder();
         return requestAllCapableServers(
-            [this, document, context, h, eh](auto &server, int gid, auto removeHandler) {
+            [this, document, context, h, eh](auto &server, const LSPServerId &gid, auto removeHandler) {
                 return server.documentDiagnostic(
                     document,
                     context,
                     [this, gid, removeHandler, h](const LSPPullDiagnosticParams &data) {
                         const auto [req, order] = removeHandler(true);
-                        auto &info = m_servers[gid];
-                        qCDebug(LSPCLIENT) << debugGroup(gid, info.server->toolId()) << "pull diagnostics (last" << info.diagnosticsVersion << ", current"
-                                           << version << ") nextBatch" << m_nextBatch;
-                        if ((info.diagnosticsVersion >= version) || (data.kind == LSPPullDiagnosticKind::Unchanged)) {
+                        const auto &it_info = _find(gid);
+                        if (it_info == m_servers.end()) {
+                            qCDebug(LSPCLIENT) << debugGroup() << "pull diagnostics from unregistered server: " << gid;
                             return;
                         }
-                        info.diagnosticsVersion = version;
+                        qCDebug(LSPCLIENT) << debugGroup(gid, it_info->server->toolId()) << "pull diagnostics (last" << it_info->diagnosticsVersion
+                                           << ", current" << version << ") nextBatch" << m_nextBatch;
+                        if ((it_info->diagnosticsVersion >= version) || (data.kind == LSPPullDiagnosticKind::Unchanged)) {
+                            return;
+                        }
+                        it_info->diagnosticsVersion = version;
                         data._batch = m_nextBatch++;
                         if (order >= 0) {
                             QVariantMap parcel;
@@ -616,7 +618,7 @@ public:
          */
         if (!diagnostics.empty()) {
             bool ok = false;
-            const int gid = diagnostics.first().metadata.value(QLatin1String(PARCEL_PROVIDER)).toInt(&ok);
+            const LSPServerId gid = diagnostics.first().metadata.value(QLatin1String(PARCEL_PROVIDER)).toULongLong(&ok);
             if (ok) {
                 qCDebug(LSPCLIENT) << debugGroup() << "documentCodeAction (single request)";
                 auto server = findRunning(gid);
@@ -646,7 +648,7 @@ public:
          * action: request to all servers
          */
         return requestAllCapableServers(
-            [document, range, kinds, diagnostics, context, h, eh](auto &server, int gid, auto removeHandler) {
+            [document, range, kinds, diagnostics, context, h, eh](auto &server, const LSPServerId &gid, auto removeHandler) {
                 return server.documentCodeAction(
                     document,
                     range,
@@ -681,10 +683,11 @@ public:
         }
     }
 
-    void setDocumentOpen(int gid, bool value) override
+    void setDocumentOpen(const LSPServerId &gid, bool value) override
     {
-        if ((gid >= 0) && (static_cast<size_t>(gid) < m_servers.size())) {
-            m_servers[gid].open = value;
+        auto it_server = _find(gid);
+        if (it_server != m_servers.end()) {
+            it_server->open = value;
         }
     }
 
@@ -702,17 +705,57 @@ private:
     int m_seqId = 0;
     int m_nextBatch = 0;
     struct PendingRequest {
-        std::unordered_map<int, RequestHandle> handles;
+        std::unordered_map<LSPServerId, RequestHandle> handles;
         int dispatched = -1;
     };
     std::unordered_map<int, PendingRequest> m_handles;
 
     // 1: server, 2: gid
-    std::pair<std::weak_ptr<LSPClientServer>, int> m_semanticProvider = {{}, -1};
+    std::pair<std::weak_ptr<LSPClientServer>, std::optional<LSPServerId>> m_semanticProvider = {{}, std::nullopt};
 
     inline void resetBatchOrder()
     {
         m_nextBatch = 0;
+    }
+
+    decltype(m_servers)::const_iterator _find(std::optional<LSPServerId> groupId) const
+    {
+        if (!groupId) {
+            return m_servers.cend();
+        }
+        return std::find_if(m_servers.cbegin(), m_servers.cend(), [&groupId](const auto &x) {
+            return x.gid == *groupId;
+        });
+    }
+
+    decltype(m_servers)::iterator _find(std::optional<LSPServerId> groupId)
+    {
+        if (!groupId) {
+            return m_servers.end();
+        }
+        return std::find_if(m_servers.begin(), m_servers.end(), [&groupId](const auto &x) {
+            return x.gid == *groupId;
+        });
+    }
+
+    decltype(m_servers)::iterator _find(const LSPClientServer *server)
+    {
+        if (!server) {
+            return m_servers.end();
+        }
+        return std::find_if(m_servers.begin(), m_servers.end(), [server](const auto &x) {
+            return x.server.get() == server;
+        });
+    }
+
+    decltype(m_servers)::const_iterator _find(const LSPClientServer *server) const
+    {
+        if (!server) {
+            return m_servers.cend();
+        }
+        return std::find_if(m_servers.cbegin(), m_servers.cend(), [server](const auto &x) {
+            return x.server.get() == server;
+        });
     }
 
     /**
@@ -751,7 +794,7 @@ private:
      *      - removeHandler function: remove handler for the server and return the request id and the order in which the response has been dispatched (-1 if gid
      * not found).
      */
-    RH requestAllCapableServers(std::function<RH(LSPClientServer &, int, std::function<std::pair<int, int>(bool)>)> request,
+    RH requestAllCapableServers(std::function<RH(LSPClientServer &, int, std::function<ReqInfo(bool)>)> request,
                                 std::function<bool(const LSPServerCapabilities &)> isValid)
     {
         const int reqId = ++m_seqId;
@@ -760,16 +803,16 @@ private:
         setRequestHandleServer(handle, this);
 
         // after removing a handler, the dispatch order is returned
-        const auto removeHandler = [this](int req, int gid, bool success) -> std::pair<int, int> {
+        const auto removeHandler = [this](int req, const LSPServerId &gid, bool success) -> ReqInfo {
             auto it = m_handles.find(req);
             if (it == m_handles.end()) {
-                return std::make_pair(req, -1);
+                return {.request = req, .order = -1};
             }
             int dispatched = success && it->second.handles.erase(gid) ? ++it->second.dispatched : -1;
             if (it->second.handles.empty()) {
                 m_handles.erase(it);
             }
-            return std::make_pair(req, dispatched);
+            return {.request = req, .order = dispatched};
         };
 
         qCDebug(LSPCLIENT) << debugGroup() << "request to all capable servers";
@@ -811,7 +854,7 @@ private:
     /**
      * Update server capabilities for a multi-server proxy
      */
-    void updateServerCapabilities(const std::shared_ptr<LSPClientServer> &server, const int gid)
+    void updateServerCapabilities(const std::shared_ptr<LSPClientServer> &server, const LSPServerId &gid)
     {
         qCDebug(LSPCLIENT) << debugGroup(gid, server->toolId()) << "update merged capabilities";
         auto &base = m_capabilities;
@@ -889,24 +932,24 @@ private:
             qCDebug(LSPCLIENT) << debugGroup() << "reject diagnostics for " << data.uri.toString();
             return;
         }
-        const auto gid = find(qobject_cast<LSPClientServer *>(sender()));
 
-        qCDebug(LSPCLIENT) << debugGroup(gid.value_or(-1), QString()) << "onDiagnostics";
-        if (gid.has_value()) {
+        if (const auto it_info = _find(qobject_cast<LSPClientServer *>(sender())); it_info != m_servers.end()) {
+            qCDebug(LSPCLIENT) << debugGroup(it_info->gid, QString()) << "onDiagnostics";
             const int dataVersion = data.version >= 0 ? data.version : version;
-            auto &server = m_servers[*gid];
-            qCDebug(LSPCLIENT) << debugGroup(*gid, server.server->toolId()) << "last diagnostic:" << server.diagnosticsVersion << ", current" << dataVersion
-                               << ", nextBatch" << m_nextBatch;
-            if ((server.diagnosticsVersion >= dataVersion) || (dataVersion < version)) {
+            qCDebug(LSPCLIENT) << debugGroup(it_info->gid, it_info->server->toolId()) << "last diagnostic:" << it_info->diagnosticsVersion << ", current"
+                               << dataVersion << ", nextBatch" << m_nextBatch;
+            if ((it_info->diagnosticsVersion >= dataVersion) || (dataVersion < version)) {
                 // avoid duplicates
                 return;
             }
-            server.diagnosticsVersion = version;
+            it_info->diagnosticsVersion = version;
             data.batch = m_nextBatch++;
-            QVariantMap metadata = {{QLatin1String(PARCEL_PROVIDER), *gid}};
+            QVariantMap metadata = {{QLatin1String(PARCEL_PROVIDER), it_info->gid}};
             for (auto &item : data.diagnostics) {
                 item.metadata = metadata;
             }
+        } else {
+            qCDebug(LSPCLIENT) << debugGroup(std::nullopt, QString()) << "onDiagnostics";
         }
         // add parcel
         Q_EMIT publishDiagnostics(data);
@@ -917,9 +960,9 @@ private:
         return qPrintable(QLatin1String("group[%1]").arg(url.toString()));
     }
 
-    const char *debugGroup(int gid, const QString &tool) const
+    const char *debugGroup(const std::optional<LSPServerId> gid, const QString &tool) const
     {
-        return qPrintable(QLatin1String("group[%1](%2:%3)").arg(url.toString()).arg(gid).arg(tool));
+        return qPrintable(QLatin1String("group[%1](%2:%3)").arg(url.toString()).arg(gid.value_or(-1)).arg(tool));
     }
 };
 

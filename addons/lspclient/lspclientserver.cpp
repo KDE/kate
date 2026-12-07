@@ -1399,6 +1399,9 @@ static std::vector<LSPSymbolInformation> parseWorkspaceSymbols(const rapidjson::
     return symbols;
 }
 
+// ulonglong will return to 0 on overflow, so the probability of collision is remote
+static LSPServerId nextInstanceId = 0;
+
 using GenericReplyType = rapidjson::Value;
 using GenericReplyHandler = ReplyHandler<GenericReplyType>;
 
@@ -1415,6 +1418,8 @@ class LSPClientServer::LSPClientServerPrivate
     QString m_langId;
     // tool id
     QString m_toolId;
+    // instance id
+    LSPServerId m_instanceId;
     // user provided init
     QJsonValue m_init;
     // additional tweaks
@@ -1452,6 +1457,7 @@ public:
         , m_root(root)
         , m_langId(langId)
         , m_toolId(toolId)
+        , m_instanceId(nextInstanceId++)
         , m_init(init)
         , m_config(std::move(config))
     {
@@ -1490,6 +1496,11 @@ public:
     const QString &toolId() const
     {
         return m_toolId;
+    }
+
+    const LSPServerId &instanceId() const
+    {
+        return m_instanceId;
     }
 
     State state()
@@ -2453,6 +2464,11 @@ const QString &LSPClientServer::langId() const
 const QString &LSPClientServer::toolId() const
 {
     return d->toolId();
+}
+
+const LSPServerId &LSPClientServer::instanceId() const
+{
+    return d->instanceId();
 }
 
 LSPClientServer::State LSPClientServer::state() const

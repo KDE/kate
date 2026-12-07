@@ -556,6 +556,7 @@ public:
     const QUrl &root() const;
     const QString &langId() const;
     const QString &toolId() const;
+    const LSPServerId &instanceId() const;
     State state() const;
     Q_SIGNAL void stateChanged(LSPClientServer *server);
 

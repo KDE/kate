@@ -8,6 +8,7 @@
 #include <QMetaType>
 #include <QString>
 #include <QUrl>
+#include <QVariantMap>
 
 enum class DiagnosticSeverity {
     Unknown = 0,

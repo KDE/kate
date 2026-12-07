@@ -255,8 +255,10 @@ struct LSPSelectionRange {
     std::shared_ptr<LSPSelectionRange> parent;
 };
 
+typedef quint64 LSPServerId;
+
 struct Parcel {
-    int providerId = 0;
+    std::optional<LSPServerId> providerId = std::nullopt;
     int batch = 0;
 };
 

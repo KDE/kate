@@ -1191,6 +1191,11 @@ void ACPClientChatWidget::onPermissionRequested(const QJsonValue &requestId, con
         }
     }
 
+    // try to get the stuff from the current json as fallback, needed for e.g. qwen-code
+    if (argumentsStr.isEmpty()) {
+        argumentsStr = extractCommandFromToolCall(toolCall);
+    }
+
     // Construct the full tool call description
     if (!toolDisplayName.isEmpty()) {
         toolCallDescription = toolDisplayName;

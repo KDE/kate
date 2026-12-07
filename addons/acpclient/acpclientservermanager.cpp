@@ -913,14 +913,3 @@ void ACPClientServerManager::emitSessionStateFromResult(const QString &sessionId
         }
     }
 }
-
-// Static method to create a server manager
-static ACPClientServerManager *s_instance = nullptr;
-
-ACPClientServerManager *ACPClientServerManager::new_(ACPClientPlugin *plugin, QObject *parent)
-{
-    if (!s_instance) {
-        s_instance = new ACPClientServerManager(plugin, parent);
-    }
-    return s_instance;
-}

@@ -139,6 +139,13 @@
             "description": "An open-source AI coding agent that lives in your terminal",
             "repository": "https://github.com/QwenLM/qwen-code",
             "website": "https://qwen.ai/qwencode"
+        },
+        "ZeroClaw": {
+            "command": "zeroclaw",
+            "arguments": ["acp"],
+            "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
+            "repository": "https://github.com/zeroclaw-labs/zeroclaw",
+            "website": "https://www.zeroclaw.com"
         }
     }
 }

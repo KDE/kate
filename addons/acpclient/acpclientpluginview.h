@@ -13,8 +13,6 @@
 #include <KTextEditor/MainWindow>
 #include <KXMLGUIClient>
 
-#include <memory>
-
 class ACPClientPlugin;
 class ACPClientServer;
 class ACPClientServerManager;

@@ -1628,9 +1628,7 @@ void ACPClientChatWidget::onServerMessageReceived(const QJsonDocument &message)
 void ACPClientChatWidget::dispatchSessionUpdate(const QJsonObject &update)
 {
     const QString updateType = update[u"sessionUpdate"].toString();
-
-    qCDebug(ACPCLIENT) << "Session update type:" << updateType << "== TOOL_CALL?" << (updateType == ACP::sessionUpdateToolCall()) << "== TOOL_CALL_UPDATE?"
-                       << (updateType == ACP::sessionUpdateToolCallUpdate());
+    qCDebug(ACPCLIENT) << "Handling session update type:" << updateType;
 
     // Updates that carry the state of the session rather than a part of the
     // conversation. Replaying them would apply the state the session had back

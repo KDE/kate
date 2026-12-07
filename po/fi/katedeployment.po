@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-20 00:56+0000\n"
-"PO-Revision-Date: 2026-10-06 16:23+0300\n"
+"PO-Revision-Date: 2026-11-18 10:59+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -20,64 +20,66 @@ msgstr ""
 #: deploymentconfig.cpp:108
 #, kde-format
 msgid "deployment must be an object"
-msgstr ""
+msgstr "käyttöönoton on oltava olio"
 
 #: deploymentconfig.cpp:123
 #, kde-format
 msgid "deployment host must not be empty"
-msgstr ""
+msgstr "käyttöönottokone ei voi olla tyhjä"
 
 #: deploymentconfig.cpp:126 deploymentconfig.cpp:130 deploymentconfig.cpp:193
 #, kde-format
 msgid "deployment host is invalid"
-msgstr ""
+msgstr "käyttöönottokone on virheellinen"
 
 #: deploymentconfig.cpp:139
 #, kde-format
 msgid "deployment port must be between 1 and 65535"
-msgstr ""
+msgstr "käyttöönottoportin on oltava väliltä 1–65535"
 
 #: deploymentconfig.cpp:145
 #, kde-format
 msgid "project base must not be empty"
-msgstr ""
+msgstr "projektin pohja ei voi olla tyhjä"
 
 #: deploymentconfig.cpp:150
 #, kde-format
 msgid "project base must be an existing directory"
-msgstr ""
+msgstr "projektin pohjan on oltava olemassa oleva kansio"
 
 #: deploymentconfig.cpp:157
 #, kde-format
 msgid "deployment localRoot must not contain traversal"
-msgstr ""
+msgstr "käyttöönoton paikallinen juuri ei saa sisältää puunkulkua"
 
 #: deploymentconfig.cpp:165
 #, kde-format
 msgid ""
 "deployment localRoot must be an existing directory inside the project base"
 msgstr ""
+"käyttöönoton paikallisen juuren on oltava projektin pohjan alainen olemassa "
+"oleva kansio"
 
 #: deploymentconfig.cpp:170
 #, kde-format
 msgid "deployment remoteRoot must be an absolute path without traversal"
-msgstr ""
+msgstr "käyttönoton etäjuuren on oltava absoluuttinen polku puunkulutta"
 
 #: deploymentconfig.cpp:182
 #, kde-format
 msgid "deployment exclude entries must be strings"
-msgstr ""
+msgstr "käyttöönottopoikkeusten tulee olla merkkijonoja"
 
 #: deploymentconfig.cpp:187
 #, kde-format
 msgid "deployment exclude must be a list of strings"
-msgstr ""
+msgstr "käyttöönottopoikkeusten tulee olla merkkijonoluettelo"
 
 #: deploymentplugin.cpp:115
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Deployment"
-msgstr ""
+msgstr "Käyttöönottomääritys"
 
 #: deploymentplugin.cpp:119
 #, kde-format
@@ -85,11 +87,13 @@ msgid ""
 "Configure the SFTP destination for <filename>%1</filename>. Authentication "
 "is handled by KIO."
 msgstr ""
+"Määritä tiedoston <filename>%1</filename> SFTP-kohde. Todennuksen käsittelee "
+"KIO."
 
 #: deploymentplugin.cpp:136
 #, kde-format
 msgid "One project-relative glob per line"
-msgstr ""
+msgstr "Yksi projektin suhteen suhteellinen kuvio per rivi"
 
 #: deploymentplugin.cpp:138
 #, kde-format
@@ -131,12 +135,12 @@ msgstr "Jätä pois:"
 #, kde-format
 msgctxt "@title:window"
 msgid "Invalid Deployment Configuration"
-msgstr ""
+msgstr "Virheellinen käyttöönottomääritys"
 
 #: deploymentplugin.cpp:210 deploymentplugin.cpp:853
 #, kde-format
 msgid "Deployment"
-msgstr ""
+msgstr "Käyttöönotto"
 
 #: deploymentplugin.cpp:214
 #, kde-format
@@ -154,13 +158,13 @@ msgstr "Lähetä projekti"
 #, kde-format
 msgctxt "@action"
 msgid "Cancel Deployment Transfers"
-msgstr ""
+msgstr "Peru käyttöönottosiirrot"
 
 #: deploymentplugin.cpp:227
 #, kde-format
 msgctxt "@action"
 msgid "Configure Deployment..."
-msgstr ""
+msgstr "Käyttöönottomääritys…"
 
 #: deploymentplugin.cpp:231
 #, kde-format
@@ -177,7 +181,7 @@ msgstr "Etäpalvelin"
 #, kde-format
 msgctxt "@action"
 msgid "Deployment Root"
-msgstr ""
+msgstr "Käyttöönoton juuri"
 
 #: deploymentplugin.cpp:275
 #, kde-format
@@ -204,18 +208,18 @@ msgstr "Ladataan: %1…"
 #: deploymentplugin.cpp:328
 #, kde-format
 msgid "Connected to %1"
-msgstr ""
+msgstr "Yhdistetty: %1"
 
 #: deploymentplugin.cpp:335
 #, kde-format
 msgid "Failed to list %1 (KIO error %2): %3"
-msgstr ""
+msgstr "Luetteloa %1 ei voitu noutaa (KIO-virhe %2): %3"
 
 #: deploymentplugin.cpp:427
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Upload Folder to Remote Host"
-msgstr ""
+msgstr "Päivitä kansio etäkoneelle"
 
 #: deploymentplugin.cpp:427
 #, kde-format
@@ -226,7 +230,7 @@ msgstr "Lähetä etäkoneelle"
 #: deploymentplugin.cpp:467
 #, kde-format
 msgid "Open or select a Kate project before configuring deployment."
-msgstr ""
+msgstr "Avaa tai valitse Kate-projekti ennen käyttöönottomääritystä."
 
 #: deploymentplugin.cpp:472
 #, kde-format
@@ -234,94 +238,98 @@ msgid ""
 "Deployment configuration requires a file-backed <filename>.kateproject</"
 "filename>."
 msgstr ""
+"Käyttöönottomääritys vaatii tiedoston tukeman <filename>.kateproject</"
+"filename>in."
 
 #: deploymentplugin.cpp:487
 #, kde-format
 msgid "Could not read <filename>%1</filename>."
-msgstr ""
+msgstr "Ei voitu lukea tiedostoa <filename>%1</filename>."
 
 #: deploymentplugin.cpp:493
 #, kde-format
 msgid "Could not update malformed JSON in <filename>%1</filename>: %2"
 msgstr ""
+"Virheellistä JSONia ei voitu päivittää tiedostossa <filename>%1</filename>: "
+"%2"
 
 #: deploymentplugin.cpp:502
 #, kde-format
 msgid "Could not write <filename>%1</filename>."
-msgstr ""
+msgstr "Ei voitu kirjoittaa tiedostoon <filename>%1</filename>"
 
 #: deploymentplugin.cpp:508
 #, kde-format
 msgid "Saved deployment configuration to %1"
-msgstr ""
+msgstr "Käyttöönottomääritys tallennettiin tiedostoon %1"
 
 #: deploymentplugin.cpp:520
 #, kde-format
 msgid "The current document is not a local file."
-msgstr ""
+msgstr "Nykyinen tiedosto ei ole paikallinen."
 
 #: deploymentplugin.cpp:555
 #, kde-format
 msgid "The file could not be saved before upload."
-msgstr ""
+msgstr "Tiedostoa ei voi tallentaa ennen lähettämistä."
 
 #: deploymentplugin.cpp:571
 #, kde-format
 msgid "Deployment is not configured for this project."
-msgstr ""
+msgstr "Tälle projektille ei ole määritetty käyttöönottoa."
 
 #: deploymentplugin.cpp:575
 #, kde-format
 msgid "A deployment transfer is already running."
-msgstr ""
+msgstr "Käyttöönottosiirto on käynnissä."
 
 #: deploymentplugin.cpp:586
 #, kde-format
 msgid "Cannot upload %1 because its remote version is open in Kate."
-msgstr ""
+msgstr "Tiedostoa %1 ei voi lähettää, koska sen etäversio on auki Katessa."
 
 #: deploymentplugin.cpp:596
 #, kde-format
 msgid "No deployable files were selected."
-msgstr ""
+msgstr "Käyttöön otettavia tiedostoa ei ole valittu."
 
 #: deploymentplugin.cpp:602
 #, kde-format
 msgid "Queued one file for upload."
 msgid_plural "Queued %1 files for upload."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Lähetysjonossa on yksi tiedosto."
+msgstr[1] "Lähetysjonossa on %1 tiedostoa."
 
 #: deploymentplugin.cpp:620 deploymentplugin.cpp:674
 #, kde-format
 msgid "The remote file is open in Kate."
-msgstr ""
+msgstr "Etätiedosto on auki Katessa."
 
 #: deploymentplugin.cpp:629
 #, kde-format
 msgid "Uploading %1 to %2"
-msgstr ""
+msgstr "Lähetetään %1 kohteeseen %2"
 
 #: deploymentplugin.cpp:657
 #, kde-format
 msgctxt "@action"
 msgid "Cancel Deployment Transfers (%1%)"
-msgstr ""
+msgstr "Peru käyttöönottosiirrot (%1 %)"
 
 #: deploymentplugin.cpp:697
 #, kde-format
 msgid "Failed to upload %1: %2"
-msgstr ""
+msgstr "Kohdetta %1 ei voitu lähettää: %2"
 
 #: deploymentplugin.cpp:699
 #, kde-format
 msgid "Uploaded %1"
-msgstr ""
+msgstr "Lähetetty %1"
 
 #: deploymentplugin.cpp:720
 #, kde-format
 msgid "Cancelled deployment transfers."
-msgstr ""
+msgstr "Käyttöönottosiirrot peruttu."
 
 #: deploymentplugin.cpp:754
 #, kde-format
@@ -333,6 +341,8 @@ msgstr "Ei yhteyttä"
 msgid ""
 "The SFTP KIO worker is not installed or does not support directory listing."
 msgstr ""
+"SFTP:n KIO-työskentelijää ei ole asennettu tai se ei tue kansioiden "
+"luettelua."
 
 #: deploymentplugin.cpp:801
 #, kde-format
@@ -344,13 +354,13 @@ msgstr "Avaa etätiedosto"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Mapped Local File"
-msgstr ""
+msgstr "Avaa kytketty paikallinen tiedosto"
 
 #: deploymentplugin.cpp:815
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Upload Mapped Local File"
-msgstr ""
+msgstr "Lähetä kytketty paikallinen tiedosto"
 
 #: deploymentplugin.cpp:823
 #, kde-format
@@ -367,4 +377,4 @@ msgstr "Kopioi etäsijainti"
 #: deploymentplugin.cpp:837
 #, kde-format
 msgid "No mapped local file exists for %1."
-msgstr ""
+msgstr "Kohteeseen %1 ei ole kytketty paikallista tiedostoa."

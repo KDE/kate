@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-29 00:56+0000\n"
-"PO-Revision-Date: 2026-07-23 18:29+0300\n"
+"PO-Revision-Date: 2026-11-05 14:44+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -394,6 +394,8 @@ msgid ""
 "Found old LSP config format for language '%1', please migrate to the new "
 "format with a 'servers' sub-object."
 msgstr ""
+"Kielelle ”%1” löytyi vanha LSP-määritysmuoto: siirrä se uuteen muotoon "
+"”servers”-alioliolla."
 
 #: lspclientservermanager.cpp:950
 #, kde-format

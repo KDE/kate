@@ -167,19 +167,6 @@ public:
     void setUsageInfo(qint64 used, qint64 size, double cost = 0.0, const QString &currency = QString());
 
     /**
-     * @brief Set permission request (for PermissionRequest message type)
-     * @param requestId Permission request identifier
-     * @param title Permission request title
-     * @param command Full command line to display
-     * @param allowOptionId Option ID for allow action
-     * @param rejectOptionId Option ID for reject action
-     *
-     * Creates inline Allow/Reject buttons that emit permissionResponse signal.
-     * @deprecated Use setPermissionRequestWithOptions() instead
-     */
-    void setPermissionRequest(qint64 requestId, const QString &title, const QString &command, const QString &allowOptionId, const QString &rejectOptionId);
-
-    /**
      * @brief Set permission request with multiple options (for PermissionRequest message type)
      * @param requestId Permission request identifier
      * @param title Permission request title

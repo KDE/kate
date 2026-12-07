@@ -432,30 +432,6 @@ void ACPChatMessageWidget::setUsageInfo(qint64 used, qint64 size, double cost, c
     updateContentDisplay();
 }
 
-void ACPChatMessageWidget::setPermissionRequest(qint64 requestId,
-                                                const QString &title,
-                                                const QString &command,
-                                                const QString &allowOptionId,
-                                                const QString &rejectOptionId)
-{
-    m_requestId = requestId;
-    m_permissionTitle = title;
-    m_permissionCommand = command;
-    m_permissionAllowOptionId = allowOptionId;
-    m_permissionRejectOptionId = rejectOptionId;
-
-    // Convert to new format for backward compatibility
-    m_permissionOptions.clear();
-    if (!allowOptionId.isEmpty()) {
-        m_permissionOptions.append({allowOptionId, i18n("Allow"), ACP::permissionKindAllowOnce()});
-    }
-    if (!rejectOptionId.isEmpty()) {
-        m_permissionOptions.append({rejectOptionId, i18n("Reject"), ACP::permissionKindRejectOnce()});
-    }
-
-    updateContentDisplay();
-}
-
 void ACPChatMessageWidget::setPermissionRequestWithOptions(const QJsonValue &requestId,
                                                            const QString &title,
                                                            const QString &toolName,

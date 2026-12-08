@@ -822,7 +822,7 @@ void KateViewSpace::updateDocumentName(KTextEditor::Document *doc)
     // update tab button if available, might not be the case for tab limit set!wee
     const int buttonId = m_tabBar->documentIdx(doc);
     if (buttonId >= 0) {
-        // BUG: 441278 We need to escape the & because it is used for accelerators/shortcut mnemonic by default
+        // BUG: 441340 We need to escape the & because it is used for accelerators/shortcut mnemonic by default
         QString tabName = doc->documentName();
         tabName.replace(u'&', QLatin1String("&&"));
         m_tabBar->setTabText(buttonId, tabName);
@@ -969,7 +969,10 @@ void KateViewSpace::addWidgetAsTab(QWidget *widget)
     connect(widget, &QWidget::windowTitleChanged, this, [this, widget](const QString &title) {
         int index = m_tabBar->documentIdx(widget);
         if (index != -1) {
-            m_tabBar->setTabText(index, title);
+            // BUG: 441340 We need to escape the & because it is used for accelerators/shortcut mnemonic by default
+            QString tabName = title;
+            tabName.replace(u'&', QLatin1String("&&"));
+            m_tabBar->setTabText(index, tabName);
         }
     });
 

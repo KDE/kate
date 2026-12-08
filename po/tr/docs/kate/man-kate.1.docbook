@@ -316,7 +316,7 @@
 </screen>
 
 <para
->Etkin bir internet bağlantınız varsa bir &FTP; sitesinden dosya açmak için &kde;’nin ağ saydamlığından yararlanabilirsiniz. Uzak sunucuda yazma izniniz yoksa dosya saltokunur olarak açılacak ve değişiklik yaptığınızda kaydedilecek yerel bir dosya adı istenecektir. Yazma izniniz varsa değişiklikler ağ üzerinden saydam bir biçimde kaydedilir.</para>
+>Etkin bir internet bağlantınız varsa bir &FTP; sitesinden dosya açmak için &kde;’nin ağ saydamlığından yararlanabilirsiniz. Uzak sunucuda yazma izniniz yoksa dosya salt okunur olarak açılacak ve değişiklik yaptığınızda kaydedilecek yerel bir dosya adı istenecektir. Yazma izniniz varsa değişiklikler ağ üzerinden saydam bir biçimde kaydedilir.</para>
 <screen
 ><userinput
 ><command

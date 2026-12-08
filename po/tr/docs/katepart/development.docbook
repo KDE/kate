@@ -1761,7 +1761,7 @@
 <para
 >Program kodunda sıkça kullanılan karakterlerin gerçek temsilleriyle eşleşir; örneğin, <userinput
 >\n</userinput
-> (yenisatır) veya <userinput
+> (yeni satır) veya <userinput
 >\t</userinput
 > (SEKME).</para>
 
@@ -4019,7 +4019,7 @@
 >’ya tıklayın. Daha sonra yeni tema için bir ad yazın. </para>
 
 <para
->Yerleşik veya saltokunur bir temayı değiştirmek istiyorsanız önce onu farklı bir adla kopyalamanız gerekir.</para>
+>Yerleşik veya salt okunur bir temayı değiştirmek istiyorsanız önce onu farklı bir adla kopyalamanız gerekir.</para>
 
 </sect3>
 
@@ -4375,7 +4375,7 @@ var katescript = {
 triggerCharacters = "{}/:;";
 function indent(line, indentWidth, ch)
 {
-    // triggerCharacters global değişkeninde belirtilen her bir yenisatır (ch == ’\n’) ve tüm karakterler için çağrılır. <menuchoice
+    // triggerCharacters global değişkeninde belirtilen her bir yeni satır (ch == ’\n’) ve tüm karakterler için çağrılır. <menuchoice
 ><guimenu
 >Araçlar</guimenu
 ><guimenuitem
@@ -4406,7 +4406,7 @@ function indent(line, indentWidth, ch)
 ><para
 ><literal
 >ch</literal
->: Ya bir yenisatır karakteri (<literal
+>: Ya bir yeni satır karakteri (<literal
 >ch == ’\n’</literal
 >) ya <literal
 >triggerCharacters</literal
@@ -6296,7 +6296,7 @@ void view.setVirtualCursorPosition(<parameter
 ><literal
 >\n</literal
 ></quote
-> yenisatır karakteriyle işaretlenir. </para
+> yeni satır karakteriyle işaretlenir. </para
 ></listitem>
 </varlistentry>
 
@@ -6708,7 +6708,7 @@ bool document.insertText(<parameter
 >metin</replaceable
 > metnini ekler. Başarı durumunda <literal
 >true</literal
->, belge saltokunur kipteyse <literal
+>, belge salt okunur kipteyse <literal
 >false</literal
 > döndürür. </para
 ></listitem>
@@ -6755,7 +6755,7 @@ bool document.removeText(<parameter
 ><para
 >Verilen erimdeki metni kaldırır. Başarı durumunda <literal
 >true</literal
->, belge saltokunur kipteyse <literal
+>, belge salt okunur kipteyse <literal
 >false</literal
 > döndürür. </para
 ></listitem>
@@ -6780,7 +6780,7 @@ bool document.removeText(<parameter
 ><para
 >Verilen satırda metin ekler. Başarı durumunda <literal
 >true</literal
->, belge saltokunur kipteyse veya satır belge eriminde değilse <literal
+>, belge salt okunur kipteyse veya satır belge eriminde değilse <literal
 >false</literal
 > döndürür. </para
 ></listitem>
@@ -6801,7 +6801,7 @@ bool document.removeText(<parameter
 ><para
 >Verilen metin satırını kaldırır. Başarı durumunda <literal
 >true</literal
->, belge saltokunur kipteyse veya satır belge eriminde değilse <literal
+>, belge salt okunur kipteyse veya satır belge eriminde değilse <literal
 >false</literal
 > döndürür. </para
 ></listitem>

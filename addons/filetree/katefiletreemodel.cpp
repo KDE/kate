@@ -208,6 +208,10 @@ void ProxyItem::updateDisplay()
         if (m_display.startsWith(QDir::homePath())) {
             m_display.replace(0, QDir::homePath().length(), QStringLiteral("~"));
         }
+    } else if (flag(ProxyItem::Widget) && !flag(ProxyItem::Dir)) {
+        // A widget item (ProxyItem::Widget) stores its widget's window title in m_path.
+        // That title is not a file path: show all of it, including any '/' in it.
+        m_display = m_path;
     } else {
         m_display = m_path.section(u'/', -1, -1);
         if (flag(ProxyItem::Host) && (!m_parent || (m_parent && !m_parent->m_parent))) {

@@ -341,7 +341,7 @@ doğrudan uyumlu değildir.</synopsis>
 ></term>
 <listitem
 ><para
->Bu, &ASCII; satır besleme karakteriyle (LF, 0x0A, Unix yenisatır) eşleşir.</para
+>Bu, &ASCII; satır besleme karakteriyle (LF, 0x0A, Unix yeni satır) eşleşir.</para
 ></listitem>
 </varlistentry>
 
@@ -396,7 +396,7 @@ doğrudan uyumlu değildir.</synopsis>
 > (nokta)</term>
 <listitem
 ><para
->Bu, herhangi bir karakterle eşleşir (yenisatır içerilir).</para
+>Bu, herhangi bir karakterle eşleşir (yeni satır içerilir).</para
 ></listitem>
 </varlistentry>
 

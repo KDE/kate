@@ -1333,7 +1333,7 @@ Remove selected Add new mapping Import from vimrc file-->
 <varlistentry>
 <term
 ><guilabel
->Kaydederken dosyanın sonuna yenisatır iliştir</guilabel
+>Kaydederken dosyanın sonuna yeni satır iliştir</guilabel
 ></term>
 <listitem>
 <para

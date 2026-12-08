@@ -506,12 +506,12 @@
 ><guimenu
 >Düzen</guimenu
 > <guimenuitem
->Saltokunur Kip</guimenuitem
+>Salt Okunur Kip</guimenuitem
 > </menuchoice
 ></term>
 <listitem>
 <para
->Geçerli belgeyi saltokunur kipe ayarlayın. Bu, herhangi bir metin eklenmesini ve belge biçimindeki herhangi bir değişikliği önler.</para>
+>Geçerli belgeyi salt okunur kipe ayarlayın. Bu, herhangi bir metin eklenmesini ve belge biçimindeki herhangi bir değişikliği önler.</para>
 </listitem>
 </varlistentry>
 

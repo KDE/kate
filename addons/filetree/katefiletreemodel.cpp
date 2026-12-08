@@ -1519,6 +1519,28 @@ void KateFileTreeModel::addWidget(QWidget *w)
     item->setWidget(w);
     m_widgetsRoot->addChild(item);
     endInsertRows();
+
+    connect(w, &QWidget::windowTitleChanged, this, [this, w] {
+        widgetChanged(w);
+    });
+    connect(w, &QWidget::windowIconChanged, this, [this, w] {
+        widgetChanged(w);
+    });
+}
+
+void KateFileTreeModel::widgetChanged(QWidget *w)
+{
+    const QModelIndex index = widgetIndex(w);
+    if (!index.isValid()) {
+        return;
+    }
+
+    auto *item = static_cast<ProxyItem *>(index.internalPointer());
+    item->setPath(w->windowTitle());
+    item->setIcon(w->windowIcon());
+    // updates the document name, used in list mode
+    item->setWidget(w);
+    Q_EMIT dataChanged(index, index, {Qt::DisplayRole, Qt::DecorationRole, Qt::ToolTipRole});
 }
 
 void KateFileTreeModel::removeWidget(QWidget *w)
@@ -1534,6 +1556,8 @@ void KateFileTreeModel::removeWidget(QWidget *w)
     if (!item) {
         return;
     }
+
+    disconnect(w, nullptr, this, nullptr);
 
     const QModelIndex parentIdx = createIndex(m_widgetsRoot->row(), 0, m_widgetsRoot);
     beginRemoveRows(parentIdx, item->row(), item->row());

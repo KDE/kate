@@ -965,7 +965,7 @@ void KateViewSpace::addWidgetAsTab(QWidget *widget)
     m_tabBar->setCurrentDocument(widget);
     connect(m_tabBar, &KateTabBar::currentChanged, this, &KateViewSpace::changeView);
 
-    // update tab text when widget title changes
+    // update tab text and icon when the widget's title or icon changes
     connect(widget, &QWidget::windowTitleChanged, this, [this, widget](const QString &title) {
         int index = m_tabBar->documentIdx(widget);
         if (index != -1) {
@@ -973,6 +973,12 @@ void KateViewSpace::addWidgetAsTab(QWidget *widget)
             QString tabName = title;
             tabName.replace(u'&', QLatin1String("&&"));
             m_tabBar->setTabText(index, tabName);
+        }
+    });
+    connect(widget, &QWidget::windowIconChanged, this, [this, widget](const QIcon &icon) {
+        int index = m_tabBar->documentIdx(widget);
+        if (index != -1) {
+            m_tabBar->setTabIcon(index, icon);
         }
     });
 

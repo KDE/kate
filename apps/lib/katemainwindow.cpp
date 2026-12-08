@@ -1606,6 +1606,12 @@ bool KateMainWindow::addWidget(QWidget *widget)
 
     auto vs = m_viewManager->activeViewSpace();
     vs->addWidgetAsTab(widget);
+    // the caption shows the title of the active widget
+    connect(widget, &QWidget::windowTitleChanged, this, [this, widget] {
+        if (activeWidget() == widget) {
+            updateCaption();
+        }
+    });
     Q_EMIT wrapper()->widgetAdded(widget);
     m_viewManager->activateView(widget);
     return true;

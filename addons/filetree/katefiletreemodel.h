@@ -96,6 +96,8 @@ public Q_SLOTS:
 
     void addWidget(QWidget *w);
     void removeWidget(QWidget *w);
+    // the widget's title or icon changed
+    void widgetChanged(QWidget *w);
 
 Q_SIGNALS:
     void triggerViewChangeAfterNameChange();

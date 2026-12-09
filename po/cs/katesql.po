@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-10 01:00+0000\n"
-"PO-Revision-Date: 2026-06-12 23:32+0200\n"
+"PO-Revision-Date: 2026-12-08 23:43+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.04.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: connectionwizard.cpp:30
 #, kde-format
@@ -192,7 +192,7 @@ msgstr "Kopírovat"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Clear"
-msgstr "Vyprázdnit"
+msgstr "Vymazat"
 
 #: dataoutputwidget.cpp:165
 #, kde-format

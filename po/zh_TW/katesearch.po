@@ -4,20 +4,20 @@
 # Franklin Weng <franklin@mail.everfocus.com.tw>, 2011, 2012, 2013, 2014, 2015, 2017.
 # Jeff Huang <s8321414@gmail.com>, 2016, 2017, 2020.
 # pan93412 <pan93412@gmail.com>, 2018, 2019, 2020.
-# SPDX-FileCopyrightText: 2023, 2024, 2025, 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
+# SPDX-FileCopyrightText: 2023-2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:11+0000\n"
-"PO-Revision-Date: 2026-03-02 05:42+0900\n"
+"PO-Revision-Date: 2026-12-08 23:09+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: KateSearchCommand.cpp:88
@@ -186,12 +186,12 @@ msgstr "過濾…"
 #: ResultsTreeView.cpp:45
 #, kde-format
 msgid "Detach"
-msgstr ""
+msgstr "分離"
 
 #: ResultsTreeView.cpp:57
 #, kde-format
 msgid "Filter results"
-msgstr ""
+msgstr "過濾結果"
 
 #: ResultsTreeView.cpp:63
 #, kde-format
@@ -246,7 +246,7 @@ msgstr "符合大小寫"
 msgid ""
 "Smart case: Case-sensitive only when search pattern contains uppercase "
 "characters"
-msgstr ""
+msgstr "智慧大小寫：搜尋樣式包含大寫字母時才區分大小寫"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, useRegExp)
 #: search.ui:150

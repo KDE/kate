@@ -3,20 +3,21 @@
 #
 # Franklin Weng <franklin at goodhorse dot idv dot tw>, 2013.
 # Jeff Huang <s8321414@gmail.com>, 2016.
+# SPDX-FileCopyrightText: 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:08+0000\n"
-"PO-Revision-Date: 2016-07-09 17:21+0800\n"
-"Last-Translator: Jeff Huang <s8321414@gmail.com>\n"
-"Language-Team: Chinese <kde-i18n-doc@kde.org>\n"
+"PO-Revision-Date: 2026-12-08 23:06+0900\n"
+"Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
+"Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 2.0\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -62,20 +63,20 @@ msgstr "不要再詢問"
 #: close_confirm_dialog.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr ""
+msgstr "對話框"
 
 #. i18n: ectx: property (text), widget (QLabel, icon)
 #. i18n: ectx: property (text), widget (QLabel, text)
 #: close_confirm_dialog.ui:25 close_confirm_dialog.ui:38
 #, kde-format
 msgid "TextLabel"
-msgstr ""
+msgstr "文字標籤 (TextLabel)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_dont_ask_again)
 #: close_confirm_dialog.ui:56
 #, kde-format
 msgid "CheckBox"
-msgstr ""
+msgstr "勾選方塊"
 
 #: close_except_plugin.cpp:74
 #, kde-format

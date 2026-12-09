@@ -1,0 +1,834 @@
+# Czech translations for kate package.
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kate\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-08 01:06+0000\n"
+"PO-Revision-Date: 2026-12-08 17:19+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Libor Filípek"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "libor.filipek@gmail.com"
+
+#: acpchatmessagewidget.cpp:288
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Selection"
+msgstr "Kopírovat výběr"
+
+#: acpchatmessagewidget.cpp:295
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Message Text"
+msgstr "Kopírovat text zprávy"
+
+#: acpchatmessagewidget.cpp:300
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Message Markdown"
+msgstr "Kopírovat zprávu v Markdown"
+
+#: acpchatmessagewidget.cpp:312
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Cancel Queued Message"
+msgstr "Zrušit zprávu ve frontě"
+
+#: acpchatmessagewidget.cpp:377
+#, kde-format
+msgctxt "@title the file a tool created"
+msgid "New file: %1"
+msgstr "Nový soubor: %1"
+
+#: acpchatmessagewidget.cpp:378
+#, kde-format
+msgctxt "@title the file a tool changed"
+msgid "Changes to %1"
+msgstr "Změny na %1"
+
+#: acpchatmessagewidget.cpp:1056
+#, kde-format
+msgid "Waiting for the agent…"
+msgstr "Čekání na agenta…"
+
+#: acpchatmessagewidget.cpp:1069
+#, kde-format
+msgid "Reasoning"
+msgstr "Odůvodnění"
+
+#: acpchatmessagewidget.cpp:1178
+#, kde-format
+msgid "Input"
+msgstr "Vstup"
+
+#: acpchatmessagewidget.cpp:1199 acpchatmessagewidget.cpp:1224
+#, kde-format
+msgid "Output"
+msgstr "Výstup"
+
+#: acpchatmessagewidget.cpp:1245
+#, kde-format
+msgid "Usage:"
+msgstr "Použití:"
+
+#: acpchatmessagewidget.cpp:1305 acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Command"
+msgstr "Příkaz"
+
+#: acpchatmessagewidget.cpp:1362
+#, kde-format
+msgid "Allow"
+msgstr "Povolit"
+
+#: acpchatmessagewidget.cpp:1370
+#, kde-format
+msgid "Reject"
+msgstr "Odmítnout"
+
+#: acpchatmessagewidget.cpp:1432
+#, kde-format
+msgid "User"
+msgstr "Uživatel"
+
+#: acpchatmessagewidget.cpp:1434 acpclientchatwidget.cpp:694
+#: acpclientchatwidget.cpp:1689 acpclientchatwidget.cpp:1711
+#: acpclientchatwidget.cpp:1748 acpclientchatwidget.cpp:1786
+#: acpclientchatwidget.cpp:1865 acpclientchatwidget.cpp:1963
+#, kde-format
+msgid "Agent"
+msgstr "Agent"
+
+#. i18n: ectx: property (text), widget (QToolButton, showThinkingButton)
+#: acpchatmessagewidget.cpp:1436 acpclientchat.ui:86
+#, kde-format
+msgid "Thinking"
+msgstr "Přemýšlení"
+
+#: acpchatmessagewidget.cpp:1438
+#, kde-format
+msgid "Working"
+msgstr "Pracuje"
+
+#: acpchatmessagewidget.cpp:1440
+#, kde-format
+msgid "Cancelled"
+msgstr "Zrušeno"
+
+#: acpchatmessagewidget.cpp:1440
+#, kde-format
+msgid "Queued"
+msgstr "Ve frontě"
+
+#: acpchatmessagewidget.cpp:1442
+#, kde-format
+msgid "System"
+msgstr "Systém"
+
+#: acpchatmessagewidget.cpp:1444
+#, kde-format
+msgid "Plan"
+msgstr "Plan"
+
+#: acpchatmessagewidget.cpp:1446
+#, kde-format
+msgid "Tool Call"
+msgstr "Volání nástroje"
+
+#: acpchatmessagewidget.cpp:1448
+#, kde-format
+msgid "Tool Update"
+msgstr "Aktualizace nástroje"
+
+#: acpchatmessagewidget.cpp:1450
+#, kde-format
+msgid "Usage"
+msgstr "Využití"
+
+#: acpchatmessagewidget.cpp:1452
+#, kde-format
+msgid "Permission Request"
+msgstr "Požadavek na povolení"
+
+#: acpchatmessagewidget.cpp:1454 acpserverlistwidget.cpp:141
+#, kde-format
+msgid "Error"
+msgstr "Chyba"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ACPChatWidget)
+#: acpclientchat.ui:14 acpclientpluginview.cpp:109
+#, kde-format
+msgid "ACP Chat"
+msgstr "ACP konverzace"
+
+#. i18n: ectx: property (text), widget (QLabel, sessionLabel)
+#: acpclientchat.ui:31 acpclientchatwidget.cpp:2455
+#, kde-format
+msgid "ACP Chat: No active session"
+msgstr "ACP konverzace: Žádné aktivní sezení"
+
+#. i18n: ectx: property (text), widget (QPushButton, newSessionButton)
+#: acpclientchat.ui:57 acpsessionlistwidget.cpp:46
+#, kde-format
+msgid "New Session"
+msgstr "Nové sezení"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, newSessionButton)
+#: acpclientchat.ui:63
+#, kde-format
+msgid "Start a new ACP chat session"
+msgstr "Zahájit nové sezení konverzace v ACP"
+
+#. i18n: ectx: property (text), widget (QPushButton, endSessionButton)
+#: acpclientchat.ui:70
+#, kde-format
+msgid "End Session"
+msgstr "Ukončit sezení"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, endSessionButton)
+#: acpclientchat.ui:76
+#, kde-format
+msgid "End the current ACP session"
+msgstr "Ukončit aktuální sezení ACP"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, showThinkingButton)
+#: acpclientchat.ui:92
+#, kde-format
+msgid "Show the reasoning of the agent expanded instead of collapsed"
+msgstr "Zobrazit rozbalené odůvodnění agenta namísto sbaleného"
+
+#. i18n: ectx: property (text), widget (QPushButton, clearChatButton)
+#: acpclientchat.ui:108
+#, kde-format
+msgid "Clear"
+msgstr "Vymazat"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, clearChatButton)
+#: acpclientchat.ui:114
+#, kde-format
+msgid "Clear the chat history"
+msgstr "Vymazat historii konverzace"
+
+#. i18n: ectx: property (text), widget (QPushButton, loadEarlierButton)
+#: acpclientchat.ui:150
+#, kde-format
+msgid "Load earlier messages"
+msgstr "Načíst starší zprávy"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, loadEarlierButton)
+#: acpclientchat.ui:156
+#, kde-format
+msgid ""
+"Display more of the conversation, which is only built as far back as needed"
+msgstr ""
+"Zobrazit větší část konverzace, která je sestavena pouze do té míry, jak je "
+"to nutné"
+
+#. i18n: ectx: property (placeholderText), widget (QTextEdit, messageInput)
+#: acpclientchat.ui:202 acpclientchatwidget.cpp:157
+#, kde-format
+msgid ""
+"Type your message here... (Ctrl+Enter to send, Shift+Enter for new line)"
+msgstr ""
+"Zde napište svou zprávu... (Ctrl+Enter pro odeslání, Shift+Enter pro nový "
+"řádek)"
+
+#. i18n: ectx: property (text), widget (QToolButton, commandsButton)
+#: acpclientchat.ui:230
+#, kde-format
+msgid "/ Commands"
+msgstr "/ Příkazy"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, commandsButton)
+#: acpclientchat.ui:233
+#, kde-format
+msgid "Insert a slash command"
+msgstr "Vložit příkaz s lomítkem"
+
+#. i18n: ectx: property (text), widget (QPushButton, sendButton)
+#: acpclientchat.ui:258
+#, kde-format
+msgid "Send"
+msgstr "Odeslat"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, sendButton)
+#: acpclientchat.ui:264
+#, kde-format
+msgid "Send message (Ctrl+Enter)"
+msgstr "Odeslat zprávu (Ctrl+Enter)"
+
+#. i18n: ectx: property (text), widget (QPushButton, cancelPromptButton)
+#: acpclientchat.ui:283 acpserverlistwidget.cpp:113
+#, kde-format
+msgid "Stop"
+msgstr "Zastavit"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, cancelPromptButton)
+#: acpclientchat.ui:289
+#, kde-format
+msgid "Stop the agent working on the current prompt"
+msgstr "Zastavit agenta pracujícího na aktuálním promptu"
+
+#: acpclientchatwidget.cpp:211 acpclientchatwidget.cpp:288
+#: acpclientchatwidget.cpp:1518
+#, kde-format
+msgid "No ACP server manager available"
+msgstr "Není k dispozici žádný správce serveru ACP"
+
+#: acpclientchatwidget.cpp:217 acpclientchatwidget.cpp:294
+#, kde-format
+msgid "No active ACP server. Please connect to an agent first."
+msgstr "Žádný aktivní server ACP. Nejprve se prosím připojte k agentovi."
+
+#: acpclientchatwidget.cpp:239
+#, kde-format
+msgid "New ACP session started: %1"
+msgstr "Spuštěno nové sezení ACP: %1"
+
+#: acpclientchatwidget.cpp:245
+#, kde-format
+msgid "Creating new ACP session..."
+msgstr "Vytváření nového sezení ACP..."
+
+#: acpclientchatwidget.cpp:308
+#, kde-format
+msgid "Using session: %1"
+msgstr "Do sezení: %1"
+
+#: acpclientchatwidget.cpp:321 acpclientchatwidget.cpp:431
+#: acpclientchatwidget.cpp:1479 acpclientchatwidget.cpp:1852
+#, kde-format
+msgid "You"
+msgstr "Vy"
+
+#: acpclientchatwidget.cpp:614
+#, kde-format
+msgctxt "@action:button"
+msgid "Load earlier message (%1 hidden)"
+msgid_plural "Load earlier messages (%1 hidden)"
+msgstr[0] "Načíst předchozí zprávu (%1 skrytá)"
+msgstr[1] "Načíst předchozí zprávy (%1 skryté)"
+msgstr[2] "Načíst předchozí zprávy (%1 skrytých)"
+
+#: acpclientchatwidget.cpp:1227 acpclientchatwidget.cpp:1601
+#: acpclientchatwidget.cpp:1603 acpclientchatwidget.cpp:1606
+#: acpclientchatwidget.cpp:1608 acpclientchatwidget.cpp:1621
+#, kde-format
+msgid "ACP Agent"
+msgstr "Agent ACP"
+
+#: acpclientchatwidget.cpp:1280 acpclientservermanager.cpp:626
+#, kde-format
+msgid "Server disconnected"
+msgstr "Server odpojen"
+
+#: acpclientchatwidget.cpp:1342
+#, kde-format
+msgid "Session loaded: %1"
+msgstr "Načtené sezení: %1"
+
+#: acpclientchatwidget.cpp:1353
+#, kde-format
+msgid "Session resumed: %1"
+msgstr "Obnovené sezení: %1"
+
+#: acpclientchatwidget.cpp:1410
+#, kde-format
+msgid "The agent rejected the prompt"
+msgstr "Agent odmítl tento prompt"
+
+#: acpclientchatwidget.cpp:1410
+#, kde-format
+msgid "The agent rejected the prompt: %1"
+msgstr "Agent odmítl tento prompt: %1"
+
+#: acpclientchatwidget.cpp:1492
+#, kde-format
+msgid "No active session. Please start a new session first."
+msgstr "Žádné aktivní sezení. Nejprve prosím spusťte nové sezení."
+
+#: acpclientchatwidget.cpp:1523
+#, kde-format
+msgid "No active session to end"
+msgstr "Žádné aktivní sezení k ukončení"
+
+#: acpclientchatwidget.cpp:1551
+#, kde-format
+msgid "Error [%1]: %2"
+msgstr "Chyba [%1]: %2"
+
+#: acpclientchatwidget.cpp:1608
+#, kde-format
+msgid "Error: %1"
+msgstr "Chyba: %1"
+
+#: acpclientchatwidget.cpp:2095
+#, kde-format
+msgid "Tokens: %1 / %2"
+msgstr "Tokeny: %1 / %2"
+
+#: acpclientchatwidget.cpp:2140
+#, kde-format
+msgctxt "@label:listbox name of a session setting"
+msgid "%1:"
+msgstr "%1:"
+
+#: acpclientchatwidget.cpp:2228
+#, kde-format
+msgctxt "@label:listbox the mode the agent operates in"
+msgid "Agent"
+msgstr "Agent"
+
+#: acpclientchatwidget.cpp:2229
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the agent mode, for example build or plan"
+msgstr "Vyberte režim agenta, například build nebo plan"
+
+#: acpclientchatwidget.cpp:2243
+#, kde-format
+msgctxt "@label:listbox the model the agent uses"
+msgid "Model"
+msgstr "Model"
+
+#: acpclientchatwidget.cpp:2244
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the model used by the agent"
+msgstr "Vyberte model, který agent používá"
+
+#: acpclientchatwidget.cpp:2358
+#, kde-format
+msgid "Input: %1"
+msgstr "Vstup: %1"
+
+#: acpclientchatwidget.cpp:2458
+#, kde-format
+msgid "ACP Chat: Session %1"
+msgstr "ACP konverzace: Sezení %1"
+
+#: acpclientchatwidget.cpp:2500
+#, kde-format
+msgctxt "@action:button add the message to the queue"
+msgid "Queue"
+msgstr "Fronta"
+
+#: acpclientchatwidget.cpp:2501
+#, kde-format
+msgctxt "@action:button send the message to the agent"
+msgid "Send"
+msgstr "Odeslat"
+
+#: acpclientchatwidget.cpp:2502
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Queue message, it is sent when the agent is done (Ctrl+Enter)"
+msgstr "Zpráva ve frontě; odešle se, jakmile agent dokončí práci (Ctrl+Enter)"
+
+#: acpclientchatwidget.cpp:2503
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Send message (Ctrl+Enter)"
+msgstr "Odeslat zprávu (Ctrl+Enter)"
+
+#: acpclientchatwidget.cpp:2512
+#, kde-format
+msgctxt "@info the agent was asked to stop"
+msgid "⏳ Stopping…"
+msgstr "⏳ Zastavování…"
+
+#: acpclientchatwidget.cpp:2514
+#, kde-format
+msgctxt "@info the agent is working on a prompt"
+msgid "⏳ Working…"
+msgstr "⏳ Pracuje se…"
+
+#: acpclientchatwidget.cpp:2516
+#, kde-format
+msgctxt "@info the agent is idle and waits for a prompt"
+msgid "✓ Ready"
+msgstr "✓ Připraveno"
+
+#: acpclientchatwidget.cpp:2521
+#, kde-format
+msgctxt ""
+"@info the state of the agent and how much is waiting for it, e.g. 'Working…, "
+"2 messages queued'"
+msgid "%1, %2 message queued"
+msgid_plural "%1, %2 messages queued"
+msgstr[0] "%1, %2 zpráva zařazena do fronty"
+msgstr[1] "%1, %2 zprávy zařazeny do fronty"
+msgstr[2] "%1, %2 zpráv zařazeno do fronty"
+
+#: acpclientchatwidget.cpp:2536
+#, kde-format
+msgid "Copy All"
+msgstr "Kopírovat vše"
+
+#: acpclientconfigpage.cpp:33
+#, kde-format
+msgid "User Server Settings"
+msgstr "Uživatelské nastavení serveru"
+
+#: acpclientconfigpage.cpp:34
+#, kde-format
+msgid "Default Server Settings"
+msgstr "Výchozí nastavení serveru"
+
+#. i18n: ectx: Menu (acp_client)
+#: acpclientconfigpage.cpp:53 acpclientplugin.cpp:87 ui.rc:7
+#, kde-format
+msgid "ACP Client"
+msgstr "Klient ACP"
+
+#: acpclientconfigpage.cpp:58
+#, kde-format
+msgid "Agent Client Protocol Client Configuration"
+msgstr "Nastavení klienta protokolu Agent Client Protocol"
+
+#: acpclientpluginview.cpp:34
+#, kde-format
+msgid "Agent Client Protocol"
+msgstr "Agent Client Protocol"
+
+#: acpclientpluginview.cpp:84
+#, kde-format
+msgctxt "@info"
+msgid "ACP: %1"
+msgstr "ACP: %1"
+
+#: acpclientpluginview.cpp:84
+#, kde-format
+msgctxt "@info"
+msgid "ACP Client"
+msgstr "Klient ACP"
+
+#: acpclientpluginview.cpp:118
+#, kde-format
+msgid "Servers"
+msgstr "Servery"
+
+#: acpclientpluginview.cpp:123 acpsessionlistwidget.cpp:37
+#, kde-format
+msgid "Sessions"
+msgstr "Sezení"
+
+#: acpclientpluginview.cpp:128
+#, kde-format
+msgid "Chat"
+msgstr "Konverzace"
+
+#: acpclientserver.cpp:52
+#, kde-format
+msgid "Stopping agent process"
+msgstr "Ukončení procesu agenta"
+
+#: acpclientserver.cpp:56
+#, kde-format
+msgid "Agent process did not terminate, killing it"
+msgstr "Proces agenta nebyl ukončen, proto byl zastaven"
+
+#: acpclientserver.cpp:113
+#, kde-format
+msgid "Agent started with process id %1"
+msgstr "Agent byl spuštěn s ID procesu %1"
+
+#: acpclientserver.cpp:121
+#, kde-format
+msgid "Starting agent: %1"
+msgstr "Spouštění agenta: %1"
+
+#: acpclientserver.cpp:160
+#, kde-format
+msgid "Failed to parse initialize response"
+msgstr "Nepodařilo se zpracovat inicializační odpověď"
+
+#: acpclientserver.cpp:168
+#, kde-format
+msgid "Failed to send initialize request"
+msgstr "Nepodařilo se odeslat inicializační požadavek"
+
+#: acpclientserver.cpp:272
+#, kde-format
+msgid "Failed to start agent: %1"
+msgstr "Nepodařilo se spustit agenta: %1"
+
+#: acpclientserver.cpp:274
+#, kde-format
+msgid "Agent process error: %1"
+msgstr "Chyba procesu agenta: %1"
+
+#: acpclientserver.cpp:297
+#, kde-format
+msgid "Agent process crashed"
+msgstr "Proces agenta havaroval"
+
+#: acpclientserver.cpp:299
+#, kde-format
+msgid "Agent process exited with code %1"
+msgstr "Proces agenta byl ukončen s kódem %1"
+
+#: acpclientservermanager.cpp:53
+#, kde-format
+msgid "Failed to parse server configuration '%1': no JSON object"
+msgstr "Nepodařilo se analyzovat nastavení serveru '%1': chybí objekt JSON"
+
+#: acpclientservermanager.cpp:56
+#, kde-format
+msgid "Failed to parse server configuration '%1': %2"
+msgstr "Nepodařilo se analyzovat nastavení serveru '%1': %2"
+
+#: acpclientservermanager.cpp:60
+#, kde-format
+msgid "Failed to read server configuration: %1"
+msgstr "Nepodařilo se načíst nastavení serveru: %1"
+
+#: acpclientservermanager.cpp:301 acpclientservermanager.cpp:327
+#: acpclientservermanager.cpp:353 acpclientservermanager.cpp:379
+#: acpclientservermanager.cpp:405 acpclientservermanager.cpp:436
+#: acpclientservermanager.cpp:451 acpclientservermanager.cpp:468
+#: acpclientservermanager.cpp:485 acpclientservermanager.cpp:528
+#: acpclientservermanager.cpp:553 acpclientservermanager.cpp:570
+#, kde-format
+msgid "No active ACP server available"
+msgstr "Není k dispozici žádný aktivní server ACP"
+
+#: acpclientservermanager.cpp:428
+#, kde-format
+msgid "Failed to send prompt to agent"
+msgstr "Nepodařilo se odeslat prompt agentovi"
+
+#: acpclientservermanager.cpp:695
+#, kde-format
+msgid "Failed to create session: %1"
+msgstr "Vytvoření sezení se nezdařilo: %1"
+
+#: acpclientservermanager.cpp:710
+#, kde-format
+msgid "Failed to load session: %1"
+msgstr "Načtení sezení se nezdařilo: %1"
+
+#: acpclientservermanager.cpp:729
+#, kde-format
+msgid "Failed to close session: %1"
+msgstr "Ukončení sezení se nezdařilo: %1"
+
+#: acpclientservermanager.cpp:737
+#, kde-format
+msgid "Failed to delete session: %1"
+msgstr "Smazání sezení se nezdařilo: %1"
+
+#: acpcollapsibletextwidget.cpp:236
+#, kde-format
+msgctxt "@action:button size of a text block"
+msgid "%1 line"
+msgid_plural "%1 lines"
+msgstr[0] "%1 řádek"
+msgstr[1] "%1 řádky"
+msgstr[2] "%1 řádků"
+
+#: acpcollapsibletextwidget.cpp:237
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Click to collapse the text"
+msgstr "Kliknutím sbalit text"
+
+#: acpcollapsibletextwidget.cpp:237
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Click to show the whole text"
+msgstr "Kliknutím zobrazit celý text"
+
+#: acpcollapsibletextwidget.cpp:264
+#, kde-format
+msgctxt "@action:button"
+msgid "… %1 more line …"
+msgid_plural "… %1 more lines …"
+msgstr[0] "… %1 další řádek …"
+msgstr[1] "… %1 další řádky …"
+msgstr[2] "… %1 dalších řádků …"
+
+#: acpcollapsibletextwidget.cpp:269
+#, kde-format
+msgctxt "@action:button"
+msgid "… %1 more character …"
+msgid_plural "… %1 more characters …"
+msgstr[0] "… %1 další znak …"
+msgstr[1] "… %1 další znaky …"
+msgstr[2] "… %1 dalších znaků …"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ACPConfigWidget)
+#: acpconfigwidget.ui:14
+#, kde-format
+msgid "ACP Client Configuration"
+msgstr "Nastavení klienta ACP"
+
+#. i18n: ectx: attribute (title), widget (QWidget, clientSettingsTab)
+#: acpconfigwidget.ui:36
+#, kde-format
+msgid "Client Settings"
+msgstr "Nastavení klienta"
+
+#. i18n: ectx: property (text), widget (QLabel, descriptionLabel)
+#: acpconfigwidget.ui:54
+#, kde-format
+msgid "Configure Agent Client Protocol (ACP) agents for Kate."
+msgstr "Nastavte agenty protokolu ACP (Agent Client Protocol) pro Kate."
+
+#. i18n: ectx: property (text), widget (QLabel, toolCallPermissionLabel)
+#: acpconfigwidget.ui:66
+#, kde-format
+msgid "Tool call permission:"
+msgstr "Oprávnění k volání nástroje:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, toolCallPermissionComboBox)
+#: acpconfigwidget.ui:74
+#, kde-format
+msgid "Ask each time"
+msgstr "Pokaždé se zeptat"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, toolCallPermissionComboBox)
+#: acpconfigwidget.ui:79
+#, kde-format
+msgid "Allow all"
+msgstr "Povolit vše"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, toolCallPermissionComboBox)
+#: acpconfigwidget.ui:84
+#, kde-format
+msgid "Deny all"
+msgstr "Zakázat vše"
+
+#. i18n: ectx: property (text), widget (QCheckBox, logMessagesCheckBox)
+#: acpconfigwidget.ui:107
+#, kde-format
+msgid "Log ACP messages to the output view"
+msgstr "Zaznamenávat zprávy ACP do výstupního zobrazení"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, logMessagesCheckBox)
+#: acpconfigwidget.ui:110
+#, kde-format
+msgid ""
+"Write every message exchanged with an agent, and the startup, exit and error "
+"output of the agent process, to Kate's output view."
+msgstr ""
+"Zapsat každou zprávu vyměněnou s agentem, stejně jako výstupy spouštění, "
+"ukončení a chybového hlášení procesu agenta do výstupního okna programu Kate."
+
+#. i18n: ectx: property (text), widget (QCheckBox, prettyPrintLogCheckBox)
+#: acpconfigwidget.ui:117
+#, kde-format
+msgid "Pretty print the logged JSON"
+msgstr "Zobrazit zaznamenané JSON v přehledném formátu"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, prettyPrintLogCheckBox)
+#: acpconfigwidget.ui:120
+#, kde-format
+msgid "Log messages indented over several lines instead of on a single line."
+msgstr ""
+"Záznamy zpráv se mají odsazovat na několik řádků namísto jednoho řádku."
+
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Actions"
+msgstr "Činnosti"
+
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Status"
+msgstr "Stav"
+
+# Tohle vypadá na název vlastnosti. Jméno bycvh nechal pro lidi a zvířata.
+#: acpserverlistwidget.cpp:39
+#, kde-format
+msgid "Name"
+msgstr "Název"
+
+#: acpserverlistwidget.cpp:83
+#, kde-format
+msgid "No servers available"
+msgstr "Žádné servery nejsou k dispozici"
+
+#: acpserverlistwidget.cpp:111
+#, kde-format
+msgid "Start"
+msgstr "Spustit"
+
+#: acpserverlistwidget.cpp:129
+#, kde-format
+msgid "Disconnected"
+msgstr "Odpojeno"
+
+#: acpserverlistwidget.cpp:132
+#, kde-format
+msgid "Connecting..."
+msgstr "Připojování..."
+
+#: acpserverlistwidget.cpp:135
+#, kde-format
+msgid "Initializing..."
+msgstr "Probíhá inicializace..."
+
+#: acpserverlistwidget.cpp:138
+#, kde-format
+msgid "Connected"
+msgstr "Připojeno"
+
+#: acpserverlistwidget.cpp:144
+#, kde-format
+msgid "Unknown"
+msgstr "Neznámý"
+
+#: acpsessionlistwidget.cpp:52
+#, kde-format
+msgid "Reload session list"
+msgstr "Obnovit seznam sezení"
+
+#: acpsessionlistwidget.cpp:69
+#, kde-format
+msgid "Updated"
+msgstr "Aktualizováno"
+
+#: acpsessionlistwidget.cpp:69
+#, kde-format
+msgid "Title"
+msgstr "Název"
+
+#: acpsessionlistwidget.cpp:69
+#, kde-format
+msgid "Working Directory"
+msgstr "Pracovní adresář"
+
+#: acpsessionlistwidget.cpp:112
+#, kde-format
+msgid "No sessions available"
+msgstr "Žádná sezení nejsou k dispozici"
+
+#: acpsessionlistwidget.cpp:227
+#, kde-format
+msgid "Resume Session"
+msgstr "Obnovit sezení"
+
+#: acpsessionlistwidget.cpp:232
+#, kde-format
+msgid "Delete Session"
+msgstr "Smazat sezení"

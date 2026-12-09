@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:16+0000\n"
-"PO-Revision-Date: 2026-06-14 23:34+0200\n"
+"PO-Revision-Date: 2026-12-08 23:42+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: KateSearchCommand.cpp:88
 #, kde-format
@@ -726,12 +726,12 @@ msgstr "Otevřít jako kartu editoru"
 #: SearchPlugin.cpp:2306
 #, kde-format
 msgid "Clear"
-msgstr "Vyprázdnit"
+msgstr "Vymazat"
 
 #: SearchPlugin.cpp:2415 SearchPlugin.cpp:2457
 #, kde-format
 msgid "Clear history"
-msgstr "Vyprázdnit historii"
+msgstr "Vymazat historii"
 
 #: SearchPlugin.cpp:2423 SearchPlugin.cpp:2464
 #, kde-format

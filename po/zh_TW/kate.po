@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-04 01:07+0000\n"
-"PO-Revision-Date: 2026-09-17 01:00+0900\n"
+"PO-Revision-Date: 2026-12-08 23:04+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1477,6 +1477,8 @@ msgid ""
 "File \"%1\" is already open in another document. Please close that document "
 "first if you want to overwrite it or choose a different name."
 msgstr ""
+"檔案「%1」已在另一個文件開啟。如果您希望覆寫該文件請先關閉它，或是選擇另一個"
+"名稱。"
 
 #: lib/katefileactions.cpp:130
 #, kde-format
@@ -1627,10 +1629,9 @@ msgid "Copy Filename"
 msgstr "複製檔案名稱"
 
 #: lib/katemainwindow.cpp:478
-#, fuzzy, kde-format
-#| msgid "Copies the file path of the current file to clipboard."
+#, kde-format
 msgid "Copies the file name of the current file to clipboard."
-msgstr "複製目前檔案的位置到剪貼簿。"
+msgstr "複製目前檔案的名稱到剪貼簿。"
 
 #: lib/katemainwindow.cpp:482 lib/welcomeview/welcomeview.cpp:268
 #, kde-format
@@ -1638,10 +1639,9 @@ msgid "&Open Containing Folder"
 msgstr "開啟存放資料夾(&O)"
 
 #: lib/katemainwindow.cpp:487
-#, fuzzy, kde-format
-#| msgid "Open new tabs to the right of the current tab"
+#, kde-format
 msgid "Opens containing folder of the current file."
-msgstr "在目前分頁右方開啟新的分頁"
+msgstr "開啟目前檔案所在的資料夾。"
 
 #: lib/katemainwindow.cpp:491
 #, kde-format

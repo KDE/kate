@@ -28,6 +28,7 @@
         "Description[tr]": "Düzenleyici kenar boşluklarında Git değişiklik göstergelerini gösterin",
         "Description[uk]": "Показує індикатори змін у Git на полях редактора",
         "Description[zh_CN]": "在编辑器边距中显示 Git 变更指示符",
+        "Description[zh_TW]": "在編輯器邊界顯示 Git 變更指示器",
         "Name": "Git Decorations",
         "Name[ar]": "زخارف غت",
         "Name[bg]": "Декорации на Git",
@@ -55,6 +56,7 @@
         "Name[sr]": "Гит ознаке",
         "Name[tr]": "Git Dekorasyonları",
         "Name[uk]": "Декорування Git",
-        "Name[zh_CN]": "Git 修饰"
+        "Name[zh_CN]": "Git 修饰",
+        "Name[zh_TW]": "Git 裝飾"
     }
 }

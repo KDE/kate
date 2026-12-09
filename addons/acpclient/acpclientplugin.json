@@ -18,6 +18,7 @@
         "Description[uk]": "Клієнт протоколу клієнтів агентів",
         "Description[uz]": "Agent Client Protocol mijozi",
         "Description[zh_CN]": "智能体客户端协议客户端",
+        "Description[zh_TW]": "ACP 用戶端",
         "Name": "ACP Client",
         "Name[ar]": "عميل ACP",
         "Name[bg]": "Клиент на ACP",
@@ -35,6 +36,7 @@
         "Name[tr]": "ACP İstemcisi",
         "Name[uk]": "Клієнт ACP",
         "Name[uz]": "ACP mijozi",
-        "Name[zh_CN]": "ACP 客户端"
+        "Name[zh_CN]": "ACP 客户端",
+        "Name[zh_TW]": "ACP 用戶端"
     }
 }

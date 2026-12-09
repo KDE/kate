@@ -29,6 +29,7 @@
         "Description[uk]": "Вивантаження файлів проєкту за допомогою SFTP і навігація віддаленим вузлом",
         "Description[uz]": "Loyiha fayllarini SFTP orqali yuklaş va masofaviy serverni köriş",
         "Description[zh_CN]": "通过 SFTP 上传项目文件并浏览远程主机",
+        "Description[zh_TW]": "透過 SFTP 上傳專案檔案，並瀏覽遠端主機",
         "Name": "Deployment",
         "Name[ar]": "النشر",
         "Name[bg]": "Разгръщане",
@@ -57,6 +58,7 @@
         "Name[tr]": "Konuşlandırma",
         "Name[uk]": "Розгортання",
         "Name[uz]": "Joylaştiriş (Deployment)",
-        "Name[zh_CN]": "部署"
+        "Name[zh_CN]": "部署",
+        "Name[zh_TW]": "部署"
     }
 }

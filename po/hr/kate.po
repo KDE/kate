@@ -1410,7 +1410,8 @@ msgid "Select which entries should be shown in the context menus:"
 msgstr ""
 
 #: lib/kateconfigdialog.cpp:485
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Editor"
 msgid "Editor"
 msgstr "Uređivač"
 

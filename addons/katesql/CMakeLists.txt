@@ -17,7 +17,6 @@ target_link_libraries(
     KF6::I18n
     KF6::TextEditor
     KF6::KIOWidgets
-    KF6::WindowSystem
     Qt::Sql
     qt6keychain
 )

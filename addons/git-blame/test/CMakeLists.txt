@@ -8,7 +8,6 @@ target_link_libraries(
   test_gitblameparsing
   PRIVATE
     kateprivate
-    KF6::TextEditor
     KF6::I18n
     Qt::Test
     $<TARGET_OBJECTS:kategitblameplugin>

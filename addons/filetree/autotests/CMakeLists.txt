@@ -8,7 +8,6 @@ target_link_libraries(
   filetree_model_test
   PRIVATE
     kateprivate
-    KF6::GuiAddons
     KF6::I18n
     KF6::TextEditor
     Qt::Test

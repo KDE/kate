@@ -950,14 +950,14 @@ private:
         Q_EMIT publishDiagnostics(data);
     }
 
-    const char *debugGroup() const
+    QString debugGroup() const
     {
-        return qPrintable(QLatin1String("group[%1]").arg(url.toString()));
+        return QLatin1String("group[%1]").arg(url.toString());
     }
 
-    const char *debugGroup(const std::optional<LSPServerId> gid, const QString &tool) const
+    QString debugGroup(const std::optional<LSPServerId> gid, const QString &tool) const
     {
-        return qPrintable(QLatin1String("group[%1](%2:%3)").arg(url.toString()).arg(gid.value_or(-1)).arg(tool));
+        return QLatin1String("group[%1](%2:%3)").arg(url.toString()).arg(gid.value_or(-1)).arg(tool);
     }
 };
 

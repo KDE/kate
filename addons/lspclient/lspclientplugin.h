@@ -100,9 +100,9 @@ public:
      * Check if given command line is allowed to be executed.
      * Might ask the user for permission.
      * @param cmdline full command line including program to check
-     * @return execution allowed?
+     * @return execution allowed? or nullopt if the decision is pending
      */
-    bool isCommandLineAllowed(const QStringList &cmdline);
+    std::optional<bool> isCommandLineAllowed(const QStringList &cmdline);
 
 Q_SIGNALS:
     // signal settings update

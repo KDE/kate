@@ -199,7 +199,7 @@ void LSPClientPlugin::writeConfig() const
     Q_EMIT update();
 }
 
-bool LSPClientPlugin::isCommandLineAllowed(const QStringList &cmdline)
+std::optional<bool> LSPClientPlugin::isCommandLineAllowed(const QStringList &cmdline)
 {
     // check our allow list
     // if we already have stored some value, perfect, just use that one
@@ -213,7 +213,7 @@ bool LSPClientPlugin::isCommandLineAllowed(const QStringList &cmdline)
     QTimer::singleShot(0, this, [this, fullCommandLineString]() {
         askForCommandLinePermission(fullCommandLineString);
     });
-    return false;
+    return std::nullopt;
 }
 
 void LSPClientPlugin::askForCommandLinePermission(const QString &fullCommandLineString)

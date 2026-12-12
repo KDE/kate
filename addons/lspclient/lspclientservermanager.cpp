@@ -733,12 +733,13 @@ private:
         }
 
         // handle one lsp server config entry and try to start it
-        const auto _findOneServer = [this, initialServerConfig, langId, pluginName, projectBase, projectConfig, realLangId](KTextEditor::View *view,
-                                                                                                                            KTextEditor::Document *document,
-                                                                                                                            const QString &serverKey,
-                                                                                                                            QJsonObject config,
-                                                                                                                            QJsonObject &mergedConfig,
-                                                                                                                            bool &pending) {
+        const auto _findOneServer =
+            [this, initialServerConfig, langId, pluginName, projectBase, projectConfig, realLangId](KTextEditor::View *view,
+                                                                                                    KTextEditor::Document *document,
+                                                                                                    const QString &serverKey,
+                                                                                                    QJsonObject config,
+                                                                                                    QJsonObject &mergedConfig,
+                                                                                                    bool &pending) -> std::shared_ptr<LSPClientServer> {
             // default merged config out argument
             mergedConfig = {};
 
@@ -984,8 +985,15 @@ private:
             }
 
             // check if allowed to start, function will query user if needed and emit messages
-            if (!cmdline.empty() && !m_plugin->isCommandLineAllowed(cmdline)) {
-                cmdline.clear();
+            if (!cmdline.empty()) {
+                const auto allowed = m_plugin->isCommandLineAllowed(cmdline);
+                if (!allowed.has_value()) {
+                    // pending decision -> abort until it's resolved
+                    pending = true;
+                    return nullptr;
+                } else if (!allowed.value()) {
+                    cmdline.clear();
+                }
             }
 
             // made it here with a command line; spin up server

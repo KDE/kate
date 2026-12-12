@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: katesearch\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:11+0000\n"
-"PO-Revision-Date: 2026-11-16 09:41+0100\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -242,12 +242,12 @@ msgstr "Филтер…"
 #: ResultsTreeView.cpp:45
 #, kde-format
 msgid "Detach"
-msgstr ""
+msgstr "Откачи"
 
 #: ResultsTreeView.cpp:57
 #, kde-format
 msgid "Filter results"
-msgstr ""
+msgstr "Филтрирај резултате"
 
 #: ResultsTreeView.cpp:63
 #, kde-format
@@ -817,6 +817,3 @@ msgstr "&Уређивање"
 #, kde-format
 msgid "Find in Files Variants"
 msgstr "Нађи у фајловима — варијанте"
-
-#~ msgid "Click to filter through results"
-#~ msgstr "Кликните да филтрирате резултате"

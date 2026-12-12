@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:12+0000\n"
-"PO-Revision-Date: 2026-11-16 09:41+0100\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -1416,26 +1416,24 @@ msgstr ""
 "dijagnostika)"
 
 #: lib/kateconfigdialog.cpp:442 lib/kateconfigdialog.cpp:444
-#, fuzzy, kde-format
-#| msgid "Context"
+#, kde-format
 msgid "Context Menus"
-msgstr "Kontekst"
+msgstr "Kontekstni meniji"
 
 #: lib/kateconfigdialog.cpp:452
 #, kde-format
 msgid "Select which entries should be shown in the context menus:"
-msgstr ""
+msgstr "Izaberite koje stavke će biti prikazane u kontekstnim menijima:"
 
 #: lib/kateconfigdialog.cpp:485
-#, fuzzy, kde-format
-#| msgid "&Edit"
+#, kde-format
 msgid "Editor"
-msgstr "&Uređivanje"
+msgstr "Uređivač"
 
 #: lib/kateconfigdialog.cpp:499
 #, kde-format
 msgid "Open a document to configure the entries of this menu."
-msgstr ""
+msgstr "Otvorite dokument da biste podesili stavke ovog menija."
 
 #: lib/kateconfigdialog.cpp:547
 #, kde-format
@@ -2758,10 +2756,9 @@ msgid "Pin Document"
 msgstr "Prikači dokument"
 
 #: lib/kateviewspace.cpp:1342
-#, fuzzy, kde-format
-#| msgid "&Tabs"
+#, kde-format
 msgid "Tab"
-msgstr "&Jezičci"
+msgstr "Jezičak"
 
 #: lib/kateviewspace.cpp:1348
 #, kde-format
@@ -2779,16 +2776,14 @@ msgid "Close All &Tabs"
 msgstr "Zatvori sve &jezičke"
 
 #: lib/kateviewspace.cpp:1351
-#, fuzzy, kde-format
-#| msgid "&Reopen Latest Closed Document(s)"
+#, kde-format
 msgid "Reopen Latest Closed Document"
-msgstr "Ponovo otvori pos&lednje zatvorene dokumente"
+msgstr "Ponovo otvori poslednji zatvoreni dokument"
 
 #: lib/kateviewspace.cpp:1352
-#, fuzzy, kde-format
-#| msgid "&Open"
+#, kde-format
 msgid "Open…"
-msgstr "&Otvori"
+msgstr "Otvori…"
 
 #: lib/kateviewspace.cpp:1353
 #, kde-format
@@ -2797,23 +2792,19 @@ msgstr "Ot&kači dokument"
 
 # >> @title:column
 #: lib/kateviewspace.cpp:1355
-#, fuzzy, kde-format
-#| msgid "Copy Filename"
+#, kde-format
 msgid "Copy File Name"
 msgstr "Kopiraj ime fajla"
 
 #: lib/kateviewspace.cpp:1356
-#, fuzzy, kde-format
-#| msgid "&Open Containing Folder"
+#, kde-format
 msgid "Open Containing Folder"
-msgstr "&Otvori obuhvatajuću fasciklu"
+msgstr "Otvori obuhvatajuću fasciklu"
 
 #: lib/kateviewspace.cpp:1358
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Rename..."
+#, kde-format
 msgid "Rename…"
-msgstr "Preimenuj..."
+msgstr "Preimenuj…"
 
 # >> @item:intable
 #: lib/kateviewspace.cpp:1359
@@ -2834,10 +2825,9 @@ msgstr "Uporedi sa aktivnim dokumentom pomoću"
 # >> @title:column
 # Генитив, као „број докумената“.
 #: lib/kateviewspace.cpp:1363
-#, fuzzy, kde-format
-#| msgid "Unpin Document"
+#, kde-format
 msgid "Pin/Unpin Document"
-msgstr "Oslobodi dokument"
+msgstr "Prikači/oslobodi dokument"
 
 #: lib/ktexteditor_utils.cpp:254
 #, kde-format
@@ -2930,11 +2920,10 @@ msgid "Manage Sessions"
 msgstr "Upravljanje sesijama"
 
 #: lib/session/katesessionmanagedialog.cpp:48
-#, fuzzy, kde-format
-#| msgid "Filter Sessions"
+#, kde-format
 msgctxt "@info:placeholder %1 is a keyboard shortcut"
 msgid "Filter Sessions (%1)"
-msgstr "Filtriraj sesije"
+msgstr "Filtriraj sesije (%1)"
 
 #: lib/session/katesessionmanagedialog.cpp:78
 #, kde-format
@@ -2942,10 +2931,9 @@ msgid "Session Chooser"
 msgstr "Birač sesija"
 
 #: lib/session/katesessionmanagedialog.cpp:161
-#, fuzzy, kde-format
-#| msgid "Restore"
+#, kde-format
 msgid "Re&store"
-msgstr "Vrati"
+msgstr "Vr&ati"
 
 #: lib/session/katesessionmanagedialog.cpp:325
 #, kde-format
@@ -2980,32 +2968,27 @@ msgstr "&Otvori"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_newButton)
 #: lib/session/katesessionmanagedialog.ui:94
-#, fuzzy, kde-format
-#| msgctxt "Menu entry Session->New Session"
-#| msgid "&New Session"
+#, kde-format
 msgid "&New Session"
 msgstr "&Nova sesija"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_templateButton)
 #: lib/session/katesessionmanagedialog.ui:104
-#, fuzzy, kde-format
-#| msgid "Open as Template"
+#, kde-format
 msgid "Open as &Template"
-msgstr "Otvori kao šablon"
+msgstr "Otvori kao &šablon"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_dontAskCheckBox)
 #: lib/session/katesessionmanagedialog.ui:111
-#, fuzzy, kde-format
-#| msgid "Don't ask again"
+#, kde-format
 msgid "Don't &ask again"
-msgstr "Ne pitaj više"
+msgstr "Ne pitaj &više"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_copyButton)
 #: lib/session/katesessionmanagedialog.ui:131
-#, fuzzy, kde-format
-#| msgid "Duplicate..."
+#, kde-format
 msgid "D&uplicate..."
-msgstr "Dupliraj..."
+msgstr "&Dupliraj..."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_renameButton)
 #: lib/session/katesessionmanagedialog.ui:138
@@ -3016,10 +2999,9 @@ msgstr "&Preimenuj..."
 # >> @item:intable
 #. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
 #: lib/session/katesessionmanagedialog.ui:158
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgid "&Delete"
-msgstr "Obriši"
+msgstr "O&briši"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_closeButton)
 #: lib/session/katesessionmanagedialog.ui:180

@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:12+0000\n"
-"PO-Revision-Date: 2026-11-16 09:41+0100\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -398,16 +398,12 @@ msgstr ""
 "подобјектом за сервере „servers“."
 
 #: lspclientservermanager.cpp:874
-#, fuzzy, kde-format
-#| msgid ""
-#| "Found old LSP config format for language '%1', please migrate to the new "
-#| "format with a 'servers' sub-object."
+#, kde-format
 msgid ""
 "Found old LSP command format for '%1', please migrate to a JSON array of "
 "strings."
 msgstr ""
-"Нађен је стари формат ЛСП поставе за језик „%1“; пријеђите на нови формат са "
-"подобјектом за сервере „servers“."
+"Нађен је стари формат ЛСП наредбе за „%1“; пријеђите на ЈСОН низ ниски."
 
 #: lspclientservermanager.cpp:975
 #, kde-format

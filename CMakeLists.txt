@@ -59,12 +59,6 @@ find_package(KF6 ${KF6_DEP_VERSION}
         TextEditor
 )
 
-# documentation is optional
-find_package(KF6 ${KF6_DOC_DEP_VERSION}
-    OPTIONAL_COMPONENTS
-        DocTools
-)
-
 if (NOT WIN32 AND NOT HAIKU)
     find_package(Intl)
     set_package_properties(Intl PROPERTIES TYPE REQUIRED
@@ -119,13 +113,20 @@ ecm_optional_add_subdirectory(addons)
 # the Kate & KWrite applications
 ecm_optional_add_subdirectory(apps)
 
-# our documentation
-ecm_optional_add_subdirectory(doc)
-
+# install translations
 ki18n_install(po)
-if(KF6DocTools_FOUND)
+
+# generate documentation if not disabled
+set(ENABLE_DOCS ON CACHE BOOL "Generate documentation.")
+if (ENABLE_DOCS)
+    # make sure we have the right version of doctools around, fail if not
+    find_package(KF6DocTools ${KF6_DOC_DEP_VERSION} REQUIRED)
+
+    # build & install our documentation including translations
+    ecm_optional_add_subdirectory(doc)
     kdoctools_install(po)
 endif()
+
 
 feature_summary(WHAT ALL FATAL_ON_MISSING_REQUIRED_PACKAGES)
 

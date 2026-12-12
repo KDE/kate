@@ -117,11 +117,6 @@ public:
         connect(server.get(), &ILSPClientServer::applyEdit, this, &ILSPClientServer::applyEdit, Qt::UniqueConnection);
         // add server
         m_servers.push_back({.gid = gid, .server = std::move(server), .config = std::move(config), .open = false, .modified = false, .diagnosticsVersion = -1});
-        if (m_servers.size() > 1) {
-            std::stable_sort(m_servers.begin(), m_servers.end(), [](const auto &a, const auto &b) {
-                return a.gid < b.gid;
-            });
-        }
     }
 
     int cancel(int id) override

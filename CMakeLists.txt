@@ -9,9 +9,10 @@ set(RELEASE_SERVICE_VERSION "${RELEASE_SERVICE_VERSION_MAJOR}.${RELEASE_SERVICE_
 
 project(kate VERSION ${RELEASE_SERVICE_VERSION})
 
-# KF6 only
+# KF6 only, we need 6.25 for the doctools for Arabic stuff
 set(QT_MIN_VERSION "6.5.0")
 set(KF6_DEP_VERSION "6.0.0")
+set(KF6_DOC_DEP_VERSION "6.25.0")
 set(QT_MAJOR_VERSION "6")
 
 # use C++20 like KF6 itself
@@ -47,7 +48,7 @@ if (Qt6Gui_VERSION VERSION_GREATER_EQUAL "6.10.0")
    find_package(Qt6GuiPrivate ${QT_MIN_VERSION} REQUIRED NO_MODULE)
 endif()
 
-# Required here so that the ki18n_install/kdoctools_install calls work.
+# required KF6 parts
 find_package(KF6 ${KF6_DEP_VERSION}
     REQUIRED COMPONENTS
         I18n
@@ -56,6 +57,10 @@ find_package(KF6 ${KF6_DEP_VERSION}
         Crash
         IconThemes
         TextEditor
+)
+
+# documentation is optional
+find_package(KF6 ${KF6_DOC_DEP_VERSION}
     OPTIONAL_COMPONENTS
         DocTools
 )

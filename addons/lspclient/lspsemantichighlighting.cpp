@@ -91,7 +91,7 @@ void SemanticHighlighter::doSemanticHighlighting_impl(KTextEditor::View *view)
     QPointer<KTextEditor::View> v = view;
     auto h = [this, v, group = server](const LSPSemanticTokensDelta &st) {
         if (v && group) {
-            const auto &server = group->findRunning(st._parcel.providerId);
+            const auto &server = group->findRunning(st._providerId);
             if (server) {
                 const auto legend = &server->capabilities().semanticTokenProvider.legend;
                 processTokens(st, v, legend);

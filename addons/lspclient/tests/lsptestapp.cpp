@@ -63,8 +63,8 @@ int main(int argc, char **argv)
     lsp.documentDefinition(document, {position[0].toInt(), position[1].toInt()}, &app, def_h);
     q.exec();
 
-    auto comp_h = [&q](const std::pair<QList<LSPCompletionItem>, int> &data) {
-        std::cout << "completion count: " << data.first.length() << std::endl;
+    auto comp_h = [&q](const std::pair<LSPCompletionBatch, int> &data) {
+        std::cout << "completion count: " << data.first.items.length() << std::endl;
         q.quit();
     };
     lsp.documentCompletion(document, {position[0].toInt(), position[1].toInt()}, &app, comp_h);

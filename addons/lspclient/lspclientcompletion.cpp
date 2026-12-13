@@ -398,16 +398,15 @@ public:
 
         // maybe use WaitForReset ??
         // but more complex and already looks good anyway
-        auto handler = [this](const std::pair<QList<LSPCompletionItem>, int> &data) {
+        auto handler = [this](const std::pair<LSPCompletionBatch, int> &data) {
             const auto &[completion, req] = data;
-            const int order = !completion.empty() ? completion.first()._parcel.batch : 0;
-            const bool addenda = (order > 0) && (req == m_reqId);
+            const bool addenda = (completion._batch > 0) && (req == m_reqId);
             if (addenda && (m_completions_size >= MAX_ADDENDA)) {
                 return;
             }
             m_reqId = req;
             beginResetModel();
-            qCInfo(LSPCLIENT) << "adding completions " << completion.size() << " addenda " << addenda;
+            qCInfo(LSPCLIENT) << "adding completions " << completion.items.size() << " addenda " << addenda;
             // purge all existing completion items
             if (!addenda) {
                 m_matches.erase(std::remove_if(m_matches.begin(),
@@ -416,13 +415,13 @@ public:
                                                    return ci.argumentHintDepth == 0;
                                                }),
                                 m_matches.end());
-                for (const auto &item : completion) {
+                for (const auto &item : completion.items) {
                     m_matches.push_back(item);
                 }
-                m_completions_size = completion.size();
+                m_completions_size = completion.items.size();
             } else {
                 // insert only new
-                for (const auto &item : completion) {
+                for (const auto &item : completion.items) {
                     if (std::all_of(m_matches.begin(), m_matches.end(), [&item](const auto &x) {
                             return (x.argumentHintDepth != 0) || (x.insertText != item.insertText);
                         })) {

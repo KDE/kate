@@ -37,6 +37,7 @@ struct Diagnostic {
     QString message;
     QList<DiagnosticRelatedInformation> relatedInformation;
 
+    // it can be used to associate diagnostics to specific tools
     mutable QVariantMap metadata;
 };
 

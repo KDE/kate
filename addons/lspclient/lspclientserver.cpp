@@ -10,6 +10,7 @@
 #include "lspclient_debug.h"
 
 #include "ktexteditor_utils.h"
+#include "lspclientprotocol.h"
 
 #include <KSandbox>
 
@@ -842,7 +843,7 @@ static QList<LSPLocation> parseDocumentLocation(const rapidjson::Value &result)
     return ret;
 }
 
-static LSPCompletionItem parseCompletionItem(const rapidjson::Value &item)
+static LSPCompletionItem parseCompletionItem(const rapidjson::Value &item, const LSPServerId &providerId)
 {
     if (!item.IsObject()) {
         qCWarning(LSPCLIENT, "Unexpected, completion item is not an object");
@@ -907,10 +908,10 @@ static LSPCompletionItem parseCompletionItem(const rapidjson::Value &item)
             .additionalTextEdits = additionalTextEdits,
             .textEdit = lspTextEdit,
             .data = data,
-            ._parcel = {}};
+            ._providerId = providerId};
 }
 
-static QList<LSPCompletionItem> parseDocumentCompletion(const rapidjson::Value &result)
+static QList<LSPCompletionItem> parseDocumentCompletion(const rapidjson::Value &result, const LSPServerId &providerId)
 {
     QList<LSPCompletionItem> ret;
     const rapidjson::Value *items = &result;
@@ -928,14 +929,14 @@ static QList<LSPCompletionItem> parseDocumentCompletion(const rapidjson::Value &
 
     const auto array = items->GetArray();
     for (const auto &item : array) {
-        ret.push_back(parseCompletionItem(item));
+        ret.push_back(parseCompletionItem(item, providerId));
     }
     return ret;
 }
 
-static LSPCompletionItem parseDocumentCompletionResolve(const rapidjson::Value &result)
+static LSPCompletionItem parseDocumentCompletionResolve(const rapidjson::Value &result, const LSPServerId &providerId)
 {
-    return parseCompletionItem(result);
+    return parseCompletionItem(result, providerId);
 }
 
 static LSPSignatureInformation parseSignatureInformation(const rapidjson::Value &json)
@@ -1051,12 +1052,12 @@ static LSPWorkspaceEdit parseWorkSpaceEdit(const rapidjson::Value &result)
     return ret;
 }
 
-static LSPCommand parseCommand(const rapidjson::Value &result)
+static LSPCommand parseCommand(const rapidjson::Value &result, const LSPServerId &providerId)
 {
     return {.title = GetStringValue(result, MEMBER_TITLE),
             .command = GetStringValue(result, MEMBER_COMMAND),
             .arguments = rapidJsonStringify(GetJsonArrayForKey(result, MEMBER_ARGUMENTS)),
-            ._parcel = {}};
+            ._providerId = providerId};
 }
 
 static QList<LSPDiagnostic> parseDiagnosticsArray(const rapidjson::Value &result)
@@ -1113,7 +1114,7 @@ static QList<LSPDiagnostic> parseDiagnosticsArray(const rapidjson::Value &result
     return ret;
 }
 
-static QList<LSPCodeAction> parseCodeAction(const rapidjson::Value &result)
+static QList<LSPCodeAction> parseCodeAction(const rapidjson::Value &result, const LSPServerId &providerId)
 {
     QList<LSPCodeAction> ret;
     if (!result.IsArray()) {
@@ -1131,14 +1132,14 @@ static QList<LSPCodeAction> parseCodeAction(const rapidjson::Value &result)
             auto kind = GetStringValue(action, MEMBER_KIND);
 
             auto &commandJson = GetJsonObjectForKey(action, MEMBER_COMMAND);
-            auto command = parseCommand(commandJson);
+            auto command = parseCommand(commandJson, providerId);
             auto edit = parseWorkSpaceEdit(GetJsonObjectForKey(action, MEMBER_EDIT));
 
             auto diagnostics = parseDiagnosticsArray(GetJsonArrayForKey(action, MEMBER_DIAGNOSTICS));
             ret.push_back({.title = title, .kind = kind, .diagnostics = diagnostics, .edit = edit, .command = command});
         } else {
             // Command
-            auto command = parseCommand(action);
+            auto command = parseCommand(action, providerId);
             ret.push_back({.title = command.title, .kind = QString(), .diagnostics = {}, .edit = {}, .command = command});
         }
     }
@@ -1158,13 +1159,15 @@ static QJsonArray supportedSemanticTokenTypes()
 /**
  * Used for both delta and full
  */
-static LSPSemanticTokensDelta parseSemanticTokensDelta(const rapidjson::Value &result)
+static LSPSemanticTokensDelta parseSemanticTokensDelta(const rapidjson::Value &result, const LSPServerId &providerId)
 {
     LSPSemanticTokensDelta ret;
+
     if (!result.IsObject()) {
         return ret;
     }
 
+    ret._providerId = providerId;
     ret.resultId = GetStringValue(result, "resultId");
 
     const auto &edits = GetJsonArrayForKey(result, "edits");
@@ -2560,8 +2563,8 @@ LSPClientServer::RequestHandle LSPClientServer::documentCompletion(const QUrl &d
                                                                    const DocumentCompletionReplyHandler &h,
                                                                    const ErrorReplyHandler &eh)
 {
-    const auto parse = [](const GenericReplyType &response) {
-        return std::make_pair(parseDocumentCompletion(response), -1);
+    const auto parse = [this](const GenericReplyType &response) {
+        return std::make_pair(LSPCompletionBatch{.items = parseDocumentCompletion(response, instanceId())}, -1);
     };
     return d->documentCompletion(document, pos, make_handler(h, context, parse), make_handler(eh, context, parseResponseError));
 }
@@ -2569,7 +2572,10 @@ LSPClientServer::RequestHandle LSPClientServer::documentCompletion(const QUrl &d
 LSPClientServer::RequestHandle
 LSPClientServer::documentCompletionResolve(const LSPCompletionItem &c, const QObject *context, const DocumentCompletionResolveReplyHandler &h)
 {
-    return d->documentCompletionResolve(c, make_handler(h, context, parseDocumentCompletionResolve));
+    const auto parse = [this](const auto &response) {
+        return parseDocumentCompletionResolve(response, instanceId());
+    };
+    return d->documentCompletionResolve(c, make_handler(h, context, parse));
 }
 
 LSPClientServer::RequestHandle
@@ -2648,19 +2654,21 @@ LSPClientServer::RequestHandle LSPClientServer::documentCodeAction(const QUrl &d
                                                                    const CodeActionReplyHandler &h,
                                                                    const ErrorReplyHandler &eh)
 {
-    return d->documentCodeAction(document,
-                                 range,
-                                 kinds,
-                                 std::move(diagnostics),
-                                 make_handler(h, context, parseCodeAction),
-                                 make_handler(eh, context, parseResponseError));
+    const auto parse = [this](const auto &result) {
+        return parseCodeAction(result, instanceId());
+    };
+    return d
+        ->documentCodeAction(document, range, kinds, std::move(diagnostics), make_handler(h, context, parse), make_handler(eh, context, parseResponseError));
 }
 
 LSPClientServer::RequestHandle
 LSPClientServer::documentSemanticTokensFull(const QUrl &document, const QString &requestId, const QObject *context, const SemanticTokensDeltaReplyHandler &h)
 {
+    const auto parse = [this](const auto &result) {
+        return parseSemanticTokensDelta(result, instanceId());
+    };
     auto invalidRange = KTextEditor::Range::invalid();
-    return d->documentSemanticTokensFull(document, /* delta = */ false, requestId, invalidRange, make_handler(h, context, parseSemanticTokensDelta));
+    return d->documentSemanticTokensFull(document, /* delta = */ false, requestId, invalidRange, make_handler(h, context, parse));
 }
 
 LSPClientServer::RequestHandle LSPClientServer::documentSemanticTokensFullDelta(const QUrl &document,
@@ -2668,14 +2676,20 @@ LSPClientServer::RequestHandle LSPClientServer::documentSemanticTokensFullDelta(
                                                                                 const QObject *context,
                                                                                 const SemanticTokensDeltaReplyHandler &h)
 {
+    const auto parse = [this](const auto &result) {
+        return parseSemanticTokensDelta(result, instanceId());
+    };
     auto invalidRange = KTextEditor::Range::invalid();
-    return d->documentSemanticTokensFull(document, /* delta = */ true, requestId, invalidRange, make_handler(h, context, parseSemanticTokensDelta));
+    return d->documentSemanticTokensFull(document, /* delta = */ true, requestId, invalidRange, make_handler(h, context, parse));
 }
 
 LSPClientServer::RequestHandle
 LSPClientServer::documentSemanticTokensRange(const QUrl &document, const LSPRange &range, const QObject *context, const SemanticTokensDeltaReplyHandler &h)
 {
-    return d->documentSemanticTokensFull(document, /* delta = */ false, QString(), range, make_handler(h, context, parseSemanticTokensDelta));
+    const auto parse = [this](const auto &result) {
+        return parseSemanticTokensDelta(result, instanceId());
+    };
+    return d->documentSemanticTokensFull(document, /* delta = */ false, QString(), range, make_handler(h, context, parse));
 }
 
 LSPClientServer::RequestHandle LSPClientServer::documentInlayHint(const QUrl &document,

@@ -31,19 +31,6 @@ const ErrorReplyHandler make_error_handler(const ErrorReplyHandler &eh, std::fun
     };
 }
 
-template<typename Collection>
-bool updateParcel(const LSPServerId &gid, int order, const Collection &items)
-{
-    bool validOrder = order >= 0;
-    if (validOrder) {
-        std::for_each(items.begin(), items.end(), [gid, order](auto &item) {
-            item._parcel.providerId = gid;
-            item._parcel.batch = order;
-        });
-    }
-    return validOrder;
-}
-
 qsizetype docLastLineLen(const KTextEditor::Document *doc)
 {
     qsizetype ret = 0;
@@ -353,10 +340,7 @@ public:
         if (!server || server->state() != State::Running) {
             return {};
         }
-        return server->documentSemanticTokensFull(document, requestId, context, [gid, h](const auto &delta) {
-            delta._parcel.providerId = gid;
-            h(delta);
-        });
+        return server->documentSemanticTokensFull(document, requestId, context, h);
     }
 
     RH
@@ -368,10 +352,7 @@ public:
         if (!server || server->state() != State::Running) {
             return {};
         }
-        return server->documentSemanticTokensFullDelta(document, requestId, context, [gid, h](const auto &delta) {
-            delta._parcel.providerId = gid;
-            h(delta);
-        });
+        return server->documentSemanticTokensFullDelta(document, requestId, context, h);
     }
 
     RH documentSemanticTokensRange(const QUrl &document, const LSPRange &range, const QObject *context, const SemanticTokensDeltaReplyHandler &h) override
@@ -382,10 +363,7 @@ public:
         if (!server || server->state() != State::Running) {
             return {};
         }
-        return server->documentSemanticTokensRange(document, range, context, [gid, h](const auto &delta) {
-            delta._parcel.providerId = gid;
-            h(delta);
-        });
+        return server->documentSemanticTokensRange(document, range, context, h);
     }
 
     RH clangdSwitchSourceHeader(const QUrl &document, const QObject *context, const SwitchSourceHeaderHandler &h) override
@@ -513,16 +491,16 @@ public:
     {
         qCDebug(LSPCLIENT) << debugGroup() << "documentCompletion";
         return requestAllCapableServers(
-            [document, pos, context, h, eh](auto &server, const LSPServerId &gid, auto removeHandler) {
+            [document, pos, context, h, eh](auto &server, const LSPServerId &, auto removeHandler) {
                 return server.documentCompletion(
                     document,
                     pos,
                     context,
-                    [gid, removeHandler, h](const auto &data) {
+                    [removeHandler, h](const auto &data) {
                         const auto [req, order] = removeHandler(true);
-                        if (updateParcel(gid, order, data.first)) {
-                            h(std::make_pair(data.first, req));
-                        }
+                        LSPCompletionBatch batch(data.first);
+                        batch._batch = order;
+                        h(std::make_pair(std::move(batch), req));
                     },
                     make_error_handler(eh, removeHandler));
             },
@@ -534,9 +512,9 @@ public:
     RH documentCompletionResolve(const LSPCompletionItem &c, const QObject *context, const DocumentCompletionResolveReplyHandler &h) override
     {
         qCDebug(LSPCLIENT) << debugGroup() << "documentCompletionResolve";
-        auto server = findRunning(c._parcel.providerId);
+        auto server = findRunning(c._providerId);
         if (!server) {
-            qCDebug(LSPCLIENT) << debugGroup() << "documentCompletionResolve: server gid" << c._parcel.providerId << " not found";
+            qCDebug(LSPCLIENT) << debugGroup() << "documentCompletionResolve: server gid" << c._providerId << " not found";
             return {};
         }
         return server->documentCompletionResolve(c, context, h);
@@ -580,15 +558,16 @@ public:
                             return;
                         }
                         it_info->diagnosticsVersion = version;
-                        data._batch = m_nextBatch++;
+                        const int batch = m_nextBatch++;
                         if (order >= 0) {
-                            QVariantMap parcel;
-                            parcel[QLatin1String(PARCEL_PROVIDER)] = gid;
+                            QVariantMap parcel = {{QLatin1String(PARCEL_PROVIDER), gid}};
                             for (auto &item : data.items) {
                                 item.metadata = parcel;
                             }
                         }
-                        h(data);
+                        LSPPullDiagnosticParams outData(data);
+                        outData._batch = batch;
+                        h(outData);
                     },
                     make_error_handler(eh, removeHandler));
             },
@@ -618,20 +597,7 @@ public:
                 qCDebug(LSPCLIENT) << debugGroup() << "documentCodeAction (single request)";
                 auto server = findRunning(gid);
                 if (server && server->state() == State::Running && server->capabilities().codeActionProvider) {
-                    return server->documentCodeAction(
-                        document,
-                        range,
-                        kinds,
-                        diagnostics,
-                        context,
-                        [gid, h](const QList<LSPCodeAction> &actions) {
-                            // bind actions
-                            std::for_each(actions.begin(), actions.end(), [gid](auto &action) {
-                                action.command._parcel.providerId = gid;
-                            });
-                            h(actions);
-                        },
-                        eh);
+                    return server->documentCodeAction(document, range, kinds, diagnostics, context, h, eh);
                 }
                 return {};
             }
@@ -643,20 +609,16 @@ public:
          * action: request to all servers
          */
         return requestAllCapableServers(
-            [document, range, kinds, diagnostics, context, h, eh](auto &server, const LSPServerId &gid, auto removeHandler) {
+            [document, range, kinds, diagnostics, context, h, eh](auto &server, const LSPServerId &, auto removeHandler) {
                 return server.documentCodeAction(
                     document,
                     range,
                     kinds,
                     diagnostics,
                     context,
-                    [gid, removeHandler, h](const QList<LSPCodeAction> &actions) {
+                    [h, removeHandler](const QList<LSPCodeAction> &actions) {
                         const auto [req, order] = removeHandler(true);
                         if (order >= 0) {
-                            Parcel parcel = {.providerId = gid, .batch = order};
-                            std::for_each(actions.begin(), actions.end(), [&parcel](auto &action) {
-                                action.command._parcel = parcel;
-                            });
                             h(actions);
                         }
                     },
@@ -670,11 +632,11 @@ public:
     void executeCommand(const LSPCommand &command) override
     {
         qCDebug(LSPCLIENT) << debugGroup() << "executeCommand";
-        auto server = findRunning(command._parcel.providerId);
+        auto server = findRunning(command._providerId);
         if (server) {
             server->executeCommand(command);
         } else {
-            qCDebug(LSPCLIENT) << debugGroup() << "executeCommand: no server found for groupId" << command._parcel.providerId;
+            qCDebug(LSPCLIENT) << debugGroup() << "executeCommand: no server found for groupId" << command._providerId;
         }
     }
 

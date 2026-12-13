@@ -257,11 +257,6 @@ struct LSPSelectionRange {
 
 typedef quint64 LSPServerId;
 
-struct Parcel {
-    std::optional<LSPServerId> providerId = std::nullopt;
-    int batch = 0;
-};
-
 enum class LSPCompletionItemKind {
     Text = 1,
     Method = 2,
@@ -305,8 +300,19 @@ struct LSPCompletionItem {
     LSPTextEdit textEdit;
     QByteArray data;
 
-    // kate
-    mutable Parcel _parcel;
+    // identify the sender so that the item can be resolved by the proper server
+    LSPServerId _providerId;
+};
+
+/**
+ * When completions are requested to multiple servers, each individual server
+ * return a set of completion items.
+ * The first set will be 0, and it implies a new request it has been served.
+ * Batches > 0 will not clear the suggestions list.
+ */
+struct LSPCompletionBatch {
+    QList<LSPCompletionItem> items;
+    int _batch = 0;
 };
 
 struct LSPParameterInformation {
@@ -355,7 +361,13 @@ struct LSPPullDiagnosticParams {
     QString resultId;
     QList<Diagnostic> items;
 
-    mutable int _batch = 0;
+    /*
+     * When diagnostics are requested to multiple servers, each individual server
+     * return a set of diagnostic items.
+     * The first set will be 0, and it implies a new request it has been served.
+     * Batches > 0 will not clear the diagnostics list for the LSP provider.
+     */
+    int _batch = 0;
 };
 
 enum class LSPMessageType {
@@ -428,8 +440,8 @@ struct LSPCommand {
     // pretty opaque
     QByteArray arguments;
 
-    // kate
-    mutable Parcel _parcel;
+    // identify the sender so that the invocation can be associated to it
+    LSPServerId _providerId;
 };
 
 struct LSPTextDocumentEdit {
@@ -477,8 +489,8 @@ struct LSPSemanticTokensDelta {
     std::vector<LSPSemanticTokensEdit> edits;
     std::vector<uint32_t> data;
 
-    // kate
-    mutable Parcel _parcel;
+    // identify the sender so that the highlighter can retrieve the right token definitions
+    LSPServerId _providerId;
 };
 
 struct LSPExpandedMacro {

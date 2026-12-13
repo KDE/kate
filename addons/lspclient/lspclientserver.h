@@ -58,7 +58,8 @@ using DocumentSymbolsReplyHandler = ReplyHandler<std::list<LSPSymbolInformation>
 using DocumentDefinitionReplyHandler = ReplyHandler<QList<LSPLocation>>;
 using DocumentHighlightReplyHandler = ReplyHandler<QList<LSPDocumentHighlight>>;
 using DocumentHoverReplyHandler = ReplyHandler<LSPHover>;
-using DocumentCompletionReplyHandler = ReplyHandler<std::pair<QList<LSPCompletionItem>, int>>;
+// 0: items, 1: associated req id or -1
+using DocumentCompletionReplyHandler = ReplyHandler<std::pair<LSPCompletionBatch, int>>;
 using DocumentCompletionResolveReplyHandler = ReplyHandler<LSPCompletionItem>;
 using SignatureHelpReplyHandler = ReplyHandler<LSPSignatureHelp>;
 using FormattingReplyHandler = ReplyHandler<QList<LSPTextEdit>>;

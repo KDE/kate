@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:12+0000\n"
+"POT-Creation-Date: 2026-12-13 01:19+0000\n"
 "PO-Revision-Date: 2026-04-15 23:40+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -197,7 +197,7 @@ msgid "Open File"
 msgstr "Άνοιγμα αρχείου"
 
 #: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:463
-#: lib/kateviewspace.cpp:1354
+#: lib/kateviewspace.cpp:1363
 #, kde-format
 msgid "Copy Location"
 msgstr "Αντιγραφή τοποθεσίας"
@@ -1765,7 +1765,7 @@ msgstr "Διαγραφή"
 msgid "Deletes the file belonging to the current document."
 msgstr "Διαγράφει το αρχείο όπου ανήκει το τρέχον έγγραφο."
 
-#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1357
+#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1366
 #, kde-format
 msgid "Properties"
 msgstr "Ιδιότητες"
@@ -2737,94 +2737,94 @@ msgstr[1] ""
 "Αυτή τη στιγμή είναι ανοιχτά %1 ακόμα έγγραφα. Για να δείτε όλα τα ανοιχτά "
 "έγγραφα, κάντε εναλλαγή σε προβολή \"Γρήγορου ανοίγματος\" κάνοντας κλικ εδώ."
 
-#: lib/kateviewspace.cpp:1231
+#: lib/kateviewspace.cpp:1240
 #, kde-format
 msgid "Opens the document in a new window and closes it in the current window"
 msgstr "Ανοίγει το έγγραφο σε νέο παράθυρο και το κλείνει στο τρέχον"
 
-#: lib/kateviewspace.cpp:1285
+#: lib/kateviewspace.cpp:1294
 #, kde-format
 msgid "Unpin Document"
 msgstr "Ξεκαρφίτσωμα εγγράφου"
 
-#: lib/kateviewspace.cpp:1287
+#: lib/kateviewspace.cpp:1296
 #, kde-format
 msgid "Pin Document"
 msgstr "Καρφίτσωμα εγγράφου"
 
-#: lib/kateviewspace.cpp:1342
+#: lib/kateviewspace.cpp:1351
 #, fuzzy, kde-format
 #| msgid "&Tabs"
 msgid "Tab"
 msgstr "Καρ&τέλες"
 
-#: lib/kateviewspace.cpp:1348
+#: lib/kateviewspace.cpp:1357
 #, kde-format
 msgid "&Close Tab"
 msgstr "&Κλείσιμο καρτέλας"
 
-#: lib/kateviewspace.cpp:1349
+#: lib/kateviewspace.cpp:1358
 #, kde-format
 msgid "Close &Other Tabs"
 msgstr "Κλείσιμο ά&λλων καρτελών"
 
-#: lib/kateviewspace.cpp:1350
+#: lib/kateviewspace.cpp:1359
 #, kde-format
 msgid "Close All &Tabs"
 msgstr "Κλείσιμο όλων &των καρτελών"
 
-#: lib/kateviewspace.cpp:1351
+#: lib/kateviewspace.cpp:1360
 #, fuzzy, kde-format
 #| msgid "&Reopen Latest Closed Document(s)"
 msgid "Reopen Latest Closed Document"
 msgstr "Ε&πανάληψη ανοίγματος των πρόσφατα κλεισμένων εγγράφων"
 
-#: lib/kateviewspace.cpp:1352
+#: lib/kateviewspace.cpp:1361
 #, fuzzy, kde-format
 #| msgid "&Open"
 msgid "Open…"
 msgstr "Ά&νοιγμα"
 
-#: lib/kateviewspace.cpp:1353
+#: lib/kateviewspace.cpp:1362
 #, kde-format
 msgid "D&etach Document"
 msgstr "Απόσπαση &εγγράφου"
 
-#: lib/kateviewspace.cpp:1355
+#: lib/kateviewspace.cpp:1364
 #, fuzzy, kde-format
 #| msgid "Copy Filename"
 msgid "Copy File Name"
 msgstr "Αντιγραφή ονόματος αρχείου"
 
-#: lib/kateviewspace.cpp:1356
+#: lib/kateviewspace.cpp:1365
 #, fuzzy, kde-format
 #| msgid "&Open Containing Folder"
 msgid "Open Containing Folder"
 msgstr "Άν&οιγμα φακέλου"
 
-#: lib/kateviewspace.cpp:1358
+#: lib/kateviewspace.cpp:1367
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Rename..."
 msgid "Rename…"
 msgstr "Μετονομασία..."
 
-#: lib/kateviewspace.cpp:1359
+#: lib/kateviewspace.cpp:1368
 #, kde-format
 msgid "Delete"
 msgstr "Διαγραφή"
 
-#: lib/kateviewspace.cpp:1360
+#: lib/kateviewspace.cpp:1369
 #, kde-format
 msgid "Compare with Active Document"
 msgstr "Σύγκρινε με το ενεργό έγγραφο"
 
-#: lib/kateviewspace.cpp:1361
+#: lib/kateviewspace.cpp:1370
 #, kde-format
 msgid "Compare with Active Document Using"
 msgstr "Σύγκρινε με το ενεργό έγγραφο με χρήση"
 
-#: lib/kateviewspace.cpp:1363
+#: lib/kateviewspace.cpp:1372
 #, fuzzy, kde-format
 #| msgid "Unpin Document"
 msgid "Pin/Unpin Document"

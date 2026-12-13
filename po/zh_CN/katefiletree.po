@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:06+0000\n"
+"POT-Creation-Date: 2026-12-13 01:19+0000\n"
 "PO-Revision-Date: 2024-04-23 19:24\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -64,15 +64,14 @@ msgid "Show Git History"
 msgstr "显示 Git 历史"
 
 #: katefiletree.cpp:312
-#, fuzzy, kde-format
-#| msgid "Unpin Document"
+#, kde-format
 msgid "Pin/Unpin Document"
-msgstr "取消固定文档"
+msgstr "固定/取消固定文档"
 
 #: katefiletree.cpp:313
 #, kde-format
 msgid "External Tools"
-msgstr ""
+msgstr "外部工具"
 
 #: katefiletree.cpp:314
 #, kde-format
@@ -95,12 +94,12 @@ msgstr "关闭其他文档"
 #: katefiletree.cpp:317
 #, kde-format
 msgid "Print"
-msgstr ""
+msgstr "打印"
 
 #: katefiletree.cpp:318
 #, kde-format
 msgid "Print Preview"
-msgstr ""
+msgstr "打印预览"
 
 #: katefiletree.cpp:319
 #, kde-format
@@ -380,14 +379,14 @@ msgstr "启用时，会在文档列表上方显示像“保存”这样操作的
 msgid "Configure Documents"
 msgstr "配置文档"
 
-#: katefiletreemodel.cpp:498
+#: katefiletreemodel.cpp:502
 #, kde-format
 msgctxt ""
 "Open here is a description, i.e. 'list of widgets that are open' not a verb"
 msgid "Open Widgets"
 msgstr "打开控件"
 
-#: katefiletreemodel.cpp:649
+#: katefiletreemodel.cpp:653
 #, kde-format
 msgctxt "%1 is the full path"
 msgid ""

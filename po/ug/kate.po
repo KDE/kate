@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:12+0000\n"
+"POT-Creation-Date: 2026-12-13 01:19+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -184,7 +184,7 @@ msgid "Open File"
 msgstr "ھۆججەت ئاچ"
 
 #: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:463
-#: lib/kateviewspace.cpp:1354
+#: lib/kateviewspace.cpp:1363
 #, kde-format
 msgid "Copy Location"
 msgstr "ئورنىنى كۆچۈر"
@@ -1684,7 +1684,7 @@ msgstr "ئۆچۈر"
 msgid "Deletes the file belonging to the current document."
 msgstr "نۆۋەتتىكى پۈتۈككە تەۋە ھۆججەتنى ئۆچۈرىدۇ."
 
-#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1357
+#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1366
 #, kde-format
 msgid "Properties"
 msgstr "خاسلىق"
@@ -2622,94 +2622,94 @@ msgid_plural ""
 "switch to the Quick Open view by clicking here."
 msgstr[0] ""
 
-#: lib/kateviewspace.cpp:1231
+#: lib/kateviewspace.cpp:1240
 #, kde-format
 msgid "Opens the document in a new window and closes it in the current window"
 msgstr "پۈتۈكنى يېڭى كۆزنەكتە ئاچىدۇ ۋە ئۇنى نۆۋەتتىكى كۆزنەكتە تاقايدۇ"
 
-#: lib/kateviewspace.cpp:1285
+#: lib/kateviewspace.cpp:1294
 #, kde-format
 msgid "Unpin Document"
 msgstr "پۈتۈكنى قومۇر"
 
-#: lib/kateviewspace.cpp:1287
+#: lib/kateviewspace.cpp:1296
 #, kde-format
 msgid "Pin Document"
 msgstr "پۈتۈكنى مىخلا"
 
-#: lib/kateviewspace.cpp:1342
+#: lib/kateviewspace.cpp:1351
 #, fuzzy, kde-format
 #| msgid "&Tabs"
 msgid "Tab"
 msgstr "بەتكۈچ(&T)"
 
-#: lib/kateviewspace.cpp:1348
+#: lib/kateviewspace.cpp:1357
 #, kde-format
 msgid "&Close Tab"
 msgstr "بەتكۈچنى ياپ(&C)"
 
-#: lib/kateviewspace.cpp:1349
+#: lib/kateviewspace.cpp:1358
 #, kde-format
 msgid "Close &Other Tabs"
 msgstr "باشقا بەتكۈچنى ياپ(&O)"
 
-#: lib/kateviewspace.cpp:1350
+#: lib/kateviewspace.cpp:1359
 #, kde-format
 msgid "Close All &Tabs"
 msgstr "ھەممە بەتكۈچنى ياپ(&T)"
 
-#: lib/kateviewspace.cpp:1351
+#: lib/kateviewspace.cpp:1360
 #, fuzzy, kde-format
 #| msgid "&Reopen Latest Closed Document(s)"
 msgid "Reopen Latest Closed Document"
 msgstr "تاقالغان ئاخىرقى پۈتۈكنى قايتا ئاچ(&R)"
 
-#: lib/kateviewspace.cpp:1352
+#: lib/kateviewspace.cpp:1361
 #, fuzzy, kde-format
 #| msgid "&Open"
 msgid "Open…"
 msgstr "ئاچ(&O)"
 
-#: lib/kateviewspace.cpp:1353
+#: lib/kateviewspace.cpp:1362
 #, kde-format
 msgid "D&etach Document"
 msgstr "پۈتۈكنى ئاجرات(&E)"
 
-#: lib/kateviewspace.cpp:1355
+#: lib/kateviewspace.cpp:1364
 #, fuzzy, kde-format
 #| msgid "Copy Filename"
 msgid "Copy File Name"
 msgstr "ھۆججەت ئاتىنى كۆچۈر"
 
-#: lib/kateviewspace.cpp:1356
+#: lib/kateviewspace.cpp:1365
 #, fuzzy, kde-format
 #| msgid "&Open Containing Folder"
 msgid "Open Containing Folder"
 msgstr "ئىچىدىكى قىسقۇچنى ئاچ(&O)"
 
-#: lib/kateviewspace.cpp:1358
+#: lib/kateviewspace.cpp:1367
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Rename..."
 msgid "Rename…"
 msgstr "ئات ئۆزگەرت…"
 
-#: lib/kateviewspace.cpp:1359
+#: lib/kateviewspace.cpp:1368
 #, kde-format
 msgid "Delete"
 msgstr "ئۆچۈر"
 
-#: lib/kateviewspace.cpp:1360
+#: lib/kateviewspace.cpp:1369
 #, kde-format
 msgid "Compare with Active Document"
 msgstr "ئاكتىپ پۈتۈك بىلەن سېلىشتۇر"
 
-#: lib/kateviewspace.cpp:1361
+#: lib/kateviewspace.cpp:1370
 #, kde-format
 msgid "Compare with Active Document Using"
 msgstr "ئىشلىتىۋاتقان ئاكتىپ پۈتۈك بىلەن سېلىشتۇر"
 
-#: lib/kateviewspace.cpp:1363
+#: lib/kateviewspace.cpp:1372
 #, fuzzy, kde-format
 #| msgid "Unpin Document"
 msgid "Pin/Unpin Document"

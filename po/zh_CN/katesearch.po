@@ -182,12 +182,12 @@ msgstr "过滤…"
 #: ResultsTreeView.cpp:45
 #, kde-format
 msgid "Detach"
-msgstr ""
+msgstr "分离"
 
 #: ResultsTreeView.cpp:57
 #, kde-format
 msgid "Filter results"
-msgstr ""
+msgstr "过滤结果"
 
 #: ResultsTreeView.cpp:63
 #, kde-format

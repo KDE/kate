@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:12+0000\n"
+"POT-Creation-Date: 2026-12-13 01:19+0000\n"
 "PO-Revision-Date: 2026-12-07 00:40+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -192,7 +192,7 @@ msgid "Open File"
 msgstr "Otevřít soubor"
 
 #: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:463
-#: lib/kateviewspace.cpp:1354
+#: lib/kateviewspace.cpp:1363
 #, kde-format
 msgid "Copy Location"
 msgstr "Kopírovat umístění"
@@ -1749,7 +1749,7 @@ msgstr "Smazat"
 msgid "Deletes the file belonging to the current document."
 msgstr "Smazat soubor patřící k aktuálnímu dokumentu."
 
-#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1357
+#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1366
 #, kde-format
 msgid "Properties"
 msgstr "Vlastnosti"
@@ -2715,87 +2715,87 @@ msgstr[2] ""
 "všechny otevřené dokumenty, přepněte do zobrazení rychlého otevření "
 "kliknutím zde."
 
-#: lib/kateviewspace.cpp:1231
+#: lib/kateviewspace.cpp:1240
 #, kde-format
 msgid "Opens the document in a new window and closes it in the current window"
 msgstr "Otevře dokument v novém okně a zavře jej v aktuálním okně"
 
-#: lib/kateviewspace.cpp:1285
+#: lib/kateviewspace.cpp:1294
 #, kde-format
 msgid "Unpin Document"
 msgstr "Odepnout dokument"
 
-#: lib/kateviewspace.cpp:1287
+#: lib/kateviewspace.cpp:1296
 #, kde-format
 msgid "Pin Document"
 msgstr "Připnout dokument"
 
-#: lib/kateviewspace.cpp:1342
+#: lib/kateviewspace.cpp:1351
 #, kde-format
 msgid "Tab"
 msgstr "Tabulátor"
 
-#: lib/kateviewspace.cpp:1348
+#: lib/kateviewspace.cpp:1357
 #, kde-format
 msgid "&Close Tab"
 msgstr "Zavřít &kartu"
 
-#: lib/kateviewspace.cpp:1349
+#: lib/kateviewspace.cpp:1358
 #, kde-format
 msgid "Close &Other Tabs"
 msgstr "Zavřít &ostatní karty"
 
-#: lib/kateviewspace.cpp:1350
+#: lib/kateviewspace.cpp:1359
 #, kde-format
 msgid "Close All &Tabs"
 msgstr "Zavřít &všechny karty"
 
-#: lib/kateviewspace.cpp:1351
+#: lib/kateviewspace.cpp:1360
 #, kde-format
 msgid "Reopen Latest Closed Document"
 msgstr "Znovu otevřít nedávno uzavřené dokumenty"
 
-#: lib/kateviewspace.cpp:1352
+#: lib/kateviewspace.cpp:1361
 #, kde-format
 msgid "Open…"
 msgstr "Otevřít…"
 
-#: lib/kateviewspace.cpp:1353
+#: lib/kateviewspace.cpp:1362
 #, kde-format
 msgid "D&etach Document"
 msgstr "&Odpojit dokument"
 
-#: lib/kateviewspace.cpp:1355
+#: lib/kateviewspace.cpp:1364
 #, kde-format
 msgid "Copy File Name"
 msgstr "Kopírovat název souboru"
 
-#: lib/kateviewspace.cpp:1356
+#: lib/kateviewspace.cpp:1365
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Otevřít odpovídající složku"
 
-#: lib/kateviewspace.cpp:1358
+#: lib/kateviewspace.cpp:1367
 #, kde-format
 msgid "Rename…"
 msgstr "Přejmenovat…"
 
-#: lib/kateviewspace.cpp:1359
+#: lib/kateviewspace.cpp:1368
 #, kde-format
 msgid "Delete"
 msgstr "Smazat"
 
-#: lib/kateviewspace.cpp:1360
+#: lib/kateviewspace.cpp:1369
 #, kde-format
 msgid "Compare with Active Document"
 msgstr "Porovnat s aktivním dokumentem"
 
-#: lib/kateviewspace.cpp:1361
+#: lib/kateviewspace.cpp:1370
 #, kde-format
 msgid "Compare with Active Document Using"
 msgstr "Porovnat s aktivním dokumentem pomocí"
 
-#: lib/kateviewspace.cpp:1363
+#: lib/kateviewspace.cpp:1372
 #, kde-format
 msgid "Pin/Unpin Document"
 msgstr "Připnout/Odepnout dokument"

@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:12+0000\n"
+"POT-Creation-Date: 2026-12-13 01:19+0000\n"
 "PO-Revision-Date: 2026-12-06 07:46+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -198,7 +198,7 @@ msgid "Open File"
 msgstr "Odpri datoteko"
 
 #: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:463
-#: lib/kateviewspace.cpp:1354
+#: lib/kateviewspace.cpp:1363
 #, kde-format
 msgid "Copy Location"
 msgstr "Kopiraj mesto"
@@ -1756,7 +1756,7 @@ msgstr "Briši"
 msgid "Deletes the file belonging to the current document."
 msgstr "Briši datoteko, ki sodi k trenutnemu dokumentu."
 
-#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1357
+#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1366
 #, kde-format
 msgid "Properties"
 msgstr "Lastnosti"
@@ -2723,87 +2723,87 @@ msgstr[3] ""
 "Trenutno je odprtih še %1 dokumentov. Kliknite sem, da preklopite na pogled "
 "hitrega odpiranja in vidite vse odprte dokumente."
 
-#: lib/kateviewspace.cpp:1231
+#: lib/kateviewspace.cpp:1240
 #, kde-format
 msgid "Opens the document in a new window and closes it in the current window"
 msgstr "Odpre dokument v novem oknu in ga zapre v trenutnem oknu"
 
-#: lib/kateviewspace.cpp:1285
+#: lib/kateviewspace.cpp:1294
 #, kde-format
 msgid "Unpin Document"
 msgstr "Odpni dokument"
 
-#: lib/kateviewspace.cpp:1287
+#: lib/kateviewspace.cpp:1296
 #, kde-format
 msgid "Pin Document"
 msgstr "Pripni dokument"
 
-#: lib/kateviewspace.cpp:1342
+#: lib/kateviewspace.cpp:1351
 #, kde-format
 msgid "Tab"
 msgstr "Zavihek"
 
-#: lib/kateviewspace.cpp:1348
+#: lib/kateviewspace.cpp:1357
 #, kde-format
 msgid "&Close Tab"
 msgstr "Zapri zavihek"
 
-#: lib/kateviewspace.cpp:1349
+#: lib/kateviewspace.cpp:1358
 #, kde-format
 msgid "Close &Other Tabs"
 msgstr "Zapri ostale zavihke"
 
-#: lib/kateviewspace.cpp:1350
+#: lib/kateviewspace.cpp:1359
 #, kde-format
 msgid "Close All &Tabs"
 msgstr "Zapri vse zavihke"
 
-#: lib/kateviewspace.cpp:1351
+#: lib/kateviewspace.cpp:1360
 #, kde-format
 msgid "Reopen Latest Closed Document"
 msgstr "Ponovno odpri zadnje zaprti dokument"
 
-#: lib/kateviewspace.cpp:1352
+#: lib/kateviewspace.cpp:1361
 #, kde-format
 msgid "Open…"
 msgstr "Odpri…"
 
-#: lib/kateviewspace.cpp:1353
+#: lib/kateviewspace.cpp:1362
 #, kde-format
 msgid "D&etach Document"
 msgstr "Odpni dokument"
 
-#: lib/kateviewspace.cpp:1355
+#: lib/kateviewspace.cpp:1364
 #, kde-format
 msgid "Copy File Name"
 msgstr "Kopiraj ime datoteke"
 
-#: lib/kateviewspace.cpp:1356
+#: lib/kateviewspace.cpp:1365
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Odpri vsebujočo mapo"
 
-#: lib/kateviewspace.cpp:1358
+#: lib/kateviewspace.cpp:1367
 #, kde-format
 msgid "Rename…"
 msgstr "Preimenuj…"
 
-#: lib/kateviewspace.cpp:1359
+#: lib/kateviewspace.cpp:1368
 #, kde-format
 msgid "Delete"
 msgstr "Briši"
 
-#: lib/kateviewspace.cpp:1360
+#: lib/kateviewspace.cpp:1369
 #, kde-format
 msgid "Compare with Active Document"
 msgstr "Primerjaj z aktivnim dokumentom"
 
-#: lib/kateviewspace.cpp:1361
+#: lib/kateviewspace.cpp:1370
 #, kde-format
 msgid "Compare with Active Document Using"
 msgstr "Primerjaj z aktivnim dokumentom z uporabo"
 
-#: lib/kateviewspace.cpp:1363
+#: lib/kateviewspace.cpp:1372
 #, kde-format
 msgid "Pin/Unpin Document"
 msgstr "Pripni/Odpni dokument"

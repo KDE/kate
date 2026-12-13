@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:12+0000\n"
+"POT-Creation-Date: 2026-12-13 01:19+0000\n"
 "PO-Revision-Date: 2008-09-22 00:54+0200\n"
 "Last-Translator: Erdal Ronahi <erdal.ronahi@nospam.gmail.com>\n"
 "Language-Team: American English <>\n"
@@ -178,7 +178,7 @@ msgid "Open File"
 msgstr ""
 
 #: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:463
-#: lib/kateviewspace.cpp:1354
+#: lib/kateviewspace.cpp:1363
 #, kde-format
 msgid "Copy Location"
 msgstr ""
@@ -1675,7 +1675,7 @@ msgstr ""
 msgid "Deletes the file belonging to the current document."
 msgstr ""
 
-#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1357
+#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1366
 #, kde-format
 msgid "Properties"
 msgstr ""
@@ -2612,97 +2612,97 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/kateviewspace.cpp:1231
+#: lib/kateviewspace.cpp:1240
 #, kde-format
 msgid "Opens the document in a new window and closes it in the current window"
 msgstr ""
 
-#: lib/kateviewspace.cpp:1285
+#: lib/kateviewspace.cpp:1294
 #, fuzzy, kde-format
 #| msgid "&Document"
 msgid "Unpin Document"
 msgstr "&Belge"
 
-#: lib/kateviewspace.cpp:1287
+#: lib/kateviewspace.cpp:1296
 #, fuzzy, kde-format
 #| msgid "&Document"
 msgid "Pin Document"
 msgstr "&Belge"
 
-#: lib/kateviewspace.cpp:1342
+#: lib/kateviewspace.cpp:1351
 #, kde-format
 msgid "Tab"
 msgstr ""
 
-#: lib/kateviewspace.cpp:1348
+#: lib/kateviewspace.cpp:1357
 #, fuzzy, kde-format
 #| msgid "&Document"
 msgid "&Close Tab"
 msgstr "&Belge"
 
-#: lib/kateviewspace.cpp:1349
+#: lib/kateviewspace.cpp:1358
 #, fuzzy, kde-format
 #| msgid "&Document"
 msgid "Close &Other Tabs"
 msgstr "&Belge"
 
-#: lib/kateviewspace.cpp:1350
+#: lib/kateviewspace.cpp:1359
 #, fuzzy, kde-format
 #| msgid "&Document"
 msgid "Close All &Tabs"
 msgstr "&Belge"
 
-#: lib/kateviewspace.cpp:1351
+#: lib/kateviewspace.cpp:1360
 #, fuzzy, kde-format
 #| msgid "&Document"
 msgid "Reopen Latest Closed Document"
 msgstr "&Belge"
 
-#: lib/kateviewspace.cpp:1352
+#: lib/kateviewspace.cpp:1361
 #, kde-format
 msgid "Open…"
 msgstr ""
 
-#: lib/kateviewspace.cpp:1353
+#: lib/kateviewspace.cpp:1362
 #, fuzzy, kde-format
 #| msgid "&Document"
 msgid "D&etach Document"
 msgstr "&Belge"
 
-#: lib/kateviewspace.cpp:1355
+#: lib/kateviewspace.cpp:1364
 #, kde-format
 msgid "Copy File Name"
 msgstr ""
 
-#: lib/kateviewspace.cpp:1356
+#: lib/kateviewspace.cpp:1365
 #, fuzzy, kde-format
 #| msgid "&Open..."
 msgid "Open Containing Folder"
 msgstr "&Vekirin..."
 
-#: lib/kateviewspace.cpp:1358
+#: lib/kateviewspace.cpp:1367
 #, kde-format
 msgid "Rename…"
 msgstr ""
 
-#: lib/kateviewspace.cpp:1359
+#: lib/kateviewspace.cpp:1368
 #, kde-format
 msgid "Delete"
 msgstr ""
 
-#: lib/kateviewspace.cpp:1360
+#: lib/kateviewspace.cpp:1369
 #, fuzzy, kde-format
 #| msgid "&Document"
 msgid "Compare with Active Document"
 msgstr "&Belge"
 
-#: lib/kateviewspace.cpp:1361
+#: lib/kateviewspace.cpp:1370
 #, fuzzy, kde-format
 #| msgid "&Document"
 msgid "Compare with Active Document Using"
 msgstr "&Belge"
 
-#: lib/kateviewspace.cpp:1363
+#: lib/kateviewspace.cpp:1372
 #, fuzzy, kde-format
 #| msgid "&Document"
 msgid "Pin/Unpin Document"

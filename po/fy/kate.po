@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:12+0000\n"
+"POT-Creation-Date: 2026-12-13 01:19+0000\n"
 "PO-Revision-Date: 2006-05-07 10:37+0200\n"
 "Last-Translator: Rinse de Vries <RinseDeVries@home.nl>\n"
 "Language-Team:  <nl@li.org>\n"
@@ -183,7 +183,7 @@ msgid "Open File"
 msgstr "Triem iepenje"
 
 #: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:463
-#: lib/kateviewspace.cpp:1354
+#: lib/kateviewspace.cpp:1363
 #, fuzzy, kde-format
 msgid "Copy Location"
 msgstr "Lokaasje"
@@ -1755,7 +1755,7 @@ msgstr "Fuortsmiten"
 msgid "Deletes the file belonging to the current document."
 msgstr "Meitsje noch in skerm mei it aktuele dokumint"
 
-#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1357
+#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1366
 #, kde-format
 msgid "Properties"
 msgstr ""
@@ -2777,96 +2777,96 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/kateviewspace.cpp:1231
+#: lib/kateviewspace.cpp:1240
 #, kde-format
 msgid "Opens the document in a new window and closes it in the current window"
 msgstr ""
 
-#: lib/kateviewspace.cpp:1285
+#: lib/kateviewspace.cpp:1294
 #, fuzzy, kde-format
 msgid "Unpin Document"
 msgstr "Dokuminten Iepenje"
 
-#: lib/kateviewspace.cpp:1287
+#: lib/kateviewspace.cpp:1296
 #, fuzzy, kde-format
 #| msgid "Documents"
 msgid "Pin Document"
 msgstr "Dokuminten"
 
-#: lib/kateviewspace.cpp:1342
+#: lib/kateviewspace.cpp:1351
 #, fuzzy, kde-format
 #| msgid "Show Side&bars"
 msgid "Tab"
 msgstr "Syd&balken Sjen Litte"
 
-#: lib/kateviewspace.cpp:1348
+#: lib/kateviewspace.cpp:1357
 #, fuzzy, kde-format
 msgid "&Close Tab"
 msgstr "Aktuele Flap Slúte"
 
-#: lib/kateviewspace.cpp:1349
+#: lib/kateviewspace.cpp:1358
 #, fuzzy, kde-format
 msgid "Close &Other Tabs"
 msgstr "Slút de aktuele flap"
 
-#: lib/kateviewspace.cpp:1350
+#: lib/kateviewspace.cpp:1359
 #, fuzzy, kde-format
 msgid "Close All &Tabs"
 msgstr "Aktuele Flap Slúte"
 
-#: lib/kateviewspace.cpp:1351
+#: lib/kateviewspace.cpp:1360
 #, fuzzy, kde-format
 #| msgid "Close all open documents."
 msgid "Reopen Latest Closed Document"
 msgstr "Alle iepene dokuminten slúte."
 
-#: lib/kateviewspace.cpp:1352
+#: lib/kateviewspace.cpp:1361
 #, fuzzy, kde-format
 msgid "Open…"
 msgstr "&Iepenje"
 
-#: lib/kateviewspace.cpp:1353
+#: lib/kateviewspace.cpp:1362
 #, fuzzy, kde-format
 #| msgid "&Document"
 msgid "D&etach Document"
 msgstr "&Dokumint"
 
-#: lib/kateviewspace.cpp:1355
+#: lib/kateviewspace.cpp:1364
 #, fuzzy, kde-format
 #| msgid "Filename"
 msgid "Copy File Name"
 msgstr "Triemnamme"
 
-#: lib/kateviewspace.cpp:1356
+#: lib/kateviewspace.cpp:1365
 #, fuzzy, kde-format
 msgid "Open Containing Folder"
 msgstr "Oarder fan iepenjen"
 
-#: lib/kateviewspace.cpp:1358
+#: lib/kateviewspace.cpp:1367
 #, fuzzy, kde-format
 #| msgid "&Rename..."
 msgid "Rename…"
 msgstr "Namme Fe&roarje..."
 
-#: lib/kateviewspace.cpp:1359
+#: lib/kateviewspace.cpp:1368
 #, fuzzy, kde-format
 #| msgid "Deleted"
 msgid "Delete"
 msgstr "Fuortsmiten"
 
-#: lib/kateviewspace.cpp:1360
+#: lib/kateviewspace.cpp:1369
 #, fuzzy, kde-format
 #| msgid "Sync &terminal emulator with active document"
 msgid "Compare with Active Document"
 msgstr "Lit de &terminal emulator lyk rinne mei it aktive dokumint"
 
-#: lib/kateviewspace.cpp:1361
+#: lib/kateviewspace.cpp:1370
 #, fuzzy, kde-format
 #| msgid "Sync &terminal emulator with active document"
 msgid "Compare with Active Document Using"
 msgstr "Lit de &terminal emulator lyk rinne mei it aktive dokumint"
 
-#: lib/kateviewspace.cpp:1363
+#: lib/kateviewspace.cpp:1372
 #, fuzzy, kde-format
 msgid "Pin/Unpin Document"
 msgstr "Dokuminten Iepenje"

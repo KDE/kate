@@ -530,52 +530,52 @@ msgstr "对话"
 #: acpclientserver.cpp:52
 #, kde-format
 msgid "Stopping agent process"
-msgstr ""
+msgstr "正在停止智能体进程"
 
 #: acpclientserver.cpp:56
 #, kde-format
 msgid "Agent process did not terminate, killing it"
-msgstr ""
+msgstr "智能体进程没有终止，正在强制终止"
 
 #: acpclientserver.cpp:113
 #, kde-format
 msgid "Agent started with process id %1"
-msgstr ""
+msgstr "智能体已启动，进程 ID：%1"
 
 #: acpclientserver.cpp:121
 #, kde-format
 msgid "Starting agent: %1"
-msgstr ""
+msgstr "正在启动智能体：%1"
 
 #: acpclientserver.cpp:160
 #, kde-format
 msgid "Failed to parse initialize response"
-msgstr ""
+msgstr "解析初始化响应失败"
 
 #: acpclientserver.cpp:168
 #, kde-format
 msgid "Failed to send initialize request"
-msgstr ""
+msgstr "发送初始化请求失败"
 
 #: acpclientserver.cpp:272
 #, kde-format
 msgid "Failed to start agent: %1"
-msgstr ""
+msgstr "启动智能体失败：%1"
 
 #: acpclientserver.cpp:274
 #, kde-format
 msgid "Agent process error: %1"
-msgstr ""
+msgstr "智能体进程错误：%1"
 
 #: acpclientserver.cpp:297
 #, kde-format
 msgid "Agent process crashed"
-msgstr ""
+msgstr "智能体进程已崩溃"
 
 #: acpclientserver.cpp:299
 #, kde-format
 msgid "Agent process exited with code %1"
-msgstr ""
+msgstr "智能体进程已退出，代码：%1"
 
 #: acpclientservermanager.cpp:53
 #, kde-format
@@ -598,35 +598,34 @@ msgstr "读取服务器配置失败：%1"
 #: acpclientservermanager.cpp:451 acpclientservermanager.cpp:468
 #: acpclientservermanager.cpp:485 acpclientservermanager.cpp:528
 #: acpclientservermanager.cpp:553 acpclientservermanager.cpp:570
-#, fuzzy, kde-format
-#| msgid "No servers available"
+#, kde-format
 msgid "No active ACP server available"
-msgstr "没有可用的服务器"
+msgstr "没有可用的活动 ACP 服务器"
 
 #: acpclientservermanager.cpp:428
 #, kde-format
 msgid "Failed to send prompt to agent"
-msgstr ""
+msgstr "发送提示词到智能体失败"
 
 #: acpclientservermanager.cpp:695
 #, kde-format
 msgid "Failed to create session: %1"
-msgstr ""
+msgstr "创建会话失败：%1"
 
 #: acpclientservermanager.cpp:710
 #, kde-format
 msgid "Failed to load session: %1"
-msgstr ""
+msgstr "加载会话失败：%1"
 
 #: acpclientservermanager.cpp:729
 #, kde-format
 msgid "Failed to close session: %1"
-msgstr ""
+msgstr "关闭会话失败：%1"
 
 #: acpclientservermanager.cpp:737
 #, kde-format
 msgid "Failed to delete session: %1"
-msgstr ""
+msgstr "删除会话失败：%1"
 
 #: acpcollapsibletextwidget.cpp:236
 #, kde-format

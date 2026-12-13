@@ -226,12 +226,12 @@ msgstr "Filtrovať..."
 #: ResultsTreeView.cpp:45
 #, kde-format
 msgid "Detach"
-msgstr ""
+msgstr "Odpojiť"
 
 #: ResultsTreeView.cpp:57
 #, kde-format
 msgid "Filter results"
-msgstr ""
+msgstr "Filtrovať výsledky"
 
 #: ResultsTreeView.cpp:63
 #, kde-format

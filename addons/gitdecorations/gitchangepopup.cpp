@@ -5,6 +5,8 @@
 
 #include "gitchangepopup.h"
 
+#include <KIconColors>
+#include <KIconLoader>
 #include <KLocalizedString>
 #include <KSyntaxHighlighting/Definition>
 #include <KSyntaxHighlighting/Repository>
@@ -272,7 +274,7 @@ void showGitChangePopup(KTextEditor::View *view, int line, const QList<GitAnnota
 
     auto *closeButton = new QToolButton(header);
     closeButton->setAutoRaise(true);
-    closeButton->setIcon(QIcon::fromTheme(QStringLiteral("window-close")));
+    closeButton->setIcon(KDE::icon(QStringLiteral("window-close"), KIconColors(view->palette()))); // Don't inherit popup palette
     closeButton->setToolTip(i18nc("@info:tooltip", "Close"));
     QObject::connect(closeButton, &QToolButton::clicked, popup, &QWidget::close);
     headerLayout->addWidget(closeButton);

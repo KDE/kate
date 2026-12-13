@@ -38,7 +38,7 @@ struct Diagnostic {
     QList<DiagnosticRelatedInformation> relatedInformation;
 
     // it can be used to associate diagnostics to specific tools
-    mutable QVariantMap metadata;
+    QVariantMap metadata;
 };
 
 struct FileDiagnostics {
@@ -48,7 +48,7 @@ struct FileDiagnostics {
     /**
      * If a provider generates diagnostics in batches, this field will store the order of delivery
      */
-    mutable int batch = 0;
+    int batch = 0;
 };
 
 struct DiagnosticFix {

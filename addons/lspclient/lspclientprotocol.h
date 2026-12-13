@@ -351,6 +351,8 @@ struct LSPPublishDiagnosticsParams : FileDiagnostics {
     int version;
 };
 
+static constexpr char PARCEL_PROVIDER[] = "_parcel_provider";
+
 enum class LSPPullDiagnosticKind {
     Full,
     Unchanged

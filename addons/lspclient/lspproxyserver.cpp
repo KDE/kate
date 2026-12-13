@@ -14,8 +14,6 @@
 
 #include "lspproxyserver.h"
 
-static constexpr char PARCEL_PROVIDER[] = "_parcel_provider";
-
 struct ReqInfo {
     int request;
     int order;
@@ -558,16 +556,12 @@ public:
                             return;
                         }
                         it_info->diagnosticsVersion = version;
-                        const int batch = m_nextBatch++;
+
                         if (order >= 0) {
-                            QVariantMap parcel = {{QLatin1String(PARCEL_PROVIDER), gid}};
-                            for (auto &item : data.items) {
-                                item.metadata = parcel;
-                            }
+                            LSPPullDiagnosticParams outData(data);
+                            outData._batch = m_nextBatch++;
+                            h(outData);
                         }
-                        LSPPullDiagnosticParams outData(data);
-                        outData._batch = batch;
-                        h(outData);
                     },
                     make_error_handler(eh, removeHandler));
             },
@@ -892,24 +886,23 @@ private:
 
         if (const auto it_info = _find(qobject_cast<LSPClientServer *>(sender())); it_info != m_servers.end()) {
             qCDebug(LSPCLIENT) << debugGroup(it_info->gid, QString()) << "onDiagnostics";
+            const int batch = m_nextBatch++;
             const int dataVersion = data.version >= 0 ? data.version : version;
             qCDebug(LSPCLIENT) << debugGroup(it_info->gid, it_info->server->toolId()) << "last diagnostic:" << it_info->diagnosticsVersion << ", current"
-                               << dataVersion << ", nextBatch" << m_nextBatch;
+                               << dataVersion << ", nextBatch" << batch;
             if ((it_info->diagnosticsVersion >= dataVersion) || (dataVersion < version)) {
                 // avoid duplicates
                 return;
             }
             it_info->diagnosticsVersion = version;
-            data.batch = m_nextBatch++;
-            QVariantMap metadata = {{QLatin1String(PARCEL_PROVIDER), it_info->gid}};
-            for (auto &item : data.diagnostics) {
-                item.metadata = metadata;
-            }
+
+            LSPPublishDiagnosticsParams outData(data);
+            outData.batch = batch;
+            Q_EMIT publishDiagnostics(outData);
         } else {
             qCDebug(LSPCLIENT) << debugGroup(std::nullopt, QString()) << "onDiagnostics";
+            Q_EMIT publishDiagnostics(data);
         }
-        // add parcel
-        Q_EMIT publishDiagnostics(data);
     }
 
     QString debugGroup() const

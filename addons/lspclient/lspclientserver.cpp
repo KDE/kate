@@ -10,7 +10,6 @@
 #include "lspclient_debug.h"
 
 #include "ktexteditor_utils.h"
-#include "lspclientprotocol.h"
 
 #include <KSandbox>
 
@@ -1060,7 +1059,7 @@ static LSPCommand parseCommand(const rapidjson::Value &result, const LSPServerId
             ._providerId = providerId};
 }
 
-static QList<LSPDiagnostic> parseDiagnosticsArray(const rapidjson::Value &result)
+static QList<LSPDiagnostic> parseDiagnosticsArray(const rapidjson::Value &result, const LSPServerId &providerId)
 {
     QList<LSPDiagnostic> ret;
     if (!result.IsArray()) {
@@ -1068,6 +1067,7 @@ static QList<LSPDiagnostic> parseDiagnosticsArray(const rapidjson::Value &result
     }
     const auto diags = result.GetArray();
     ret.reserve(diags.Size());
+    const QVariantMap metadata = {{QLatin1String(PARCEL_PROVIDER), providerId}};
     for (const auto &vdiag : diags) {
         auto diag = vdiag.GetObject();
 
@@ -1108,8 +1108,13 @@ static QList<LSPDiagnostic> parseDiagnosticsArray(const rapidjson::Value &result
             relatedInfoList.push_back({.location = relLocation, .message = relMessage});
         }
 
-        ret.push_back(
-            {.range = range, .severity = severity, .code = code, .source = source, .message = message, .relatedInformation = relatedInfoList, .metadata = {}});
+        ret.push_back({.range = range,
+                       .severity = severity,
+                       .code = code,
+                       .source = source,
+                       .message = message,
+                       .relatedInformation = relatedInfoList,
+                       .metadata = metadata});
     }
     return ret;
 }
@@ -1135,7 +1140,7 @@ static QList<LSPCodeAction> parseCodeAction(const rapidjson::Value &result, cons
             auto command = parseCommand(commandJson, providerId);
             auto edit = parseWorkSpaceEdit(GetJsonObjectForKey(action, MEMBER_EDIT));
 
-            auto diagnostics = parseDiagnosticsArray(GetJsonArrayForKey(action, MEMBER_DIAGNOSTICS));
+            auto diagnostics = parseDiagnosticsArray(GetJsonArrayForKey(action, MEMBER_DIAGNOSTICS), providerId);
             ret.push_back({.title = title, .kind = kind, .diagnostics = diagnostics, .edit = edit, .command = command});
         } else {
             // Command
@@ -1252,21 +1257,21 @@ static std::vector<LSPInlayHint> parseInlayHints(const rapidjson::Value &result)
     return ret;
 }
 
-static LSPPublishDiagnosticsParams parseDiagnostics(const rapidjson::Value &result)
+static LSPPublishDiagnosticsParams parseDiagnostics(const rapidjson::Value &result, const LSPServerId &providerId)
 {
     return {{
                 urlFromRemote(GetStringValue(result, MEMBER_URI)),
-                parseDiagnosticsArray(GetJsonArrayForKey(result, MEMBER_DIAGNOSTICS)),
+                parseDiagnosticsArray(GetJsonArrayForKey(result, MEMBER_DIAGNOSTICS), providerId),
             },
             GetIntValue(result, MEMBER_VERSION, -1)};
 }
 
-static LSPPullDiagnosticParams parsePullDiagnostics(const rapidjson::Value &result)
+static LSPPullDiagnosticParams parsePullDiagnostics(const rapidjson::Value &result, const LSPServerId &providerId)
 {
     return {
         .kind = GetStringValue(result, "kind") == QStringLiteral("full") ? LSPPullDiagnosticKind::Full : LSPPullDiagnosticKind::Unchanged,
         .resultId = GetStringValue(result, "resultId"),
-        .items = parseDiagnosticsArray(GetJsonArrayForKey(result, MEMBER_ITEMS)),
+        .items = parseDiagnosticsArray(GetJsonArrayForKey(result, MEMBER_ITEMS), providerId),
     };
 }
 
@@ -2289,7 +2294,7 @@ public:
         const bool isObj = methodParamsIt->value.IsObject();
         auto &obj = methodParamsIt->value;
         if (isObj && method == "textDocument/publishDiagnostics") {
-            Q_EMIT q->publishDiagnostics(parseDiagnostics(obj));
+            Q_EMIT q->publishDiagnostics(parseDiagnostics(obj, instanceId()));
         } else if (isObj && method == "window/showMessage") {
             Q_EMIT q->showMessage(parseMessage(obj));
         } else if (isObj && method == "window/logMessage") {
@@ -2704,7 +2709,10 @@ LSPClientServer::RequestHandle LSPClientServer::documentInlayHint(const QUrl &do
 LSPClientServer::RequestHandle
 LSPClientServer::documentDiagnostic(const QUrl &document, const QObject *context, const DiagnosticReplayHandler &h, const ErrorReplyHandler &eh)
 {
-    return d->documentDiagnostic(document, make_handler(h, context, parsePullDiagnostics), make_handler(eh, context, parseResponseError));
+    const auto parse = [this](const auto &result) {
+        return parsePullDiagnostics(result, instanceId());
+    };
+    return d->documentDiagnostic(document, make_handler(h, context, parse), make_handler(eh, context, parseResponseError));
 }
 
 void LSPClientServer::executeCommand(const LSPCommand &command)

@@ -24,10 +24,22 @@ bool setupGitProcess(QProcess &process, const QString &workingDirectory, const Q
         return false;
     }
 
+    // add some default arguments to all calls to harden the git executable behavior
+    // The repository content is untrusted (cloned or extracted by the user). Never let repository-local
+    // configuration make git execute programs while Kate merely lists/inspects files:
+    //  - core.fsmonitor in .git/config (archive-delivered checkouts) runs on every index refresh (ls-files, status);
+    //  - git discovers *embedded bare repositories* (tracked HEAD/config/objects/refs inside a normal clone) when a
+    //    .kateproject "directory" entry or the opened file lives inside them; their config is fully attacker-owned.
+    // Command-line -c overrides beat repository config and safe.bareRepository is honoured from the command line.
+    static const QStringList hardenedArguments{QStringLiteral("-c"),
+                                               QStringLiteral("core.fsmonitor=false"),
+                                               QStringLiteral("-c"),
+                                               QStringLiteral("safe.bareRepository=explicit")};
+
     // setup program and arguments, ensure we do run git in the right working directory
     process.setProgram(gitExecutable);
     process.setWorkingDirectory(workingDirectory);
-    process.setArguments(arguments);
+    process.setArguments(hardenedArguments + arguments);
 
     /**
      * from the git manual:

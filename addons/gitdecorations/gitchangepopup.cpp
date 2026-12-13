@@ -98,6 +98,7 @@ public:
         , m_gutter(new Gutter(this))
     {
         setReadOnly(true);
+        document()->setDocumentMargin(0);
         setFrameStyle(QFrame::NoFrame);
         setLineWrapMode(QPlainTextEdit::NoWrap);
         connect(this, &QPlainTextEdit::updateRequest, m_gutter, [this](const QRect &rect, int dy) {
@@ -107,6 +108,11 @@ public:
                 m_gutter->update(0, rect.y(), m_gutter->width(), rect.height());
             }
         });
+    }
+
+    QSize minimumSizeHint() const override
+    {
+        return QSize(0, 0);
     }
 
     void setRows(QList<Row> rows)
@@ -292,6 +298,8 @@ void showGitChangePopup(KTextEditor::View *view, int line, const QList<GitAnnota
     const QFontMetrics fm(font);
     QList<Row> rows;
     int textWidth = 0;
+    int maxTextHeight = view->height() / 2;
+    qreal textHeight = 2 * edit->document()->documentMargin();
     QTextCursor cursor(edit->document());
     auto addRow = [&](const Row &row, const QString &text) {
         if (!rows.isEmpty()) {
@@ -306,6 +314,11 @@ void showGitChangePopup(KTextEditor::View *view, int line, const QList<GitAnnota
         cursor.insertText(expanded);
         textWidth = std::max(textWidth, fm.horizontalAdvance(expanded));
         rows.push_back(row);
+
+        qreal blockHeight = edit->document()->documentLayout()->blockBoundingRect(cursor.block()).height();
+        if (textHeight + blockHeight <= maxTextHeight || rows.size() <= 3) {
+            textHeight += blockHeight;
+        }
     };
 
     for (const auto &change : changes) {
@@ -340,23 +353,22 @@ void showGitChangePopup(KTextEditor::View *view, int line, const QList<GitAnnota
     const int left = std::max(0, linePos.x() - edit->gutterWidth() - 1);
     const int width = std::max(view->width() - left - scrollBarExtent, std::min(view->width(), 400));
 
-    const int textHeight = static_cast<int>(rows.size()) * fm.lineSpacing() + 2 * static_cast<int>(edit->document()->documentMargin());
-    const int maxHeight = std::max(view->height() / 2, header->sizeHint().height() + 3 * fm.lineSpacing());
-    int contentHeight = header->sizeHint().height() + textHeight + 2;
+    const int outerMargins = layout->contentsMargins().top() + layout->contentsMargins().bottom() + 2 * popup->frameWidth();
+    int popupHeight = header->sizeHint().height() + qCeil(textHeight) + outerMargins;
     if (textWidth + 2 * static_cast<int>(edit->document()->documentMargin()) > width - edit->gutterWidth() - 2) {
         // Room for the horizontal scroll bar
-        contentHeight += edit->horizontalScrollBar()->sizeHint().height();
+        popupHeight += edit->horizontalScrollBar()->sizeHint().height();
     }
-    const int height = std::min(contentHeight, maxHeight);
-    popup->resize(width, height);
+
+    popup->resize(width, popupHeight + 1); // +1 required to avoid not needed vertical scrollbar
 
     QPoint pos = view->mapToGlobal(QPoint(left, linePos.y() + fm.height()));
     const int lineTop = view->mapToGlobal(linePos).y();
 
     // Keep it on the screen: above the line if there's no room below
     const QRect screen = view->screen()->availableGeometry();
-    if (pos.y() + height > screen.bottom()) {
-        pos.setY(std::max(screen.top(), lineTop - height));
+    if (pos.y() + popupHeight > screen.bottom()) {
+        pos.setY(std::max(screen.top(), lineTop - popupHeight));
     }
     pos.setX(std::clamp(pos.x(), screen.left(), std::max(screen.left(), screen.right() - width)));
 

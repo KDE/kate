@@ -252,7 +252,11 @@ void showGitChangePopup(KTextEditor::View *view, int line, const QList<GitAnnota
     // Child of the view, so that it goes away with it; closes on Escape or a click outside
     auto *popup = new QFrame(view, Qt::Popup);
     popup->setAttribute(Qt::WA_DeleteOnClose);
-    popup->setFrameStyle(QFrame::Box | QFrame::Plain);
+    popup->setFrameStyle(QFrame::StyledPanel | QFrame::Sunken);
+    popup->setProperty("_breeze_force_frame", true);
+    popup->setAttribute(Qt::WA_TranslucentBackground);
+    popup->setWindowFlags(Qt::FramelessWindowHint | Qt::BypassGraphicsProxyWidget | Qt::Popup);
+
     QPalette popupPalette = popup->palette();
     popupPalette.setColor(QPalette::WindowText, colors.separator); // the frame
     popupPalette.setColor(QPalette::Window, colors.border);

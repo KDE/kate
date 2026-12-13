@@ -261,7 +261,7 @@ void showGitChangePopup(KTextEditor::View *view, int line, const QList<GitAnnota
     auto *header = new QWidget(popup);
     auto *headerLayout = new QHBoxLayout(header);
     const int spacing = popup->style()->pixelMetric(QStyle::PM_LayoutHorizontalSpacing);
-    headerLayout->setContentsMargins(spacing, spacing / 2, spacing / 2, spacing / 2);
+    headerLayout->setContentsMargins(spacing, 0, 0, 0);
 
     auto *title = new QLabel(summary(changes), header);
     QPalette titlePalette = title->palette();

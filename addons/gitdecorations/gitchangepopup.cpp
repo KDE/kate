@@ -358,13 +358,13 @@ void showGitChangePopup(KTextEditor::View *view, int line, const QList<GitAnnota
     const int width = std::max(view->width() - left - scrollBarExtent, std::min(view->width(), 400));
 
     const int outerMargins = layout->contentsMargins().top() + layout->contentsMargins().bottom() + 2 * popup->frameWidth();
-    int popupHeight = header->sizeHint().height() + qCeil(textHeight) + outerMargins;
+    int popupHeight = header->sizeHint().height() + qCeil(textHeight) + outerMargins + 1; // +1 required to avoid not needed vertical scrollbar
     if (textWidth + 2 * static_cast<int>(edit->document()->documentMargin()) > width - edit->gutterWidth() - 2) {
         // Room for the horizontal scroll bar
         popupHeight += edit->horizontalScrollBar()->sizeHint().height();
     }
 
-    popup->resize(width, popupHeight + 1); // +1 required to avoid not needed vertical scrollbar
+    popup->resize(width, popupHeight);
 
     QPoint pos = view->mapToGlobal(QPoint(left, linePos.y() + fm.height()));
     const int lineTop = view->mapToGlobal(linePos).y();

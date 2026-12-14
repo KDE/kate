@@ -7,6 +7,7 @@
 #include "gitutils.h"
 
 #include "hostprocess.h"
+#include <bytearraysplitter.h>
 #include <gitprocess.h>
 
 #include <QProcess>
@@ -93,17 +94,21 @@ GitUtils::CheckoutResult GitUtils::checkoutNewBranch(const QString &repo, const 
     return res;
 }
 
-static GitUtils::Branch parseLocalBranch(QLatin1String raw)
+static GitUtils::Branch parseLocalBranch(strview raw)
 {
-    static const int len = sizeof("refs/heads/") - 1;
-    return GitUtils::Branch{.name = raw.mid(len), .remote = QString(), .refType = GitUtils::Head, .lastCommit = QString()};
+    static constexpr size_t len = sizeof("refs/heads/") - 1;
+    return GitUtils::Branch{.name = strview(raw.substr(len)).toString(), .remote = QString(), .refType = GitUtils::Head, .lastCommit = QString()};
 }
 
-static GitUtils::Branch parseRemoteBranch(QLatin1String raw)
+static GitUtils::Branch parseRemoteBranch(strview raw)
 {
-    static const int len = sizeof("refs/remotes/") - 1;
-    int indexofRemote = raw.indexOf(u'/', len);
-    return GitUtils::Branch{.name = raw.mid(len), .remote = raw.mid(len, indexofRemote - len), .refType = GitUtils::Remote, .lastCommit = QString()};
+    static constexpr size_t len = sizeof("refs/remotes/") - 1;
+    const size_t indexofRemote = raw.find('/', len);
+    const size_t remoteLen = indexofRemote == strview::npos ? strview::npos : indexofRemote - len;
+    return GitUtils::Branch{.name = strview(raw.substr(len)).toString(),
+                            .remote = strview(raw.substr(len, remoteLen)).toString(),
+                            .refType = GitUtils::Remote,
+                            .lastCommit = QString()};
 }
 
 QList<GitUtils::Branch> GitUtils::getAllBranchesAndTags(const QString &repo, RefType ref)
@@ -113,7 +118,7 @@ QList<GitUtils::Branch> GitUtils::getAllBranchesAndTags(const QString &repo, Ref
 
     QStringList args{QStringLiteral("for-each-ref"),
                      QStringLiteral("--format"),
-                     QStringLiteral("%(refname)[--]%(committerdate:relative)"),
+                     QStringLiteral("%(refname)%00%(committerdate:relative)"),
                      QStringLiteral("--sort=-committerdate")};
     if (ref & RefType::Head) {
         args.append(QStringLiteral("refs/heads"));
@@ -134,30 +139,27 @@ QList<GitUtils::Branch> GitUtils::getAllBranchesAndTags(const QString &repo, Ref
     QList<Branch> branches;
     if (git.waitForStarted() && git.waitForFinished(-1)) {
         const QByteArray gitout = git.readAllStandardOutput();
-        const auto stringview = QLatin1String(gitout);
 
-        QStringTokenizer tokens(stringview, u'\n');
-        QList<QLatin1String> splitted;
-        for (QLatin1String o : tokens) {
-            QStringTokenizer tokenizer(o, QLatin1String("[--]"));
+        QList<strview> splitted;
+        for (strview o : ByteArraySplitter(gitout, '\n')) {
             splitted.clear();
-            splitted = tokenizer.toContainer(splitted);
+            ByteArraySplitter(o, '\0').toContainer(splitted);
 
             if (splitted.size() != 2) {
                 continue;
             }
 
-            if (ref & Head && o.startsWith(QLatin1String("refs/heads"))) {
+            if (ref & Head && o.starts_with("refs/heads/")) {
                 branches.append(parseLocalBranch(splitted[0]));
-            } else if (ref & Remote && o.startsWith(QLatin1String("refs/remotes"))) {
+            } else if (ref & Remote && o.starts_with("refs/remotes/")) {
                 branches.append(parseRemoteBranch(splitted[0]));
-            } else if (ref & Tag && o.startsWith(QLatin1String("refs/tags/"))) {
-                static const int len = QStringLiteral("refs/tags/").length();
-                QString name = splitted[0].mid(len);
+            } else if (ref & Tag && o.starts_with("refs/tags/")) {
+                static constexpr size_t len = sizeof("refs/tags/") - 1;
+                QString name = strview(splitted[0].substr(len)).toString();
                 branches.append({.name = name, .remote = {}, .refType = RefType::Tag, .lastCommit = QString()});
             }
             if (!branches.isEmpty()) {
-                branches.back().lastActivity = splitted[1];
+                branches.back().lastActivity = splitted[1].toString();
             }
         }
     }
@@ -177,7 +179,7 @@ QList<GitUtils::Branch> GitUtils::getAllLocalBranchesWithLastCommitSubject(const
 
     QStringList args{QStringLiteral("for-each-ref"),
                      QStringLiteral("--format"),
-                     QStringLiteral("%(refname)[--]%(contents:subject)[--]%(committerdate:relative)"),
+                     QStringLiteral("%(refname)%00%(contents:subject)%00%(committerdate:relative)"),
                      QStringLiteral("--sort=-committerdate"),
                      QStringLiteral("refs/heads")};
 
@@ -189,15 +191,11 @@ QList<GitUtils::Branch> GitUtils::getAllLocalBranchesWithLastCommitSubject(const
     QList<Branch> branches;
     if (git.waitForStarted() && git.waitForFinished(-1)) {
         const QByteArray gitout = git.readAllStandardOutput();
-        const QByteArrayList rows = gitout.split('\n');
 
-        branches.reserve(rows.size());
-        QList<QLatin1String> tokens;
-        for (const auto &row : rows) {
-            QLatin1String rowString(row);
-            QStringTokenizer tokenizer(rowString, QLatin1String("[--]"));
+        QList<strview> tokens;
+        for (strview row : ByteArraySplitter(gitout, '\n')) {
             tokens.clear();
-            tokens = tokenizer.toContainer(tokens);
+            ByteArraySplitter(row, '\0').toContainer(tokens);
             if (tokens.size() != 3) {
                 continue;
             }
@@ -206,8 +204,8 @@ QList<GitUtils::Branch> GitUtils::getAllLocalBranchesWithLastCommitSubject(const
                 .name = parseLocalBranch(tokens[0]).name,
                 .remote = QString(),
                 .refType = GitUtils::Head,
-                .lastCommit = tokens[1],
-                .lastActivity = tokens[2],
+                .lastCommit = tokens[1].toString(),
+                .lastActivity = tokens[2].toString(),
             };
         }
     }

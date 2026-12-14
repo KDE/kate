@@ -242,7 +242,7 @@ GitUtils::CommitMessage GitUtils::getLastCommitMessage(const QString &repo)
         QString msg = QString::fromUtf8(output.at(0));
         QString desc;
         if (output.size() > 1) {
-            desc = std::accumulate(output.cbegin() + 1, output.cend(), QString::fromUtf8(output.at(1)), [](const QString &line, const QByteArray &ba) {
+            desc = std::accumulate(output.cbegin() + 1, output.cend(), QString(), [](const QString &line, const QByteArray &ba) {
                 return QString(line + QString::fromUtf8(ba) + QStringLiteral("\n"));
             });
             desc = desc.trimmed();

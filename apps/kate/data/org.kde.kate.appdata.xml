@@ -1792,6 +1792,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="ca">Vegeu les línies afegides, modificades i eliminades als marges de l'editor amb el connector Git Decorations nou.</li>
           <li xml:lang="ca-valencia">Vegeu les línies afegides, modificades i eliminades als marges de l'editor amb el connector Git Decorations nou.</li>
           <li xml:lang="cs">Díky novému modulu Git Decorations můžete v okrajích editoru sledovat přidané, upravené a odstraněné řádky.</li>
+          <li xml:lang="de">Mit dem neuen „Git-Markierungen“-Modul können Sie hinzugefügte, geänderte und entfernte Zeilen am Rand des Editors erkennen.</li>
           <li xml:lang="es">Ver las líneas añadidas, modificadas y eliminadas en los márgenes del editor con el nuevo complemento de decoraciones de Git.</li>
           <li xml:lang="fi">Näytä muokkaimen reunuksissa lisätyt, muutetut ja poistetut rivit uudella Git-koristeliitännäisellä.</li>
           <li xml:lang="fr">Consultez les lignes ajoutées, modifiées et supprimées dans les marges de l'éditeur avec le nouveau module Git Decorations.</li>
@@ -1820,6 +1821,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="ca">Pugeu fitxers, carpetes o projectes sencers amb SFTP amb el connector Desplegament nou, amb progrés de transferència i una barra lateral per a navegar i editar fitxers remots.</li>
           <li xml:lang="ca-valencia">Pugeu fitxers, carpetes o projectes sencers amb SFTP amb el connector Desplegament nou, amb progrés de transferència i una barra lateral per a navegar i editar fitxers remots.</li>
           <li xml:lang="cs">Pomocí nového modulu Deployment můžete přes SFTP nahrávat soubory, složky nebo celé projekty. K dispozici je přehled průběhu přenosu a postranní panel pro procházení a úpravy vzdálených souborů.</li>
+          <li xml:lang="de">Mit dem neuen „Deployment“-Modul können Sie Dateien, Ordner oder ganze Projekte über SFTP hochladen. Dieses Modul verfügt über eine Anzeige des Übertragungsfortschritts sowie eine Seitenleiste zum Durchsuchen und Bearbeiten von fernen Dateien.</li>
           <li xml:lang="es">Enviar archivos, carpetas o proyectos completos sobre SFTP con el nuevo complemento de despliegue, con información sobre el avance de las transferencias y una barra lateral para explorar y editar archivos remotos.</li>
           <li xml:lang="fi">Lähetä tiedostoja, kansioita ja kokonaisia projekteja SFTP:n yli uudella käyttöönottoliitännäisellä, joka näyttää siirtojen etenemisen ja mahdollistaa sivupalkissa etätiedostojen selaamisen ja muokkaamisen.</li>
           <li xml:lang="fr">Téléchargez des fichiers, des dossiers ou des projets entiers via SFTP avec le nouveau module de déploiement, avec la progression du transfert et une barre latérale pour parcourir et modifier les fichiers distants.</li>
@@ -1848,6 +1850,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="ca">Obriu fitxers i línies seleccionades al GitHub, GitLab o Forgejo, o copieu els seus enllaços, amb suport per a mapatges personalitzats del servidor Git a nivell global i per projecte.</li>
           <li xml:lang="ca-valencia">Obriu fitxers i línies seleccionades a GitHub, GitLab o Forgejo, o copieu els seus enllaços, amb suport per a mapatges personalitzats de l'amfitrió Git a nivell global i per projecte.</li>
           <li xml:lang="cs">Otevírejte soubory a vybrané řádky na GitHubu, GitLabu nebo Forgejo, případně zkopírujte jejich odkazy, a to s podporou vlastních přiřazení hostitelů Git, a to globálně i pro jednotlivé projekty.</li>
+          <li xml:lang="de">Öffnen Sie Dateien und ausgewählte Zeilen auf GitHub, GitLab oder Forgejo und kopieren Sie deren Verknüpfungen. Benutzerdefinierte Git-Host-Zuordnungen werden dabei sowohl global als auch projektbezogen unterstützt.</li>
           <li xml:lang="es">Abrir archivos y líneas seleccionadas en GitHub, GitLab o Forgejo, o copiar sus enlaces, con compatibilidad para mapas de máquinas Git personalizados a nivel global y por proyecto.</li>
           <li xml:lang="fi">Avaa tiedostoja ja valittuja rivejä GitHubissa, GitLabissä tai Forgejo’ssa tai kopioiden niiden linkit; tuki myös mukautetuille Git-isännöintikytköksille yleisesti ja projekteittain.</li>
           <li xml:lang="fr">Ouvrez les fichiers et les lignes sélectionnées sur GitHub, GitLab ou Forgejo, ou copiez leurs liens, avec la prise en charge des mappages d'hôtes Git personnalisés à l'échelle mondiale et par projet.</li>
@@ -1876,6 +1879,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="ca">Seguiu els enllaços de fitxer relatius amb el connector Obre l'enllaç, ara activat de manera predeterminada, amb un reconeixement millorat dels camins de fitxers i els URL.</li>
           <li xml:lang="ca-valencia">Seguiu els enllaços de fitxer relatius amb el connector Obri l'enllaç, ara activat de manera predeterminada, amb un reconeixement millorat dels camins de fitxers i els URL.</li>
           <li xml:lang="cs">Procházejte odkazy na soubory pomocí modulu Open Link, který je nyní ve výchozím nastavení zapnutý a nabízí vylepšené rozpoznávání cest k souborům a adres URL.</li>
+          <li xml:lang="de">Relative Dateiverknüpfungen werden mittels des „Verknüpfung öffnen“-Moduls aufgelöst. Dieses Modul ist nun standardmäßig aktiviert und bietet verbesserte Erkennung von Dateipfaden und Adressen.</li>
           <li xml:lang="es">Seguir enlaces de archivos relativos con el complemento Open Link, ahora activado de forma predeterminada, que ofrece un reconocimiento mejorado de rutas de archivo y URL.</li>
           <li xml:lang="fi">Seuraa suhteellisia tiedostolinkkejä Avaa linkki -liitännäisellä, joka nyt on oletuksena käytössä; nyt paremmalla tiedostojen sijaintien ja verkko-osoitteiden tunnistuksella.</li>
           <li xml:lang="fr">Suivez les liens de fichiers relatifs avec le module Open Link, désormais activé par défaut, avec une reconnaissance améliorée des chemins de fichiers et des URL.</li>
@@ -1904,6 +1908,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="ca">Mantingueu l'editor fluid durant la compleció de codi del projecte cercant coincidències en segon pla.</li>
           <li xml:lang="ca-valencia">Manteniu l'editor fluid durant la compleció de codi del projecte buscant coincidències en segon pla.</li>
           <li xml:lang="cs">Zachovejte odezvu editoru během doplňování kódu v projektu tím, že budete vyhledávat shody na pozadí.</li>
+          <li xml:lang="de">Der Editor bleibt während der Projekt-Quelltext-Vervollständigung ansprechbar, indem die Übereinstimmungen im Hintergrund gesucht werden.</li>
           <li xml:lang="es">Mantener la capacidad de respuesta del editor durante la terminación de código del proyecto buscando coincidencias en segundo plano.</li>
           <li xml:lang="fi">Pidä muokkain reagoivana projektin koodintäydennyksessä etsimällä osumia taustalla.</li>
           <li xml:lang="fr">Gardez l'éditeur réactif pendant le complètement du code du projet en recherchant les correspondances en arrière-plan.</li>
@@ -1932,6 +1937,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="ca">Format dels fitxers Perl amb «perltidy» i dels fitxers CMake amb «gersemi».</li>
           <li xml:lang="ca-valencia">Format dels fitxers Perl amb «perltidy» i dels fitxers CMake amb «gersemi».</li>
           <li xml:lang="cs">Formátujte soubory v jazyce Perl pomocí nástroje perltidy a soubory CMake pomocí nástroje gersemi.</li>
+          <li xml:lang="de">Perl-Dateien werden mittels „perltidy“ und CMake-Dateien mittels „gersemi“ formatiert.</li>
           <li xml:lang="es">Formatear archivos Perl con «perltidy» y archivos CMake con «gersemi».</li>
           <li xml:lang="fi">Muotoile Perl-tiedostoja perltidyllä ja CMake-tiedostoja gersemillä.</li>
           <li xml:lang="fr">Formatez les fichiers Perl avec perltidy et les fichiers CMake avec gersemi.</li>

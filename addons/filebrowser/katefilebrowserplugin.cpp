@@ -88,9 +88,9 @@ void KateFileBrowserPluginView::writeSessionConfig(KConfigGroup &config)
 
 bool KateFileBrowserPluginView::eventFilter(QObject *obj, QEvent *event)
 {
-    if (event->type() == QEvent::KeyPress) {
+    if (event->type() == QEvent::ShortcutOverride) {
         auto *ke = static_cast<QKeyEvent *>(event);
-        if ((obj == m_toolView) && (ke->key() == Qt::Key_Escape)) {
+        if ((obj == m_toolView) && (ke->key() == Qt::Key_Escape) && (ke->modifiers() == Qt::NoModifier)) {
             m_mainWindow->hideToolView(m_toolView);
             event->accept();
             return true;

@@ -4,13 +4,14 @@
 # Einars Sprugis <einars8@gmail.com>, 2011, 2012.
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-04-07 00:47+0000\n"
-"PO-Revision-Date: 2024-10-07 11:03+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -24,7 +25,7 @@ msgstr ""
 #: CTagsGlobalConfig.ui:9
 #, kde-format
 msgid "Session-global index targets"
-msgstr "Sesijas-globālie indeksa mērķi"
+msgstr "Visas sesijas indeksa mērķi"
 
 #. i18n: ectx: property (text), widget (QPushButton, addButton)
 #: CTagsGlobalConfig.ui:33 kate_ctags.ui:119
@@ -87,7 +88,7 @@ msgstr "fragmenta definīcija"
 #: ctagskinds.cpp:34
 msgctxt "Tag Type"
 msgid "any pattern"
-msgstr "jebkāds raksts"
+msgstr "jebkurš šablons"
 
 #: ctagskinds.cpp:35
 msgctxt "Tag Type"
@@ -97,7 +98,7 @@ msgstr "slots"
 #: ctagskinds.cpp:36
 msgctxt "Tag Type"
 msgid "pattern"
-msgstr "modelis"
+msgstr "šablons"
 
 #: ctagskinds.cpp:39 ctagskinds.cpp:56 ctagskinds.cpp:77 ctagskinds.cpp:92
 #: ctagskinds.cpp:94 ctagskinds.cpp:98
@@ -113,12 +114,12 @@ msgstr "uzskaitītājs"
 #: ctagskinds.cpp:43
 msgctxt "Tag Type"
 msgid "enumeration"
-msgstr "uzskaitīšana"
+msgstr "uzskaitījums"
 
 #: ctagskinds.cpp:44
 msgctxt "Tag Type"
 msgid "member"
-msgstr "biedrs"
+msgstr "loceklis"
 
 #: ctagskinds.cpp:45 ctagskinds.cpp:107
 msgctxt "Tag Type"
@@ -269,13 +270,12 @@ msgstr "„CTags“ neizdevās parsēt šo datni."
 #, kde-format
 msgid ""
 "Tags file not found. Please generate one manually or using the CTags plugin"
-msgstr ""
-"Birkas nav atrastas. Ģenerējiet kādu manuāli vai izmantojiet „CTags“ spraudni"
+msgstr "Birku datne nav atrasta. Ģenerējiet to manuāli vai ar „CTags“ spraudni"
 
 #: gotosymbolwidget.cpp:321
 #, kde-format
 msgid "File for '%1' not found."
-msgstr "Nav atrasts „%1“ datne."
+msgstr "Nav atrasta „%1“ datne."
 
 #. i18n: ectx: attribute (title), widget (QWidget, widget)
 #: kate_ctags.ui:36
@@ -330,7 +330,7 @@ msgstr "„CTags“ datubāzes datne"
 #: kate_ctags.ui:215
 #, kde-format
 msgid "Revert to the default command"
-msgstr "Atgriezties pie noklusētās komandas"
+msgstr "Atgriezties pie noklusējuma komandas"
 
 #. i18n: ectx: property (text), widget (QToolButton, resetCMD)
 #: kate_ctags.ui:218
@@ -351,7 +351,7 @@ msgstr "Noņemt mapi."
 #: kate_ctags_plugin.cpp:81
 #, kde-format
 msgid "(Re-)generate the common CTags database."
-msgstr "(Pār)ģenerēt parasto „CTags“ datubāzi."
+msgstr "(Pār)ģenerēt kopīgo „CTags“ datubāzi."
 
 #: kate_ctags_plugin.cpp:99 kate_ctags_view.cpp:54 kate_ctags_view.cpp:61
 #: kate_ctags_view.cpp:104 kate_ctags_view.cpp:142 kate_ctags_view.cpp:550
@@ -378,7 +378,7 @@ msgstr "„CTags“ izpilddatne avarēja."
 #: kate_ctags_plugin.cpp:241
 #, kde-format
 msgid "The CTags command exited with code %1"
-msgstr "„CTags“ komanda izgāja ar kodu %1"
+msgstr "„CTags“ komanda beidza darbu ar kodu %1"
 
 #: kate_ctags_view.cpp:65
 #, kde-format
@@ -398,7 +398,7 @@ msgstr "Iet uz definīciju"
 #: kate_ctags_view.cpp:77
 #, kde-format
 msgid "Lookup Current Text"
-msgstr "Atrast pašreizējo tekstu"
+msgstr "Uzmeklēt pašreizējo tekstu"
 
 #: kate_ctags_view.cpp:81
 #, kde-format
@@ -459,12 +459,12 @@ msgstr "Nav indeksējamu mapju vai datņu"
 #: kate_ctags_view.cpp:576
 #, kde-format
 msgid "The CTags executable crashed"
-msgstr "„CTags“ izpilddatne avarēja."
+msgstr "„CTags“ izpilddatne avarēja"
 
 #: kate_ctags_view.cpp:578
 #, kde-format
 msgid "The CTags program exited with code %2: %1"
-msgstr "„CTags“ programma izgāja ar kodu %2: %1"
+msgstr "„CTags“ programma beidza darbu ar kodu %2: %1"
 
 #~ msgid "Failed to run \"%1\". exitStatus = %2"
 #~ msgstr "Neizdevās palaist \"%1\". exitStatus = %2"

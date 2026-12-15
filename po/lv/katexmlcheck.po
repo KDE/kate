@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kate package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-12-18 00:46+0000\n"
-"PO-Revision-Date: 2024-10-09 16:33+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -43,13 +44,15 @@ msgstr "XMLCheck"
 #: plugin_katexmlcheck.cpp:139
 #, kde-format
 msgid "No DOCTYPE found, will only check well-formedness."
-msgstr "Nav atrasts DOCTYPE, pārbaudīs tikai formu."
+msgstr ""
+"Nav atrasts DOCTYPE, tiks pārbaudīts tikai, vai dokuments ir labi veidots."
 
 #: plugin_katexmlcheck.cpp:141
 #, kde-format
 msgctxt "%1 refers to the XML DTD"
 msgid "'%1' not found, will only check well-formedness."
-msgstr "„%1“ nav atrasts, pārbaudīs tikai formu."
+msgstr ""
+"„%1“ nav atrasts, tiks pārbaudīts tikai, vai dokuments ir labi veidots."
 
 #: plugin_katexmlcheck.cpp:227
 #, kde-format
@@ -71,8 +74,8 @@ msgid ""
 "<b>Error:</b> Failed to execute xmllint. Please make sure that xmllint is "
 "installed. It is part of libxml2."
 msgstr ""
-"<b>Kļūda:</b> Neizdevās palaist „xmllint“. Pārliecinieties, ka „xmllint“ ir "
-"instalēts. Tā ir daļa no „libxml2“."
+"<b>Kļūda:</b> neizdevās palaist „xmllint“. Pārliecinieties, ka „xmllint“ ir "
+"instalēts. Tas ir daļa no „libxml2“."
 
 #. i18n: ectx: Menu (xml)
 #: ui.rc:6

@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kate package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2024-10-09 12:41+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -31,12 +32,12 @@ msgstr "Pēdējie izmantotie skati"
 #: tabswitcher.cpp:105
 #, kde-format
 msgid "Opens a list to walk through the list of last used views."
-msgstr "Atver sarakstu, lai izietu cauri pēdējiem izmantotajiem skatiem."
+msgstr "Atver sarakstu, lai pārlūkotu pēdējos izmantotos skatus."
 
 #: tabswitcher.cpp:106 tabswitcher.cpp:114
 #, kde-format
 msgid "Walk through the list of last used views"
-msgstr "Iet cauri pēdējo izmantoto skatu sarakstam"
+msgstr "Pārlūkot pēdējo izmantoto skatu sarakstu"
 
 #: tabswitcher.cpp:110
 #, kde-format
@@ -47,8 +48,7 @@ msgstr "Pēdējie izmantotie skati (pretējā secībā)"
 #, kde-format
 msgid "Opens a list to walk through the list of last used views in reverse."
 msgstr ""
-"Atver sarakstu, lai pretējā secībā izietu cauri pēdējiem izmantotajiem "
-"skatiem."
+"Atver sarakstu, lai pretējā secībā pārlūkotu pēdējos izmantotos skatus."
 
 #: tabswitcher.cpp:118
 #, kde-format

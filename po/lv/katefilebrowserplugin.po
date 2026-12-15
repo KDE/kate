@@ -6,13 +6,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: katefilebrowserplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-22 16:04+0000\n"
-"PO-Revision-Date: 2024-10-08 12:03+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -75,7 +76,7 @@ msgstr "Opcijas"
 #: katefilebrowser.cpp:444
 #, kde-format
 msgid "Automatically synchronize with current document"
-msgstr "Automātiski sinhronizēt termināli ar aktīvo dokumentu"
+msgstr "Automātiski sinhronizēt ar aktīvo dokumentu"
 
 #: katefilebrowser.cpp:451
 #, kde-format
@@ -95,7 +96,7 @@ msgstr "&Pieejamās darbības:"
 #: katefilebrowserconfig.cpp:67
 #, kde-format
 msgid "S&elected actions:"
-msgstr "&Izvēlētās darbības:"
+msgstr "&Atlasītās darbības:"
 
 #: katefilebrowserconfig.cpp:84
 #, kde-format

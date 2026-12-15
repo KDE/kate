@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kate package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 01:05+0000\n"
-"PO-Revision-Date: 2025-03-04 19:04+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -51,7 +52,7 @@ msgstr "&Atvērt pašreizējo datni kompilatora pārlūkā"
 #: ce_plugin.cpp:54
 #, kde-format
 msgid "No file open"
-msgstr "Nav datnes, ko atvērt"
+msgstr "Nav atvērtas datnes"
 
 #: ce_plugin.cpp:54
 #, kde-format
@@ -115,7 +116,7 @@ msgstr "Filtrēt komentārus"
 #: ce_widget.cpp:338
 #, kde-format
 msgid "Intel Syntax"
-msgstr "Inteliģentā sintakse"
+msgstr "Intel sintakse"
 
 #: ce_widget.cpp:342
 #, kde-format
@@ -137,7 +138,7 @@ msgstr ""
 #: ce_widget.cpp:409
 #, kde-format
 msgid "Compiler returned: %1"
-msgstr "Kompilators ir atgriezies: %1"
+msgstr "Kompilators atgrieza: %1"
 
 #: ce_widget.cpp:559
 #, kde-format

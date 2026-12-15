@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kate package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-25 00:47+0000\n"
-"PO-Revision-Date: 2024-10-07 11:28+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -34,7 +35,7 @@ msgstr "Palaišanas laiks (milisekundēs):"
 #: config.ui:41
 #, kde-format
 msgid "Probe level:"
-msgstr "Zodēšanas līmenis:"
+msgstr "Zondēšanas līmenis:"
 
 #. i18n: ectx: property (text), widget (QLabel, userOpsLabel)
 #: config.ui:58
@@ -94,19 +95,19 @@ msgstr "Mērķa modeļa izvilcēja delta izdevušos gadījumu daļas slieksnis:"
 #: config.ui:193
 #, kde-format
 msgid "Minimum simulation time horizon:"
-msgstr "Minimālais simulācijas laika horizonts"
+msgstr "Minimālais simulācijas laika horizonts:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
 #: config.ui:210
 #, kde-format
 msgid "Maximum simulation time horizon:"
-msgstr "Maksimālais simulācijas laika horizonts"
+msgstr "Maksimālais simulācijas laika horizonts:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_11)
 #: config.ui:227
 #, kde-format
 msgid "Simulation time horizon:"
-msgstr "Simulācijas laika horizonts"
+msgstr "Simulācijas laika horizonts:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
 #: config.ui:247
@@ -136,13 +137,13 @@ msgstr "Taimera tolerance:"
 #: config.ui:318
 #, kde-format
 msgid "Primary time horizon:"
-msgstr "Primārā laika horizonts:"
+msgstr "Primārais laika horizonts:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_17)
 #: config.ui:335
 #, kde-format
 msgid "Secondary time horizon:"
-msgstr "Sekundārā laika horizonts:"
+msgstr "Sekundārais laika horizonts:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_18)
 #: config.ui:352
@@ -160,7 +161,7 @@ msgstr "Mērķa paredzēšanas izdevušos gadījumu daļas noturība:"
 #: config.ui:387
 #, kde-format
 msgid "Debug"
-msgstr "Atkļūdot"
+msgstr "Atkļūdošana"
 
 #. i18n: ectx: property (text), widget (QLabel, label_22)
 #: config.ui:396
@@ -184,13 +185,13 @@ msgstr "Trasēšana:"
 #: config.ui:433
 #, kde-format
 msgid "Composite inputs"
-msgstr "Kompozitēt ievades"
+msgstr "Saliktās ievades"
 
 #. i18n: ectx: property (text), widget (QCheckBox, traceCompOutputs)
 #: config.ui:440
 #, kde-format
 msgid "Composite outputs"
-msgstr "Kompozitēt izvades"
+msgstr "Saliktās izvades"
 
 #. i18n: ectx: property (text), widget (QCheckBox, traceModelIn)
 #: config.ui:447
@@ -250,7 +251,7 @@ msgstr "Ignorēt nosauktos objektus:"
 #: config.ui:533
 #, kde-format
 msgid "Dump objects to file:"
-msgstr "Nomest objektus datnē:"
+msgstr "Izvadīt objektus datnē:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_28)
 #: config.ui:543
@@ -274,13 +275,13 @@ msgstr "Ignorēt nosauktos modeļus:"
 #: config.ui:594
 #, kde-format
 msgid "Dump models to file:"
-msgstr "Nomest modeļus datnē:"
+msgstr "Izvadīt modeļus datnē:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_33)
 #: config.ui:604
 #, kde-format
 msgid "Test models:"
-msgstr "Testēt modeļus:"
+msgstr "Testa modeļi:"
 
 #: replicodeconfigpage.cpp:35
 #, kde-format
@@ -333,7 +334,7 @@ msgstr "Aktīvais dokuments nav atrasts"
 #: replicodeview.cpp:100
 #, kde-format
 msgid "Could not find an active document to run."
-msgstr "Neatrada aktīvu dokumentu, kuram palaistu."
+msgstr "Nav atrasts aktīvs dokuments, ko palaist."
 
 #: replicodeview.cpp:105
 #, kde-format
@@ -344,7 +345,7 @@ msgstr "Tukšs dokuments"
 #: replicodeview.cpp:105
 #, kde-format
 msgid "Cannot execute an empty document."
-msgstr "Nevar izpildīt tukšam dokumentam."
+msgstr "Tukšu dokumentu nevar izpildīt."
 
 #: replicodeview.cpp:112
 #, kde-format

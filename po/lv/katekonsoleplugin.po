@@ -7,13 +7,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: katekonsoleplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-13 00:48+0000\n"
-"PO-Revision-Date: 2024-10-07 21:30+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -32,7 +33,7 @@ msgstr "Terminālis"
 #, kde-format
 msgctxt "@action"
 msgid "&Pipe to Terminal"
-msgstr "&Novadīt uz komandrindu"
+msgstr "&Novadīt uz termināli"
 
 #: kateconsole.cpp:168
 #, kde-format
@@ -56,7 +57,7 @@ msgstr "&Rādīt termināļa paneli"
 #, kde-format
 msgctxt "@action"
 msgid "&Focus Terminal Panel"
-msgstr "&Fokuss termināļa panelī"
+msgstr "&Fokusēt termināļa paneli"
 
 #: kateconsole.cpp:189
 #, kde-format
@@ -145,7 +146,7 @@ msgstr "Noņemt fokusu no termināļa paneļa"
 #: kateconsole.cpp:591 kateconsole.cpp:592
 #, kde-format
 msgid "Focus Terminal Panel"
-msgstr "Fokuss uz termināļa paneli"
+msgstr "Fokusēt termināļa paneli"
 
 #: kateconsole.cpp:704
 #, kde-format
@@ -164,7 +165,7 @@ msgid ""
 "document when possible"
 msgstr ""
 "&Kad iespējams, automātiski sinhronizēt pašreizējo termināļa cilni ar "
-"pašreizējo termināli."
+"pašreizējo dokumentu"
 
 #: kateconsole.cpp:713
 #, kde-format
@@ -201,13 +202,13 @@ msgid ""
 "The next time '%1' is executed, make sure a warning window will pop up, "
 "displaying the command to be sent to terminal, for review."
 msgstr ""
-"Nodrošināt, ka nākamreiz, kad izpildāt „%1“, parādās izlecošais logs, kas "
+"Nodrošināt, ka nākamreiz, kad izpildāt „%1“, parādās uznirstošais logs, kas "
 "pārskatīšanai parāda uz termināli sūtīto komandu."
 
 #: kateconsole.cpp:748
 #, kde-format
 msgid "Set &EDITOR environment variable to 'kate -b'"
-msgstr "Iestatiet &EDITOR vides mainīgo uz „kate -b“"
+msgstr "Iestatīt &EDITOR vides mainīgo uz „kate -b“"
 
 #: kateconsole.cpp:751
 #, kde-format

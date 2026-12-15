@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kate package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-04 00:47+0000\n"
-"PO-Revision-Date: 2025-07-01 16:47+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -133,18 +134,18 @@ msgstr ""
 msgid ""
 "Optional description to show in tooltips. You may use basic HTML formatting."
 msgstr ""
-"Izvēles apraksts, ko parādīt paskaidrēs. Varat izmantot pamata HTML "
+"Neobligāts apraksts, ko parādīt paskaidrēs. Varat izmantot pamata HTML "
 "formatēšanu."
 
 #: editsnippet.cpp:125 editsnippet.cpp:218
 #, kde-format
 msgid "Edit Snippet %1 in %2"
-msgstr "Rediģēt fragmentu „%1“, kas atrodas %2"
+msgstr "Rediģēt fragmentu „%1“ krātuvē „%2“"
 
 #: editsnippet.cpp:138
 #, kde-format
 msgid "Create New Snippet in Repository %1"
-msgstr "Izvaidot jaunu fragmentu krātuvē „%1“"
+msgstr "Izveidot jaunu fragmentu krātuvē „%1“"
 
 #: editsnippet.cpp:188
 #, kde-format
@@ -157,7 +158,7 @@ msgstr ""
 msgid ""
 "The snippet contains unsaved changes. Do you want to discard all changes?"
 msgstr ""
-"Fragments satur nesaglabātas izmaiņas. Vai vēlaties noraidīt visas izmaiņas?"
+"Fragments satur nesaglabātas izmaiņas. Vai vēlaties atmest visas izmaiņas?"
 
 #: editsnippet.cpp:231
 #, kde-format
@@ -179,7 +180,7 @@ msgstr "Pabeigšanas sarakstā parādāmais nosaukums (obligāts)"
 #: editsnippet.ui:55
 #, kde-format
 msgid "Snippet Mode:"
-msgstr "Fragmentu režīms:"
+msgstr "Fragmenta režīms:"
 
 #. i18n: ectx: property (text), widget (QLabel, snippetShortcutLabel)
 #: editsnippet.ui:78
@@ -244,7 +245,7 @@ msgid ""
 "Kate needs to be compiled against KTExtEditor version 6.15.0 or higher, to "
 "use this type of snippet."
 msgstr ""
-"Lai izmantotu šādu fragmenta tipu, „Kate“ ir jākompilē ar „KTExtEditor“  "
+"Lai izmantotu šādu fragmenta tipu, „Kate“ ir jākompilē ar „KTExtEditor“ "
 "6.15.0 versiju vai augstāku."
 
 #: snippetrepository.cpp:45
@@ -260,7 +261,8 @@ msgid ""
 "personal data directory."
 msgstr ""
 "Jūs rediģējāt fragmentu krātuves datni, kas neatrodas jūsu personīgajā mapē, "
-"tāpēc oriģinālās datnes kopija ir izveidota jūsu personīgās informācijas mapē"
+"tāpēc oriģinālās datnes kopija ir izveidota jūsu personīgās informācijas "
+"mapē."
 
 #: snippetrepository.cpp:238
 #, kde-format
@@ -289,8 +291,7 @@ msgid ""
 "Repository is disabled, the contained snippets will not be shown during code-"
 "completion."
 msgstr ""
-"Krātuve ir izslēgta, fragmenti, kas tajā atrodas, neparādīsies koda "
-"pabeigšanas uzvednē."
+"Krātuve ir izslēgta — tajā esošie fragmenti netiks rādīti koda pabeigšanā."
 
 #: snippetrepository.cpp:363
 #, kde-format
@@ -330,7 +331,7 @@ msgstr "Rediģēt fragmentu"
 #: snippetview.cpp:115
 #, kde-format
 msgid "Remove Snippet"
-msgstr "Izņemt fragmentu"
+msgstr "Noņemt fragmentu"
 
 #: snippetview.cpp:121
 #, kde-format

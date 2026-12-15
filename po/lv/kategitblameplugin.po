@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kate package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-14 00:51+0000\n"
-"PO-Revision-Date: 2024-10-10 15:08+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -21,7 +22,7 @@ msgstr ""
 #: kategitblameplugin.cpp:89
 #, kde-format
 msgid "Not Committed Yet"
-msgstr "Vēl nav iesūtīts"
+msgstr "Vēl nav iesniegts"
 
 #: kategitblameplugin.cpp:98
 #, kde-format
@@ -53,7 +54,7 @@ msgstr "Pārslēgt „Git Blame“ informāciju"
 #: kategitblameplugin.cpp:405
 #, kde-format
 msgid "Git blame, show commit failed."
-msgstr "„Git blame“, iesūtījuma parādīšana neizdevās."
+msgstr "„Git blame“: neizdevās parādīt iesniegumu."
 
 #. i18n: ectx: Menu (tools)
 #: ui.rc:6

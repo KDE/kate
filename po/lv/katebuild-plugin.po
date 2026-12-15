@@ -4,13 +4,14 @@
 # Einars Sprugis <einars8@gmail.com>, 2011, 2012.
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-14 00:51+0000\n"
-"PO-Revision-Date: 2025-11-07 18:22+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -84,7 +85,7 @@ msgstr "Pievienot diagnostikai kļūdas un brīdinājumus"
 #: buildconfigwidget.ui:57
 #, kde-format
 msgid "Automatically switch to output pane on executing the selected target"
-msgstr "Automātiski pārslēgt izvades paneli uz atlasītā mērķa izpildi"
+msgstr "Izpildot atlasīto mērķi, automātiski pārslēgties uz izvades paneli"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, u_showProgressCB)
 #: buildconfigwidget.ui:77
@@ -117,12 +118,12 @@ msgstr "Būvēt"
 #: plugin_katebuild.cpp:276
 #, kde-format
 msgid "Select Target..."
-msgstr "Atlasiet mērķi..."
+msgstr "Atlasīt mērķi…"
 
 #: plugin_katebuild.cpp:281
 #, kde-format
 msgid "Build Selected Target"
-msgstr "Būvēta atlasīto mērķi"
+msgstr "Būvēt atlasīto mērķi"
 
 #: plugin_katebuild.cpp:286
 #, kde-format
@@ -137,7 +138,7 @@ msgstr "Kompilēt pašreizējo datni"
 #: plugin_katebuild.cpp:292
 #, kde-format
 msgid "Try to compile the current file by searching a compile_commands.json"
-msgstr "Mēģināt kompilēt pašreizējo datni meklējot „compile_commands.json“"
+msgstr "Mēģināt kompilēt pašreizējo datni, meklējot „compile_commands.json“"
 
 #: plugin_katebuild.cpp:297
 #, kde-format
@@ -203,7 +204,7 @@ msgid ""
 "The configured working directory <b>%1</b> for the targetset <b>%2</b> does "
 "not exist.<br><br>Create the directory?"
 msgstr ""
-"Konfigurētā darba datne <b>%1</b> mērķim <b>%2</b> nepastāv.<br><br>Vai "
+"Konfigurētā darba mape <b>%1</b> mērķu kopai <b>%2</b> nepastāv.<br><br>Vai "
 "izveidot mapi?"
 
 #: plugin_katebuild.cpp:855
@@ -262,7 +263,7 @@ msgstr ""
 #, kde-format
 msgid "Cannot make project substitution (%B). No open project!"
 msgstr ""
-"Nevavri izveidor projekta aizvietojumu (%B). Nav atvērts neviens projekts!"
+"Nevar izveidot projekta aizvietojumu (%B). Nav atvērts neviens projekts!"
 
 #: plugin_katebuild.cpp:1066
 #, kde-format
@@ -300,7 +301,7 @@ msgstr ""
 #: plugin_katebuild.cpp:1281
 #, kde-format
 msgid "Could not run CMake (%2) for build directory %1 !"
-msgstr "Neizdevās palaist „CMake“ (%2) būvēšanas mapei „%1“ !"
+msgstr "Neizdevās palaist „CMake“ (%2) būvēšanas mapei „%1“!"
 
 #: plugin_katebuild.cpp:1290
 #, kde-format
@@ -385,7 +386,7 @@ msgstr "Būvēšana pabeigta bez problēmām."
 #, kde-format
 msgid "Build <b>%1: %2 canceled</b>. %3 error(s), %4 warning(s), %5 note(s)"
 msgstr ""
-"Būvēšana <b>%1 : %2 ir atcelta</b>. %3 kļūda(-as), %4 brīdinājums(-i), %5 "
+"Būvēšana <b>%1: %2 ir atcelta</b>. %3 kļūda(-as), %4 brīdinājums(-i), %5 "
 "piezīme(-es)"
 
 #: plugin_katebuild.cpp:1831
@@ -464,12 +465,12 @@ msgstr ""
 "„%d“ pašreizējās datnes mapei\n"
 "„%n“ pašreizējās datnes nosaukumam bez sufiksa\n"
 "„%B“ pašreizējā projekta pamata mapei\n"
-"„%w“ mērķā vietas darba mapei"
+"„%w“ mērķa darba mapei"
 
 #: TargetModel.cpp:315 TargetModel.cpp:327 targets.cpp:254
 #, kde-format
 msgid "Target Set"
-msgstr "Mērķis ir norādīts"
+msgstr "Mērķu kopa"
 
 #: TargetModel.cpp:566
 #, kde-format
@@ -484,7 +485,7 @@ msgstr "Sesija"
 #: TargetModel.cpp:678
 #, kde-format
 msgid "Command/Target-set Name"
-msgstr "Norādītās komandas/mērķa nosaukums"
+msgstr "Komandas/mērķu kopas nosaukums"
 
 #: TargetModel.cpp:681
 #, kde-format
@@ -506,12 +507,12 @@ msgstr ""
 #: targets.cpp:32
 #, kde-format
 msgid "Create new set of targets"
-msgstr "Izvaidot jaunus mērķu kopu"
+msgstr "Izveidot jaunu mērķu kopu"
 
 #: targets.cpp:36
 #, kde-format
 msgid "Clone command or target set"
-msgstr "Klonēt komandu vai iestatīto mērķi"
+msgstr "Klonēt komandu vai mērķu kopu"
 
 #: targets.cpp:40
 #, kde-format
@@ -551,7 +552,7 @@ msgstr "Kopēt"
 #: targets.cpp:207
 #, kde-format
 msgid "Cut"
-msgstr "Griezt"
+msgstr "Izgriezt"
 
 #: targets.cpp:211
 #, kde-format

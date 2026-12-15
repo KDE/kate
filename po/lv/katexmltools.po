@@ -4,13 +4,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: katexmltools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-01-15 00:46+0000\n"
-"PO-Revision-Date: 2024-10-09 16:29+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -51,8 +52,8 @@ msgid ""
 "The current file has been identified as a document of type \"%1\". The meta "
 "DTD for this document type will now be loaded."
 msgstr ""
-"Pašreizējā datne ir identificēta kā dokuments ar tipu „%1“. Ielādēs šī "
-"dokumenta tipu meta DTD."
+"Pašreizējā datne ir identificēta kā dokuments ar tipu „%1“. Tagad tiks "
+"ielādēta šī dokumenta tipa meta DTD."
 
 #: plugin_katexmltools.cpp:450
 #, kde-format
@@ -100,15 +101,17 @@ msgid ""
 "Enter XML tag name and attributes (\"<\", \">\" and closing tag will be "
 "supplied):"
 msgstr ""
-"Ievadiet XML birkas nosaukumu un atribūtus (\"<\", \">\" un programma "
-"izveidos aizverošo birku):"
+"Ievadiet XML birkas nosaukumu un atribūtus („<“, „>“ un aizverošā birka tiks "
+"pievienoti automātiski):"
 
 #: pseudo_dtd.cpp:43
 #, kde-format
 msgid ""
 "The file '%1' could not be parsed. Please check that the file is well-formed "
 "XML."
-msgstr "Neizdevās parsēt datni „%1“. Pārliecinieties, ka tā ir laba XML datne."
+msgstr ""
+"Neizdevās parsēt datni „%1“. Pārliecinieties, ka tā ir pareizi veidota XML "
+"datne."
 
 #: pseudo_dtd.cpp:52
 #, kde-format
@@ -119,8 +122,7 @@ msgid ""
 "You can produce such files with dtdparse. See the Kate Plugin documentation "
 "for more information."
 msgstr ""
-"Datnei „%1“ ir negaidīts formāts. Pārliecinieties, ka tā atbilst vienam no "
-"šiem tipiem:\n"
+"Datnei „%1“ ir negaidīts formāts. Pārliecinieties, ka tā ir šāda tipa:\n"
 "-//Norman Walsh//DTD DTDParse V2.0//EN\n"
 "Šādas datnes var izveidot ar „dtdparse“. Vairāk informācijas lasiet „Kate“ "
 "spraudņa dokumentācijā."

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: katesearch\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:16+0000\n"
-"PO-Revision-Date: 2026-03-08 21:44+0100\n"
+"PO-Revision-Date: 2026-12-12 22:45+0100\n"
 "Last-Translator: Alexander Becker <alex-at-kde-l10n-de@freenet.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: KateSearchCommand.cpp:88
 #, kde-format
@@ -267,9 +267,9 @@ msgid ""
 "<html><head/><body><p>Enable regular expressions. Find help for regex syntax "
 "by using the buttons in the search and replace text fields.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Reguläre Ausdrücke aktivieren. Hilfe zur Syntax "
-"vonerhalten Sie mit den Knöpfen in den Textfeldern Suchen und Ersetzen.</p></"
-"body></html>"
+"<html><head/><body><p>Reguläre Ausdrücke aktivieren. Hilfe zur Syntax von "
+"regulären Ausdrücken erhalten Sie über die Knöpfe in den Textfeldern "
+"„Suchen“ und „Ersetzen“.</p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, expandResults)
 #: search.ui:163

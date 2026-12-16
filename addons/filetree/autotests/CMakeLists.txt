@@ -29,3 +29,9 @@ endif()
 
 add_test(NAME kateapp-filetree_model_test COMMAND filetree_model_test ${OFFSCREEN_QPA})
 ecm_mark_as_test(filetree_model_test)
+
+kate_add_app_test(FileTreePluginTest
+  SOURCES FileTreePluginTest.cpp
+  PLUGINS katefiletreeplugin
+  LIBRARIES KF6::ConfigCore KF6::TextEditor
+)

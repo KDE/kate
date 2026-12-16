@@ -6,6 +6,8 @@
 
 #pragma once
 
+#include <optional>
+
 #include <QTimer>
 
 #include <KTextEditor/Document>
@@ -117,6 +119,7 @@ private:
     QTimer m_documentsCreatedTimer;
     QTimer m_proxyInvalidateTimer;
     QList<KTextEditor::Document *> m_documentsCreated;
+    std::optional<QStringList> m_preFilterExpanded;
 
 private:
     void showToolView();

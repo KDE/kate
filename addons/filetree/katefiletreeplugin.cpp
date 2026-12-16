@@ -11,6 +11,7 @@
 #include "katefiletreeconfigpage.h"
 #include "katefiletreemodel.h"
 #include "katefiletreeproxymodel.h"
+#include "katefiletreeviewstateserializer.h"
 #include <kateapp.h>
 
 #include <ktexteditor/application.h>
@@ -182,9 +183,35 @@ KateFileTreePluginView::KateFileTreePluginView(KTextEditor::MainWindow *mainWind
     m_filter->setClearButtonEnabled(true);
     m_filter->setProperty("_breeze_borders_sides", QVariant::fromValue(QFlags{Qt::TopEdge}));
     connect(m_filter, &QLineEdit::textChanged, this, [this](const QString &text) {
-        m_proxyModel->setFilterRegularExpression(QRegularExpression(text, QRegularExpression::CaseInsensitiveOption));
         if (!text.isEmpty()) {
-            QTimer::singleShot(100, m_fileTree, &QTreeView::expandAll);
+            if (!m_preFilterExpanded.has_value()) {
+                if (!m_documentModel->listMode()) {
+                    KateFileTreeViewStateSerializer saver;
+                    saver.setView(m_fileTree);
+                    m_preFilterExpanded = saver.expansionKeys();
+                } else {
+                    m_preFilterExpanded = QStringList{};
+                }
+            }
+            m_proxyModel->setFilterRegularExpression(QRegularExpression(text, QRegularExpression::CaseInsensitiveOption));
+            QTimer::singleShot(100, this, [this]() {
+                if (!m_filter->text().isEmpty()) {
+                    m_fileTree->expandAll();
+                }
+            });
+        } else {
+            m_proxyModel->setFilterRegularExpression(QRegularExpression());
+            if (m_preFilterExpanded.has_value()) {
+                if (!m_documentModel->listMode()) {
+                    m_fileTree->collapseAll();
+                    if (!m_preFilterExpanded->isEmpty()) {
+                        KateFileTreeViewStateSerializer serializer;
+                        serializer.setView(m_fileTree);
+                        serializer.restoreExpanded(*m_preFilterExpanded);
+                    }
+                }
+                m_preFilterExpanded.reset();
+            }
         }
     });
 
@@ -195,7 +222,8 @@ KateFileTreePluginView::KateFileTreePluginView(KTextEditor::MainWindow *mainWind
     connect(KTextEditor::Editor::instance()->application(), &KTextEditor::Application::documentCreated, this, &KateFileTreePluginView::documentOpened);
     connect(KTextEditor::Editor::instance()->application(), &KTextEditor::Application::documentWillBeDeleted, this, &KateFileTreePluginView::documentClosed);
 
-    // delayed update for new documents to be more efficient if multiple ones are created at once
+    // delayed update for new documents to be more efficient if multiple ones are
+    // created at once
     m_documentsCreatedTimer.setSingleShot(true);
     m_documentsCreatedTimer.setInterval(0);
     connect(&m_documentsCreatedTimer, &QTimer::timeout, this, &KateFileTreePluginView::slotDocumentsCreated);
@@ -423,17 +451,12 @@ void KateFileTreePluginView::setHasLocalPrefs(bool h)
 {
     m_hasLocalPrefs = h;
 }
-
 void KateFileTreePluginView::readSessionConfig(const KConfigGroup &g)
 {
-    if (g.exists()) {
-        m_hasLocalPrefs = true;
-    } else {
-        m_hasLocalPrefs = false;
-    }
+    m_hasLocalPrefs = g.hasKey("listMode") || g.hasKey("sortRole");
 
     // we chain to the global settings by using them as the defaults
-    //  here in the session view config loading.
+    // here in the session view config loading.
     const KateFileTreePluginSettings &defaults = m_plug->settings();
 
     bool listMode = g.readEntry("listMode", defaults.listMode());
@@ -443,6 +466,22 @@ void KateFileTreePluginView::readSessionConfig(const KConfigGroup &g)
     int sortRole = g.readEntry("sortRole", defaults.sortRole());
     m_proxyModel->setSortRole(sortRole);
     m_fileTree->setDragDropMode(sortRole == CustomSorting ? QAbstractItemView::InternalMove : QAbstractItemView::DragOnly);
+
+    m_preFilterExpanded.reset();
+    if (!listMode && g.hasKey("expanded")) {
+        if (!m_documentsCreated.isEmpty()) {
+            m_documentsCreatedTimer.stop();
+            slotDocumentsCreated();
+        }
+
+        m_fileTree->collapseAll();
+        const QStringList expanded = g.readEntry("expanded", QStringList());
+        if (!expanded.isEmpty()) {
+            KateFileTreeViewStateSerializer serializer;
+            serializer.setView(m_fileTree);
+            serializer.restoreExpanded(expanded);
+        }
+    }
 }
 
 void KateFileTreePluginView::writeSessionConfig(KConfigGroup &g)
@@ -454,8 +493,17 @@ void KateFileTreePluginView::writeSessionConfig(KConfigGroup &g)
         g.deleteEntry("listMode");
         g.deleteEntry("sortRole");
     }
-}
 
+    if (!m_documentModel->listMode()) {
+        if (m_preFilterExpanded.has_value()) {
+            g.writeEntry("expanded", *m_preFilterExpanded);
+        } else {
+            KateFileTreeViewStateSerializer serializer;
+            serializer.setView(m_fileTree);
+            g.writeEntry("expanded", serializer.expansionKeys());
+        }
+    }
+}
 void KateFileTreePluginView::slotDocumentsCreated()
 {
     // handle potential multiple new documents

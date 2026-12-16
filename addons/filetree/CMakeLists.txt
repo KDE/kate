@@ -9,6 +9,8 @@ target_link_libraries(
     KF6::I18n
     KF6::TextEditor
     KF6::GuiAddons
+    KF6::WidgetsAddons
+
 )
 
 target_sources(
@@ -20,6 +22,7 @@ target_sources(
     katefiletreeplugin.cpp
     katefiletreepluginsettings.cpp
     katefiletreeproxymodel.cpp
+    katefiletreeviewstateserializer.cpp
     plugin.qrc
 )
 

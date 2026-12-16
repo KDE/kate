@@ -820,6 +820,7 @@ void GitWidget::commitChanges(const QString &msg, const QString &desc, bool sign
     }
 
     auto git = gitp(args);
+    git->setProcessChannelMode(QProcess::MergedChannels);
 
     connect(git, &QProcess::finished, this, [this, git](int exitCode, QProcess::ExitStatus es) {
         if (es != QProcess::NormalExit || exitCode != 0) {

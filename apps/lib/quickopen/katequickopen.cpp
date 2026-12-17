@@ -209,7 +209,10 @@ public:
         }
 
         QTextCharFormat fmt;
-        fmt.setForeground(options.palette.link().color());
+        const bool selected = options.state.testFlag(QStyle::State_Selected);
+        if (!selected) {
+            fmt.setForeground(options.palette.link());
+        }
         fmt.setFontWeight(QFont::Bold);
 
         const int nameLen = name.length();
@@ -237,7 +240,9 @@ public:
         }
 
         QTextCharFormat gray;
-        gray.setForeground(Qt::gray);
+        if (!selected) {
+            gray.setForeground(Qt::gray);
+        }
         gray.setFontPointSize(options.font.pointSize() - 1);
         formats.append({.start = nameLen + space, .length = static_cast<int>(path.length()), .format = gray});
         if (!pathFormats.isEmpty()) {
@@ -252,7 +257,10 @@ public:
         // space for icon
         painter->translate(25, 0);
 
-        // draw text
+        // The delegate paints its own text after the style draws the selection.
+        if (selected) {
+            painter->setPen(options.palette.highlightedText().color());
+        }
         Utils::paintItemViewText(painter, QString(name + QStringLiteral(" ") + path), options, formats);
 
         painter->restore();

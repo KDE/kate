@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:19+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2026-01-25 14:00+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -21,7 +21,7 @@ msgstr ""
 "X-Generator: Lokalize 25.12.1\n"
 
 #: katefiletree.cpp:301 katefiletreeconfigpage.cpp:154
-#: katefiletreeplugin.cpp:138 katefiletreeplugin.cpp:145
+#: katefiletreeplugin.cpp:139 katefiletreeplugin.cpp:146
 #, kde-format
 msgid "Documents"
 msgstr "Dokumentuak"
@@ -403,42 +403,42 @@ msgid ""
 "<p><b>%1</b></p><p>The document has been modified by another application.</p>"
 msgstr "<p><b>%1</b></p><p>Dokumentua beste aplikazio batek aldatu du.</p>"
 
-#: katefiletreeplugin.cpp:181
+#: katefiletreeplugin.cpp:182
 #, kde-format
 msgid "Filter…"
 msgstr "...iragazi"
 
-#: katefiletreeplugin.cpp:253
+#: katefiletreeplugin.cpp:281
 #, kde-format
 msgid "Previous Document"
 msgstr "Aurreko dokumentua"
 
-#: katefiletreeplugin.cpp:259
+#: katefiletreeplugin.cpp:287
 #, kde-format
 msgid "Next Document"
 msgstr "Hurrengo dokumentua"
 
-#: katefiletreeplugin.cpp:265
+#: katefiletreeplugin.cpp:293
 #, kde-format
 msgid "&Show Active Document"
 msgstr "Erakut&si dokumentu aktiboa"
 
-#: katefiletreeplugin.cpp:271
+#: katefiletreeplugin.cpp:299
 #, kde-format
 msgid "Save"
 msgstr "Gorde"
 
-#: katefiletreeplugin.cpp:272
+#: katefiletreeplugin.cpp:300
 #, kde-format
 msgid "Save the current document"
 msgstr "Gorde uneko dokumentua"
 
-#: katefiletreeplugin.cpp:277
+#: katefiletreeplugin.cpp:305
 #, kde-format
 msgid "Save As"
 msgstr "Gorde honela"
 
-#: katefiletreeplugin.cpp:278
+#: katefiletreeplugin.cpp:306
 #, kde-format
 msgid "Save the current document under a new name"
 msgstr "Gorde uneko dokumentua beste izen batekin"

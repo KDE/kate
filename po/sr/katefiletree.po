@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katefiletree\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:19+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -23,7 +23,7 @@ msgstr ""
 "X-Environment: kde\n"
 
 #: katefiletree.cpp:301 katefiletreeconfigpage.cpp:154
-#: katefiletreeplugin.cpp:138 katefiletreeplugin.cpp:145
+#: katefiletreeplugin.cpp:139 katefiletreeplugin.cpp:146
 #, kde-format
 msgid "Documents"
 msgstr "Документи|/|$[својства аку 'Документе']"
@@ -419,42 +419,42 @@ msgid ""
 "<p><b>%1</b></p><p>The document has been modified by another application.</p>"
 msgstr "<p><b>%1</b></p><p>Неки други програм је изменио документ.</p>"
 
-#: katefiletreeplugin.cpp:181
+#: katefiletreeplugin.cpp:182
 #, kde-format
 msgid "Filter…"
 msgstr "Филтер…"
 
-#: katefiletreeplugin.cpp:253
+#: katefiletreeplugin.cpp:281
 #, kde-format
 msgid "Previous Document"
 msgstr "Претходни документ"
 
-#: katefiletreeplugin.cpp:259
+#: katefiletreeplugin.cpp:287
 #, kde-format
 msgid "Next Document"
 msgstr "Следећи документ"
 
-#: katefiletreeplugin.cpp:265
+#: katefiletreeplugin.cpp:293
 #, kde-format
 msgid "&Show Active Document"
 msgstr "Прикажи &активни документ"
 
-#: katefiletreeplugin.cpp:271
+#: katefiletreeplugin.cpp:299
 #, kde-format
 msgid "Save"
 msgstr "Сачувај"
 
-#: katefiletreeplugin.cpp:272
+#: katefiletreeplugin.cpp:300
 #, kde-format
 msgid "Save the current document"
 msgstr "Сачувај текући документ"
 
-#: katefiletreeplugin.cpp:277
+#: katefiletreeplugin.cpp:305
 #, kde-format
 msgid "Save As"
 msgstr "Сачувај као"
 
-#: katefiletreeplugin.cpp:278
+#: katefiletreeplugin.cpp:306
 #, kde-format
 msgid "Save the current document under a new name"
 msgstr "Сачувај текући документ под новим именом"

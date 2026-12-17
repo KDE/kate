@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:19+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2024-02-15 22:13+0100\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "X-Generator: Lokalize 23.08.4\n"
 
 #: katefiletree.cpp:301 katefiletreeconfigpage.cpp:154
-#: katefiletreeplugin.cpp:138 katefiletreeplugin.cpp:145
+#: katefiletreeplugin.cpp:139 katefiletreeplugin.cpp:146
 #, kde-format
 msgid "Documents"
 msgstr "Dokumentumok"
@@ -408,43 +408,43 @@ msgid ""
 msgstr ""
 "<p><b>%1</b></p><p>A dokumentumot egy másik alkalmazás módosította.</p>"
 
-#: katefiletreeplugin.cpp:181
+#: katefiletreeplugin.cpp:182
 #, fuzzy, kde-format
 #| msgid "&Other..."
 msgid "Filter…"
 msgstr "&Egyéb…"
 
-#: katefiletreeplugin.cpp:253
+#: katefiletreeplugin.cpp:281
 #, kde-format
 msgid "Previous Document"
 msgstr "Előző dokumentum"
 
-#: katefiletreeplugin.cpp:259
+#: katefiletreeplugin.cpp:287
 #, kde-format
 msgid "Next Document"
 msgstr "Következő dokumentum"
 
-#: katefiletreeplugin.cpp:265
+#: katefiletreeplugin.cpp:293
 #, kde-format
 msgid "&Show Active Document"
 msgstr "Aktív dokumentum megjeleníté&se"
 
-#: katefiletreeplugin.cpp:271
+#: katefiletreeplugin.cpp:299
 #, kde-format
 msgid "Save"
 msgstr "Mentés"
 
-#: katefiletreeplugin.cpp:272
+#: katefiletreeplugin.cpp:300
 #, kde-format
 msgid "Save the current document"
 msgstr "A jelenlegi dokumentum mentése"
 
-#: katefiletreeplugin.cpp:277
+#: katefiletreeplugin.cpp:305
 #, kde-format
 msgid "Save As"
 msgstr "Mentés másként"
 
-#: katefiletreeplugin.cpp:278
+#: katefiletreeplugin.cpp:306
 #, kde-format
 msgid "Save the current document under a new name"
 msgstr "A jelenlegi dokumentum mentése új néven"

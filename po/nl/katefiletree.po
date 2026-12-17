@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:19+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2026-12-05 15:09+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -18,7 +18,7 @@ msgstr ""
 "X-Generator: Lokalize 26.04.1\n"
 
 #: katefiletree.cpp:301 katefiletreeconfigpage.cpp:154
-#: katefiletreeplugin.cpp:138 katefiletreeplugin.cpp:145
+#: katefiletreeplugin.cpp:139 katefiletreeplugin.cpp:146
 #, kde-format
 msgid "Documents"
 msgstr "Documenten"
@@ -400,42 +400,42 @@ msgid ""
 msgstr ""
 "<p><b>%1</b></p><p>Het document is door een andere toepassing gewijzigd.</p>"
 
-#: katefiletreeplugin.cpp:181
+#: katefiletreeplugin.cpp:182
 #, kde-format
 msgid "Filter…"
 msgstr "Filter…"
 
-#: katefiletreeplugin.cpp:253
+#: katefiletreeplugin.cpp:281
 #, kde-format
 msgid "Previous Document"
 msgstr "Vorig document"
 
-#: katefiletreeplugin.cpp:259
+#: katefiletreeplugin.cpp:287
 #, kde-format
 msgid "Next Document"
 msgstr "Volgend document"
 
-#: katefiletreeplugin.cpp:265
+#: katefiletreeplugin.cpp:293
 #, kde-format
 msgid "&Show Active Document"
 msgstr "Actieve document &tonen"
 
-#: katefiletreeplugin.cpp:271
+#: katefiletreeplugin.cpp:299
 #, kde-format
 msgid "Save"
 msgstr "Opslaan"
 
-#: katefiletreeplugin.cpp:272
+#: katefiletreeplugin.cpp:300
 #, kde-format
 msgid "Save the current document"
 msgstr "Het huidige document opslaan"
 
-#: katefiletreeplugin.cpp:277
+#: katefiletreeplugin.cpp:305
 #, kde-format
 msgid "Save As"
 msgstr "Opslaan als"
 
-#: katefiletreeplugin.cpp:278
+#: katefiletreeplugin.cpp:306
 #, kde-format
 msgid "Save the current document under a new name"
 msgstr "Het huidige document opslaan onder een nieuwe naam"

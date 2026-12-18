@@ -39,6 +39,7 @@
 #include <QMenu>
 #include <QPainter>
 #include <QPushButton>
+#include <QSortFilterProxyModel>
 #include <QStyledItemDelegate>
 #include <QToolButton>
 #include <QTreeView>

@@ -75,6 +75,7 @@
 #include <KX11Extras>
 #endif
 
+#include <QAction>
 #include <QActionGroup>
 #include <QApplication>
 #include <QDir>
@@ -89,6 +90,7 @@
 #include <QMenuBar>
 #include <QMimeData>
 #include <QMimeDatabase>
+#include <QPointer>
 #include <QScreen>
 #include <QStackedWidget>
 #include <QTimer>

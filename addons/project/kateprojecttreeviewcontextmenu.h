@@ -7,12 +7,13 @@
 
 #pragma once
 
-#include <katecontextmenu.h>
-
-#include <QPoint>
-#include <QString>
-
+namespace KateContextMenu
+{
+struct MenuDescription;
+}
 class QModelIndex;
+class QPoint;
+class QString;
 class KateProjectViewTree;
 
 class KateProjectTreeViewContextMenu

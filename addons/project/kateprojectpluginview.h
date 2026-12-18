@@ -7,16 +7,26 @@
 
 #pragma once
 
+#include <QMap>
+#include <QObject>
 #include <QPointer>
-#include <QToolButton>
+#include <QSet>
+#include <QString>
 
-#include <KTextEditor/View>
 #include <KXMLGUIClient>
 
 #include "git/gitforgelink.h"
 
 #include <memory>
 
+namespace KTextEditor
+{
+class Document;
+class MainWindow;
+class View;
+}
+class QEvent;
+class QToolButton;
 class QAction;
 class QDir;
 class QMenu;

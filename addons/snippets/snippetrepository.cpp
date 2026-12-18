@@ -12,6 +12,7 @@
 
 #include "snippet.h"
 
+#include <KConfigGroup>
 #include <QAction>
 #include <QApplication>
 #include <QDir>

@@ -6,16 +6,24 @@
 //  SPDX-License-Identifier: LGPL-2.0-only
 
 #include "targets.h"
+#include "TargetHtmlDelegate.h"
 #include <KLocalizedString>
 #include <QApplication>
 #include <QClipboard>
+#include <QComboBox>
 #include <QDir>
 #include <QEvent>
+#include <QHBoxLayout>
 #include <QHeaderView>
 #include <QIcon>
 #include <QKeyEvent>
+#include <QLabel>
+#include <QLineEdit>
 #include <QMenu>
 #include <QTimer>
+#include <QToolButton>
+#include <QTreeView>
+#include <QVBoxLayout>
 
 using namespace Qt::Literals::StringLiterals;
 

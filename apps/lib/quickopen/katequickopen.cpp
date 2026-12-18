@@ -7,6 +7,7 @@
 
 #include "katequickopen.h"
 #include "katemainwindow.h"
+#include "katequickopenlineedit.h"
 #include "katequickopenmodel.h"
 #include "quickdialog.h"
 

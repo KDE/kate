@@ -29,10 +29,13 @@
 #include <KToolBar>
 #include <KUrlNavigator>
 
+#include "katefilebrowseropenwithmenu.h"
+#include <KTextEditor/MainWindow>
 #include <QAbstractItemView>
 #include <QAction>
 #include <QDir>
 #include <QLineEdit>
+#include <QMenu>
 #include <QStyle>
 #include <QVBoxLayout>
 

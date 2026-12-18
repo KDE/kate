@@ -8,11 +8,16 @@
 #include <QPointer>
 #include <QProcess>
 
-#include <KTextEditor/Document>
+#include <KTextEditor/Cursor>
 
 #include <ktexteditor_utils.h>
 
 class QTemporaryFile;
+
+namespace KTextEditor
+{
+class Document;
+}
 
 struct Formatter {
     QString name;

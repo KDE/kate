@@ -7,6 +7,8 @@
 
 #include "katequickopenmodel.h"
 
+#include <QUrl>
+
 #include "kateapp.h"
 #include "katemainwindow.h"
 

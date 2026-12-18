@@ -4,7 +4,6 @@
 #pragma once
 
 #include <QDir>
-#include <QMap>
 #include <QObject>
 #include <QString>
 

@@ -37,6 +37,7 @@
 #include <KTextEditor/Document>
 #include <KTextEditor/Editor>
 #include <KTextEditor/MainWindow>
+#include <KTextEditor/Range>
 #include <KTextEditor/View>
 #include <ktexteditor/cursor.h>
 

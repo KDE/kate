@@ -11,7 +11,6 @@
 
 #include <KTextEditor/Document>
 
-#include <QIcon>
 #include <QStandardItem>
 
 /**

@@ -12,6 +12,7 @@
 #include <KTextEditor/MainWindow>
 #include <KTextEditor/TextHintInterface>
 #include <KTextEditor/View>
+#include <QPointer>
 
 KateTextHintProvider::KateTextHintProvider(KTextEditor::MainWindow *mainWindow, QObject *parent)
     : QObject(parent)

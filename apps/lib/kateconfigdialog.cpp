@@ -30,7 +30,13 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <KSharedConfig>
+#include <KTextEditor/ConfigPage>
+#include <KTextEditor/Editor>
+#include <KTextEditor/Plugin>
 #include <KTextEditor/View>
+#ifdef WITH_KUSERFEEDBACK
+#include <KUserFeedback/FeedbackConfigWidget>
+#endif
 #include <KXMLGUIFactory>
 
 #include <QCheckBox>

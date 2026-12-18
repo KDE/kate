@@ -7,6 +7,7 @@
 
 #include "katetabbar.h"
 #include "kateapp.h"
+#include "kateviewspace.h"
 #include "ktexteditor_utils.h"
 #include "tabmimedata.h"
 

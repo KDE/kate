@@ -10,9 +10,9 @@
 
 #pragma once
 
-#include <KConfigGroup>
 #include <QStandardItemModel>
 
+class KConfigGroup;
 class SnippetRepository;
 class KateSnippetGlobal;
 

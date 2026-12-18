@@ -17,10 +17,13 @@
 #include <KTextEditor/Plugin>
 #include <KTextEditor/SessionConfigInterface>
 
-#include "git/gitforgeurl.h"
 #include "kateprojectcompletion.h"
 #include "project_commands.h"
 
+namespace GitForge
+{
+struct HostMapping;
+}
 class KateProject;
 class QDir;
 

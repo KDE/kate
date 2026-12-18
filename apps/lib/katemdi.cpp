@@ -18,6 +18,7 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <KSharedConfig>
+#include <KTextEditor/Plugin>
 #include <KToggleAction>
 #include <KToolBar>
 #include <KWindowConfig>

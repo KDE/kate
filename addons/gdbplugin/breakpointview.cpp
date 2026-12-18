@@ -3,6 +3,7 @@
  *    SPDX-License-Identifier: LGPL-2.0-or-later
  */
 #include "breakpointview.h"
+#include <KTextEditor/Document>
 
 #include <KConfigGroup>
 #include <KLocalizedString>

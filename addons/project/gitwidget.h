@@ -6,12 +6,14 @@
 #pragma once
 
 #include <QPointer>
-#include <QProcess>
 #include <QTimer>
 #include <QWidget>
 
-#include "git/gitstatus.h"
-
+namespace GitUtils
+{
+struct GitParsedStatus;
+}
+class QProcess;
 class QTreeView;
 class QStringListModel;
 class GitStatusModel;

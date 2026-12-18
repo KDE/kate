@@ -4,7 +4,9 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 #include "quickdialog.h"
+
 #include "drawing_utils.h"
+#include <QSortFilterProxyModel>
 
 #include <QCoreApplication>
 #include <QGraphicsDropShadowEffect>

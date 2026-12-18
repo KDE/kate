@@ -16,6 +16,7 @@
 #include <QJsonDocument>
 #include <QRegularExpression>
 #include <QStringLiteral>
+#include <diagnostics/diagnostic_types.h>
 
 class Clippy : public KateProjectCodeAnalysisTool
 {

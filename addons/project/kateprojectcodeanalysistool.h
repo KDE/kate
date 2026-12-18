@@ -7,13 +7,10 @@
 
 #pragma once
 
-#include <KLocalizedString>
 #include <QObject>
-#include <QString>
 #include <QStringList>
 
-#include "diagnostics/diagnostic_types.h"
-
+struct FileDiagnostics;
 class KateProject;
 namespace KTextEditor
 {

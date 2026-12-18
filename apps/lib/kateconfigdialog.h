@@ -8,17 +8,26 @@
 
 #pragma once
 
+#include <QHash>
 #include <QPointer>
+#include <QSet>
+#include <QString>
 
-#include <KTextEditor/ConfigPage>
 #include <KTextEditor/Document>
-#include <KTextEditor/Editor>
-#include <KTextEditor/Plugin>
 
 #include <KPageDialog>
 
+namespace KTextEditor
+{
+class ConfigPage;
+class Plugin;
+}
+
 #ifdef WITH_KUSERFEEDBACK
-#include <KUserFeedback/FeedbackConfigWidget>
+namespace KUserFeedback
+{
+class FeedbackConfigWidget;
+}
 #endif
 
 class QCheckBox;

@@ -4,7 +4,6 @@
 #pragma once
 
 #include <QAbstractItemModel>
-#include <QVariant>
 
 struct AbstractData {
     // Mandatory implementation

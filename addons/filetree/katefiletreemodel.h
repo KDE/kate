@@ -9,7 +9,6 @@
 #include <unordered_map>
 
 #include <QAbstractItemModel>
-#include <QBrush>
 #include <QColor>
 
 #include <KTextEditor/Document>

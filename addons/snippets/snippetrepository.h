@@ -12,7 +12,6 @@
 
 #include <QObject>
 #include <QStandardItem>
-#include <QStringList>
 
 class QDir;
 

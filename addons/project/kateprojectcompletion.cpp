@@ -7,12 +7,14 @@
  */
 
 #include "kateprojectcompletion.h"
+#include "asyncjob.h"
 #include "kateproject.h"
 #include "kateprojectindex.h"
 #include "kateprojectplugin.h"
 
 #include <KLocalizedString>
 
+#include <KTextEditor/View>
 #include <QIcon>
 
 // get KTextEditor config if feasible

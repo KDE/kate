@@ -17,6 +17,7 @@
 #endif
 
 #include <KAboutData>
+#include <KConfig>
 #include <KConfigGui>
 #include <KCrash>
 #include <KIconTheme>

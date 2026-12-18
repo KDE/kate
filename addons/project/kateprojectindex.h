@@ -7,20 +7,16 @@
 
 #pragma once
 
-#include <KTextEditor/Document>
-#include <ktexteditor/view.h>
-
 #include <QStandardItemModel>
-#include <QStringList>
 #include <QTemporaryFile>
-#include <QThreadPool>
 
-#include "asyncjob.h"
+#include <QString>
 
-/**
- * ctags reading
- */
-#include "libreadtags/readtags.h"
+class QThreadPool;
+namespace Utils
+{
+class stop_source;
+}
 
 /**
  * Class representing the index of a project.

@@ -8,7 +8,8 @@
 #pragma once
 
 #include <QAbstractTableModel>
-#include <QUrl>
+#include <QHash>
+#include <QString>
 
 #include <vector>
 

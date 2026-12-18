@@ -7,10 +7,10 @@
 
 #include <QByteArray>
 #include <QByteArrayView>
-#include <QDateTime>
 #include <QHash>
-#include <QList>
 #include <QString>
+
+#include <vector>
 
 struct CommitInfo {
     QByteArrayView hash;

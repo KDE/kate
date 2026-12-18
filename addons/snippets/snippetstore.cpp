@@ -12,6 +12,7 @@
 
 #include "snippetrepository.h"
 
+#include <KConfigGroup>
 #include <QDir>
 #include <QStandardPaths>
 

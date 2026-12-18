@@ -7,14 +7,16 @@
 
 #pragma once
 
-#include <QKeyEvent>
-#include <QVBoxLayout>
-
 #include <kparts/readonlypart.h>
 
 #include <QPointer>
 #include <QWidget>
 
+class QAction;
+class QEvent;
+class QKeyEvent;
+class QShowEvent;
+class QVBoxLayout;
 class KateProjectPluginView;
 class KPluginFactory;
 

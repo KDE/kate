@@ -7,8 +7,10 @@
 #pragma once
 
 #include <QMimeData>
+#include <QString>
+#include <QUrl>
 
-#include "kateviewspace.h"
+#include "doc_or_widget.h"
 
 #include <optional>
 
@@ -16,6 +18,8 @@ namespace KTextEditor
 {
 class Document;
 }
+
+class KateViewSpace;
 
 class TabMimeData : public QMimeData
 {

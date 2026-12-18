@@ -14,6 +14,7 @@
 
 #include <QDir>
 #include <QRegularExpression>
+#include <diagnostics/diagnostic_types.h>
 
 class KateProjectCodeAnalysisToolClazy : public KateProjectCodeAnalysisTool
 {

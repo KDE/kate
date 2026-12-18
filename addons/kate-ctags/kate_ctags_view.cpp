@@ -20,8 +20,10 @@
  */
 
 #include "kate_ctags_view.h"
+#include "gotosymbolwidget.h"
 #include "kate_ctags_debug.h"
 #include "kate_ctags_plugin.h"
+#include <KActionMenu>
 
 #include "hostprocess.h"
 

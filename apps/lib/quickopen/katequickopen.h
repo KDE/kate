@@ -7,11 +7,12 @@
 
 #pragma once
 
-#include "katequickopenlineedit.h"
+#include <QFrame>
 
 #include <QPointer>
 
 class KateMainWindow;
+class QuickOpenLineEdit;
 
 class QModelIndex;
 class QStandardItemModel;

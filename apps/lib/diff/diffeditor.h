@@ -6,13 +6,18 @@
 
 #include "diffparams.h"
 #include "kateprivate_export.h"
-#include <KTextEditor/Range>
+
 #include <QPlainTextEdit>
 
 #include <KSyntaxHighlighting/FoldingRegion>
 #include <KSyntaxHighlighting/SyntaxHighlighter>
 
 #include <QTimeLine>
+
+namespace KTextEditor
+{
+class Range;
+}
 
 class DiffSyntaxHighlighter final : public KSyntaxHighlighting::SyntaxHighlighter
 {

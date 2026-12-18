@@ -10,18 +10,13 @@
 
 #pragma once
 
-#include <ktexteditor/mainwindow.h>
-
 #include <KDirOperator>
-#include <KFile>
-
-#include <QMenu>
+#include <QString>
 #include <QUrl>
 #include <QWidget>
 
-#include "katefilebrowseropenwithmenu.h"
-
 class KateBookmarkHandler;
+class KateFileBrowserOpenWithMenu;
 class KActionCollection;
 class KFileItem;
 class KHistoryComboBox;
@@ -31,6 +26,12 @@ class KUrlNavigator;
 
 class QAbstractItemView;
 class QAction;
+class QMenu;
+
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 /*
     The kate file selector presents a directory view, in which the default action is

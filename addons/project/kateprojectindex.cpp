@@ -6,11 +6,13 @@
  */
 
 #include "kateprojectindex.h"
+#include "libreadtags/readtags.h"
 
 #include <QCoreApplication>
 #include <QDir>
 #include <QProcess>
 #include <QStandardPaths>
+#include <QThreadPool>
 
 #include "asyncjob.h"
 #include "hostprocess.h"

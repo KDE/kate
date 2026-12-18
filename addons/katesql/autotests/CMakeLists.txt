@@ -29,6 +29,7 @@ ecm_mark_as_test(test_importdata)
 if(ENABLE_PCH)
   # plugin objects were compiled with katepch, MSVC needs its PCH object
   target_link_libraries(test_importdata PRIVATE katepch)
+  target_precompile_headers(test_importdata REUSE_FROM katepch_tests)
 endif()
 
 # ── Export data tests ─────────────────────────────────────────────────────────
@@ -62,6 +63,7 @@ ecm_mark_as_test(test_exportdata)
 if(ENABLE_PCH)
   # plugin objects were compiled with katepch, MSVC needs its PCH object
   target_link_libraries(test_exportdata PRIVATE katepch)
+  target_precompile_headers(test_exportdata REUSE_FROM katepch_tests)
 endif()
 
 # ── SQL manager tests ─────────────────────────────────────────────────────────
@@ -95,4 +97,5 @@ ecm_mark_as_test(test_sqlmanager)
 if(ENABLE_PCH)
   # plugin objects were compiled with katepch, MSVC needs its PCH object
   target_link_libraries(test_sqlmanager PRIVATE katepch)
+  target_precompile_headers(test_sqlmanager REUSE_FROM katepch_tests)
 endif()

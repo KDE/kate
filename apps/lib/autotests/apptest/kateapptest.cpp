@@ -22,7 +22,6 @@
 #include <QFileInfo>
 #include <QStandardPaths>
 #include <QTemporaryDir>
-#include <QTest>
 #include <QUrl>
 
 static void checkPluginsLoadedCorrectly(KateApp *app, const QStringList &plugins)

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-04 00:47+0000\n"
-"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -163,7 +163,7 @@ msgstr ""
 #: editsnippet.cpp:231
 #, kde-format
 msgid "Warning - Unsaved Changes"
-msgstr "Uzmanību — nesaglabātas izmaiņas"
+msgstr "Brīdinājums — nesaglabātas izmaiņas"
 
 #: editsnippet.cpp:233
 #, kde-format

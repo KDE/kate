@@ -24,7 +24,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-13 01:19+0000\n"
-"PO-Revision-Date: 2026-11-07 21:46+0200\n"
+"PO-Revision-Date: 2026-12-17 10:02+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -1406,26 +1406,24 @@ msgid ""
 msgstr "תצוגת כלי להצגת הקשר שמשויך למקום הסמן הנוכחי (עצות LSP, אבחונים)"
 
 #: lib/kateconfigdialog.cpp:442 lib/kateconfigdialog.cpp:444
-#, fuzzy, kde-format
-#| msgid "Context"
+#, kde-format
 msgid "Context Menus"
-msgstr "הקשר"
+msgstr "תפריטי הקשר"
 
 #: lib/kateconfigdialog.cpp:452
 #, kde-format
 msgid "Select which entries should be shown in the context menus:"
-msgstr ""
+msgstr "נא לבחור אילו רשומות תופענה בתפריטי ההקשר:"
 
 #: lib/kateconfigdialog.cpp:485
-#, fuzzy, kde-format
-#| msgid "&Edit"
+#, kde-format
 msgid "Editor"
-msgstr "&עריכה"
+msgstr "עורך"
 
 #: lib/kateconfigdialog.cpp:499
 #, kde-format
 msgid "Open a document to configure the entries of this menu."
-msgstr ""
+msgstr "יש לפתוח מסמך כדי להגדיר את רשומות התפריט הזה."
 
 #: lib/kateconfigdialog.cpp:547
 #, kde-format
@@ -2697,10 +2695,9 @@ msgid "Pin Document"
 msgstr "נעיצת מסמך"
 
 #: lib/kateviewspace.cpp:1351
-#, fuzzy, kde-format
-#| msgid "&Tabs"
+#, kde-format
 msgid "Tab"
-msgstr "&לשוניות"
+msgstr "לשונית"
 
 #: lib/kateviewspace.cpp:1357
 #, kde-format
@@ -2718,16 +2715,14 @@ msgid "Close All &Tabs"
 msgstr "לסגור את &כל הלשוניות"
 
 #: lib/kateviewspace.cpp:1360
-#, fuzzy, kde-format
-#| msgid "&Reopen Latest Closed Document(s)"
+#, kde-format
 msgid "Reopen Latest Closed Document"
-msgstr "פתיחת המסמכים האחרונים ש&נסגרו"
+msgstr "פתיחת המסמכים האחרונים שנסגרו מחדש"
 
 #: lib/kateviewspace.cpp:1361
-#, fuzzy, kde-format
-#| msgid "&Open"
+#, kde-format
 msgid "Open…"
-msgstr "&פתיחה"
+msgstr "פתיחה…"
 
 #: lib/kateviewspace.cpp:1362
 #, kde-format
@@ -2735,21 +2730,17 @@ msgid "D&etach Document"
 msgstr "&ניתוק המסמך"
 
 #: lib/kateviewspace.cpp:1364
-#, fuzzy, kde-format
-#| msgid "Copy Filename"
+#, kde-format
 msgid "Copy File Name"
 msgstr "העתקת שם הקובץ"
 
 #: lib/kateviewspace.cpp:1365
-#, fuzzy, kde-format
-#| msgid "&Open Containing Folder"
+#, kde-format
 msgid "Open Containing Folder"
 msgstr "פתיחת תיקייה מכילה"
 
 #: lib/kateviewspace.cpp:1367
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Rename..."
+#, kde-format
 msgid "Rename…"
 msgstr "שינוי שם…"
 
@@ -2769,10 +2760,9 @@ msgid "Compare with Active Document Using"
 msgstr "השוואה מול המסמך הפעיל בעזרת"
 
 #: lib/kateviewspace.cpp:1372
-#, fuzzy, kde-format
-#| msgid "Unpin Document"
+#, kde-format
 msgid "Pin/Unpin Document"
-msgstr "שחרור נעיצת מסמך"
+msgstr "(שחרור) נעיצת מסמך"
 
 #: lib/ktexteditor_utils.cpp:254
 #, kde-format
@@ -2858,11 +2848,10 @@ msgid "Manage Sessions"
 msgstr "ניהול הפעלות"
 
 #: lib/session/katesessionmanagedialog.cpp:48
-#, fuzzy, kde-format
-#| msgid "Filter Sessions"
+#, kde-format
 msgctxt "@info:placeholder %1 is a keyboard shortcut"
 msgid "Filter Sessions (%1)"
-msgstr "סינון הפעלות"
+msgstr "סינון הפעלות (%1)"
 
 #: lib/session/katesessionmanagedialog.cpp:78
 #, kde-format
@@ -2870,10 +2859,9 @@ msgid "Session Chooser"
 msgstr "בורר ההפעלות"
 
 #: lib/session/katesessionmanagedialog.cpp:161
-#, fuzzy, kde-format
-#| msgid "Restore"
+#, kde-format
 msgid "Re&store"
-msgstr "שחזור"
+msgstr "&שחזור"
 
 #: lib/session/katesessionmanagedialog.cpp:325
 #, kde-format
@@ -2907,32 +2895,27 @@ msgstr "&פתיחה"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_newButton)
 #: lib/session/katesessionmanagedialog.ui:94
-#, fuzzy, kde-format
-#| msgctxt "Menu entry Session->New Session"
-#| msgid "&New Session"
+#, kde-format
 msgid "&New Session"
 msgstr "ה&פעלה חדשה"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_templateButton)
 #: lib/session/katesessionmanagedialog.ui:104
-#, fuzzy, kde-format
-#| msgid "Open as Template"
+#, kde-format
 msgid "Open as &Template"
-msgstr "פתיחה כתבנית"
+msgstr "פתיחה כ&תבנית"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_dontAskCheckBox)
 #: lib/session/katesessionmanagedialog.ui:111
-#, fuzzy, kde-format
-#| msgid "Don't ask again"
+#, kde-format
 msgid "Don't &ask again"
-msgstr "לא לשאול שוב"
+msgstr "לא לשאול &שוב"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_copyButton)
 #: lib/session/katesessionmanagedialog.ui:131
-#, fuzzy, kde-format
-#| msgid "Duplicate..."
+#, kde-format
 msgid "D&uplicate..."
-msgstr "שכפול…"
+msgstr "ש&כפול…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_renameButton)
 #: lib/session/katesessionmanagedialog.ui:138
@@ -2942,10 +2925,9 @@ msgstr "&שינוי שם…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
 #: lib/session/katesessionmanagedialog.ui:158
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgid "&Delete"
-msgstr "מחיקה"
+msgstr "מ&חיקה"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_closeButton)
 #: lib/session/katesessionmanagedialog.ui:180

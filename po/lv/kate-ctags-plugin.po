@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-04-07 00:47+0000\n"
-"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -65,7 +65,7 @@ msgstr "etiķete"
 #: ctagskinds.cpp:26 ctagskinds.cpp:40 ctagskinds.cpp:86
 msgctxt "Tag Type"
 msgid "macro"
-msgstr "makross"
+msgstr "makro"
 
 #: ctagskinds.cpp:29 ctagskinds.cpp:31 ctagskinds.cpp:42 ctagskinds.cpp:64
 #: ctagskinds.cpp:84 ctagskinds.cpp:88 ctagskinds.cpp:92 ctagskinds.cpp:94

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 01:06+0000\n"
-"PO-Revision-Date: 2026-11-24 09:26+0200\n"
+"PO-Revision-Date: 2026-12-17 10:06+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -32,57 +32,57 @@ msgstr "kde-l10n-he@kde.org"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Selection"
-msgstr ""
+msgstr "העתקת הבחירה"
 
 #: acpchatmessagewidget.cpp:295
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Message Text"
-msgstr ""
+msgstr "העתקת טקסט ההודעה"
 
 #: acpchatmessagewidget.cpp:300
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Message Markdown"
-msgstr ""
+msgstr "העתקת Markdown ההודעה"
 
 #: acpchatmessagewidget.cpp:312
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Cancel Queued Message"
-msgstr ""
+msgstr "ביטול הודעה שממתינה בתור"
 
 #: acpchatmessagewidget.cpp:377
 #, kde-format
 msgctxt "@title the file a tool created"
 msgid "New file: %1"
-msgstr ""
+msgstr "קובץ חדש: %1"
 
 #: acpchatmessagewidget.cpp:378
 #, kde-format
 msgctxt "@title the file a tool changed"
 msgid "Changes to %1"
-msgstr ""
+msgstr "שינויים ל־%1"
 
 #: acpchatmessagewidget.cpp:1056
 #, kde-format
 msgid "Waiting for the agent…"
-msgstr ""
+msgstr "בהמתנה לסוכן…"
 
 #: acpchatmessagewidget.cpp:1069
 #, kde-format
 msgid "Reasoning"
-msgstr ""
+msgstr "הנמקה"
 
 #: acpchatmessagewidget.cpp:1178
 #, kde-format
 msgid "Input"
-msgstr ""
+msgstr "קלט"
 
 #: acpchatmessagewidget.cpp:1199 acpchatmessagewidget.cpp:1224
 #, kde-format
 msgid "Output"
-msgstr ""
+msgstr "פלט"
 
 #: acpchatmessagewidget.cpp:1245
 #, kde-format
@@ -121,22 +121,22 @@ msgstr "סוכן"
 #: acpchatmessagewidget.cpp:1436 acpclientchat.ui:86
 #, kde-format
 msgid "Thinking"
-msgstr ""
+msgstr "חשיבה"
 
 #: acpchatmessagewidget.cpp:1438
 #, kde-format
 msgid "Working"
-msgstr ""
+msgstr "בעבודה"
 
 #: acpchatmessagewidget.cpp:1440
 #, kde-format
 msgid "Cancelled"
-msgstr ""
+msgstr "בוטלה"
 
 #: acpchatmessagewidget.cpp:1440
 #, kde-format
 msgid "Queued"
-msgstr ""
+msgstr "בתור"
 
 #: acpchatmessagewidget.cpp:1442
 #, kde-format
@@ -213,7 +213,7 @@ msgstr "סיום הפעלת ה־ACP הנוכחית"
 #: acpclientchat.ui:92
 #, kde-format
 msgid "Show the reasoning of the agent expanded instead of collapsed"
-msgstr ""
+msgstr "הצגת נימוק הסוכן בהרחבה במקום בצמצום"
 
 #. i18n: ectx: property (text), widget (QPushButton, clearChatButton)
 #: acpclientchat.ui:108
@@ -231,14 +231,14 @@ msgstr "פינוי היסטוריית השיחה"
 #: acpclientchat.ui:150
 #, kde-format
 msgid "Load earlier messages"
-msgstr ""
+msgstr "טעינת הודעות קודמות"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, loadEarlierButton)
 #: acpclientchat.ui:156
 #, kde-format
 msgid ""
 "Display more of the conversation, which is only built as far back as needed"
-msgstr ""
+msgstr "הצגת חלק גדול יותר מהדיון, שנבנה רק עבור ההקדמה הנחוצה"
 
 #. i18n: ectx: property (placeholderText), widget (QTextEdit, messageInput)
 #: acpclientchat.ui:202 acpclientchatwidget.cpp:157
@@ -259,13 +259,13 @@ msgstr "פקודה"
 #: acpclientchat.ui:233
 #, kde-format
 msgid "Insert a slash command"
-msgstr ""
+msgstr "הוספת פקודת מילוט"
 
 #. i18n: ectx: property (text), widget (QPushButton, sendButton)
 #: acpclientchat.ui:258
 #, kde-format
 msgid "Send"
-msgstr ""
+msgstr "שליחה"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, sendButton)
 #: acpclientchat.ui:264

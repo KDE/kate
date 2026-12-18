@@ -14,6 +14,7 @@
 
 #include "kateconfigdialog.h"
 
+#include "foldertrust.h"
 #include "kateapp.h"
 #include "kateconfigplugindialogpage.h"
 #include "katecontextmenu.h"
@@ -39,6 +40,7 @@
 #include <QDesktopServices>
 #include <QDialogButtonBox>
 #include <QDir>
+#include <QFileDialog>
 #include <QFileInfo>
 #include <QFontDatabase>
 #include <QFrame>
@@ -46,8 +48,10 @@
 #include <QLabel>
 #include <QLineEdit>
 #include <QListView>
+#include <QListWidget>
 #include <QMenu>
 #include <QPainter>
+#include <QPushButton>
 #include <QScreen>
 #include <QScrollArea>
 #include <QScrollBar>
@@ -433,6 +437,48 @@ void KateConfigDialog::addBehaviorPage()
     m_hintViewEnabled->setChecked(cgGeneral.readEntry("Enable Context ToolView", false));
     connect(m_hintViewEnabled, &QCheckBox::toggled, this, &KateConfigDialog::slotChanged);
 
+    // trusted folders, git is only run inside trusted repositories
+    {
+        auto *group = new QGroupBox(i18n("Trusted Folders"), generalFrame);
+        auto *vbox = new QVBoxLayout(group);
+        layout->addWidget(group);
+
+        auto *label = new QLabel(i18n("Tools like git are only run inside trusted folders. "
+                                      "A malicious repository can make git execute arbitrary programs."),
+                                 group);
+        label->setWordWrap(true);
+        vbox->addWidget(label);
+
+        m_trustedFolders = new QListWidget(group);
+        m_trustedFolders->setObjectName(QStringLiteral("trustedFolders"));
+        m_trustedFolders->setSelectionMode(QAbstractItemView::ExtendedSelection);
+        m_trustedFolders->addItems(FolderTrust::trustedFolders());
+        vbox->addWidget(m_trustedFolders);
+
+        auto *hbox = new QHBoxLayout;
+        auto *addButton = new QPushButton(QIcon::fromTheme(QStringLiteral("list-add")), i18n("Add…"), group);
+        auto *removeButton = new QPushButton(QIcon::fromTheme(QStringLiteral("list-remove")), i18n("Remove"), group);
+        hbox->addStretch(1);
+        hbox->addWidget(addButton);
+        hbox->addWidget(removeButton);
+        vbox->addLayout(hbox);
+
+        connect(addButton, &QPushButton::clicked, this, [this] {
+            const QString dir = QFileDialog::getExistingDirectory(this, i18n("Trust Folder"));
+            if (!dir.isEmpty() && m_trustedFolders->findItems(dir, Qt::MatchExactly).isEmpty()) {
+                m_trustedFolders->addItem(dir);
+                slotChanged();
+            }
+        });
+        connect(removeButton, &QPushButton::clicked, this, [this] {
+            const auto items = m_trustedFolders->selectedItems();
+            if (!items.isEmpty()) {
+                qDeleteAll(items);
+                slotChanged();
+            }
+        });
+    }
+
     layout->addStretch(1); // :-] works correct without autoadd
 }
 
@@ -731,6 +777,14 @@ void KateConfigDialog::slotApply()
         KConfigGroup cg(config, QStringLiteral("General"));
 
         cg.writeEntry("SDI Mode", m_sdiMode->isChecked());
+
+        if (m_trustedFolders) {
+            QStringList trusted;
+            for (int i = 0; i < m_trustedFolders->count(); ++i) {
+                trusted.push_back(m_trustedFolders->item(i)->text());
+            }
+            FolderTrust::setTrustedFolders(trusted);
+        }
 
         // only there for kate
         if (m_syncSectionSizeWithSidebarTabs) {

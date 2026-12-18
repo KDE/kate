@@ -22,6 +22,7 @@ class QIcon;
  * @param process process to setup for git
  * @param workingDirectory working directory to use for process
  * @param arguments arguments to pass to git
+ * Fails if the git executable is not available or the working directory is inside an untrusted repository, see FolderTrust.
  * @return could set setup the process or did that fail, e.g. because the git executable is not available?
  */
 KATE_PRIVATE_EXPORT [[nodiscard]] bool setupGitProcess(QProcess &process, const QString &workingDirectory, const QStringList &arguments);

@@ -27,6 +27,7 @@ class QSpinBox;
 class KateMainWindow;
 class QLineEdit;
 class QTreeWidget;
+class QListWidget;
 
 namespace Ui
 {
@@ -112,6 +113,7 @@ private:
     QCheckBox *m_diagnosticsInlineMessages = nullptr;
     QCheckBox *m_hintViewEnabled = nullptr;
     QLineEdit *m_pathEdit = nullptr;
+    QListWidget *m_trustedFolders = nullptr;
     QTreeWidget *m_contextMenuActions = nullptr;
     QHash<QString, QStringList> m_hiddenContextMenuActions;
 

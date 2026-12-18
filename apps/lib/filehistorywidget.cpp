@@ -7,6 +7,7 @@
 #include "filehistorywidget.h"
 #include "commitfilesview.h"
 #include "diffparams.h"
+#include "foldertrust.h"
 #include "hostprocess.h"
 #include "ktexteditor_utils.h"
 #include <bytearraysplitter.h>
@@ -900,6 +901,10 @@ void FileHistory::showFileHistory(const QString &file, KTextEditor::MainWindow *
     QFileInfo fi(file);
     if (!fi.exists()) {
         qWarning("Unexpected non-existent file: %ls", qUtf16Printable(file));
+        return;
+    }
+
+    if (!FolderTrust::ensureTrusted(fi.absolutePath(), /*onlyRepositories=*/true)) {
         return;
     }
 

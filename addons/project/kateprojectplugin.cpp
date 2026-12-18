@@ -13,6 +13,7 @@
 #include "kateprojecttreeviewcontextmenu.h"
 #include "ktexteditor_utils.h"
 
+#include <foldertrust.h>
 #include <kateapp.h>
 #include <katecontextmenu.h>
 
@@ -202,6 +203,16 @@ KTextEditor::ConfigPage *KateProjectPlugin::configPage(int number, QWidget *pare
 KateProject *KateProjectPlugin::createProjectForFileName(const QString &fileName)
 {
     // check if we already have the needed project opened
+    if (auto project = openProjectForDirectory(QFileInfo(fileName).dir())) {
+        return project;
+    }
+
+    // loading a project runs tools like git inside it, the user must trust the folder first
+    if (!FolderTrust::ensureTrusted(QFileInfo(fileName).absolutePath())) {
+        return nullptr;
+    }
+
+    // the trust dialog runs an event loop, the project might have been opened meanwhile
     if (auto project = openProjectForDirectory(QFileInfo(fileName).dir())) {
         return project;
     }
@@ -519,6 +530,16 @@ KateProject *KateProjectPlugin::createProjectForDirectory(const QDir &dir, const
 KateProject *KateProjectPlugin::createProjectForDirectoryWithProjectMap(const QDir &dir, const QVariantMap &projectMap)
 {
     // check if we already have the needed project opened
+    if (auto project = openProjectForDirectory(dir)) {
+        return project;
+    }
+
+    // loading a project runs tools like git inside it, the user must trust the folder first
+    if (!FolderTrust::ensureTrusted(dir.absolutePath())) {
+        return nullptr;
+    }
+
+    // the trust dialog runs an event loop, the project might have been opened meanwhile
     if (auto project = openProjectForDirectory(dir)) {
         return project;
     }

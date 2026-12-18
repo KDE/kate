@@ -172,6 +172,7 @@ target_sources(
     kateurlbar.cpp
 
     gitprocess.cpp
+    foldertrust.cpp
     quickdialog.cpp
     ktexteditor_utils.cpp
     exec_utils.cpp

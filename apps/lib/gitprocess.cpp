@@ -5,6 +5,7 @@
 */
 
 #include "gitprocess.h"
+#include "foldertrust.h"
 #include "hostprocess.h"
 
 #include <QRegularExpression>
@@ -20,6 +21,13 @@ bool setupGitProcess(QProcess &process, const QString &workingDirectory, const Q
     static const QString gitExecutable = safeExecutableName(QStringLiteral("git"));
     if (gitExecutable.isEmpty()) {
         // ensure we have no valid QProcess setup
+        process.setProgram(QString());
+        return false;
+    }
+
+    // never run git inside an untrusted repository, its configuration can make git execute arbitrary programs
+    // (filter drivers, diff.external, textconv, core.fsmonitor, ...) even for read-only commands
+    if (!FolderTrust::isGitAllowed(workingDirectory)) {
         process.setProgram(QString());
         return false;
     }

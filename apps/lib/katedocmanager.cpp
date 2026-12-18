@@ -8,6 +8,7 @@
 
 #include "katedocmanager.h"
 
+#include "foldertrust.h"
 #include "kateapp.h"
 #include "katedebug.h"
 #include "katemainwindow.h"
@@ -150,6 +151,16 @@ KTextEditor::Document *KateDocManager::openUrl(const QUrl &url, const QString &e
 
     // try to find already open document
     if (!u.isEmpty()) {
+        if (auto doc = findDocument(u)) {
+            return doc;
+        }
+    }
+
+    // ask the user to trust the git repository the file lives in before plugins run git for it
+    if (u.isLocalFile()) {
+        FolderTrust::ensureTrusted(QFileInfo(u.toLocalFile()).absolutePath(), /*onlyRepositories=*/true);
+
+        // the trust dialog runs an event loop, the document might have been opened meanwhile
         if (auto doc = findDocument(u)) {
             return doc;
         }

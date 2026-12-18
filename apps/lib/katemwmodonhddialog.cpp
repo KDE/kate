@@ -288,7 +288,8 @@ void KateMwModOnHdDialog::slotDiff()
     QStringList args = {QStringLiteral("diff"), QStringLiteral("--no-color"), QStringLiteral("--no-index")};
     args << f->fileName();
     args << doc->url().toLocalFile();
-    if (!setupGitProcess(*p, QDir::currentPath(), args)) {
+    // compares two files outside any repository, run in a neutral folder so no repository configuration applies
+    if (!setupGitProcess(*p, QDir::tempPath(), args)) {
         Utils::showMessage(i18n("Please install git to view diffs"), QIcon(), QStringLiteral("KateMwModOnHdDialog"), MessageType::Error);
         btnDiff->setEnabled(false);
         return;

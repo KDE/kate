@@ -33,6 +33,7 @@ build_clazy:
     - mkdir -p /tmp/kate_build
     - cd /tmp/kate_build
     # we don't care about clazy issues in tests
-    - cmake -DENABLE_PCH=OFF -DBUILD_TESTING=OFF -DENABLE_ACP_CLIENT=ON -DENABLE_DOCS=OFF -DWARNINGS_AS_ERRORS=ON -G Ninja -DCMAKE_INSTALL_PREFIX=$CI_PROJECT_DIR/_install $CI_PROJECT_DIR
+    # build type "None": no -g (debug info is useless for clazy) and no -O
+    - cmake -DCMAKE_BUILD_TYPE=None -DENABLE_PCH=OFF -DBUILD_TESTING=OFF -DENABLE_ACP_CLIENT=ON -DENABLE_DOCS=OFF -DWARNINGS_AS_ERRORS=ON -G Ninja -DCMAKE_INSTALL_PREFIX=$CI_PROJECT_DIR/_install $CI_PROJECT_DIR
     - ninja -k 0
   artifacts: null

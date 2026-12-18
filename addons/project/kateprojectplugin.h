@@ -13,6 +13,7 @@
 #include <QSet>
 #include <QThreadPool>
 #include <QUrl>
+#include <QVariantMap>
 
 #include <KTextEditor/Plugin>
 #include <KTextEditor/SessionConfigInterface>

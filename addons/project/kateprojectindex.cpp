@@ -11,8 +11,10 @@
 #include <QCoreApplication>
 #include <QDir>
 #include <QProcess>
+#include <QSet>
 #include <QStandardPaths>
 #include <QThreadPool>
+#include <QVariantMap>
 
 #include "asyncjob.h"
 #include "hostprocess.h"

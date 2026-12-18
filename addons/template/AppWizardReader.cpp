@@ -13,6 +13,7 @@
 #include <KTar>
 #include <KZip>
 
+#include <QMap>
 #include <QStandardPaths>
 #include <QTemporaryDir>
 

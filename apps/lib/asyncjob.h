@@ -8,11 +8,12 @@
 
 #include "kateprivate_export.h"
 
-#include <QObject>
-#include <QThreadPool>
-
 #include <atomic>
 #include <functional>
+#include <memory>
+
+class QObject;
+class QThreadPool;
 
 namespace Utils
 {

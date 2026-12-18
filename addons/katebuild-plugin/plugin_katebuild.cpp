@@ -23,6 +23,7 @@
 */
 
 #include "plugin_katebuild.h"
+#include <QTreeView>
 
 #include "AppOutput.h"
 #include "buildconfig.h"

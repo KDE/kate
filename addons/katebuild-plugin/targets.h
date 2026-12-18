@@ -8,15 +8,16 @@
 #pragma once
 
 #include "TargetFilterProxyModel.h"
-#include "TargetHtmlDelegate.h"
 #include "TargetModel.h"
-#include <QComboBox>
-#include <QGridLayout>
-#include <QLabel>
-#include <QLineEdit>
-#include <QToolButton>
-#include <QTreeView>
+#include <QString>
 #include <QWidget>
+
+class QComboBox;
+class QLabel;
+class QLineEdit;
+class QToolButton;
+class QTreeView;
+class TargetHtmlDelegate;
 
 class TargetsUi : public QWidget
 {

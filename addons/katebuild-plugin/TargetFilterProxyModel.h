@@ -6,8 +6,6 @@
  ***************************************************************************/
 #pragma once
 
-#include <QModelIndex>
-#include <QObject>
 #include <QSortFilterProxyModel>
 #include <QString>
 

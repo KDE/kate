@@ -11,11 +11,15 @@
 #include "kateprojectplugin.h"
 #include "kateprojectpluginview.h"
 #include "ktexteditor_utils.h"
+#include "libreadtags/readtags.h"
+#include <KTextEditor/View>
 
 #include <KLocalizedString>
 #include <KMessageWidget>
 #include <KTextEditor/MainWindow>
 #include <QAction>
+#include <QLineEdit>
+#include <QTreeView>
 #include <QVBoxLayout>
 
 KateProjectInfoViewIndex::KateProjectInfoViewIndex(KateProjectPluginView *pluginView, KateProject *project, QWidget *parent)

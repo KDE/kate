@@ -7,7 +7,6 @@
 #pragma once
 
 #include <KTextEditor/Document>
-#include <QHash>
 #include <QWidget>
 
 // Just a helper class which we use internally to manage widgets/docs

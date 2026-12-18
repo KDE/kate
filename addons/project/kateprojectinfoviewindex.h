@@ -7,10 +7,11 @@
 
 #pragma once
 
-#include <QLineEdit>
-#include <QTreeView>
 #include <QWidget>
 
+class QLineEdit;
+class QModelIndex;
+class QTreeView;
 class KateProjectPluginView;
 class KMessageWidget;
 class KateProject;

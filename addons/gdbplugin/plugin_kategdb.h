@@ -11,26 +11,34 @@
 
 #include <QPointer>
 
-#include <KActionMenu>
-#include <KTerminalLauncherJob>
-#include <KTextEditor/Application>
-#include <KTextEditor/Document>
 #include <KTextEditor/MainWindow>
 #include <KTextEditor/Message>
 #include <KTextEditor/Plugin>
 #include <KTextEditor/SessionConfigInterface>
 #include <KXMLGUIClient>
+#include <QString>
 #include <QTimer>
+#include <QUrl>
+#include <QVariant>
+#include <memory>
 #include <optional>
 
-#include "backend.h"
-#include "configview.h"
+#include "dap/client.h"
 #include "dap/entities.h"
-#include "ioview.h"
-#include "localsview.h"
 #include "sessionconfig.h"
 
+class KActionMenu;
+class KSelectAction;
 class KHistoryComboBox;
+class QToolButton;
+class Backend;
+class ConfigView;
+class IOView;
+class LocalsView;
+namespace KTextEditor
+{
+class Application;
+}
 class QTextEdit;
 class QTreeWidget;
 class QTreeView;

@@ -8,9 +8,7 @@
 
 #include <katecontextmenu.h>
 
-#include <QIcon>
 #include <QTreeView>
-#include <QUrl>
 
 namespace KTextEditor
 {
@@ -19,6 +17,7 @@ class MainWindow;
 }
 
 class QActionGroup;
+class QIcon;
 
 class KateFileTreeModel;
 class KateFileTreeProxyModel;

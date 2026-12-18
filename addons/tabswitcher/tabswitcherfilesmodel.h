@@ -8,7 +8,6 @@
 #pragma once
 
 #include <QAbstractTableModel>
-#include <QIcon>
 #include <QString>
 
 #include <doc_or_widget.h>

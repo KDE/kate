@@ -19,6 +19,8 @@
 #include "kateprojectview.h"
 #include "ktexteditor_utils.h"
 
+#include <QToolButton>
+
 #include <KTextEditor/Command>
 #include <KTextEditor/Document>
 #include <ktexteditor/application.h>

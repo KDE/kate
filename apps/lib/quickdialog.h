@@ -7,15 +7,16 @@
 
 #include <QFrame>
 #include <QLineEdit>
-#include <QMenu>
+
 #include <QPointer>
-#include <QSortFilterProxyModel>
+
 #include <QStyledItemDelegate>
 #include <QTreeView>
 
 #include "kateprivate_export.h"
 
 class QAbstractItemModel;
+class QSortFilterProxyModel;
 class QMainWindow;
 
 namespace KTextEditor

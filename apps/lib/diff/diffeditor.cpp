@@ -17,6 +17,7 @@
 #include <KSyntaxHighlighting/Format>
 #include <KSyntaxHighlighting/State>
 #include <KTextEditor/Editor>
+#include <KTextEditor/Range>
 
 DiffSyntaxHighlighter::DiffSyntaxHighlighter(QTextDocument *parent, DiffWidget *diffWidget)
     : KSyntaxHighlighting::SyntaxHighlighter(parent)

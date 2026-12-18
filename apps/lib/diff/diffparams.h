@@ -4,7 +4,7 @@
 */
 #pragma once
 
-#include <QMetaType>
+#include <QString>
 #include <QStringList>
 
 struct DiffParams {

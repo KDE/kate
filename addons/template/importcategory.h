@@ -4,9 +4,7 @@
 
 #include <QDialog>
 #include <QFileInfo>
-#include <QModelIndex>
 #include <QString>
-#include <QVariant>
 
 #include <optional>
 

@@ -5,6 +5,8 @@
 */
 #pragma once
 
+#include <QFutureWatcher>
+
 #include "branchesdialog.h"
 
 class BranchCheckoutDialog : public BranchesDialog

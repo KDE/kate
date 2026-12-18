@@ -7,16 +7,20 @@
 #include "backendinterface.h"
 #include "dap/entities.h"
 
-#include <KTextEditor/Document>
-
+#include <QString>
+#include <QUrl>
 #include <QWidget>
 
+class KConfigGroup;
+class QPoint;
 class QTreeView;
 class Backend;
 class BreakpointModel;
 
 namespace KTextEditor
 {
+class Document;
+class Mark;
 class MainWindow;
 }
 

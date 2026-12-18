@@ -14,7 +14,9 @@
 #include <QHash>
 #include <QList>
 #include <QPointer>
+#include <QString>
 #include <QUrl>
+#include <QWidgetList>
 
 #include <span>
 #include <unordered_map>

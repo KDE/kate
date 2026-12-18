@@ -5,7 +5,7 @@
 #pragma once
 
 #include <KTextEditor/Range>
-#include <QMetaType>
+#include <QList>
 #include <QString>
 #include <QUrl>
 

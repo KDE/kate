@@ -18,7 +18,6 @@
 #include <KXMLGUIClient>
 
 #include <KTextEditor/Document>
-#include <KTextEditor/Range>
 #include <span>
 #include <unordered_map>
 #include <unordered_set>

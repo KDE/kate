@@ -5,8 +5,6 @@
 */
 #pragma once
 
-#include <QFutureWatcher>
-
 #include "git/gitutils.h"
 #include "quickdialog.h"
 

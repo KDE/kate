@@ -10,7 +10,6 @@
 
 #include <KTextEditor/InlineNoteProvider>
 
-#include <QFontMetricsF>
 #include <QPointer>
 #include <QString>
 
@@ -22,6 +21,8 @@ namespace KTextEditor
 class Document;
 class MovingRange;
 }
+
+class QFontMetricsF;
 
 /**
  * Shows the message of a diagnostic at the end of the line it starts on

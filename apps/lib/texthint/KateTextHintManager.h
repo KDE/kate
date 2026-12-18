@@ -6,12 +6,12 @@
 
 #include "kateprivate_export.h"
 
-#include <KTextEditor/Cursor>
 #include <KTextEditor/Range>
-#include <QAction>
 #include <QList>
 #include <QObject>
-#include <QPointer>
+#include <QString>
+
+#include <functional>
 
 #include <vector>
 

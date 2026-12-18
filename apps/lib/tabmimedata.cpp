@@ -6,6 +6,8 @@
 
 #include "tabmimedata.h"
 
+#include "kateviewspace.h"
+
 #include <QDataStream>
 
 TabMimeData::TabMimeData(KateViewSpace *vs, DocOrWidget d)

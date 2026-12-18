@@ -20,7 +20,9 @@
 #include <kde_terminal_interface.h>
 #include <ktexteditor_utils.h>
 
+#include <QKeyEvent>
 #include <QTabWidget>
+#include <QVBoxLayout>
 
 KPluginFactory *KateProjectInfoViewTerminal::s_pluginFactory = nullptr;
 

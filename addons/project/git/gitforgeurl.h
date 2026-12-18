@@ -7,10 +7,8 @@
 #pragma once
 
 #include <QByteArray>
-#include <QList>
 #include <QString>
 #include <QUrl>
-#include <QVariantMap>
 
 #include <optional>
 #include <utility>

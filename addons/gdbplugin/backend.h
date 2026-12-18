@@ -9,8 +9,11 @@
 
 #include "backendinterface.h"
 
-#include <QObject>
+#include <QList>
+#include <QString>
+#include <QUrl>
 
+#include <map>
 #include <optional>
 
 struct DAPTargetConf;

@@ -20,24 +20,31 @@
  * License along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-#include <KTextEditor/View>
-
-#include <KTextEditor/MainWindow>
+#include <KTextEditor/Cursor>
 #include <ktexteditor/sessionconfiginterface.h>
 
 #include <KXMLGUIClient>
 #include <QProcess>
 
-#include <KActionMenu>
+#include <QFileInfo>
 #include <QPointer>
 #include <QStack>
 #include <QTimer>
+#include <QUrl>
 
 #include "tags.h"
 
 #include "ui_kate_ctags.h"
 
-#include "gotosymbolwidget.h"
+#include <memory>
+
+class KActionMenu;
+class GotoSymbolWidget;
+namespace KTextEditor
+{
+class MainWindow;
+class Plugin;
+}
 
 QString defaultCtagsCommand();
 

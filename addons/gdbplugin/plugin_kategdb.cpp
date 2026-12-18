@@ -8,8 +8,17 @@
 //  SPDX-License-Identifier: LGPL-2.0-only
 
 #include "plugin_kategdb.h"
+#include "backend.h"
 #include "breakpointview.h"
+#include "configview.h"
+#include "ioview.h"
+#include "localsview.h"
 #include "stackview.h"
+#include <KActionMenu>
+#include <KJob>
+#include <KTerminalLauncherJob>
+#include <KTextEditor/Application>
+#include <KTextEditor/Document>
 
 #include <QBoxLayout>
 #include <QFile>

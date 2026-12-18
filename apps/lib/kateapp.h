@@ -16,10 +16,10 @@
 #include "katesessionmanager.h"
 #include "katestashmanager.h"
 
-#include <KConfig>
 #include <QList>
 
 class KAboutData;
+class KConfig;
 class KateSessionManager;
 class KateMainWindow;
 class KatePluginManager;

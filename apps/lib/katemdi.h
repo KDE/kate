@@ -8,7 +8,6 @@
 #pragma once
 
 #include <KTextEditor/MainWindow>
-#include <KTextEditor/Plugin>
 
 #include <KParts/MainWindow>
 
@@ -35,6 +34,7 @@ class QChildEvent;
 namespace KTextEditor
 {
 class ConfigPageInterface;
+class Plugin;
 }
 class KToggleAction;
 namespace KateMDI

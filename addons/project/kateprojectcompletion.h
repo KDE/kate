@@ -10,13 +10,21 @@
 
 #include <ktexteditor/codecompletionmodel.h>
 #include <ktexteditor/codecompletionmodelcontrollerinterface.h>
-#include <ktexteditor/view.h>
 
 #include <QStandardItemModel>
 
-#include "asyncjob.h"
-
 #include <vector>
+
+namespace KTextEditor
+{
+class Cursor;
+class Range;
+class View;
+}
+namespace Utils
+{
+class stop_source;
+}
 
 /**
  * Project wide completion support.

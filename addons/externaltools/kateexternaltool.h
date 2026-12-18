@@ -6,7 +6,6 @@
  */
 #pragma once
 
-#include <QMetaType>
 #include <QString>
 #include <QStringList>
 #include <QUrl>

@@ -4,6 +4,7 @@
 */
 #include "Formatters.h"
 #include "FormattersEnum.h"
+#include <KTextEditor/Document>
 
 #include <QElapsedTimer>
 #include <QFile>

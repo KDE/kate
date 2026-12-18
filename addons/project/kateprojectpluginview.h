@@ -471,7 +471,7 @@ private:
     /**
       checkout branch button in the statusbar
      */
-    std::unique_ptr<QToolButton> m_branchBtn = nullptr;
+    std::unique_ptr<QToolButton> m_branchBtn;
 
     /**
      * avoid that we trigger view changed inside

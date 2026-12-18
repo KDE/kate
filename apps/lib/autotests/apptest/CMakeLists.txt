@@ -10,3 +10,7 @@ target_link_libraries(
     KF6::CoreAddons
     KF6::XmlGui
 )
+
+if(ENABLE_PCH)
+    target_precompile_headers(kateapptest REUSE_FROM katepch_tests)
+endif()

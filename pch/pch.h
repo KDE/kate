@@ -10,9 +10,13 @@
 #include <QLineEdit>
 #include <QModelIndex>
 #include <QObject>
+#include <QProcess>
 #include <QString>
 #include <QTextCursor>
 #include <QTimer>
 #include <QWidget>
+
+#include <KTextEditor/Document>
+#include <KTextEditor/View>
 
 #endif

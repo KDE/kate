@@ -99,3 +99,7 @@ if(BUILD_TESTING)
     add_test(NAME kate-smoketest COMMAND "$<TARGET_FILE:kate-bin>" --block --self-test)
     set_tests_properties(kate-smoketest PROPERTIES TIMEOUT 30)
 endif()
+
+if(ENABLE_PCH)
+    target_precompile_headers(kate-bin REUSE_FROM katepch_tests)
+endif()

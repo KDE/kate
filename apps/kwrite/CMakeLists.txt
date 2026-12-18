@@ -70,3 +70,7 @@ if(BUILD_TESTING)
     add_test(NAME kwrite-smoketest COMMAND "$<TARGET_FILE:kwrite>" --self-test)
     set_tests_properties(kwrite-smoketest PROPERTIES TIMEOUT 30)
 endif()
+
+if(ENABLE_PCH)
+    target_precompile_headers(kwrite REUSE_FROM katepch_tests)
+endif()

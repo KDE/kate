@@ -1,11 +1,13 @@
 #include "diffwidget_tests.h"
 #include "diffwidget.h"
+#include "gitdiff.h"
 
 #include <QMenu>
 #include <QScrollBar>
 #include <QSignalSpy>
 #include <QStandardPaths>
 #include <QTest>
+#include <QTextBlock>
 
 #include <memory>
 
@@ -156,6 +158,49 @@ void DiffWidgetTests::test_editLineInMultiFileDiff()
     QCOMPARE(openRequests.size(), 1);
     QCOMPARE(openRequests.at(0).at(0).toString(), QStringLiteral("/repo/dir/second.cpp"));
     QCOMPARE(openRequests.at(0).at(1).toInt(), 11);
+}
+
+void DiffWidgetTests::test_quotedDiffParsing()
+{
+    const QByteArray diff =
+        "diff --git \"a/foo bar.cpp\" \"b/foo bar.cpp\"\n"
+        "index 1234..5678 100644\n"
+        "--- \"a/foo bar.cpp\"\n"
+        "+++ \"b/foo bar.cpp\"\n"
+        "@@ -1,2 +1,2 @@\n"
+        " hello\n"
+        "-world\n"
+        "+kate\n";
+
+    DiffParams params;
+    params.flags = DiffParams::ShowFileName;
+    DiffWidget dw(params);
+    dw.show();
+    dw.m_style = SideBySide;
+    dw.openDiff(diff);
+
+    QTRY_COMPARE(dw.m_style, SideBySide);
+    QVERIFY(!dw.m_left->document()->isEmpty());
+    QVERIFY(!dw.m_right->document()->isEmpty());
+
+    const auto fileNameLines = dw.fileNameLines();
+    QCOMPARE(fileNameLines.size(), 1);
+    QCOMPARE(fileNameLines[0], 0);
+    QCOMPARE(dw.m_left->document()->findBlockByNumber(0).text(), QStringLiteral("foo bar.cpp"));
+    QCOMPARE(dw.m_right->document()->findBlockByNumber(0).text(), QStringLiteral("foo bar.cpp"));
+
+    VcsDiff vcsDiff;
+    vcsDiff.setDiff(QStringLiteral("diff --git a/\"foo \\\"bar\\\".cpp\" b/\"foo \\\"bar\\\".cpp\"\n"
+                                   "new file mode 100644\n"
+                                   "index 0000000..1234567\n"
+                                   "--- /dev/null\n"
+                                   "+++ \"b/foo \\\"bar\\\".cpp\"\n"
+                                   "@@ -0,0 +1,1 @@\n"
+                                   "+hello\n"));
+    const QString sub = vcsDiff.subDiff(6, 6).diff();
+    QVERIFY(sub.contains(QStringLiteral("--- /dev/null\n")));
+    QVERIFY(!sub.contains(QStringLiteral("--- a//dev/null")));
+    QVERIFY(sub.contains(QStringLiteral("+++ b/foo \\\"bar\\\".cpp\n")));
 }
 
 #include "moc_diffwidget_tests.cpp"

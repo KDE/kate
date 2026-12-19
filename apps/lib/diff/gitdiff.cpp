@@ -123,7 +123,9 @@ Q_GLOBAL_STATIC_WITH_ARGS(const QRegularExpression, HUNK_HEADER_RE, (QLatin1Stri
 // static const auto HUNK_HEADER_RE = QRegularExpression(QStringLiteral("^@@ -([0-9,]+) \\+([0-9,]+) @@(.*)"));
 
 /* RegExp matching a meta line containing a source of target filename */
-Q_GLOBAL_STATIC_WITH_ARGS(const QRegularExpression, DIFF_FILENAME_RE, (QLatin1String("^[-+]{3} [ab]/(.*)")))
+Q_GLOBAL_STATIC_WITH_ARGS(const QRegularExpression,
+                           DIFF_FILENAME_RE,
+                           (QLatin1String(R"re(^[-+]{3} (?:"(?:[ab]/)?((?:\\.|[^"\t\r\n])+)"|(?:[ab]/)?([^\t\r\n]+?))(?:\t[^\t\r\n]+)?$)re")))
 
 /* RegExp matching a meta line (hunk header, filename, other info) */
 Q_GLOBAL_STATIC_WITH_ARGS(const QRegularExpression, META_LINE_RE, (QLatin1String("(^[-+]{3} )|^[^-+ ]")))
@@ -249,10 +251,12 @@ static std::vector<DiffHunk> parseHunks(VcsDiff &diff)
         auto curln = lines.next();
         auto m = DIFF_FILENAME_RE->match(curln);
         if (m.hasMatch()) {
+            const QString matched = !m.capturedView(1).isEmpty() ? m.captured(1) : m.captured(2);
+            const QString file = (matched == QLatin1String("/dev/null")) ? QString() : matched;
             if (curln.startsWith(u'-'))
-                curSrcFileName = m.captured(1);
+                curSrcFileName = file;
             else if (curln.startsWith(u'+'))
-                curTgtFileName = m.captured(1);
+                curTgtFileName = file;
             continue;
         }
         m = HUNK_HEADER_RE->match(curln);
@@ -540,8 +544,10 @@ VcsDiff VcsDiff::subDiff(const uint startLine, const uint endLine, DiffDirection
         const uint subTgtCount = ctxCount + addCount;
 
         // Prepend lines identifying the source files
-        lines << QStringLiteral("--- a/") + ((dir == Reverse) ? hunk.tgtFile : hunk.srcFile);
-        lines << QStringLiteral("+++ b/") + ((dir == Reverse) ? hunk.srcFile : hunk.tgtFile);
+        const QString &src = (dir == Reverse) ? hunk.tgtFile : hunk.srcFile;
+        const QString &tgt = (dir == Reverse) ? hunk.srcFile : hunk.tgtFile;
+        lines << (src.isEmpty() ? QStringLiteral("--- /dev/null") : QStringLiteral("--- a/") + src);
+        lines << (tgt.isEmpty() ? QStringLiteral("+++ /dev/null") : QStringLiteral("+++ b/") + tgt);
 
         lines << DiffHunk::formatHeader(subSrcStart, subSrcCount, subTgtStart, subTgtCount, hunk.heading);
         lines += filteredLines;

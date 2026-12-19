@@ -12,4 +12,5 @@ private Q_SLOTS:
     void test_inlineDiff();
     void test_editLineInMultiFileDiff_data();
     void test_editLineInMultiFileDiff();
+    void test_quotedDiffParsing();
 };

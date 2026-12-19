@@ -60,6 +60,10 @@ public:
     {
         return std::find(m_linesWithFileName.begin(), m_linesWithFileName.end(), line) != m_linesWithFileName.end();
     }
+    const std::vector<int> &fileNameLines() const
+    {
+        return m_linesWithFileName;
+    }
     int hunkLineCount(int hunkLine);
 
     struct ChangePair {

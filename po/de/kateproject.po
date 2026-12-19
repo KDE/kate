@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: kateproject\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:09+0000\n"
-"PO-Revision-Date: 2026-06-22 13:30+0200\n"
-"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
+"PO-Revision-Date: 2026-12-18 00:39+0100\n"
+"Last-Translator: Alexander Becker <alex-at-kde-l10n-de@freenet.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.04.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: branchcheckoutdialog.cpp:29
 #, kde-format
@@ -129,7 +129,7 @@ msgstr "Aktiver Branch: %1"
 #: git/gitforgeconfigwidget.cpp:32
 #, kde-format
 msgid "Detect Service"
-msgstr ""
+msgstr "Dienst erkennen"
 
 #: git/gitforgeconfigwidget.cpp:37
 #, kde-format
@@ -152,7 +152,7 @@ msgstr ""
 #: git/gitforgeconfigwidget.cpp:45
 #, kde-format
 msgid "Website URL"
-msgstr ""
+msgstr "Adresse der Webseite"
 
 #: git/gitforgeconfigwidget.cpp:46
 #, kde-format
@@ -201,12 +201,12 @@ msgstr ""
 #: git/gitforgeconfigwidget.cpp:139
 #, kde-format
 msgid "git.example.com or git.example.com:2222"
-msgstr ""
+msgstr "git.beispiel.de oder git.beispiel.de:2222"
 
 #: git/gitforgeconfigwidget.cpp:157
 #, kde-format
 msgid "https://git.example.com"
-msgstr ""
+msgstr "https://git.beispiel.de"
 
 #: git/gitforgeconfigwidget.cpp:174
 #, kde-format
@@ -240,49 +240,44 @@ msgid "Service could not be detected; select it manually."
 msgstr ""
 
 #: git/gitstatus.cpp:159
-#, fuzzy, kde-format
-#| msgid "Modified"
+#, kde-format
 msgid " ‣ Modified"
-msgstr "Geändert"
+msgstr " ‣ Geändert"
 
 #: git/gitstatus.cpp:161
-#, fuzzy, kde-format
-#| msgid "Untracked"
+#, kde-format
 msgid " ‣ Untracked"
-msgstr "Unversioniert"
+msgstr " ‣ Unversioniert"
 
 #: git/gitstatus.cpp:163
-#, fuzzy, kde-format
-#| msgid "&Rename"
+#, kde-format
 msgid " ‣ Renamed"
-msgstr "&Umbenennen"
+msgstr " ‣ Umbenannt"
 
 #: git/gitstatus.cpp:166
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgid " ‣ Deleted"
-msgstr "Löschen"
+msgstr " ‣ Gelöscht"
 
 #: git/gitstatus.cpp:169
 #, kde-format
 msgid " ‣ Added"
-msgstr ""
+msgstr " ‣ Hinzugefügt"
 
 #: git/gitstatus.cpp:171
 #, kde-format
 msgid " ‣ Copied"
-msgstr ""
+msgstr " ‣ Kopiert"
 
 #: git/gitstatus.cpp:173
 #, kde-format
 msgid " ‣ Ignored"
-msgstr ""
+msgstr " ‣ Ignoriert"
 
 #: git/gitstatus.cpp:181
-#, fuzzy, kde-format
-#| msgid "Conflict"
+#, kde-format
 msgid " ‣ Conflicted"
-msgstr "Konflikt"
+msgstr " ‣ Konfliktbehaftet"
 
 #: gitcommitdialog.cpp:70 gitcommitdialog.cpp:121
 #, kde-format
@@ -716,7 +711,7 @@ msgstr "Fehler"
 #: kateproject.cpp:317
 #, kde-format
 msgid "'%1' is not a valid file name."
-msgstr ""
+msgstr "„%1“ ist kein gültiger Dateiname."
 
 #: kateproject.cpp:328
 #, fuzzy, kde-format
@@ -756,7 +751,7 @@ msgstr "Projektvervollständigung"
 #: kateprojectconfigpage.cpp:31
 #, kde-format
 msgid "General"
-msgstr ""
+msgstr "Allgemein"
 
 #: kateprojectconfigpage.cpp:38
 #, kde-format
@@ -909,17 +904,18 @@ msgstr "„Gehe zu“-Symbol über mehrere Projekte"
 #, kde-format
 msgctxt "Groupbox title"
 msgid "Window Title"
-msgstr ""
+msgstr "Fenstertitel"
 
 #: kateprojectconfigpage.cpp:119
 #, kde-format
 msgid "Prefix window title with project name"
-msgstr ""
+msgstr "Projektnamen dem Fenstertitel voranstellen"
 
 #: kateprojectconfigpage.cpp:121
 #, kde-format
 msgid "Show the current project's name before the existing window title."
 msgstr ""
+"Den Namen des aktuellen Projekts dem bestehenden Fenstertitel voranstellen."
 
 #: kateprojectconfigpage.cpp:131
 #, kde-format
@@ -1128,7 +1124,7 @@ msgstr ""
 #: kateprojectplugin.cpp:803
 #, kde-format
 msgid "File path relative to the project directory"
-msgstr ""
+msgstr "Dateipfad relativ zum Projektordner"
 
 #: kateprojectpluginview.cpp:67
 #, kde-format
@@ -1331,7 +1327,7 @@ msgstr "Git-Verlauf anzeigen"
 #: kateprojecttreeviewcontextmenu.cpp:331
 #, kde-format
 msgid "External Tools"
-msgstr ""
+msgstr "Externe Werkzeuge"
 
 #: kateprojectviewtree.cpp:384
 #, kde-format
@@ -1426,7 +1422,7 @@ msgstr "Die Änderungen wurden erfolgreich ins Zwischenlager geschrieben."
 #: stashdialog.cpp:189
 #, kde-format
 msgid "Loading..."
-msgstr ""
+msgstr "Wird geladen …"
 
 #: stashdialog.cpp:198
 #, kde-format
@@ -1479,65 +1475,62 @@ msgstr "Vergleich – Zwischenlager (stash)"
 #: tools/clazy.h:25
 #, kde-format
 msgid "Clazy (Qt/C++)"
-msgstr ""
+msgstr "Clazy (Qt/C++)"
 
 #: tools/clazy.h:30
 #, kde-format
 msgid "Clazy is a static analysis tool for Qt/C++ code"
-msgstr ""
+msgstr "Clazy ist ein Werkzeug zur statischen Analyse von Qt/C++-Quelltext"
 
 #: tools/clazy.h:71
-#, fuzzy, kde-format
-#| msgid "Please install 'cppcheck'."
+#, kde-format
 msgid "Please install 'clazy'"
-msgstr "Bitte installieren Sie „cppcheck“."
+msgstr "Bitte installieren Sie „clazy“"
 
 #: tools/clazycurrent.h:24
 #, kde-format
 msgid "Clazy - Current File"
-msgstr ""
+msgstr "Clazy – Aktuelle Datei"
 
 #: tools/clazycurrent.h:29
 #, kde-format
 msgid "clang-tidy is a clang-based C++ “linter” tool"
-msgstr ""
+msgstr "„clang-tidy“ ist ein auf „clang“-basierendes Linter-Werkzeug für C++"
 
 #: tools/clippy.h:27
 #, kde-format
 msgid "Clippy (Rust)"
-msgstr ""
+msgstr "Clippy (Rust)"
 
 #: tools/clippy.h:32
 #, kde-format
 msgid "Clippy is a static analysis tool for Rust code"
-msgstr ""
+msgstr "Clippy ist ein Werkzeug zur statischen Analyse von Rust-Quelltext"
 
 #: tools/clippy.h:95
-#, fuzzy, kde-format
-#| msgid "Please install 'cppcheck'."
+#, kde-format
 msgid "Please install 'cargo'"
-msgstr "Bitte installieren Sie „cppcheck“."
+msgstr "Bitte installieren Sie „cargo“"
 
 #: tools/cppcheck.h:26
 #, kde-format
 msgid "Cppcheck (C++)"
-msgstr ""
+msgstr "Cppcheck (C++)"
 
 #: tools/cppcheck.h:31
 #, kde-format
 msgid "Cppcheck is a static analysis tool for C/C++ code"
-msgstr ""
+msgstr "Cppcheck ist ein Werkzeug zur statischen Analyse von C/C++-Quelltext"
 
 #: tools/cppcheck.h:64
-#, fuzzy, kde-format
-#| msgid "Please install 'cppcheck'."
+#, kde-format
 msgid "Please install 'cppcheck'"
-msgstr "Bitte installieren Sie „cppcheck“."
+msgstr "Bitte installieren Sie „cppcheck“"
 
 #: tools/eslint.h:23
 #, kde-format
 msgid "ESLint"
-msgstr ""
+msgstr "ESLint"
 
 #: tools/eslint.h:28
 #, kde-format
@@ -1545,38 +1538,38 @@ msgid ""
 "ESLint is a static analysis tool & style guide enforcer for JavaScript/"
 "Typescript code"
 msgstr ""
+"ESLint ist ein Werkzeug zur statischen Analyse und zur Einhaltung der "
+"Stilrichtlinien für JavaScript-/TypeScript-Quelltext"
 
 #: tools/eslint.h:67
-#, fuzzy, kde-format
-#| msgid "Please install 'cppcheck'."
+#, kde-format
 msgid "Please install 'eslint'"
-msgstr "Bitte installieren Sie „cppcheck“."
+msgstr "Bitte installieren Sie „eslint“"
 
 #: tools/flake8.h:26
 #, kde-format
 msgid "Flake8 (Python)"
-msgstr ""
+msgstr "Flake8 (Python)"
 
 #: tools/flake8.h:31
 #, kde-format
 msgid "Flake8: Your Tool For Style Guide Enforcement for Python"
-msgstr ""
+msgstr "Flake8: Ihr Werkzeug zur Einhaltung der Stilrichtlinien für Python"
 
 #: tools/flake8.h:77
-#, fuzzy, kde-format
-#| msgid "Please install 'cppcheck'."
+#, kde-format
 msgid "Please install 'flake8'"
-msgstr "Bitte installieren Sie „cppcheck“."
+msgstr "Bitte installieren Sie „flake8“"
 
 #: tools/ruff.h:28
 #, kde-format
 msgid "Ruff (Python)"
-msgstr ""
+msgstr "Ruff (Python)"
 
 #: tools/ruff.h:33
 #, kde-format
 msgid "An extremely fast Python linter"
-msgstr ""
+msgstr "Ein extrem schneller Linter für Python"
 
 #: tools/ruff.h:64
 #, kde-format
@@ -1584,31 +1577,36 @@ msgid ""
 "Ruff is not installed. Please use your package manager to install it. See "
 "https://docs.astral.sh/ruff/installation/"
 msgstr ""
+"Ruff ist nicht installiert. Bitte installieren Sie es über Ihre "
+"Paketverwaltung. Informationen zur Installation von Ruff finden Sie unter "
+"https://docs.astral.sh/ruff/installation/"
 
 #: tools/shellcheck.h:24
 #, kde-format
 msgid "ShellCheck (sh/bash)"
-msgstr ""
+msgstr "ShellCheck (sh/bash)"
 
 #: tools/shellcheck.h:29
 #, kde-format
 msgid "ShellCheck is a static analysis and linting tool for sh/bash scripts"
 msgstr ""
+"ShellCheck ist ein Werkzeug zur statischen Analyse und zum Linting von "
+"Shell-/Bash-Skripten"
 
 #: tools/shellcheck.h:73
 #, kde-format
 msgid "Please install ShellCheck (see https://www.shellcheck.net)"
-msgstr ""
+msgstr "Bitte installieren Sie ShellCheck (siehe https://www.shellcheck.net)"
 
 #: tools/tidy.h:24
 #, kde-format
 msgid "Html Tidy"
-msgstr ""
+msgstr "HTML Tidy"
 
 #: tools/tidy.h:29
 #, kde-format
 msgid "Runs html tidy on current file"
-msgstr ""
+msgstr "Führt HTML Tidy für aktuelle Datei aus"
 
 #: tools/tidy.h:64
 #, kde-format
@@ -1616,6 +1614,9 @@ msgid ""
 "Html tidy is not installed. Please use your package manager to install it. "
 "See https://www.html-tidy.org/"
 msgstr ""
+"HTML Tidy ist nicht installiert. Bitte installieren Sie es über Ihre "
+"Paketverwaltung. Informationen zu HTML Tidy finden Sie unter https://www."
+"html-tidy.org/"
 
 #. i18n: ectx: Menu (projects)
 #: ui.rc:9

@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:19+0000\n"
+"POT-Creation-Date: 2026-12-19 01:04+0000\n"
 "PO-Revision-Date: 2026-12-07 17:31+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -399,74 +399,74 @@ msgctxt "@info:tooltip"
 msgid "Clear diagnostics"
 msgstr "Tanıları temizle"
 
-#: lib/diagnostics/diagnosticview.cpp:1237 lib/kateconfigdialog.cpp:175
+#: lib/diagnostics/diagnosticview.cpp:1238 lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Error"
 msgstr "Hata"
 
-#: lib/diagnostics/diagnosticview.cpp:1241 lib/kateconfigdialog.cpp:175
+#: lib/diagnostics/diagnosticview.cpp:1242 lib/kateconfigdialog.cpp:175
 #: lib/kateconfigdialog.cpp:952
 #, kde-format
 msgid "Warning"
 msgstr "Uyarı"
 
-#: lib/diagnostics/diagnosticview.cpp:1245
+#: lib/diagnostics/diagnosticview.cpp:1246
 #, kde-format
 msgid "Information"
 msgstr "Bilgi"
 
-#: lib/diagnostics/diagnosticview.cpp:1380
+#: lib/diagnostics/diagnosticview.cpp:1381
 #, kde-format
 msgctxt "@info"
 msgid "%1 [suppressed: %2]"
 msgstr "%1 [susturulmuş: %2]"
 
-#: lib/diagnostics/diagnosticview.cpp:1506
+#: lib/diagnostics/diagnosticview.cpp:1507
 #, kde-format
 msgid "Expand All"
 msgstr "Tümünü Genişlet"
 
-#: lib/diagnostics/diagnosticview.cpp:1507
+#: lib/diagnostics/diagnosticview.cpp:1508
 #, kde-format
 msgid "Collapse All"
 msgstr "Tümünü Daralt"
 
-#: lib/diagnostics/diagnosticview.cpp:1513
+#: lib/diagnostics/diagnosticview.cpp:1514
 #, kde-format
 msgid "Copy to Clipboard"
 msgstr "Panoya Kopyala"
 
-#: lib/diagnostics/diagnosticview.cpp:1555
+#: lib/diagnostics/diagnosticview.cpp:1556
 #, kde-format
 msgid "Remove Global Suppression"
 msgstr "Global Susturmayı Kaldır"
 
-#: lib/diagnostics/diagnosticview.cpp:1557
+#: lib/diagnostics/diagnosticview.cpp:1558
 #, kde-format
 msgid "Add Global Suppression"
 msgstr "Global Susturma Ekle"
 
-#: lib/diagnostics/diagnosticview.cpp:1561
+#: lib/diagnostics/diagnosticview.cpp:1562
 #, kde-format
 msgid "Remove Local Suppression"
 msgstr "Yerel Susturmayı Kaldır"
 
-#: lib/diagnostics/diagnosticview.cpp:1563
+#: lib/diagnostics/diagnosticview.cpp:1564
 #, kde-format
 msgid "Add Local Suppression"
 msgstr "Yerel Susturma Ekle"
 
-#: lib/diagnostics/diagnosticview.cpp:1578
+#: lib/diagnostics/diagnosticview.cpp:1579
 #, kde-format
 msgid "Disable Suppression"
 msgstr "Susturmayı Devre Dışı Bırak"
 
-#: lib/diagnostics/diagnosticview.cpp:1580
+#: lib/diagnostics/diagnosticview.cpp:1581
 #, kde-format
 msgid "Enable Suppression"
 msgstr "Susturmayı Etkinleştir"
 
-#: lib/diagnostics/diagnosticview.cpp:1647
+#: lib/diagnostics/diagnosticview.cpp:1648
 #, kde-format
 msgid "Show fixes"
 msgstr "Düzeltmeleri Göster"

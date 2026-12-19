@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:12+0000\n"
+"POT-Creation-Date: 2026-12-19 01:04+0000\n"
 "PO-Revision-Date: 2026-11-21 23:54+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -33,7 +33,7 @@ msgid "Default Server Settings"
 msgstr "기본 서버 설정"
 
 #: lspclientconfigpage.cpp:88 lspclientconfigpage.cpp:93
-#: lspclientpluginview.cpp:482 lspclientpluginview.cpp:634
+#: lspclientpluginview.cpp:492 lspclientpluginview.cpp:644
 #, kde-format
 msgid "LSP Client"
 msgstr "LSP 클라이언트"
@@ -72,322 +72,322 @@ msgstr ""
 "사용자가 다음의 시작에서 차단됨: '%1'.\n"
 "플러그인 설정 페이지에서 차단을 해제하십시오."
 
-#: lspclientpluginview.cpp:419 lspclientpluginview.cpp:696
+#: lspclientpluginview.cpp:419 lspclientpluginview.cpp:706
 #, kde-format
 msgid "LSP"
 msgstr "LSP"
 
-#: lspclientpluginview.cpp:512
+#: lspclientpluginview.cpp:522
 #, kde-format
 msgid "Go to Definition"
 msgstr "정의로 이동"
 
-#: lspclientpluginview.cpp:514
+#: lspclientpluginview.cpp:524
 #, kde-format
 msgid "Go to Declaration"
 msgstr "선언으로 이동"
 
-#: lspclientpluginview.cpp:516
+#: lspclientpluginview.cpp:526
 #, kde-format
 msgid "Go to Type Definition"
 msgstr "형식 정의로 이동"
 
-#: lspclientpluginview.cpp:518
+#: lspclientpluginview.cpp:528
 #, kde-format
 msgid "Find References"
 msgstr "참조 찾기"
 
-#: lspclientpluginview.cpp:521
+#: lspclientpluginview.cpp:531
 #, kde-format
 msgid "Find Implementations"
 msgstr "구현 찾기"
 
-#: lspclientpluginview.cpp:523
+#: lspclientpluginview.cpp:533
 #, kde-format
 msgid "Highlight"
 msgstr "강조"
 
-#: lspclientpluginview.cpp:525
+#: lspclientpluginview.cpp:535
 #, kde-format
 msgid "Symbol Info"
 msgstr "기호 정보"
 
-#: lspclientpluginview.cpp:527
+#: lspclientpluginview.cpp:537
 #, kde-format
 msgid "Search and Go to Symbol"
 msgstr "기호를 검색하고 이동"
 
-#: lspclientpluginview.cpp:532
+#: lspclientpluginview.cpp:542
 #, kde-format
 msgid "Format"
 msgstr "형식"
 
-#: lspclientpluginview.cpp:535
+#: lspclientpluginview.cpp:545
 #, kde-format
 msgid "Rename"
 msgstr "이름 바꾸기"
 
-#: lspclientpluginview.cpp:538
+#: lspclientpluginview.cpp:548
 #, kde-format
 msgid "Expand Selection"
 msgstr "선택 확장"
 
-#: lspclientpluginview.cpp:541
+#: lspclientpluginview.cpp:551
 #, kde-format
 msgid "Shrink Selection"
 msgstr "선택 축소"
 
-#: lspclientpluginview.cpp:544
+#: lspclientpluginview.cpp:554
 #, kde-format
 msgid "Switch Source Header"
 msgstr "소스 헤더간 전환"
 
-#: lspclientpluginview.cpp:547
+#: lspclientpluginview.cpp:557
 #, kde-format
 msgid "Expand Macro"
 msgstr "매크로 확장"
 
-#: lspclientpluginview.cpp:549
+#: lspclientpluginview.cpp:559
 #, kde-format
 msgid "Code Action"
 msgstr "코드 동작"
 
-#: lspclientpluginview.cpp:564
+#: lspclientpluginview.cpp:574
 #, kde-format
 msgid "Show lsp completions"
 msgstr "lsp 자동 완성 표시"
 
-#: lspclientpluginview.cpp:567
+#: lspclientpluginview.cpp:577
 #, kde-format
 msgid "Show selected completion documentation"
 msgstr "선택한 완성 문서 보기"
 
-#: lspclientpluginview.cpp:570
+#: lspclientpluginview.cpp:580
 #, kde-format
 msgid "Enable signature help with auto completion"
 msgstr "자동 완성에 서명 도우미 사용"
 
-#: lspclientpluginview.cpp:573
+#: lspclientpluginview.cpp:583
 #, kde-format
 msgid "Include declaration in references"
 msgstr "참조에 선언 포함"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkComplParens)
-#: lspclientpluginview.cpp:576 lspconfigwidget.ui:131
+#: lspclientpluginview.cpp:586 lspconfigwidget.ui:131
 #, kde-format
 msgid "Add parentheses upon function completion"
 msgstr "함수 자동 완성 시 괄호 추가"
 
-#: lspclientpluginview.cpp:579
+#: lspclientpluginview.cpp:589
 #, kde-format
 msgid "Show hover information"
 msgstr "호버 정보 표시"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkOnTypeFormatting)
-#: lspclientpluginview.cpp:582 lspconfigwidget.ui:75
+#: lspclientpluginview.cpp:592 lspconfigwidget.ui:75
 #, kde-format
 msgid "Format on typing"
 msgstr "입력할 때 형식 지정"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkFmtOnSave)
-#: lspclientpluginview.cpp:585 lspconfigwidget.ui:82
+#: lspclientpluginview.cpp:595 lspconfigwidget.ui:82
 #, kde-format
 msgid "Format on save"
 msgstr "저장할 때 형식 지정"
 
-#: lspclientpluginview.cpp:588
+#: lspclientpluginview.cpp:598
 #, kde-format
 msgid "Incremental document synchronization"
 msgstr "증분 문서 동기화"
 
-#: lspclientpluginview.cpp:591
+#: lspclientpluginview.cpp:601
 #, kde-format
 msgid "Highlight goto location"
 msgstr "이동할 위치 강조 표시"
 
-#: lspclientpluginview.cpp:600
+#: lspclientpluginview.cpp:610
 #, kde-format
 msgid "Show Inlay Hints"
 msgstr "인레이 힌트 표시"
 
-#: lspclientpluginview.cpp:604
+#: lspclientpluginview.cpp:614
 #, kde-format
 msgid "Show Diagnostics Notifications"
 msgstr "진단 알림 표시"
 
-#: lspclientpluginview.cpp:609
+#: lspclientpluginview.cpp:619
 #, kde-format
 msgid "Show Messages"
 msgstr "메시지 표시"
 
-#: lspclientpluginview.cpp:614
+#: lspclientpluginview.cpp:624
 #, kde-format
 msgid "Server Memory Usage"
 msgstr "서버 메모리 사용량"
 
-#: lspclientpluginview.cpp:618
+#: lspclientpluginview.cpp:628
 #, kde-format
 msgid "Close All Dynamic Reference Tabs"
 msgstr "모든 동적 참조 탭 닫기"
 
-#: lspclientpluginview.cpp:620
+#: lspclientpluginview.cpp:630
 #, kde-format
 msgid "Restart LSP Server"
 msgstr "LSP 서버 다시 시작"
 
-#: lspclientpluginview.cpp:622
+#: lspclientpluginview.cpp:632
 #, kde-format
 msgid "Restart All LSP Servers"
 msgstr "모든 LSP 서버 다시 시작"
 
-#: lspclientpluginview.cpp:626
+#: lspclientpluginview.cpp:636
 #, kde-format
 msgid "Suspend All"
 msgstr "모두 일시 정지"
 
-#: lspclientpluginview.cpp:630
+#: lspclientpluginview.cpp:640
 #, kde-format
 msgid "Go To"
 msgstr "이동"
 
-#: lspclientpluginview.cpp:650
+#: lspclientpluginview.cpp:660
 #, kde-format
 msgid "More options"
 msgstr "옵션 더 보기"
 
-#: lspclientpluginview.cpp:877 lspclientsymbolview.cpp:393
+#: lspclientpluginview.cpp:887 lspclientsymbolview.cpp:393
 #, kde-format
 msgid "Expand All"
 msgstr "모두 펴기"
 
-#: lspclientpluginview.cpp:878 lspclientsymbolview.cpp:394
+#: lspclientpluginview.cpp:888 lspclientsymbolview.cpp:394
 #, kde-format
 msgid "Collapse All"
 msgstr "모두 접기"
 
-#: lspclientpluginview.cpp:1086
+#: lspclientpluginview.cpp:1096
 #, kde-format
 msgid "RangeHighLight"
 msgstr "범위강조"
 
-#: lspclientpluginview.cpp:1371
+#: lspclientpluginview.cpp:1381
 #, kde-format
 msgid "Line: %1: "
 msgstr "줄: %1: "
 
-#: lspclientpluginview.cpp:1523 lspclientpluginview.cpp:1872
-#: lspclientpluginview.cpp:1992
+#: lspclientpluginview.cpp:1533 lspclientpluginview.cpp:1882
+#: lspclientpluginview.cpp:2002
 #, kde-format
 msgid "No results"
 msgstr "결과 없음"
 
-#: lspclientpluginview.cpp:1582
+#: lspclientpluginview.cpp:1592
 #, kde-format
 msgctxt "@title:tab"
 msgid "Definition: %1"
 msgstr "정의: %1"
 
-#: lspclientpluginview.cpp:1588
+#: lspclientpluginview.cpp:1598
 #, kde-format
 msgctxt "@title:tab"
 msgid "Declaration: %1"
 msgstr "선언: %1"
 
-#: lspclientpluginview.cpp:1594
+#: lspclientpluginview.cpp:1604
 #, kde-format
 msgctxt "@title:tab"
 msgid "Type Definition: %1"
 msgstr "형식 정의: %1"
 
-#: lspclientpluginview.cpp:1600
+#: lspclientpluginview.cpp:1610
 #, kde-format
 msgctxt "@title:tab"
 msgid "References: %1"
 msgstr "참조: %1"
 
-#: lspclientpluginview.cpp:1612
+#: lspclientpluginview.cpp:1622
 #, kde-format
 msgctxt "@title:tab"
 msgid "Implementation: %1"
 msgstr "구현: %1"
 
-#: lspclientpluginview.cpp:1625
+#: lspclientpluginview.cpp:1635
 #, kde-format
 msgctxt "@title:tab"
 msgid "Highlight: %1"
 msgstr "강조: %1"
 
-#: lspclientpluginview.cpp:1649 lspclientpluginview.cpp:1660
-#: lspclientpluginview.cpp:1673
+#: lspclientpluginview.cpp:1659 lspclientpluginview.cpp:1670
+#: lspclientpluginview.cpp:1683
 #, kde-format
 msgid "No Actions"
 msgstr "동작 없음"
 
-#: lspclientpluginview.cpp:1664
+#: lspclientpluginview.cpp:1674
 #, kde-format
 msgid "Loading..."
 msgstr "불러오는 중..."
 
-#: lspclientpluginview.cpp:1756
+#: lspclientpluginview.cpp:1766
 #, kde-format
 msgid "No edits"
 msgstr "편집 없음"
 
-#: lspclientpluginview.cpp:1831
+#: lspclientpluginview.cpp:1841
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename"
 msgstr "이름 바꾸기"
 
-#: lspclientpluginview.cpp:1832
+#: lspclientpluginview.cpp:1842
 #, kde-format
 msgctxt "@label:textbox"
 msgid "New name (caution: not all references may be replaced)"
 msgstr "새 이름(경고: 일부 참조가 변경되지 않을 수도 있습니다)"
 
-#: lspclientpluginview.cpp:1878
+#: lspclientpluginview.cpp:1888
 #, kde-format
 msgid "Not enough results"
 msgstr "충분한 결과 없음"
 
-#: lspclientpluginview.cpp:1947
+#: lspclientpluginview.cpp:1957
 #, kde-format
 msgid "Corresponding Header/Source not found"
 msgstr "해당하는 헤더/소스를 찾을 수 없음"
 
-#: lspclientpluginview.cpp:2145 lspclientpluginview.cpp:2188
+#: lspclientpluginview.cpp:2155 lspclientpluginview.cpp:2198
 #, kde-format
 msgctxt "@info"
 msgid "LSP Server"
 msgstr "LSP 서버"
 
-#: lspclientpluginview.cpp:2211
+#: lspclientpluginview.cpp:2221
 #, kde-format
 msgctxt "@info"
 msgid "LSP Client"
 msgstr "LSP 클라이언트"
 
-#: lspclientpluginview.cpp:2476
+#: lspclientpluginview.cpp:2486
 #, kde-format
 msgid "Question from LSP server"
 msgstr "LSP 서버로부터의 질문"
 
-#: lspclientservermanager.cpp:654
+#: lspclientservermanager.cpp:653
 #, kde-format
 msgid "Restarting"
 msgstr "다시 시작하는 중"
 
-#: lspclientservermanager.cpp:654
+#: lspclientservermanager.cpp:653
 #, kde-format
 msgid "NOT Restarting"
 msgstr "다시 시작하지 않음"
 
-#: lspclientservermanager.cpp:655
+#: lspclientservermanager.cpp:654
 #, kde-format
 msgid "Server terminated unexpectedly ... %1 [%2] [homepage: %3] "
 msgstr "서버가 예상하지 못하게 종료됨 ... %1 [%2] [홈페이지: %3]"
 
-#: lspclientservermanager.cpp:734
+#: lspclientservermanager.cpp:730
 #, kde-format
 msgid ""
 "Found old LSP config format for language '%1', please migrate to the new "
@@ -396,7 +396,7 @@ msgstr ""
 "'%1' 언어의 오래된 LSP 설정 형식을 찾았습니다. 'servers' 하위 객체를 사용하"
 "는 새 형식으로 이전하십시오."
 
-#: lspclientservermanager.cpp:874
+#: lspclientservermanager.cpp:875
 #, kde-format
 msgid ""
 "Found old LSP command format for '%1', please migrate to a JSON array of "
@@ -405,42 +405,42 @@ msgstr ""
 "'%1' 언어의 오래된 LSP 명령 형식을 찾았습니다. 문자열의 JSON 배열로 이전하십"
 "시오."
 
-#: lspclientservermanager.cpp:975
+#: lspclientservermanager.cpp:976
 #, kde-format
 msgid "Failed to find server binary '%1' for language '%2'"
 msgstr "'%2' 언어의 서버 실행 파일을 찾을 수 없음: %1"
 
-#: lspclientservermanager.cpp:978 lspclientservermanager.cpp:1041
+#: lspclientservermanager.cpp:979 lspclientservermanager.cpp:1050
 #, kde-format
 msgid "Please check your PATH for the binary"
 msgstr "PATH에 등록된 경로에 실행 파일이 있는지 확인하십시오"
 
-#: lspclientservermanager.cpp:979 lspclientservermanager.cpp:1042
+#: lspclientservermanager.cpp:980 lspclientservermanager.cpp:1051
 #, kde-format
 msgid "See also %1 for installation or details"
 msgstr "설치 정보를 확인하려면 %1 문서도 참조하십시오"
 
-#: lspclientservermanager.cpp:1038
+#: lspclientservermanager.cpp:1047
 #, kde-format
 msgid "Failed to start server '%1' for language '%2'"
 msgstr "'%2' 언어의 서버를 시작할 수 없음: %1"
 
-#: lspclientservermanager.cpp:1046
+#: lspclientservermanager.cpp:1055
 #, kde-format
 msgid "Started server %2: %1"
 msgstr "서버 %2 시작함: %1"
 
-#: lspclientservermanager.cpp:1128
+#: lspclientservermanager.cpp:1150
 #, kde-format
 msgid "Failed to parse server configuration '%1': no JSON object"
 msgstr "서버 설정 '%1'을(를) 해석할 수 없음: JSON 객체가 없음"
 
-#: lspclientservermanager.cpp:1131
+#: lspclientservermanager.cpp:1153
 #, kde-format
 msgid "Failed to parse server configuration '%1': %2"
 msgstr "서버 설정 '%1'을(를) 해석할 수 없음: %2"
 
-#: lspclientservermanager.cpp:1135
+#: lspclientservermanager.cpp:1157
 #, kde-format
 msgid "Failed to read server configuration: %1"
 msgstr "서버 설정을 읽을 수 없음: %1"

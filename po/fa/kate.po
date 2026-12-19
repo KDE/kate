@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:19+0000\n"
+"POT-Creation-Date: 2026-12-19 01:04+0000\n"
 "PO-Revision-Date: 2011-09-27 16:16+0330\n"
 "Last-Translator: Mohamad Reza Mirdamadi <mohi@ubuntu.ir>\n"
 "Language-Team: Farsi (Persian) <>\n"
@@ -394,79 +394,79 @@ msgctxt "@info:tooltip"
 msgid "Clear diagnostics"
 msgstr "شکافتن &عمودی‌"
 
-#: lib/diagnostics/diagnosticview.cpp:1237 lib/kateconfigdialog.cpp:175
+#: lib/diagnostics/diagnosticview.cpp:1238 lib/kateconfigdialog.cpp:175
 #, kde-format
 msgid "Error"
 msgstr ""
 
-#: lib/diagnostics/diagnosticview.cpp:1241 lib/kateconfigdialog.cpp:175
+#: lib/diagnostics/diagnosticview.cpp:1242 lib/kateconfigdialog.cpp:175
 #: lib/kateconfigdialog.cpp:952
 #, kde-format
 msgid "Warning"
 msgstr ""
 
-#: lib/diagnostics/diagnosticview.cpp:1245
+#: lib/diagnostics/diagnosticview.cpp:1246
 #, fuzzy, kde-format
 #| msgid "Meta-Information"
 msgid "Information"
 msgstr "فرا اطلاعات"
 
-#: lib/diagnostics/diagnosticview.cpp:1380
+#: lib/diagnostics/diagnosticview.cpp:1381
 #, kde-format
 msgctxt "@info"
 msgid "%1 [suppressed: %2]"
 msgstr ""
 
-#: lib/diagnostics/diagnosticview.cpp:1506
+#: lib/diagnostics/diagnosticview.cpp:1507
 #, kde-format
 msgid "Expand All"
 msgstr ""
 
-#: lib/diagnostics/diagnosticview.cpp:1507
+#: lib/diagnostics/diagnosticview.cpp:1508
 #, fuzzy, kde-format
 #| msgid "Clos&e All"
 msgid "Collapse All"
 msgstr "&بستن همه‌"
 
-#: lib/diagnostics/diagnosticview.cpp:1513
+#: lib/diagnostics/diagnosticview.cpp:1514
 #, kde-format
 msgid "Copy to Clipboard"
 msgstr ""
 
-#: lib/diagnostics/diagnosticview.cpp:1555
+#: lib/diagnostics/diagnosticview.cpp:1556
 #, kde-format
 msgid "Remove Global Suppression"
 msgstr ""
 
-#: lib/diagnostics/diagnosticview.cpp:1557
+#: lib/diagnostics/diagnosticview.cpp:1558
 #, fuzzy, kde-format
 #| msgid "Sess&ions"
 msgid "Add Global Suppression"
 msgstr "&نشستها‌"
 
-#: lib/diagnostics/diagnosticview.cpp:1561
+#: lib/diagnostics/diagnosticview.cpp:1562
 #, kde-format
 msgid "Remove Local Suppression"
 msgstr ""
 
-#: lib/diagnostics/diagnosticview.cpp:1563
+#: lib/diagnostics/diagnosticview.cpp:1564
 #, kde-format
 msgid "Add Local Suppression"
 msgstr ""
 
-#: lib/diagnostics/diagnosticview.cpp:1578
+#: lib/diagnostics/diagnosticview.cpp:1579
 #, fuzzy, kde-format
 #| msgid "Sessions"
 msgid "Disable Suppression"
 msgstr "نشستها"
 
-#: lib/diagnostics/diagnosticview.cpp:1580
+#: lib/diagnostics/diagnosticview.cpp:1581
 #, fuzzy, kde-format
 #| msgid "Manage Sessions"
 msgid "Enable Suppression"
 msgstr "مدیریت نشستها"
 
-#: lib/diagnostics/diagnosticview.cpp:1647
+#: lib/diagnostics/diagnosticview.cpp:1648
 #, fuzzy, kde-format
 #| msgid "Show Side&bars"
 msgid "Show fixes"

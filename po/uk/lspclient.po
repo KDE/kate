@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lspclient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:12+0000\n"
+"POT-Creation-Date: 2026-12-19 01:04+0000\n"
 "PO-Revision-Date: 2026-11-20 08:13+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -36,7 +36,7 @@ msgid "Default Server Settings"
 msgstr "Типові параметри сервера"
 
 #: lspclientconfigpage.cpp:88 lspclientconfigpage.cpp:93
-#: lspclientpluginview.cpp:482 lspclientpluginview.cpp:634
+#: lspclientpluginview.cpp:492 lspclientpluginview.cpp:644
 #, kde-format
 msgid "LSP Client"
 msgstr "Клієнт LSP"
@@ -75,322 +75,322 @@ msgstr ""
 "Користувачем остаточно заблоковано запуск «%1».\n"
 "Скористайтеся сторінкою налаштувань додатка, щоб скасувати це блокування."
 
-#: lspclientpluginview.cpp:419 lspclientpluginview.cpp:696
+#: lspclientpluginview.cpp:419 lspclientpluginview.cpp:706
 #, kde-format
 msgid "LSP"
 msgstr "LSP"
 
-#: lspclientpluginview.cpp:512
+#: lspclientpluginview.cpp:522
 #, kde-format
 msgid "Go to Definition"
 msgstr "Перейти до визначення"
 
-#: lspclientpluginview.cpp:514
+#: lspclientpluginview.cpp:524
 #, kde-format
 msgid "Go to Declaration"
 msgstr "Перейти до оголошення"
 
-#: lspclientpluginview.cpp:516
+#: lspclientpluginview.cpp:526
 #, kde-format
 msgid "Go to Type Definition"
 msgstr "Перейти до визначення типу"
 
-#: lspclientpluginview.cpp:518
+#: lspclientpluginview.cpp:528
 #, kde-format
 msgid "Find References"
 msgstr "Знайти посилання"
 
-#: lspclientpluginview.cpp:521
+#: lspclientpluginview.cpp:531
 #, kde-format
 msgid "Find Implementations"
 msgstr "Знайти реалізації"
 
-#: lspclientpluginview.cpp:523
+#: lspclientpluginview.cpp:533
 #, kde-format
 msgid "Highlight"
 msgstr "Підсвітити"
 
-#: lspclientpluginview.cpp:525
+#: lspclientpluginview.cpp:535
 #, kde-format
 msgid "Symbol Info"
 msgstr "Відомості щодо символів"
 
-#: lspclientpluginview.cpp:527
+#: lspclientpluginview.cpp:537
 #, kde-format
 msgid "Search and Go to Symbol"
 msgstr "Знайти символ і перейти до нього"
 
-#: lspclientpluginview.cpp:532
+#: lspclientpluginview.cpp:542
 #, kde-format
 msgid "Format"
 msgstr "Форматувати"
 
-#: lspclientpluginview.cpp:535
+#: lspclientpluginview.cpp:545
 #, kde-format
 msgid "Rename"
 msgstr "Перейменувати"
 
-#: lspclientpluginview.cpp:538
+#: lspclientpluginview.cpp:548
 #, kde-format
 msgid "Expand Selection"
 msgstr "Розгорнути позначене"
 
-#: lspclientpluginview.cpp:541
+#: lspclientpluginview.cpp:551
 #, kde-format
 msgid "Shrink Selection"
 msgstr "Стиснути позначене"
 
-#: lspclientpluginview.cpp:544
+#: lspclientpluginview.cpp:554
 #, kde-format
 msgid "Switch Source Header"
 msgstr "Перемкнути заголовок джерела"
 
-#: lspclientpluginview.cpp:547
+#: lspclientpluginview.cpp:557
 #, kde-format
 msgid "Expand Macro"
 msgstr "Розгорнути макрос"
 
-#: lspclientpluginview.cpp:549
+#: lspclientpluginview.cpp:559
 #, kde-format
 msgid "Code Action"
 msgstr "Дія з кодом"
 
-#: lspclientpluginview.cpp:564
+#: lspclientpluginview.cpp:574
 #, kde-format
 msgid "Show lsp completions"
 msgstr "Показувати доповнення lsp"
 
-#: lspclientpluginview.cpp:567
+#: lspclientpluginview.cpp:577
 #, kde-format
 msgid "Show selected completion documentation"
 msgstr "Показувати документацію щодо доповнення позначеного"
 
-#: lspclientpluginview.cpp:570
+#: lspclientpluginview.cpp:580
 #, kde-format
 msgid "Enable signature help with auto completion"
 msgstr "Увімкнути довідку щодо підписів із автодоповненням"
 
-#: lspclientpluginview.cpp:573
+#: lspclientpluginview.cpp:583
 #, kde-format
 msgid "Include declaration in references"
 msgstr "Включати оголошення до посилань"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkComplParens)
-#: lspclientpluginview.cpp:576 lspconfigwidget.ui:131
+#: lspclientpluginview.cpp:586 lspconfigwidget.ui:131
 #, kde-format
 msgid "Add parentheses upon function completion"
 msgstr "Додавати дужки при доповненні функцій"
 
-#: lspclientpluginview.cpp:579
+#: lspclientpluginview.cpp:589
 #, kde-format
 msgid "Show hover information"
 msgstr "Показувати відомості при наведенні"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkOnTypeFormatting)
-#: lspclientpluginview.cpp:582 lspconfigwidget.ui:75
+#: lspclientpluginview.cpp:592 lspconfigwidget.ui:75
 #, kde-format
 msgid "Format on typing"
 msgstr "Форматувати при введенні"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkFmtOnSave)
-#: lspclientpluginview.cpp:585 lspconfigwidget.ui:82
+#: lspclientpluginview.cpp:595 lspconfigwidget.ui:82
 #, kde-format
 msgid "Format on save"
 msgstr "Форматувати при збереженні"
 
-#: lspclientpluginview.cpp:588
+#: lspclientpluginview.cpp:598
 #, kde-format
 msgid "Incremental document synchronization"
 msgstr "Нарощувальна синхронізація документів"
 
-#: lspclientpluginview.cpp:591
+#: lspclientpluginview.cpp:601
 #, kde-format
 msgid "Highlight goto location"
 msgstr "Підсвічувати місця переходу"
 
-#: lspclientpluginview.cpp:600
+#: lspclientpluginview.cpp:610
 #, kde-format
 msgid "Show Inlay Hints"
 msgstr "Показати вкладені підказки"
 
-#: lspclientpluginview.cpp:604
+#: lspclientpluginview.cpp:614
 #, kde-format
 msgid "Show Diagnostics Notifications"
 msgstr "Показувати діагностичні сповіщення"
 
-#: lspclientpluginview.cpp:609
+#: lspclientpluginview.cpp:619
 #, kde-format
 msgid "Show Messages"
 msgstr "Показувати повідомлення"
 
-#: lspclientpluginview.cpp:614
+#: lspclientpluginview.cpp:624
 #, kde-format
 msgid "Server Memory Usage"
 msgstr "Використання пам'яті сервера"
 
-#: lspclientpluginview.cpp:618
+#: lspclientpluginview.cpp:628
 #, kde-format
 msgid "Close All Dynamic Reference Tabs"
 msgstr "Закрити усі вкладки із динамічними посиланнями"
 
-#: lspclientpluginview.cpp:620
+#: lspclientpluginview.cpp:630
 #, kde-format
 msgid "Restart LSP Server"
 msgstr "Перезапустити сервер LSP"
 
-#: lspclientpluginview.cpp:622
+#: lspclientpluginview.cpp:632
 #, kde-format
 msgid "Restart All LSP Servers"
 msgstr "Перезапустити усі сервери LSP"
 
-#: lspclientpluginview.cpp:626
+#: lspclientpluginview.cpp:636
 #, kde-format
 msgid "Suspend All"
 msgstr "Призупинити усі"
 
-#: lspclientpluginview.cpp:630
+#: lspclientpluginview.cpp:640
 #, kde-format
 msgid "Go To"
 msgstr "Перейти"
 
-#: lspclientpluginview.cpp:650
+#: lspclientpluginview.cpp:660
 #, kde-format
 msgid "More options"
 msgstr "Додаткові параметри"
 
-#: lspclientpluginview.cpp:877 lspclientsymbolview.cpp:393
+#: lspclientpluginview.cpp:887 lspclientsymbolview.cpp:393
 #, kde-format
 msgid "Expand All"
 msgstr "Розгорнути усі"
 
-#: lspclientpluginview.cpp:878 lspclientsymbolview.cpp:394
+#: lspclientpluginview.cpp:888 lspclientsymbolview.cpp:394
 #, kde-format
 msgid "Collapse All"
 msgstr "Згорнути усі"
 
-#: lspclientpluginview.cpp:1086
+#: lspclientpluginview.cpp:1096
 #, kde-format
 msgid "RangeHighLight"
 msgstr "Підсвічування діапазону"
 
-#: lspclientpluginview.cpp:1371
+#: lspclientpluginview.cpp:1381
 #, kde-format
 msgid "Line: %1: "
 msgstr "Рядок: %1: "
 
-#: lspclientpluginview.cpp:1523 lspclientpluginview.cpp:1872
-#: lspclientpluginview.cpp:1992
+#: lspclientpluginview.cpp:1533 lspclientpluginview.cpp:1882
+#: lspclientpluginview.cpp:2002
 #, kde-format
 msgid "No results"
 msgstr "Немає результатів"
 
-#: lspclientpluginview.cpp:1582
+#: lspclientpluginview.cpp:1592
 #, kde-format
 msgctxt "@title:tab"
 msgid "Definition: %1"
 msgstr "Визначення: %1"
 
-#: lspclientpluginview.cpp:1588
+#: lspclientpluginview.cpp:1598
 #, kde-format
 msgctxt "@title:tab"
 msgid "Declaration: %1"
 msgstr "Оголошення: %1"
 
-#: lspclientpluginview.cpp:1594
+#: lspclientpluginview.cpp:1604
 #, kde-format
 msgctxt "@title:tab"
 msgid "Type Definition: %1"
 msgstr "Визначення типу: %1"
 
-#: lspclientpluginview.cpp:1600
+#: lspclientpluginview.cpp:1610
 #, kde-format
 msgctxt "@title:tab"
 msgid "References: %1"
 msgstr "Посилання: %1"
 
-#: lspclientpluginview.cpp:1612
+#: lspclientpluginview.cpp:1622
 #, kde-format
 msgctxt "@title:tab"
 msgid "Implementation: %1"
 msgstr "Реалізація: %1"
 
-#: lspclientpluginview.cpp:1625
+#: lspclientpluginview.cpp:1635
 #, kde-format
 msgctxt "@title:tab"
 msgid "Highlight: %1"
 msgstr "Підсвічування: %1"
 
-#: lspclientpluginview.cpp:1649 lspclientpluginview.cpp:1660
-#: lspclientpluginview.cpp:1673
+#: lspclientpluginview.cpp:1659 lspclientpluginview.cpp:1670
+#: lspclientpluginview.cpp:1683
 #, kde-format
 msgid "No Actions"
 msgstr "Ніяких дій"
 
-#: lspclientpluginview.cpp:1664
+#: lspclientpluginview.cpp:1674
 #, kde-format
 msgid "Loading..."
 msgstr "Завантаження…"
 
-#: lspclientpluginview.cpp:1756
+#: lspclientpluginview.cpp:1766
 #, kde-format
 msgid "No edits"
 msgstr "Немає редагувань"
 
-#: lspclientpluginview.cpp:1831
+#: lspclientpluginview.cpp:1841
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename"
 msgstr "Перейменування"
 
-#: lspclientpluginview.cpp:1832
+#: lspclientpluginview.cpp:1842
 #, kde-format
 msgctxt "@label:textbox"
 msgid "New name (caution: not all references may be replaced)"
 msgstr "Нова назва (попередження: може бути замінено не усі посилання)"
 
-#: lspclientpluginview.cpp:1878
+#: lspclientpluginview.cpp:1888
 #, kde-format
 msgid "Not enough results"
 msgstr "Недостатньо результатів"
 
-#: lspclientpluginview.cpp:1947
+#: lspclientpluginview.cpp:1957
 #, kde-format
 msgid "Corresponding Header/Source not found"
 msgstr "Не знайдено відповідного заголовка або джерела"
 
-#: lspclientpluginview.cpp:2145 lspclientpluginview.cpp:2188
+#: lspclientpluginview.cpp:2155 lspclientpluginview.cpp:2198
 #, kde-format
 msgctxt "@info"
 msgid "LSP Server"
 msgstr "Сервер LSP"
 
-#: lspclientpluginview.cpp:2211
+#: lspclientpluginview.cpp:2221
 #, kde-format
 msgctxt "@info"
 msgid "LSP Client"
 msgstr "Клієнт LSP"
 
-#: lspclientpluginview.cpp:2476
+#: lspclientpluginview.cpp:2486
 #, kde-format
 msgid "Question from LSP server"
 msgstr "Запитання з сервера LSP"
 
-#: lspclientservermanager.cpp:654
+#: lspclientservermanager.cpp:653
 #, kde-format
 msgid "Restarting"
 msgstr "Перезапускаємо"
 
-#: lspclientservermanager.cpp:654
+#: lspclientservermanager.cpp:653
 #, kde-format
 msgid "NOT Restarting"
 msgstr "НЕ перезапускаємо"
 
-#: lspclientservermanager.cpp:655
+#: lspclientservermanager.cpp:654
 #, kde-format
 msgid "Server terminated unexpectedly ... %1 [%2] [homepage: %3] "
 msgstr "Роботу сервера несподівано перервано… %1 [%2] [домашня сторінка: %3] "
 
-#: lspclientservermanager.cpp:734
+#: lspclientservermanager.cpp:730
 #, kde-format
 msgid ""
 "Found old LSP config format for language '%1', please migrate to the new "
@@ -399,7 +399,7 @@ msgstr ""
 "Виявлено застарілий формат налаштувань LSP для мови «%1». Будь ласка "
 "перенесіть дані у новий формат з підлеглим об'єктом «servers»."
 
-#: lspclientservermanager.cpp:874
+#: lspclientservermanager.cpp:875
 #, kde-format
 msgid ""
 "Found old LSP command format for '%1', please migrate to a JSON array of "
@@ -408,44 +408,44 @@ msgstr ""
 "Виявлено застарілий формат команд LSP для «%1», будь ласка, переформатуйте "
 "дані у масив рядків JSON."
 
-#: lspclientservermanager.cpp:975
+#: lspclientservermanager.cpp:976
 #, kde-format
 msgid "Failed to find server binary '%1' for language '%2'"
 msgstr "Не вдалося знайти виконуваний файл сервера «%1» для мови «%2»"
 
-#: lspclientservermanager.cpp:978 lspclientservermanager.cpp:1041
+#: lspclientservermanager.cpp:979 lspclientservermanager.cpp:1050
 #, kde-format
 msgid "Please check your PATH for the binary"
 msgstr ""
 "Будь ласка, перевірте, чи правильно вказано PATH для виконуваного файла"
 
-#: lspclientservermanager.cpp:979 lspclientservermanager.cpp:1042
+#: lspclientservermanager.cpp:980 lspclientservermanager.cpp:1051
 #, kde-format
 msgid "See also %1 for installation or details"
 msgstr ""
 "Див. також %1 для ознайомлення із правилами встановлення та подробицями"
 
-#: lspclientservermanager.cpp:1038
+#: lspclientservermanager.cpp:1047
 #, kde-format
 msgid "Failed to start server '%1' for language '%2'"
 msgstr "Не вдалося запустити сервер «%1» для мови «%2»"
 
-#: lspclientservermanager.cpp:1046
+#: lspclientservermanager.cpp:1055
 #, kde-format
 msgid "Started server %2: %1"
 msgstr "Запущено сервер %2: %1"
 
-#: lspclientservermanager.cpp:1128
+#: lspclientservermanager.cpp:1150
 #, kde-format
 msgid "Failed to parse server configuration '%1': no JSON object"
 msgstr "Не вдалося обробити налаштування сервера «%1»: немає об'єкта JSON"
 
-#: lspclientservermanager.cpp:1131
+#: lspclientservermanager.cpp:1153
 #, kde-format
 msgid "Failed to parse server configuration '%1': %2"
 msgstr "Не вдалося обробити налаштування сервера «%1»: %2"
 
-#: lspclientservermanager.cpp:1135
+#: lspclientservermanager.cpp:1157
 #, kde-format
 msgid "Failed to read server configuration: %1"
 msgstr "Не вдалося прочитати налаштування сервера: %1"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:12+0000\n"
+"POT-Creation-Date: 2026-12-19 01:04+0000\n"
 "PO-Revision-Date: 2026-11-20 09:17+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -37,7 +37,7 @@ msgid "Default Server Settings"
 msgstr "Configuració predeterminada del servidor"
 
 #: lspclientconfigpage.cpp:88 lspclientconfigpage.cpp:93
-#: lspclientpluginview.cpp:482 lspclientpluginview.cpp:634
+#: lspclientpluginview.cpp:492 lspclientpluginview.cpp:644
 #, kde-format
 msgid "LSP Client"
 msgstr "Client LSP"
@@ -77,323 +77,323 @@ msgstr ""
 "L'usuari ha bloquejat permanentment l'inici de: «%1».\n"
 "Utilitzeu la pàgina de configuració del connector per a desfer este bloqueig."
 
-#: lspclientpluginview.cpp:419 lspclientpluginview.cpp:696
+#: lspclientpluginview.cpp:419 lspclientpluginview.cpp:706
 #, kde-format
 msgid "LSP"
 msgstr "LSP"
 
-#: lspclientpluginview.cpp:512
+#: lspclientpluginview.cpp:522
 #, kde-format
 msgid "Go to Definition"
 msgstr "Ves fins a la definició"
 
-#: lspclientpluginview.cpp:514
+#: lspclientpluginview.cpp:524
 #, kde-format
 msgid "Go to Declaration"
 msgstr "Ves fins a la declaració"
 
-#: lspclientpluginview.cpp:516
+#: lspclientpluginview.cpp:526
 #, kde-format
 msgid "Go to Type Definition"
 msgstr "Ves fins a la definició del tipus"
 
-#: lspclientpluginview.cpp:518
+#: lspclientpluginview.cpp:528
 #, kde-format
 msgid "Find References"
 msgstr "Troba les referències"
 
-#: lspclientpluginview.cpp:521
+#: lspclientpluginview.cpp:531
 #, kde-format
 msgid "Find Implementations"
 msgstr "Troba les implementacions"
 
-#: lspclientpluginview.cpp:523
+#: lspclientpluginview.cpp:533
 #, kde-format
 msgid "Highlight"
 msgstr "Ressaltat"
 
-#: lspclientpluginview.cpp:525
+#: lspclientpluginview.cpp:535
 #, kde-format
 msgid "Symbol Info"
 msgstr "Informació dels símbols"
 
-#: lspclientpluginview.cpp:527
+#: lspclientpluginview.cpp:537
 #, kde-format
 msgid "Search and Go to Symbol"
 msgstr "Busca i ves fins al símbol"
 
-#: lspclientpluginview.cpp:532
+#: lspclientpluginview.cpp:542
 #, kde-format
 msgid "Format"
 msgstr "Format"
 
-#: lspclientpluginview.cpp:535
+#: lspclientpluginview.cpp:545
 #, kde-format
 msgid "Rename"
 msgstr "Canvia el nom"
 
-#: lspclientpluginview.cpp:538
+#: lspclientpluginview.cpp:548
 #, kde-format
 msgid "Expand Selection"
 msgstr "Expandix la selecció"
 
-#: lspclientpluginview.cpp:541
+#: lspclientpluginview.cpp:551
 #, kde-format
 msgid "Shrink Selection"
 msgstr "Fes encollir la selecció"
 
-#: lspclientpluginview.cpp:544
+#: lspclientpluginview.cpp:554
 #, kde-format
 msgid "Switch Source Header"
 msgstr "Canvia la capçalera del codi font"
 
-#: lspclientpluginview.cpp:547
+#: lspclientpluginview.cpp:557
 #, kde-format
 msgid "Expand Macro"
 msgstr "Expandix la macro"
 
-#: lspclientpluginview.cpp:549
+#: lspclientpluginview.cpp:559
 #, kde-format
 msgid "Code Action"
 msgstr "Acció del codi"
 
-#: lspclientpluginview.cpp:564
+#: lspclientpluginview.cpp:574
 #, kde-format
 msgid "Show lsp completions"
 msgstr "Mostra les complecions de LSP"
 
-#: lspclientpluginview.cpp:567
+#: lspclientpluginview.cpp:577
 #, kde-format
 msgid "Show selected completion documentation"
 msgstr "Mostra la documentació de compleció seleccionada"
 
-#: lspclientpluginview.cpp:570
+#: lspclientpluginview.cpp:580
 #, kde-format
 msgid "Enable signature help with auto completion"
 msgstr "Activa l'ajuda de signatures amb la compleció automàtica"
 
-#: lspclientpluginview.cpp:573
+#: lspclientpluginview.cpp:583
 #, kde-format
 msgid "Include declaration in references"
 msgstr "Inclou la declaració a les referències"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkComplParens)
-#: lspclientpluginview.cpp:576 lspconfigwidget.ui:131
+#: lspclientpluginview.cpp:586 lspconfigwidget.ui:131
 #, kde-format
 msgid "Add parentheses upon function completion"
 msgstr "Afig un parèntesi a la finalització de la funció"
 
-#: lspclientpluginview.cpp:579
+#: lspclientpluginview.cpp:589
 #, kde-format
 msgid "Show hover information"
 msgstr "Mostra la informació en passar per damunt"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkOnTypeFormatting)
-#: lspclientpluginview.cpp:582 lspconfigwidget.ui:75
+#: lspclientpluginview.cpp:592 lspconfigwidget.ui:75
 #, kde-format
 msgid "Format on typing"
 msgstr "Format per a escriure"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkFmtOnSave)
-#: lspclientpluginview.cpp:585 lspconfigwidget.ui:82
+#: lspclientpluginview.cpp:595 lspconfigwidget.ui:82
 #, kde-format
 msgid "Format on save"
 msgstr "Format per a guardar"
 
-#: lspclientpluginview.cpp:588
+#: lspclientpluginview.cpp:598
 #, kde-format
 msgid "Incremental document synchronization"
 msgstr "Sincronització incremental de la documentació"
 
-#: lspclientpluginview.cpp:591
+#: lspclientpluginview.cpp:601
 #, kde-format
 msgid "Highlight goto location"
 msgstr "Ressalta la ubicació «goto»"
 
-#: lspclientpluginview.cpp:600
+#: lspclientpluginview.cpp:610
 #, kde-format
 msgid "Show Inlay Hints"
 msgstr "Mostra els consells incrustats"
 
-#: lspclientpluginview.cpp:604
+#: lspclientpluginview.cpp:614
 #, kde-format
 msgid "Show Diagnostics Notifications"
 msgstr "Mostra les notificacions de diagnòstic"
 
-#: lspclientpluginview.cpp:609
+#: lspclientpluginview.cpp:619
 #, kde-format
 msgid "Show Messages"
 msgstr "Mostra els missatges"
 
-#: lspclientpluginview.cpp:614
+#: lspclientpluginview.cpp:624
 #, kde-format
 msgid "Server Memory Usage"
 msgstr "Ús de la memòria del servidor"
 
-#: lspclientpluginview.cpp:618
+#: lspclientpluginview.cpp:628
 #, kde-format
 msgid "Close All Dynamic Reference Tabs"
 msgstr "Tanca totes les pestanyes de referència dinàmica"
 
-#: lspclientpluginview.cpp:620
+#: lspclientpluginview.cpp:630
 #, kde-format
 msgid "Restart LSP Server"
 msgstr "Reinicia el servidor LSP"
 
-#: lspclientpluginview.cpp:622
+#: lspclientpluginview.cpp:632
 #, kde-format
 msgid "Restart All LSP Servers"
 msgstr "Reinicia tots els servidors LSP"
 
-#: lspclientpluginview.cpp:626
+#: lspclientpluginview.cpp:636
 #, kde-format
 msgid "Suspend All"
 msgstr "Suspén-ho tot"
 
-#: lspclientpluginview.cpp:630
+#: lspclientpluginview.cpp:640
 #, kde-format
 msgid "Go To"
 msgstr "Ves fins a"
 
-#: lspclientpluginview.cpp:650
+#: lspclientpluginview.cpp:660
 #, kde-format
 msgid "More options"
 msgstr "Més opcions"
 
-#: lspclientpluginview.cpp:877 lspclientsymbolview.cpp:393
+#: lspclientpluginview.cpp:887 lspclientsymbolview.cpp:393
 #, kde-format
 msgid "Expand All"
 msgstr "Expandix-ho tot"
 
-#: lspclientpluginview.cpp:878 lspclientsymbolview.cpp:394
+#: lspclientpluginview.cpp:888 lspclientsymbolview.cpp:394
 #, kde-format
 msgid "Collapse All"
 msgstr "Reduïx-ho tot"
 
-#: lspclientpluginview.cpp:1086
+#: lspclientpluginview.cpp:1096
 #, kde-format
 msgid "RangeHighLight"
 msgstr "Interval de ressaltat"
 
-#: lspclientpluginview.cpp:1371
+#: lspclientpluginview.cpp:1381
 #, kde-format
 msgid "Line: %1: "
 msgstr "Línia: %1: "
 
-#: lspclientpluginview.cpp:1523 lspclientpluginview.cpp:1872
-#: lspclientpluginview.cpp:1992
+#: lspclientpluginview.cpp:1533 lspclientpluginview.cpp:1882
+#: lspclientpluginview.cpp:2002
 #, kde-format
 msgid "No results"
 msgstr "Sense resultats"
 
-#: lspclientpluginview.cpp:1582
+#: lspclientpluginview.cpp:1592
 #, kde-format
 msgctxt "@title:tab"
 msgid "Definition: %1"
 msgstr "Definició: %1"
 
-#: lspclientpluginview.cpp:1588
+#: lspclientpluginview.cpp:1598
 #, kde-format
 msgctxt "@title:tab"
 msgid "Declaration: %1"
 msgstr "Declaració: %1"
 
-#: lspclientpluginview.cpp:1594
+#: lspclientpluginview.cpp:1604
 #, kde-format
 msgctxt "@title:tab"
 msgid "Type Definition: %1"
 msgstr "Definició del tipus: %1"
 
-#: lspclientpluginview.cpp:1600
+#: lspclientpluginview.cpp:1610
 #, kde-format
 msgctxt "@title:tab"
 msgid "References: %1"
 msgstr "Referències: %1"
 
-#: lspclientpluginview.cpp:1612
+#: lspclientpluginview.cpp:1622
 #, kde-format
 msgctxt "@title:tab"
 msgid "Implementation: %1"
 msgstr "Implementació: %1"
 
-#: lspclientpluginview.cpp:1625
+#: lspclientpluginview.cpp:1635
 #, kde-format
 msgctxt "@title:tab"
 msgid "Highlight: %1"
 msgstr "Ressaltat: %1"
 
-#: lspclientpluginview.cpp:1649 lspclientpluginview.cpp:1660
-#: lspclientpluginview.cpp:1673
+#: lspclientpluginview.cpp:1659 lspclientpluginview.cpp:1670
+#: lspclientpluginview.cpp:1683
 #, kde-format
 msgid "No Actions"
 msgstr "Sense accions"
 
-#: lspclientpluginview.cpp:1664
+#: lspclientpluginview.cpp:1674
 #, kde-format
 msgid "Loading..."
 msgstr "S'està carregant…"
 
-#: lspclientpluginview.cpp:1756
+#: lspclientpluginview.cpp:1766
 #, kde-format
 msgid "No edits"
 msgstr "Sense edicions"
 
-#: lspclientpluginview.cpp:1831
+#: lspclientpluginview.cpp:1841
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename"
 msgstr "Canvia el nom"
 
-#: lspclientpluginview.cpp:1832
+#: lspclientpluginview.cpp:1842
 #, kde-format
 msgctxt "@label:textbox"
 msgid "New name (caution: not all references may be replaced)"
 msgstr "Nom nou (atenció: no es poden substituir totes les referències)"
 
-#: lspclientpluginview.cpp:1878
+#: lspclientpluginview.cpp:1888
 #, kde-format
 msgid "Not enough results"
 msgstr "No hi ha prou resultats"
 
-#: lspclientpluginview.cpp:1947
+#: lspclientpluginview.cpp:1957
 #, kde-format
 msgid "Corresponding Header/Source not found"
 msgstr "No s'ha trobat la capçalera/codi font corresponent"
 
-#: lspclientpluginview.cpp:2145 lspclientpluginview.cpp:2188
+#: lspclientpluginview.cpp:2155 lspclientpluginview.cpp:2198
 #, kde-format
 msgctxt "@info"
 msgid "LSP Server"
 msgstr "Servidor LSP"
 
-#: lspclientpluginview.cpp:2211
+#: lspclientpluginview.cpp:2221
 #, kde-format
 msgctxt "@info"
 msgid "LSP Client"
 msgstr "Client LSP"
 
-#: lspclientpluginview.cpp:2476
+#: lspclientpluginview.cpp:2486
 #, kde-format
 msgid "Question from LSP server"
 msgstr "Pregunta del servidor LSP"
 
-#: lspclientservermanager.cpp:654
+#: lspclientservermanager.cpp:653
 #, kde-format
 msgid "Restarting"
 msgstr "S'està reiniciant"
 
-#: lspclientservermanager.cpp:654
+#: lspclientservermanager.cpp:653
 #, kde-format
 msgid "NOT Restarting"
 msgstr "NO s'està reiniciant"
 
-#: lspclientservermanager.cpp:655
+#: lspclientservermanager.cpp:654
 #, kde-format
 msgid "Server terminated unexpectedly ... %1 [%2] [homepage: %3] "
 msgstr ""
 "El servidor ha finalitzat inesperadament… %1 [%2] [pàgina inicial: %3] "
 
-#: lspclientservermanager.cpp:734
+#: lspclientservermanager.cpp:730
 #, kde-format
 msgid ""
 "Found old LSP config format for language '%1', please migrate to the new "
@@ -402,7 +402,7 @@ msgstr ""
 "S'ha trobat un format de configuració LSP antic per al llenguatge «%1». "
 "Migreu al format nou amb un subobjecte «servers»."
 
-#: lspclientservermanager.cpp:874
+#: lspclientservermanager.cpp:875
 #, kde-format
 msgid ""
 "Found old LSP command format for '%1', please migrate to a JSON array of "
@@ -411,46 +411,46 @@ msgstr ""
 "S'ha trobat un format d'ordre LSP antic per a «%1». Migreu a una matriu JSON "
 "de cadenes."
 
-#: lspclientservermanager.cpp:975
+#: lspclientservermanager.cpp:976
 #, kde-format
 msgid "Failed to find server binary '%1' for language '%2'"
 msgstr ""
 "Ha fallat mentre es trobava el binari del llenguatge «%2» al servidor «%1»"
 
-#: lspclientservermanager.cpp:978 lspclientservermanager.cpp:1041
+#: lspclientservermanager.cpp:979 lspclientservermanager.cpp:1050
 #, kde-format
 msgid "Please check your PATH for the binary"
 msgstr "Comproveu la vostra PATH per al binari"
 
-#: lspclientservermanager.cpp:979 lspclientservermanager.cpp:1042
+#: lspclientservermanager.cpp:980 lspclientservermanager.cpp:1051
 #, kde-format
 msgid "See also %1 for installation or details"
 msgstr ""
 "Vegeu també %1 per a obtindre informació sobre la instal·lació o els detalls"
 
-#: lspclientservermanager.cpp:1038
+#: lspclientservermanager.cpp:1047
 #, kde-format
 msgid "Failed to start server '%1' for language '%2'"
 msgstr "Ha fallat mentre s'iniciava el llenguatge «%2» al servidor «%1»"
 
-#: lspclientservermanager.cpp:1046
+#: lspclientservermanager.cpp:1055
 #, kde-format
 msgid "Started server %2: %1"
 msgstr "S'ha iniciat el servidor %2: %1"
 
-#: lspclientservermanager.cpp:1128
+#: lspclientservermanager.cpp:1150
 #, kde-format
 msgid "Failed to parse server configuration '%1': no JSON object"
 msgstr ""
 "Ha fallat durant l'anàlisi la configuració del servidor «%1»: no és un "
 "objecte JSON"
 
-#: lspclientservermanager.cpp:1131
+#: lspclientservermanager.cpp:1153
 #, kde-format
 msgid "Failed to parse server configuration '%1': %2"
 msgstr "Ha fallat durant l'anàlisi la configuració del servidor «%1»: %2"
 
-#: lspclientservermanager.cpp:1135
+#: lspclientservermanager.cpp:1157
 #, kde-format
 msgid "Failed to read server configuration: %1"
 msgstr "Ha fallat mentre es llegia la configuració del servidor: %1"

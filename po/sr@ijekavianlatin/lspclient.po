@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:12+0000\n"
+"POT-Creation-Date: 2026-12-19 01:04+0000\n"
 "PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -33,7 +33,7 @@ msgid "Default Server Settings"
 msgstr "Podrazumijevane postavke servera"
 
 #: lspclientconfigpage.cpp:88 lspclientconfigpage.cpp:93
-#: lspclientpluginview.cpp:482 lspclientpluginview.cpp:634
+#: lspclientpluginview.cpp:492 lspclientpluginview.cpp:644
 #, kde-format
 msgid "LSP Client"
 msgstr "LSP klijent"
@@ -73,322 +73,322 @@ msgstr ""
 "Korisnik je trajno blokirao pokretanje: „%1“.\n"
 "Blokiranje možete opozvati na stranici postave priključka."
 
-#: lspclientpluginview.cpp:419 lspclientpluginview.cpp:696
+#: lspclientpluginview.cpp:419 lspclientpluginview.cpp:706
 #, kde-format
 msgid "LSP"
 msgstr "LSP"
 
-#: lspclientpluginview.cpp:512
+#: lspclientpluginview.cpp:522
 #, kde-format
 msgid "Go to Definition"
 msgstr "Idi na definiciju"
 
-#: lspclientpluginview.cpp:514
+#: lspclientpluginview.cpp:524
 #, kde-format
 msgid "Go to Declaration"
 msgstr "Idi na deklaraciju"
 
-#: lspclientpluginview.cpp:516
+#: lspclientpluginview.cpp:526
 #, kde-format
 msgid "Go to Type Definition"
 msgstr "Idi na definiciju tipa"
 
-#: lspclientpluginview.cpp:518
+#: lspclientpluginview.cpp:528
 #, kde-format
 msgid "Find References"
 msgstr "Nađi upućivanja"
 
-#: lspclientpluginview.cpp:521
+#: lspclientpluginview.cpp:531
 #, kde-format
 msgid "Find Implementations"
 msgstr "Nađi izvedbe"
 
-#: lspclientpluginview.cpp:523
+#: lspclientpluginview.cpp:533
 #, kde-format
 msgid "Highlight"
 msgstr "Istakni"
 
-#: lspclientpluginview.cpp:525
+#: lspclientpluginview.cpp:535
 #, kde-format
 msgid "Symbol Info"
 msgstr "Podaci o simbolu"
 
-#: lspclientpluginview.cpp:527
+#: lspclientpluginview.cpp:537
 #, kde-format
 msgid "Search and Go to Symbol"
 msgstr "Traži i idi na simbol"
 
-#: lspclientpluginview.cpp:532
+#: lspclientpluginview.cpp:542
 #, kde-format
 msgid "Format"
 msgstr "Formatiraj"
 
-#: lspclientpluginview.cpp:535
+#: lspclientpluginview.cpp:545
 #, kde-format
 msgid "Rename"
 msgstr "Preimenuj"
 
-#: lspclientpluginview.cpp:538
+#: lspclientpluginview.cpp:548
 #, kde-format
 msgid "Expand Selection"
 msgstr "Raširi izbor"
 
-#: lspclientpluginview.cpp:541
+#: lspclientpluginview.cpp:551
 #, kde-format
 msgid "Shrink Selection"
 msgstr "Smanji izbor"
 
-#: lspclientpluginview.cpp:544
+#: lspclientpluginview.cpp:554
 #, kde-format
 msgid "Switch Source Header"
 msgstr "Prebaci između izvora i zaglavlja"
 
-#: lspclientpluginview.cpp:547
+#: lspclientpluginview.cpp:557
 #, kde-format
 msgid "Expand Macro"
 msgstr "Razvij makro"
 
-#: lspclientpluginview.cpp:549
+#: lspclientpluginview.cpp:559
 #, kde-format
 msgid "Code Action"
 msgstr "Radnja nad kodom"
 
-#: lspclientpluginview.cpp:564
+#: lspclientpluginview.cpp:574
 #, kde-format
 msgid "Show lsp completions"
 msgstr "Prikaži LSP dopune"
 
-#: lspclientpluginview.cpp:567
+#: lspclientpluginview.cpp:577
 #, kde-format
 msgid "Show selected completion documentation"
 msgstr "Prikaži dokumentaciju izabrane dopune"
 
-#: lspclientpluginview.cpp:570
+#: lspclientpluginview.cpp:580
 #, kde-format
 msgid "Enable signature help with auto completion"
 msgstr "Uključi pomoć za potpis uz samodopunu"
 
-#: lspclientpluginview.cpp:573
+#: lspclientpluginview.cpp:583
 #, kde-format
 msgid "Include declaration in references"
 msgstr "Uključi deklaraciju u upućivanja"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkComplParens)
-#: lspclientpluginview.cpp:576 lspconfigwidget.ui:131
+#: lspclientpluginview.cpp:586 lspconfigwidget.ui:131
 #, kde-format
 msgid "Add parentheses upon function completion"
 msgstr "Dodaj zagrade pri dopuni funkcije"
 
-#: lspclientpluginview.cpp:579
+#: lspclientpluginview.cpp:589
 #, kde-format
 msgid "Show hover information"
 msgstr "Prikaži podatke pri lebdjenju"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkOnTypeFormatting)
-#: lspclientpluginview.cpp:582 lspconfigwidget.ui:75
+#: lspclientpluginview.cpp:592 lspconfigwidget.ui:75
 #, kde-format
 msgid "Format on typing"
 msgstr "Formatiraj pri kucanju"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkFmtOnSave)
-#: lspclientpluginview.cpp:585 lspconfigwidget.ui:82
+#: lspclientpluginview.cpp:595 lspconfigwidget.ui:82
 #, kde-format
 msgid "Format on save"
 msgstr "Formatiraj pri upisivanju"
 
-#: lspclientpluginview.cpp:588
+#: lspclientpluginview.cpp:598
 #, kde-format
 msgid "Incremental document synchronization"
 msgstr "Postepena sinhronizacija dokumenata"
 
-#: lspclientpluginview.cpp:591
+#: lspclientpluginview.cpp:601
 #, kde-format
 msgid "Highlight goto location"
 msgstr "Istakni ciljnu lokaciju skoka"
 
-#: lspclientpluginview.cpp:600
+#: lspclientpluginview.cpp:610
 #, kde-format
 msgid "Show Inlay Hints"
 msgstr "Prikaži umetnute savjete"
 
-#: lspclientpluginview.cpp:604
+#: lspclientpluginview.cpp:614
 #, kde-format
 msgid "Show Diagnostics Notifications"
 msgstr "Prikaži obavještenja dijagnostike"
 
-#: lspclientpluginview.cpp:609
+#: lspclientpluginview.cpp:619
 #, kde-format
 msgid "Show Messages"
 msgstr "Prikaži poruke"
 
-#: lspclientpluginview.cpp:614
+#: lspclientpluginview.cpp:624
 #, kde-format
 msgid "Server Memory Usage"
 msgstr "Iskorišćenje memorije servera"
 
-#: lspclientpluginview.cpp:618
+#: lspclientpluginview.cpp:628
 #, kde-format
 msgid "Close All Dynamic Reference Tabs"
 msgstr "Zatvori sve dinamičke jezičke sa upućivanjima"
 
-#: lspclientpluginview.cpp:620
+#: lspclientpluginview.cpp:630
 #, kde-format
 msgid "Restart LSP Server"
 msgstr "Ponovo pokreni LSP server"
 
-#: lspclientpluginview.cpp:622
+#: lspclientpluginview.cpp:632
 #, kde-format
 msgid "Restart All LSP Servers"
 msgstr "Ponovo pokreni sve LSP servere"
 
-#: lspclientpluginview.cpp:626
+#: lspclientpluginview.cpp:636
 #, kde-format
 msgid "Suspend All"
 msgstr "Suspenduj sve"
 
-#: lspclientpluginview.cpp:630
+#: lspclientpluginview.cpp:640
 #, kde-format
 msgid "Go To"
 msgstr "Idi na"
 
-#: lspclientpluginview.cpp:650
+#: lspclientpluginview.cpp:660
 #, kde-format
 msgid "More options"
 msgstr "Više opcija"
 
-#: lspclientpluginview.cpp:877 lspclientsymbolview.cpp:393
+#: lspclientpluginview.cpp:887 lspclientsymbolview.cpp:393
 #, kde-format
 msgid "Expand All"
 msgstr "Raširi sve"
 
-#: lspclientpluginview.cpp:878 lspclientsymbolview.cpp:394
+#: lspclientpluginview.cpp:888 lspclientsymbolview.cpp:394
 #, kde-format
 msgid "Collapse All"
 msgstr "Sažmi sve"
 
-#: lspclientpluginview.cpp:1086
+#: lspclientpluginview.cpp:1096
 #, kde-format
 msgid "RangeHighLight"
 msgstr "Isticanje opsega"
 
-#: lspclientpluginview.cpp:1371
+#: lspclientpluginview.cpp:1381
 #, kde-format
 msgid "Line: %1: "
 msgstr "Red: %1: "
 
-#: lspclientpluginview.cpp:1523 lspclientpluginview.cpp:1872
-#: lspclientpluginview.cpp:1992
+#: lspclientpluginview.cpp:1533 lspclientpluginview.cpp:1882
+#: lspclientpluginview.cpp:2002
 #, kde-format
 msgid "No results"
 msgstr "Nema rezultata"
 
-#: lspclientpluginview.cpp:1582
+#: lspclientpluginview.cpp:1592
 #, kde-format
 msgctxt "@title:tab"
 msgid "Definition: %1"
 msgstr "Definicija: %1"
 
-#: lspclientpluginview.cpp:1588
+#: lspclientpluginview.cpp:1598
 #, kde-format
 msgctxt "@title:tab"
 msgid "Declaration: %1"
 msgstr "Deklaracija: %1"
 
-#: lspclientpluginview.cpp:1594
+#: lspclientpluginview.cpp:1604
 #, kde-format
 msgctxt "@title:tab"
 msgid "Type Definition: %1"
 msgstr "Definicija tipa: %1"
 
-#: lspclientpluginview.cpp:1600
+#: lspclientpluginview.cpp:1610
 #, kde-format
 msgctxt "@title:tab"
 msgid "References: %1"
 msgstr "Upućivanja: %1"
 
-#: lspclientpluginview.cpp:1612
+#: lspclientpluginview.cpp:1622
 #, kde-format
 msgctxt "@title:tab"
 msgid "Implementation: %1"
 msgstr "Izvedba: %1"
 
-#: lspclientpluginview.cpp:1625
+#: lspclientpluginview.cpp:1635
 #, kde-format
 msgctxt "@title:tab"
 msgid "Highlight: %1"
 msgstr "Isticanje: %1"
 
-#: lspclientpluginview.cpp:1649 lspclientpluginview.cpp:1660
-#: lspclientpluginview.cpp:1673
+#: lspclientpluginview.cpp:1659 lspclientpluginview.cpp:1670
+#: lspclientpluginview.cpp:1683
 #, kde-format
 msgid "No Actions"
 msgstr "Nema radnji"
 
-#: lspclientpluginview.cpp:1664
+#: lspclientpluginview.cpp:1674
 #, kde-format
 msgid "Loading..."
 msgstr "Učitavam..."
 
-#: lspclientpluginview.cpp:1756
+#: lspclientpluginview.cpp:1766
 #, kde-format
 msgid "No edits"
 msgstr "Nema izmijena"
 
-#: lspclientpluginview.cpp:1831
+#: lspclientpluginview.cpp:1841
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename"
 msgstr "Preimenovanje"
 
-#: lspclientpluginview.cpp:1832
+#: lspclientpluginview.cpp:1842
 #, kde-format
 msgctxt "@label:textbox"
 msgid "New name (caution: not all references may be replaced)"
 msgstr "Novo ime (pažnja: možda neće sva upućivanja biti zamijenjena)"
 
-#: lspclientpluginview.cpp:1878
+#: lspclientpluginview.cpp:1888
 #, kde-format
 msgid "Not enough results"
 msgstr "Nema dovoljno rezultata"
 
-#: lspclientpluginview.cpp:1947
+#: lspclientpluginview.cpp:1957
 #, kde-format
 msgid "Corresponding Header/Source not found"
 msgstr "Odgovarajuće zaglavlje/izvor nije nađeno"
 
-#: lspclientpluginview.cpp:2145 lspclientpluginview.cpp:2188
+#: lspclientpluginview.cpp:2155 lspclientpluginview.cpp:2198
 #, kde-format
 msgctxt "@info"
 msgid "LSP Server"
 msgstr "LSP server"
 
-#: lspclientpluginview.cpp:2211
+#: lspclientpluginview.cpp:2221
 #, kde-format
 msgctxt "@info"
 msgid "LSP Client"
 msgstr "LSP klijent"
 
-#: lspclientpluginview.cpp:2476
+#: lspclientpluginview.cpp:2486
 #, kde-format
 msgid "Question from LSP server"
 msgstr "Pitanje od LSP servera"
 
-#: lspclientservermanager.cpp:654
+#: lspclientservermanager.cpp:653
 #, kde-format
 msgid "Restarting"
 msgstr "Ponovo pokrećem"
 
-#: lspclientservermanager.cpp:654
+#: lspclientservermanager.cpp:653
 #, kde-format
 msgid "NOT Restarting"
 msgstr "NE pokrećem ponovo"
 
-#: lspclientservermanager.cpp:655
+#: lspclientservermanager.cpp:654
 #, kde-format
 msgid "Server terminated unexpectedly ... %1 [%2] [homepage: %3] "
 msgstr "Server se neočekivano okončao ... %1 [%2] [domaća stranica: %3] "
 
-#: lspclientservermanager.cpp:734
+#: lspclientservermanager.cpp:730
 #, kde-format
 msgid ""
 "Found old LSP config format for language '%1', please migrate to the new "
@@ -397,7 +397,7 @@ msgstr ""
 "Nađen je stari format LSP postave za jezik „%1“; prijeđite na novi format sa "
 "podobjektom za servere „servers“."
 
-#: lspclientservermanager.cpp:874
+#: lspclientservermanager.cpp:875
 #, kde-format
 msgid ""
 "Found old LSP command format for '%1', please migrate to a JSON array of "
@@ -405,42 +405,42 @@ msgid ""
 msgstr ""
 "Nađen je stari format LSP naredbe za „%1“; prijeđite na JSON niz niski."
 
-#: lspclientservermanager.cpp:975
+#: lspclientservermanager.cpp:976
 #, kde-format
 msgid "Failed to find server binary '%1' for language '%2'"
 msgstr "Ne mogu da nađem izvršni fajl servera „%1“ za jezik „%2“"
 
-#: lspclientservermanager.cpp:978 lspclientservermanager.cpp:1041
+#: lspclientservermanager.cpp:979 lspclientservermanager.cpp:1050
 #, kde-format
 msgid "Please check your PATH for the binary"
 msgstr "Provjerite da li je izvršni fajl dostupan kroz promjenljivu PATH"
 
-#: lspclientservermanager.cpp:979 lspclientservermanager.cpp:1042
+#: lspclientservermanager.cpp:980 lspclientservermanager.cpp:1051
 #, kde-format
 msgid "See also %1 for installation or details"
 msgstr "Pogledajte i %1 za instaliranje ili detalje"
 
-#: lspclientservermanager.cpp:1038
+#: lspclientservermanager.cpp:1047
 #, kde-format
 msgid "Failed to start server '%1' for language '%2'"
 msgstr "Ne mogu da pokrenem server „%1“ za jezik „%2“"
 
-#: lspclientservermanager.cpp:1046
+#: lspclientservermanager.cpp:1055
 #, kde-format
 msgid "Started server %2: %1"
 msgstr "Pokrenut server %2: %1"
 
-#: lspclientservermanager.cpp:1128
+#: lspclientservermanager.cpp:1150
 #, kde-format
 msgid "Failed to parse server configuration '%1': no JSON object"
 msgstr "Ne mogu da raščlanim postavu servera „%1“: nema JSON objekta"
 
-#: lspclientservermanager.cpp:1131
+#: lspclientservermanager.cpp:1153
 #, kde-format
 msgid "Failed to parse server configuration '%1': %2"
 msgstr "Ne mogu da raščlanim postavu servera „%1“: %2"
 
-#: lspclientservermanager.cpp:1135
+#: lspclientservermanager.cpp:1157
 #, kde-format
 msgid "Failed to read server configuration: %1"
 msgstr "Ne mogu da pročitam postavu servera: %1"

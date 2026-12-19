@@ -619,7 +619,6 @@ bool KateApp::startupKate()
         activeKateMainWindow()->viewManager()->activateView(doc);
     }
 
-    m_pendingActivateWindow.clear();
     return true;
 }
 
@@ -692,13 +691,7 @@ KTextEditor::Document *KateApp::openDocUrl(const QUrl &url, const QString &encod
     if (noDir) {
         KateDocumentInfo docInfo;
         docInfo.startCursor = c;
-        const qsizetype prevWindowCount = m_mainWindows.size();
         doc = mainWindow->viewManager()->openUrl(url, encoding, activateView, isTempFile, &docInfo);
-        if (m_mainWindows.size() > prevWindowCount) {
-            m_pendingActivateWindow = m_mainWindows.constLast();
-        } else if (doc) {
-            m_pendingActivateWindow.clear();
-        }
     } else {
         KMessageBox::error(mainWindow, i18n("The file '%1' could not be opened: it is not a normal file, it is a folder.", url.url()));
     }
@@ -968,7 +961,11 @@ void KateApp::remoteMessageReceived(quint32, QByteArray message)
     /**
      * open all passed urls
      */
+    const QString activationToken = jsonMessage.object().value(QLatin1String("activationToken")).toString();
     const QJsonArray urls = jsonMessage.object().value(QLatin1String("urls")).toArray();
+    if (!urls.isEmpty()) {
+        prepareActivate(activationToken);
+    }
     for (const auto &urlObject : urls) {
         /**
          * get url meta data
@@ -984,7 +981,7 @@ void KateApp::remoteMessageReceived(quint32, QByteArray message)
     }
 
     // try to activate current window
-    activate(jsonMessage.object().value(QLatin1String("activationToken")).toString());
+    activate(activationToken);
     if (doc && activeMainWindow()) {
         activeMainWindow()->activateView(doc);
     }
@@ -1029,10 +1026,16 @@ qint64 KateApp::lastActivationChange() const
     return m_lastActivationChange;
 }
 
+void KateApp::prepareActivate(const QString &token)
+{
+    if (!token.isEmpty() && KWindowSystem::isPlatformWayland()) {
+        KWindowSystem::setCurrentXdgActivationToken(token);
+    }
+}
+
 void KateApp::activate(const QString &token)
 {
-    KateMainWindow *win = m_pendingActivateWindow ? m_pendingActivateWindow.data() : activeKateMainWindow();
-    m_pendingActivateWindow.clear();
+    KateMainWindow *win = activeKateMainWindow();
     if (win) {
         win->activate(token);
     }

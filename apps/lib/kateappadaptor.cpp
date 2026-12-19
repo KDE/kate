@@ -22,6 +22,11 @@ KateAppAdaptor::KateAppAdaptor()
 {
 }
 
+void KateAppAdaptor::prepareActivate(const QString &token)
+{
+    KateApp::self()->prepareActivate(token);
+}
+
 void KateAppAdaptor::activate(const QString &token)
 {
     KateApp::self()->activate(token);

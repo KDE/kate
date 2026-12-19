@@ -17,7 +17,6 @@
 #include "katestashmanager.h"
 
 #include <QList>
-#include <QPointer>
 
 class KAboutData;
 class KConfig;
@@ -438,6 +437,12 @@ public Q_SLOTS:
     void remoteMessageReceived(quint32 instanceId, QByteArray message);
 
     /**
+     * prepare activation token before opening documents
+     * @param token XDG activation token, used on Wayland
+     */
+    void prepareActivate(const QString &token);
+
+    /**
      * activate this kate instance
      * @param token activation token, needed for X11 or wayland
      */
@@ -534,9 +539,4 @@ private:
      * initial PATH env var before we did apply our extra settings
      */
     const QByteArray m_initialPathEnvVar;
-
-    /**
-     * newly created window from the most recent openDocUrl() call (e.g. in SDI mode)
-     */
-    QPointer<KateMainWindow> m_pendingActivateWindow;
 };

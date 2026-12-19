@@ -829,27 +829,32 @@ void KateViewManagementTests::testSDIModeDoesNotRestoreMinimizedWindow()
     const QDir d = QDir::current();
     const QUrl file1 = QUrl::fromLocalFile(d.absoluteFilePath(QStringLiteral("File1")));
     const QUrl file2 = QUrl::fromLocalFile(d.absoluteFilePath(QStringLiteral("File2")));
+    const QUrl file3 = QUrl::fromLocalFile(d.absoluteFilePath(QStringLiteral("File3")));
 
     app->openDocUrl(file1, QString(), false, /*activateView=*/false);
     mw->showMinimized();
     QVERIFY(mw->isMinimized());
 
+    app->prepareActivate(QString());
     app->openDocUrl(file2, QString(), false, /*activateView=*/false);
+    app->openDocUrl(file3, QString(), false, /*activateView=*/false);
     app->activate();
 
-    QCOMPARE(app->mainWindowsCount(), 2);
-    KateMainWindow *newWin = app->kateMainWindows().constLast();
+    QCOMPARE(app->mainWindowsCount(), 3);
+    KateMainWindow *newWin = app->kateMainWindows().at(1);
+    KateMainWindow *thirdWin = app->kateMainWindows().constLast();
     QVERIFY(newWin != mw);
+    QVERIFY(thirdWin != newWin);
     QVERIFY(mw->isMinimized());
     QVERIFY(!newWin->isMinimized());
-    QCOMPARE(app->activeKateMainWindow(), newWin);
+    QVERIFY(!thirdWin->isMinimized());
 
-    const QUrl file3 = QUrl::fromLocalFile(d.absoluteFilePath(QStringLiteral("File3")));
+    const QUrl file4 = QUrl::fromLocalFile(d.absoluteFilePath(QStringLiteral("File4")));
     const QJsonObject msg{
-        {QStringLiteral("urls"), QJsonArray{QJsonObject{{QStringLiteral("url"), file3.toString()}}}},
+        {QStringLiteral("urls"), QJsonArray{QJsonObject{{QStringLiteral("url"), file4.toString()}}}},
     };
     app->remoteMessageReceived(0, QJsonDocument(msg).toJson(QJsonDocument::Compact));
-    QCOMPARE(app->mainWindowsCount(), 3);
+    QCOMPARE(app->mainWindowsCount(), 4);
     QVERIFY(mw->isMinimized());
 }
 

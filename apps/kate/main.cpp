@@ -380,6 +380,16 @@ int main(int argc, char **argv)
 
             KTextEditor::Cursor cliCursor = KateApp::cursorFromArgs(parser);
 
+            const QString token = activationToken();
+            if (!token.isEmpty() && KWindowSystem::isPlatformWayland() && (!urls.isEmpty() || parser.isSet(readStdInOption))) {
+                QDBusMessage prepareMsg = QDBusMessage::createMethodCall(serviceName,
+                                                                         QStringLiteral("/MainApplication"),
+                                                                         QStringLiteral("org.kde.Kate.Application"),
+                                                                         QStringLiteral("prepareActivate"));
+                prepareMsg.setArguments({token});
+                QDBusConnection::sessionBus().call(prepareMsg);
+            }
+
             // open given files...
             for (const QString &url : std::as_const(urls)) {
                 UrlInfo info{url};
@@ -484,7 +494,7 @@ int main(int argc, char **argv)
                                                                       QStringLiteral("/MainApplication"),
                                                                       QStringLiteral("org.kde.Kate.Application"),
                                                                       QStringLiteral("activate"));
-            activateMsg.setArguments({activationToken()});
+            activateMsg.setArguments({token});
             QDBusConnection::sessionBus().call(activateMsg);
 
             // connect dbus signal

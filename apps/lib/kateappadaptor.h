@@ -80,6 +80,11 @@ public Q_SLOTS:
     bool activateSession(const QString &session);
 
     /**
+     * prepare activation token before opening documents
+     */
+    void prepareActivate(const QString &token);
+
+    /**
      * activate this kate instance
      */
     void activate(const QString &token = QString());

@@ -1360,7 +1360,7 @@ private:
             auto group = findServerGroup(doc);
             if (group) {
                 const auto &saveOptions = group->capabilities().textDocumentSync.save;
-                group->didSave(doc->url(), saveOptions->includeText ? doc->text() : QString());
+                group->didSave(doc->url(), (saveOptions && saveOptions->includeText) ? doc->text() : QString());
             }
         }
     }

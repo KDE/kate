@@ -44,6 +44,11 @@ bool KateAppAdaptor::openUrl(const QString &url, const QString &encoding, bool i
     return KateApp::self()->openDocUrl(QUrl(url), encoding, isTempFile);
 }
 
+bool KateAppAdaptor::openDiff(const QString &url, bool isTempFile)
+{
+    return KateApp::self()->openDiff(QUrl(url), isTempFile);
+}
+
 //-----------
 QString KateAppAdaptor::tokenOpenUrl(const QString &url, const QString &encoding)
 {

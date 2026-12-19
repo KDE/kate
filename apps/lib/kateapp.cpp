@@ -11,6 +11,7 @@
 #include "kate_timings_debug.h"
 #include "katemainwindow.h"
 #include "kateviewmanager.h"
+#include "diffwidget.h"
 
 #ifdef WITH_DBUS
 #include "kateappadaptor.h"
@@ -573,6 +574,7 @@ bool KateApp::startupKate()
     }
 
     bool tempfileSet = m_args.isSet(QStringLiteral("tempfile"));
+    bool diffSet = isKate() && m_args.isSet(QStringLiteral("diff"));
 
     KTextEditor::Document *doc = nullptr;
     const QString codec_name = m_args.isSet(QStringLiteral("encoding")) ? m_args.value(QStringLiteral("encoding")) : QString();
@@ -598,6 +600,10 @@ bool KateApp::startupKate()
                     firstLineNumberArgument = KTextEditor::Cursor::invalid();
                 }
             }
+            if (diffSet) {
+                openDiff(info.url, tempfileSet);
+                continue;
+            }
             doc = openDocUrl(info.url, codec_name, tempfileSet, /*activateView=*/false, info.cursor);
         } else if (isKate() && !KateApp::self()->pluginManager()->plugin(QStringLiteral("kateprojectplugin"))) {
             KMessageBox::error(activeKateMainWindow(), i18n("Folders can only be opened when the projects plugin is enabled"));
@@ -619,6 +625,42 @@ bool KateApp::startupKate()
         activeKateMainWindow()->viewManager()->activateView(doc);
     }
 
+    return true;
+}
+
+bool KateApp::openDiff(const QUrl &url, bool isTempFile)
+{
+    const bool hasTempFile = isTempFile && !url.isEmpty() && url.isLocalFile() && QFile::exists(url.toLocalFile());
+    KateMainWindow *mainWindow = activeKateMainWindow();
+    if (!mainWindow || url.isEmpty() || !url.isLocalFile()) {
+        if (hasTempFile) {
+            QFile::remove(url.toLocalFile());
+        }
+        return false;
+    }
+
+    QFile file(url.toLocalFile());
+    if (!file.open(QIODevice::ReadOnly)) {
+        if (hasTempFile) {
+            QFile::remove(url.toLocalFile());
+        }
+        return false;
+    }
+
+    DiffParams params;
+    params.tabTitle = QFileInfo(url.toLocalFile()).fileName();
+    params.flags.setFlag(DiffParams::ShowFileName);
+    if (hasTempFile) {
+        static quint64 tempDiffId = 0;
+        params.arguments = QStringList{url.toLocalFile(), QString::number(++tempDiffId)};
+    } else {
+        params.arguments = QStringList{url.toLocalFile()};
+    }
+
+    DiffWidgetManager::openDiff(file.readAll(), params, mainWindow->wrapper());
+    if (hasTempFile) {
+        file.remove();
+    }
     return true;
 }
 
@@ -962,6 +1004,8 @@ void KateApp::remoteMessageReceived(quint32, QByteArray message)
      * open all passed urls
      */
     const QString activationToken = jsonMessage.object().value(QLatin1String("activationToken")).toString();
+    const bool isDiff = isKate() && jsonMessage.object().value(QLatin1String("diff")).toBool();
+    const bool isTempFile = jsonMessage.object().value(QLatin1String("isTempFile")).toBool();
     const QJsonArray urls = jsonMessage.object().value(QLatin1String("urls")).toArray();
     if (!urls.isEmpty()) {
         prepareActivate(activationToken);
@@ -973,6 +1017,11 @@ void KateApp::remoteMessageReceived(quint32, QByteArray message)
         const QUrl url = urlObject.toObject().value(QLatin1String("url")).toVariant().toUrl();
         const int line = urlObject.toObject().value(QLatin1String("line")).toVariant().toInt();
         const int column = urlObject.toObject().value(QLatin1String("column")).toVariant().toInt();
+
+        if (isDiff) {
+            openDiff(url, isTempFile);
+            continue;
+        }
 
         /**
          * open file + save line/column if requested

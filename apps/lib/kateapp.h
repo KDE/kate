@@ -296,6 +296,14 @@ public:
     openDocUrl(const QUrl &url, const QString &encoding, bool isTempFile, bool activateView = true, KTextEditor::Cursor c = KTextEditor::Cursor::invalid());
 
     /**
+     * open a diff/patch file in the diff viewer
+     * @param url local diff file url
+     * @param isTempFile whether the file is temporary and should be removed
+     * @return success
+     */
+    bool openDiff(const QUrl &url, bool isTempFile = false);
+
+    /**
      * position cursor in current active view
      * will clear selection
      * @param line line to set

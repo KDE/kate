@@ -43,11 +43,31 @@ QString getDiffWidgetWindowTitle(DiffParams p)
         return p.tabTitle;
     }
 
-    if (p.destFile.isEmpty()) {
-        return i18n("Diff - %1", Utils::fileNameFromPath(p.srcFile));
+    if (p.destFile.isEmpty() && p.srcFile.isEmpty()) {
+        return i18n("Diff");
+    }
+
+    if (p.destFile.isEmpty() || p.srcFile.isEmpty()) {
+        return i18n("Diff - %1", Utils::fileNameFromPath(!p.destFile.isEmpty() ? p.destFile : p.srcFile));
     }
 
     return i18n("Diff - %1..%2", Utils::fileNameFromPath(p.srcFile), Utils::fileNameFromPath(p.destFile));
+}
+
+bool matchDiffFileHeader(const QString &line, QString &outFile, QSet<QString> &fileExtensions)
+{
+    static const QRegularExpression DIFF_FILENAME_RE(
+        QStringLiteral(R"re(^[-+]{3} (?:"(?:[ab]/)?((?:\\.|[^"\t\r\n])+)"|(?:[ab]/)?([^\t\r\n]+?))(?:\t[^\t\r\n]+)?$)re"));
+    const auto m = DIFF_FILENAME_RE.match(line);
+    if (!m.hasMatch()) {
+        return false;
+    }
+    const QString matched = !m.capturedView(1).isEmpty() ? m.captured(1) : m.captured(2);
+    outFile = (matched == QLatin1String("/dev/null")) ? QString() : matched;
+    if (const QString ext = QFileInfo(outFile).suffix(); !ext.isEmpty()) {
+        fileExtensions.insert(ext);
+    }
+    return true;
 }
 }
 
@@ -849,7 +869,6 @@ void DiffWidget::parseAndShowDiff(const QByteArray &raw)
     const QStringList text = QString::fromUtf8(raw).replace(QStringLiteral("\r\n"), QStringLiteral("\n")).split(u'\n', Qt::SkipEmptyParts);
 
     static const QRegularExpression HUNK_HEADER_RE(QStringLiteral("^@@ -([0-9,]+) \\+([0-9,]+) @@(.*)"));
-    static const QRegularExpression DIFF_FILENAME_RE(QStringLiteral("^[-+]{3} [ab]/(.*)"));
 
     // Actual lines that will get added to the text editor
     QStringList left;
@@ -883,20 +902,8 @@ void DiffWidget::parseAndShowDiff(const QByteArray &raw)
     int lineB = 0;
     for (int i = 0; i < text.size(); ++i) {
         const QString &line = text.at(i);
-        auto srcMatch = DIFF_FILENAME_RE.match(line);
-        if ((srcMatch.hasMatch() || line == QLatin1String("--- /dev/null")) && i + 1 < text.size()) {
-            srcFile = srcMatch.hasMatch() ? srcMatch.captured(1) : QString();
-            if (!srcFile.isEmpty()) {
-                fileExtensions.insert(QFileInfo(srcFile).suffix());
-            }
-            auto tgtFilenameMatch = DIFF_FILENAME_RE.match(text.at(i + 1));
-
-            if (tgtFilenameMatch.hasMatch() || text.at(i + 1) == QLatin1String("+++ /dev/null")) {
-                tgtFile = tgtFilenameMatch.hasMatch() ? tgtFilenameMatch.captured(1) : QString();
-                if (!tgtFile.isEmpty()) {
-                    fileExtensions.insert(QFileInfo(tgtFile).suffix());
-                }
-            }
+        if (i + 1 < text.size() && matchDiffFileHeader(line, srcFile, fileExtensions)) {
+            matchDiffFileHeader(text.at(i + 1), tgtFile, fileExtensions);
             i++;
 
             m_fileStartLines.emplace_back(lineA, !tgtFile.isEmpty() ? tgtFile : srcFile);
@@ -922,7 +929,7 @@ void DiffWidget::parseAndShowDiff(const QByteArray &raw)
             continue;
         }
 
-        srcMatch = HUNK_HEADER_RE.match(line);
+        const auto srcMatch = HUNK_HEADER_RE.match(line);
         if (!srcMatch.hasMatch())
             continue;
 
@@ -1058,7 +1065,6 @@ void DiffWidget::parseAndShowDiffUnified(const QByteArray &raw)
     const QStringList text = QString::fromUtf8(raw).replace(QStringLiteral("\r\n"), QStringLiteral("\n")).split(u'\n', Qt::SkipEmptyParts);
 
     static const QRegularExpression HUNK_HEADER_RE(QStringLiteral("^@@ -([0-9,]+) \\+([0-9,]+) @@(.*)"));
-    static const QRegularExpression DIFF_FILENAME_RE(QStringLiteral("^[-+]{3} [ab]/(.*)"));
 
     // Actual lines that will get added to the text editor
     QStringList lines;
@@ -1090,20 +1096,8 @@ void DiffWidget::parseAndShowDiffUnified(const QByteArray &raw)
 
     for (int i = 0; i < text.size(); ++i) {
         const QString &line = text.at(i);
-        auto match = DIFF_FILENAME_RE.match(line);
-        if ((match.hasMatch() || line == QLatin1String("--- /dev/null")) && i + 1 < text.size()) {
-            srcFile = match.hasMatch() ? match.captured(1) : QString();
-            if (!srcFile.isEmpty()) {
-                fileExtensions.insert(QFileInfo(srcFile).suffix());
-            }
-            auto tgtMatch = DIFF_FILENAME_RE.match(text.at(i + 1));
-
-            if (tgtMatch.hasMatch() || text.at(i + 1) == QLatin1String("--- /dev/null")) {
-                tgtFile = tgtMatch.hasMatch() ? tgtMatch.captured(1) : QString();
-                if (!tgtFile.isEmpty()) {
-                    fileExtensions.insert(QFileInfo(tgtFile).suffix());
-                }
-            }
+        if (i + 1 < text.size() && matchDiffFileHeader(line, srcFile, fileExtensions)) {
+            matchDiffFileHeader(text.at(i + 1), tgtFile, fileExtensions);
             i++;
 
             m_fileStartLines.emplace_back(lineNo, !tgtFile.isEmpty() ? tgtFile : srcFile);
@@ -1124,7 +1118,7 @@ void DiffWidget::parseAndShowDiffUnified(const QByteArray &raw)
             continue;
         }
 
-        match = HUNK_HEADER_RE.match(line);
+        const auto match = HUNK_HEADER_RE.match(line);
         if (!match.hasMatch()) {
             continue;
         }

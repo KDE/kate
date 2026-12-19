@@ -50,6 +50,11 @@ public Q_SLOTS:
      */
     bool openUrl(const QString &url, const QString &encoding, bool isTempFile);
 
+    /**
+     * open a diff/patch file in the diff viewer
+     */
+    bool openDiff(const QString &url, bool isTempFile = false);
+
     QString tokenOpenUrl(const QString &url, const QString &encoding, bool isTempFile);
 
     QString tokenOpenUrlAt(const QString &url, int line, int column, const QString &encoding, bool isTempFile);

@@ -216,6 +216,11 @@ int main(int argc, char **argv)
                                             i18n("The files/URLs opened by the application will be deleted after use"));
     parser.addOption(tempfileOption);
 
+    // --diff option
+    const QCommandLineOption diffOption(QStringList{QStringLiteral("diff")},
+                                        i18n("Open the specified diff/patch files in the diff viewer"));
+    parser.addOption(diffOption);
+
     const QCommandLineOption selfTestOption(QStringLiteral("self-test"),
                                             i18n("Starts the application in self-test mode for some basic functions checks and quits afterwards"));
     parser.addOption(selfTestOption);
@@ -390,9 +395,21 @@ int main(int argc, char **argv)
                 QDBusConnection::sessionBus().call(prepareMsg);
             }
 
+            const bool diffSet = parser.isSet(diffOption);
+
             // open given files...
             for (const QString &url : std::as_const(urls)) {
                 UrlInfo info{url};
+                if (diffSet) {
+                    QDBusMessage m = QDBusMessage::createMethodCall(serviceName,
+                                                                    QStringLiteral("/MainApplication"),
+                                                                    QStringLiteral("org.kde.Kate.Application"),
+                                                                    QStringLiteral("openDiff"));
+                    m.setArguments({info.url.toString(), tempfileSet});
+                    QDBusConnection::sessionBus().call(m);
+                    continue;
+                }
+
                 QDBusMessage m = QDBusMessage::createMethodCall(serviceName,
                                                                 QStringLiteral("/MainApplication"),
                                                                 QStringLiteral("org.kde.Kate.Application"),
@@ -589,6 +606,10 @@ int main(int argc, char **argv)
                 messageUrls.append(urlMessagePart);
             }
             message[QStringLiteral("urls")] = messageUrls;
+            if (parser.isSet(diffOption)) {
+                message[QStringLiteral("diff")] = true;
+                message[QStringLiteral("isTempFile")] = parser.isSet(tempfileOption);
+            }
 
             // add activation token
             message[QStringLiteral("activationToken")] = activationToken();

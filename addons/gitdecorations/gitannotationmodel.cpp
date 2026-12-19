@@ -138,6 +138,10 @@ QVariant GitAnnotationModel::data(int line, Qt::ItemDataRole role) const
         return {};
     }
 
+    if (role == Qt::DisplayRole) {
+        return QStringLiteral("M");
+    }
+
     if (role == ChangeRole) {
         return static_cast<int>(it.value());
     }

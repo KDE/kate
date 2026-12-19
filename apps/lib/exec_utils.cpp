@@ -236,8 +236,13 @@ void setupFlatpakPathMapping(PathMappingPtr &mapping)
         auto remote = QUrl(QStringLiteral("file:///usr/"));
         mapping->insert({local, remote});
 
-        local = QUrl(QStringLiteral("file:///home"));
-        remote = QUrl(QStringLiteral("file:///home"));
+        // catch-all identity mapping: without a matching entry, mapPath()
+        // yields an empty URI that LSP servers reject (marksman dies on
+        // didOpen with an empty uri). Longest-prefix wins in mapPath(),
+        // so the runtime entry above keeps precedence.
+        // See https://bugs.kde.org/show_bug.cgi?id=530527
+        local = QUrl(QStringLiteral("file:///"));
+        remote = QUrl(QStringLiteral("file:///"));
         mapping->insert({local, remote});
     }
 }

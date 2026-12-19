@@ -12,6 +12,8 @@
 #include <QTest>
 #include <QUrl>
 
+#include <KSandbox>
+
 #include "../exec_utils.h"
 
 class ExecTest : public QObject
@@ -78,6 +80,34 @@ private Q_SLOTS:
             auto rp = Utils::mapPath(map, p, true);
             QCOMPARE(rp, QUrl());
         }
+    }
+
+    void testFlatpakMapping()
+    {
+        Utils::PathMappingPtr mapping;
+        Utils::setupFlatpakPathMapping(mapping);
+
+        if (!KSandbox::isFlatpak()) {
+            QVERIFY(!mapping);
+            QSKIP("flatpak mapping is only set up inside a flatpak");
+        }
+
+        QVERIFY(mapping);
+
+        // catch-all identity mapping: any file URI must map to itself,
+        // in particular never to an empty URI (see bug 530527)
+        const QStringList paths{QStringLiteral("/var/home/me/file.md"), QStringLiteral("/home/me/file.md"), QStringLiteral("/tmp/x")};
+        for (const auto &path : paths) {
+            auto url = QUrl::fromLocalFile(path);
+            QCOMPARE(Utils::mapPath(*mapping, url, true), url);
+            QCOMPARE(Utils::mapPath(*mapping, url, false), url);
+        }
+
+        // the runtime host mapping keeps precedence over the catch-all
+        auto runtime = QUrl::fromLocalFile(QStringLiteral("/run/host/usr/share/doc"));
+        auto plain = QUrl::fromLocalFile(QStringLiteral("/usr/share/doc"));
+        QCOMPARE(Utils::mapPath(*mapping, runtime, true), plain);
+        QCOMPARE(Utils::mapPath(*mapping, plain, false), runtime);
     }
 
     void testLoad()

@@ -324,6 +324,9 @@ void KateMwModOnHdDialog::slotGitDiffDone(QProcess *p, KTextEditor::Document *do
         QString t = QFileInfo(doc->url().toLocalFile()).fileName() + i18n("[NEW]");
         params.tabTitle = s + QStringLiteral("..") + t;
         params.workingDir = p->workingDirectory();
+        params.srcFile = params.destFile = doc->url().toLocalFile();
+        params.flags.setFlag(DiffParams::Flag::ShowEditLeftSide, true);
+        params.flags.setFlag(DiffParams::Flag::ShowEditRightSide, true);
         auto mw = static_cast<KateMainWindow *>(parent());
         DiffWidgetManager::openDiff(out, params, mw->wrapper());
     }

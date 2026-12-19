@@ -175,15 +175,15 @@ void KateProjectInfoViewCodeAnalysis::slotReadyRead()
         auto rawLine = m_analyzer->readLine();
         QString line = QString::fromLocal8Bit(rawLine);
         FileDiagnostics fd = m_analysisTool->parseLine(line);
-        if (!fd.uri.isValid()) {
+        if (!fd.uri().isValid()) {
             m_errOutput += rawLine;
             continue;
         }
-        fileDiagnostics[fd.uri] << fd.diagnostics;
+        fileDiagnostics[fd.uri()] << fd.diagnostics();
     }
 
     for (auto it = fileDiagnostics.cbegin(); it != fileDiagnostics.cend(); ++it) {
-        Q_EMIT m_diagnosticProvider->diagnosticsAdded(FileDiagnostics{.uri = it.key(), .diagnostics = it.value()});
+        Q_EMIT m_diagnosticProvider->diagnosticsAdded(FileDiagnostics{it.key(), it.value()});
     }
 
     if (!fileDiagnostics.isEmpty()) {

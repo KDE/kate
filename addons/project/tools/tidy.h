@@ -86,10 +86,7 @@ public:
         d.message = result.captured(4);
         d.severity = result.captured(3) == QLatin1String("Warning") ? DiagnosticSeverity::Warning : DiagnosticSeverity::Error;
 
-        FileDiagnostics fd;
-        fd.uri = QUrl::fromLocalFile(m_file);
-        fd.diagnostics = {d};
-        return fd;
+        return {QUrl::fromLocalFile(m_file), {d}};
     }
 
     QString stdinMessages() override

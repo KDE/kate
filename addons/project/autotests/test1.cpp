@@ -45,7 +45,7 @@ void Test1::testShellCheckParsing()
     KateProjectCodeAnalysisToolShellcheck sc(nullptr);
     FileDiagnostics outList = sc.parseLine(line);
     // qDebug() << outList;
-    QVERIFY(outList.uri.isValid());
+    QVERIFY(outList.uri().isValid());
 }
 
 void Test1::testWindowTitleConfig()

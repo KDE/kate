@@ -454,14 +454,13 @@ class LSPClientPluginViewImpl : public QObject, public KXMLGUIClient
 
             auto server = m_lsp->m_serverManager->findServer(view);
             if (server && server->capabilities().diagnosticProvider) {
-                auto url = view->document()->url();
+                const auto url = view->document()->url();
 
                 server->documentDiagnostic(url, this, [url, this](const LSPPullDiagnosticParams &params) {
                     if (params.kind == LSPPullDiagnosticKind::Unchanged)
                         return;
 
-                    FileDiagnostics diagnostics{.uri = url, .diagnostics = params.items, .batch = params._batch};
-                    Q_EMIT diagnosticsAdded(diagnostics);
+                    Q_EMIT diagnosticsAdded({url, params.items, params._batch});
                 });
             }
         }

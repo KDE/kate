@@ -119,7 +119,7 @@ public:
             }
             diags << diag;
         }
-        return {.uri = uri, .diagnostics = diags};
+        return {uri, diags};
     }
 
     QString stdinMessages() override

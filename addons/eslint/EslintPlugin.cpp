@@ -125,17 +125,15 @@ static FileDiagnostics parseLine(const QString &line, std::vector<DiagnosticWith
         return {};
     }
     auto obj = arr.at(0).toObject();
-    QUrl uri = QUrl::fromLocalFile(obj.value(QStringLiteral("filePath")).toString());
+    const QUrl uri = QUrl::fromLocalFile(obj.value(QStringLiteral("filePath")).toString());
     if (!uri.isValid()) {
         return {};
     }
 
-    FileDiagnostics fd;
-    fd.uri = uri;
     const auto messages = obj.value(QStringLiteral("messages")).toArray();
     if (messages.empty()) {
         // No errors in this file
-        return fd;
+        return {};
     }
 
     QList<Diagnostic> diags;
@@ -189,7 +187,7 @@ static FileDiagnostics parseLine(const QString &line, std::vector<DiagnosticWith
 
         diags << d;
     }
-    return {.uri = uri, .diagnostics = diags};
+    return {uri, diags};
 }
 
 void ESLintPluginView::onReadyRead()
@@ -205,14 +203,14 @@ void ESLintPluginView::onReadyRead()
          */
         QString line = QString::fromLocal8Bit(rawLine);
         FileDiagnostics fd = parseLine(line, m_diagsWithFix);
-        if (!fd.uri.isValid()) {
+        if (!fd.uri().isValid()) {
             continue;
         }
-        fileDiagnostics[fd.uri] << fd.diagnostics;
+        fileDiagnostics[fd.uri()] << fd.diagnostics();
     }
 
     for (auto it = fileDiagnostics.cbegin(); it != fileDiagnostics.cend(); ++it) {
-        Q_EMIT m_provider.diagnosticsAdded(FileDiagnostics{.uri = it.key(), .diagnostics = it.value()});
+        Q_EMIT m_provider.diagnosticsAdded({it.key(), it.value()});
     }
 }
 

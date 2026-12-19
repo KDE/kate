@@ -902,7 +902,7 @@ void DiagnosticsView::onDiagnosticsAdded(const FileDiagnostics &diagnostics)
     auto doc = view ? view->document() : nullptr;
     // We allow diagnostics for the active document always because it might be that diagnostic limit is reached
     // and the user doesn't know about it and thus won't get any further diagnostics at all while typing
-    const bool diagnosticsAreForActiveDoc = doc ? diagnostics.uri == Utils::normalizeUrl(doc) : false;
+    const bool diagnosticsAreForActiveDoc = doc ? diagnostics.uri() == Utils::normalizeUrl(doc) : false;
 
     const bool diagnosticsAreLimited = m_diagnosticLimit > -1;
     if (diagnosticsAreLimited && m_diagnosticsCount > m_diagnosticLimit && !diagnosticsAreForActiveDoc) {
@@ -926,7 +926,7 @@ void DiagnosticsView::onDiagnosticsAdded(const FileDiagnostics &diagnostics)
     Q_ASSERT(provider);
 
     QStandardItemModel *model = &m_model;
-    DocumentDiagnosticItem *topItem = getItem(m_model, diagnostics.uri);
+    DocumentDiagnosticItem *topItem = getItem(m_model, diagnostics.uri());
 
     auto toProxyIndex = [this](const QModelIndex &index) {
         return m_proxy->mapFromSource(index);
@@ -936,14 +936,14 @@ void DiagnosticsView::onDiagnosticsAdded(const FileDiagnostics &diagnostics)
     int row = -1;
     if (!topItem) {
         // no need to create an empty one
-        if (diagnostics.diagnostics.empty()) {
+        if (diagnostics.diagnostics().empty()) {
             return;
         }
         topItem = new DocumentDiagnosticItem();
         model->appendRow(topItem);
-        QString prettyUri = diagnostics.uri.toString(QUrl::PreferLocalFile | QUrl::RemovePassword);
+        QString prettyUri = diagnostics.uri().toString(QUrl::PreferLocalFile | QUrl::RemovePassword);
         topItem->setText(prettyUri);
-        topItem->setData(diagnostics.uri, Qt::UserRole);
+        topItem->setData(diagnostics.uri(), Qt::UserRole);
     } else {
         // try to retain current position
         auto currentIndex = m_proxy->mapToSource(m_diagnosticsTree->currentIndex());
@@ -953,7 +953,7 @@ void DiagnosticsView::onDiagnosticsAdded(const FileDiagnostics &diagnostics)
 
         // Remove old diagnostics of this provider
         // If it is a new batch from the same provider, do not clear
-        if (!provider->m_persistentDiagnostics && (diagnostics.batch == 0)) {
+        if (!provider->m_persistentDiagnostics && (diagnostics.batch() == 0)) {
             int removedCount = topItem->removeItemsForProvider(provider);
             m_diagnosticsCount -= removedCount;
         }
@@ -963,8 +963,8 @@ void DiagnosticsView::onDiagnosticsAdded(const FileDiagnostics &diagnostics)
     Q_EMIT m_model.dataChanged(topItem->index(), topItem->index());
 
     QList<QStandardItem *> diagItems;
-    diagItems.reserve(diagnostics.diagnostics.size());
-    for (const auto &diag : diagnostics.diagnostics) {
+    diagItems.reserve(diagnostics.diagnostics().size());
+    for (const auto &diag : diagnostics.diagnostics()) {
         auto item = new DiagnosticItem(diag);
         diagItems.push_back(item);
         QString source;
@@ -979,7 +979,7 @@ void DiagnosticsView::onDiagnosticsAdded(const FileDiagnostics &diagnostics)
         // so ... split message by lines
         auto lines = diag.message.split(u'\n', Qt::SkipEmptyParts);
         item->setText(source + (!lines.empty() ? lines[0] : QString()));
-        fillItemRoles(item, diagnostics.uri, diag.range, diag.severity);
+        fillItemRoles(item, diagnostics.uri(), diag.range, diag.severity);
         item->setData(QVariant::fromValue(provider), DiagnosticModelRole::ProviderRole);
         // add subsequent lines to subitems
         // no metadata is added to these,

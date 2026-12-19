@@ -97,7 +97,7 @@ public:
         d.severity = DiagnosticSeverity::Warning;
         int ln = elements[1].toInt() - 1;
         d.range = KTextEditor::Range(ln, 0, ln, -1);
-        return {.uri = url, .diagnostics = {d}};
+        return {url, {d}};
     }
 
     bool isSuccessfulExitCode(int exitCode) const override

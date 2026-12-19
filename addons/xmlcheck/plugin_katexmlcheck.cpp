@@ -185,10 +185,7 @@ void PluginKateXMLCheckView::slotProcExited(int exitCode, QProcess::ExitStatus e
         }
         if (!diags.empty()) {
             if (auto v = m_mainWindow->activeView()) {
-                FileDiagnostics fd;
-                fd.uri = v->document()->url();
-                fd.diagnostics = diags;
-                Q_EMIT m_provider.diagnosticsAdded(fd);
+                Q_EMIT m_provider.diagnosticsAdded({v->document()->url(), diags});
                 m_provider.showDiagnosticsView();
             }
         }

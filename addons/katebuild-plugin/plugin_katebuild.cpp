@@ -725,10 +725,7 @@ void KateBuildView::addError(const KateBuildView::OutputLine &err)
 /******************************************************************/
 void KateBuildView::updateDiagnostics(Diagnostic diagnostic, QUrl uri)
 {
-    FileDiagnostics fd;
-    fd.uri = std::move(uri);
-    fd.diagnostics.append(std::move(diagnostic));
-    Q_EMIT m_diagnosticsProvider.diagnosticsAdded(fd);
+    Q_EMIT m_diagnosticsProvider.diagnosticsAdded({uri, {diagnostic}});
 }
 
 /******************************************************************/

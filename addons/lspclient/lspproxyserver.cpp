@@ -878,9 +878,9 @@ private:
     // slot: bind diagnostics to gid and resend
     void onDiagnostics(const LSPPublishDiagnosticsParams &data)
     {
-        if (data.uri != url) {
+        if (data.uri() != url) {
             // not this document
-            qCDebug(LSPCLIENT) << debugGroup() << "reject diagnostics for " << data.uri.toString();
+            qCDebug(LSPCLIENT) << debugGroup() << "reject diagnostics for " << data.uri().toString();
             return;
         }
 
@@ -897,7 +897,7 @@ private:
             it_info->diagnosticsVersion = version;
 
             LSPPublishDiagnosticsParams outData(data);
-            outData.batch = batch;
+            outData.setBatch(batch);
             Q_EMIT publishDiagnostics(outData);
         } else {
             qCDebug(LSPCLIENT) << debugGroup(std::nullopt, QString()) << "onDiagnostics";

@@ -171,7 +171,7 @@ public:
             return {};
         }
 
-        const QUrl uri = Utils::normalizeUrl(QUrl::fromLocalFile(manifest_path.absoluteFilePath(fileName)));
+        const QUrl uri = QUrl::fromLocalFile(manifest_path.absoluteFilePath(fileName));
         if (!uri.isValid()) {
             return {};
         }
@@ -201,7 +201,7 @@ public:
         }
 
         // qDebug() << uri << diag.message << diag.range;
-        return {.uri = uri, .diagnostics = {diag}};
+        return {uri, {diag}};
     }
 
     QString stdinMessages() override

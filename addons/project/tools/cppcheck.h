@@ -86,7 +86,7 @@ public:
         } else {
             d.severity = DiagnosticSeverity::Information;
         }
-        return {.uri = url, .diagnostics = {d}};
+        return {url, {d}};
     }
 
     QString stdinMessages() override

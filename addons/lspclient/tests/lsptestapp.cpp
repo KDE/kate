@@ -35,7 +35,7 @@ int main(int argc, char **argv)
     QObject::disconnect(conn);
 
     QObject::connect(&lsp, &LSPClientServer::publishDiagnostics, &lsp, [](const LSPPublishDiagnosticsParams &diag) {
-        std::cout << "diagnostics  " << diag.uri.toLocalFile().toUtf8().toStdString() << " count: " << diag.diagnostics.length();
+        std::cout << "diagnostics  " << diag.uri().toString().toStdString() << " count: " << diag.diagnostics().length();
     });
 
     auto document = QUrl(QString::fromLatin1(argv[3]));

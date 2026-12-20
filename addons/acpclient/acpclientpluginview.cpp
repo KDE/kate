@@ -253,3 +253,5 @@ void ACPClientPluginView::updateTabEnabledState()
         }
     }
 }
+
+#include "moc_acpclientpluginview.cpp"

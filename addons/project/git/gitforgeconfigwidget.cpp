@@ -248,3 +248,5 @@ void GitForgeConfigWidget::finishDetection(std::optional<GitForge::Provider> pro
     m_detecting = false;
     m_detectButton->setEnabled(!m_table->selectionModel()->selectedRows().isEmpty());
 }
+
+#include "moc_gitforgeconfigwidget.cpp"

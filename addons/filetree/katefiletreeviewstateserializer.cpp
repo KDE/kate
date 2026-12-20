@@ -35,3 +35,4 @@ QString KateFileTreeViewStateSerializer::indexToConfigString(const QModelIndex &
 
     return index.data(KateFileTreeModel::PathRole).toString();
 }
+#include "moc_katefiletreeviewstateserializer.cpp"

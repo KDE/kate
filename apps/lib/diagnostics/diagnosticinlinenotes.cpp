@@ -188,3 +188,4 @@ void DiagnosticInlineNoteProvider::paintInlineNote(const KTextEditor::InlineNote
     painter.drawText(bg.adjusted(padding, 0., -padding, 0.), Qt::AlignLeft | Qt::AlignVCenter, text);
 }
 
+#include "moc_diagnosticinlinenotes.cpp"

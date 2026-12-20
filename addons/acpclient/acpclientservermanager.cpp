@@ -913,3 +913,5 @@ void ACPClientServerManager::emitSessionStateFromResult(const QString &sessionId
         }
     }
 }
+
+#include "moc_acpclientservermanager.cpp"

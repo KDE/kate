@@ -123,3 +123,5 @@ void ACPClientConfigPage::defaults()
 {
     resetUiTo();
 }
+
+#include "moc_acpclientconfigpage.cpp"

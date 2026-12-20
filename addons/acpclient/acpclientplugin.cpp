@@ -140,3 +140,5 @@ void ACPClientPlugin::setExpandThoughts(bool expand)
 }
 
 #include "acpclientplugin.moc"
+
+#include "moc_acpclientplugin.cpp"

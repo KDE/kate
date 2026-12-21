@@ -39,7 +39,7 @@ void SearchOpenFiles::startSearch(const QList<KTextEditor::Document *> &list, co
 
 void SearchOpenFiles::terminateSearch()
 {
-    m_cancelSearch = true;
+    cancelSearch();
     m_terminateSearch = true;
     m_nextFileIndex = -1;
     m_nextLine = -1;
@@ -49,6 +49,13 @@ void SearchOpenFiles::terminateSearch()
 void SearchOpenFiles::cancelSearch()
 {
     m_cancelSearch = true;
+    releaseMultiLineBuffers();
+}
+
+void SearchOpenFiles::releaseMultiLineBuffers()
+{
+    m_fullDoc.clear();
+    m_lineStart = QList<int>();
 }
 
 void SearchOpenFiles::doSearchNextFile(int startLine)
@@ -89,7 +96,12 @@ int SearchOpenFiles::searchOpenFile(KTextEditor::Document *doc, const QRegularEx
     }
 
     if (regExp.patternOptions().testFlag(QRegularExpression::MultilineOption) && regExp.pattern().contains(QLatin1String("\\n"))) {
-        return searchMultiLineRegExp(doc, regExp, startLine);
+        const int nextLine = searchMultiLineRegExp(doc, regExp, startLine);
+        // Only a running timer-driven search will resume. Search while typing stops after one pass.
+        if (nextLine == 0 || !isSearching()) {
+            releaseMultiLineBuffers();
+        }
+        return nextLine;
     }
 
     return searchSingleLineRegExp(doc, regExp, startLine);

@@ -32,6 +32,7 @@ public:
     int searchOpenFile(KTextEditor::Document *doc, const QRegularExpression &regExp, int startLine);
 
 private:
+    void releaseMultiLineBuffers();
     void doSearchNextFile(int startLine);
     int searchSingleLineRegExp(KTextEditor::Document *doc, const QRegularExpression &regExp, int startLine);
     int searchMultiLineRegExp(KTextEditor::Document *doc, const QRegularExpression &regExp, int startLine);

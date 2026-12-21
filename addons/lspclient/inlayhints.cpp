@@ -492,7 +492,7 @@ InlayHintsManager::insertHintsForDoc(KTextEditor::Document *doc, KTextEditor::Ra
     if (it == m_hintDataByDoc.end()) {
         auto &r = m_hintDataByDoc.emplace_back();
         r = HintData{.doc = doc, .checksum = doc->checksum(), .m_hints = newHints};
-        return {.newDoc = true, .changedLines = {}, .addedHints = r.m_hints};
+        return {.newDoc = true, .changedLines = {}};
     }
     // Old
     auto &existing = it->m_hints;
@@ -514,7 +514,7 @@ InlayHintsManager::insertHintsForDoc(KTextEditor::Document *doc, KTextEditor::Ra
                                               return false;
                                           }),
                            existing.end());
-            return {.newDoc = false, .changedLines = {affectedLines.begin(), affectedLines.end()}, .addedHints = existing};
+            return {.newDoc = false, .changedLines = {affectedLines.begin(), affectedLines.end()}};
         }
         return {};
     }
@@ -554,5 +554,5 @@ InlayHintsManager::insertHintsForDoc(KTextEditor::Document *doc, KTextEditor::Ra
         return l.position < r.position;
     });
 
-    return {.newDoc = false, .changedLines = {affectedLines.begin(), affectedLines.end()}, .addedHints = existing};
+    return {.newDoc = false, .changedLines = {affectedLines.begin(), affectedLines.end()}};
 }

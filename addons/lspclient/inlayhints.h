@@ -67,7 +67,6 @@ private:
     struct InsertResult {
         const bool newDoc = false;
         const QVarLengthArray<int, 16> changedLines;
-        const std::vector<LSPInlayHint> addedHints;
     };
     InsertResult insertHintsForDoc(KTextEditor::Document *doc, KTextEditor::Range requestedRange, const std::vector<LSPInlayHint> &newHints);
 

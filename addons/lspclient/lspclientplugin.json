@@ -44,6 +44,7 @@
         "Description[sv]": "Klient för språkserverprotokollet (Language Server Protocol)",
         "Description[tr]": "Dil Sunucusu Protokolü istemcisi",
         "Description[uk]": "Клієнт протоколу сервера мов (LSP)",
+        "Description[uz]": "Til serveri protokoli (LSP) mijozi",
         "Description[vi]": "Trình khách Giao thức Trình chủ Ngôn ngữ",
         "Description[zh_CN]": "语言服务器协议客户端",
         "Description[zh_TW]": "語言伺服器協定 (LSP) 用戶端",
@@ -92,6 +93,7 @@
         "Name[sv]": "LSP-klient",
         "Name[tr]": "LSP İstemcisi",
         "Name[uk]": "Клієнт LSP",
+        "Name[uz]": "LSP mijozi",
         "Name[vi]": "Trình khách LSP",
         "Name[zh_CN]": "LSP 客户端",
         "Name[zh_TW]": "LSP 用戶端"

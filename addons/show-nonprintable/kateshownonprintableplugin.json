@@ -33,6 +33,7 @@
         "Description[sv]": "Låter dig visa tecken som inte kan skrivas ut",
         "Description[tr]": "Yazdırılmayacak karakterleri göstermenize olanak tanır",
         "Description[uk]": "Надає вам змогу переглядати недруковані символи",
+        "Description[uz]": "Çop etilmaydigan (yaşirin) belgilarni körsatiş imkonini beradi",
         "Description[zh_CN]": "允许显示不可打印的字符",
         "Description[zh_TW]": "讓您可以顯示非列印字元",
         "Name": "Show Non-Printable Characters",
@@ -69,6 +70,7 @@
         "Name[tr]": "Yazdırılmayacak Karakterleri Göster",
         "Name[ug]": "بېسىلمايدىغان ھەرپنى كۆرسەت",
         "Name[uk]": "Показувати недруковані символи",
+        "Name[uz]": "Çop etilmaydigan belgilarni körsatiş",
         "Name[zh_CN]": "显示不可打印字符",
         "Name[zh_TW]": "顯示非列印字元"
     }

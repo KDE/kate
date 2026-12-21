@@ -40,6 +40,7 @@
         "Description[ta]": "திட்டப்பணிகளுக்கும் கோப்புகளுக்குமான வார்ப்புருகள்",
         "Description[tr]": "Proje ve dosya şablonları",
         "Description[uk]": "Шаблони проєктів і файлів",
+        "Description[uz]": "Loyiha va fayl andozalari",
         "Description[zh_CN]": "项目和文件模板",
         "Description[zh_TW]": "專案與檔案樣本",
         "Name": "File Templates",
@@ -83,6 +84,7 @@
         "Name[tr]": "Dosya Şablonları",
         "Name[ug]": "ھۆججەت قېلىپلىرى",
         "Name[uk]": "Шаблони файлів",
+        "Name[uz]": "Fayl andozalari",
         "Name[zh_CN]": "文件模板",
         "Name[zh_TW]": "檔案樣本"
     }

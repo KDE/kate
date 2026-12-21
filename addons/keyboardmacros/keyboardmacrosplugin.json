@@ -44,6 +44,7 @@
         "Description[sv]": "Spela in och återge tangentbordsmakron (dvs. kommandosekvenser med tangentbordet)",
         "Description[tr]": "Klavye makroları kaydedin ve oynatın (örn. klavye eylem sıralamaları)",
         "Description[uk]": "Запис і відтворення клавіатурних макросів (тобто послідовностей дій з клавіатури)",
+        "Description[uz]": "Klaviatura makroslarini (yaʼni klaviatura amallari ketma-ketligini) yozib oliş va ijro etiş",
         "Description[vi]": "Ghi và chạy vĩ lệnh bàn phím (chuỗi hành động bàn phím)",
         "Description[zh_CN]": "录制并播放键盘宏 (即击键序列)",
         "Description[zh_TW]": "錄製並回放鍵盤巨集（即鍵盤按鍵動作）。",
@@ -93,6 +94,7 @@
         "Name[tr]": "Klavye Makroları",
         "Name[ug]": "ھەرپتاختا ماكروسى",
         "Name[uk]": "Клавіатурні макроси",
+        "Name[uz]": "Klaviatura makroslari",
         "Name[vi]": "Vĩ lệnh bàn phím",
         "Name[zh_CN]": "键盘宏",
         "Name[zh_TW]": "鍵盤巨集"

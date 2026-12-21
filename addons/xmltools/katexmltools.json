@@ -44,6 +44,7 @@
         "Description[sv]": "Listar XML-element, attribut, attributvärden och objekt som tillåts av DTD",
         "Description[tr]": "XML ögelerini, özniteliklerini, öznitelik değerlerini ve DTD tarafından izin verilen varlıkları listeler",
         "Description[uk]": "Список елементів XML, атрибути, значення атрибутів і об’єктів дозволених DTD",
+        "Description[uz]": "DTD tomonidan ruxsat etilgan XML elementlari, atributlari, atribut qiymatlari va obyektlar röyxatini körsatadi",
         "Description[vi]": "Liệt kê các phần tử, thuộc tính, giá trị thuộc tính và các thực thể XML được DTD cho phép",
         "Description[zh_CN]": "显示 DTD 允许的 XML 元素、属性、属性值和实体列表",
         "Description[zh_TW]": "列出 DTD 允許的 XML 元素、屬性、屬性值與實體",
@@ -93,6 +94,7 @@
         "Name[ta]": "XML நிரப்பல்",
         "Name[tr]": "XML Tamamlama",
         "Name[uk]": "Завершення XML",
+        "Name[uz]": "XML töldiriş",
         "Name[vi]": "Hoàn tất XML",
         "Name[zh_CN]": "XML 代码补全",
         "Name[zh_TW]": "XML 補完"

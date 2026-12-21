@@ -46,6 +46,7 @@
         "Description[ta]": "முனையக் கட்டளைகளின் மூலம் உரையை செயல்முறைப்படுத்தலாம்",
         "Description[tr]": "Metni uçbirim komutları kullanarak işleyin",
         "Description[uk]": "Обробити текст за допомогою команд термінала",
+        "Description[uz]": "Terminal buyruqlari yordamida matnni qayta işlaş",
         "Description[vi]": "Xử lí văn bản bằng các lệnh trong trình dòng lệnh",
         "Description[zh_CN]": "使用终端命令处理文本",
         "Description[zh_TW]": "用終端機指令處理文字",
@@ -96,6 +97,7 @@
         "Name[tr]": "Metin Süzgeci",
         "Name[ug]": "تېكىست سۈزگۈچ",
         "Name[uk]": "Фільтр тексту",
+        "Name[uz]": "Matn filtri",
         "Name[vi]": "Bộ lọc văn bản",
         "Name[zh_CN]": "文本过滤器",
         "Name[zh_TW]": "文字過濾器"

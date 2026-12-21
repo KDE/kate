@@ -6182,7 +6182,7 @@ void view.setVirtualCursorPosition(<parameter
 ></term>
 <listitem
 ><para
->Kaydedilmemiş metin arabellekleri için belgenin dosya adını veya boş bir dizgeyi döndürür. </para
+>Kaydedilmemiş metin ara bellekleri için belgenin dosya adını veya boş bir dizgeyi döndürür. </para
 ></listitem>
 </varlistentry>
 
@@ -6195,7 +6195,7 @@ void view.setVirtualCursorPosition(<parameter
 ></term>
 <listitem
 ><para
->Belgenin tam URL’sini veya kaydedilmemiş metin arabellekleri için boş bir dizgeyi döndürür. </para
+>Belgenin tam URL’sini veya kaydedilmemiş metin ara bellekleri için boş bir dizgeyi döndürür. </para
 ></listitem>
 </varlistentry>
 

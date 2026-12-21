@@ -1,0 +1,88 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ktexteditorpreviewplugin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-03 00:48+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ktexteditorpreviewview.cpp:29
+#, kde-format
+msgid "Preview"
+msgstr "Oldindan köriş"
+
+#: previewwidget.cpp:44
+#, kde-format
+msgid "Lock Current Document"
+msgstr "Joriy hujjatni qulflaş"
+
+#: previewwidget.cpp:45
+#, kde-format
+msgid "Lock preview to current document"
+msgstr "Körib çiqişni joriy hujjatga boğlaş"
+
+#: previewwidget.cpp:46
+#, kde-format
+msgid "Unlock Current View"
+msgstr "Joriy körinişni qulfdan çiqariş"
+
+#: previewwidget.cpp:46
+#, kde-format
+msgid "Unlock current view"
+msgstr "Joriy körinişni qulfdan çiqariş"
+
+#: previewwidget.cpp:53
+#, kde-format
+msgid "Automatically Update Preview"
+msgstr "Körib çiqişni avtomatik yangilaş"
+
+#: previewwidget.cpp:54
+#, kde-format
+msgid "Enable automatic updates of the preview to the current document content"
+msgstr "Joriy hujjat kontentiga qarab avtomatik yangilanişni yoqiş"
+
+#: previewwidget.cpp:55
+#, kde-format
+msgid "Manually Update Preview"
+msgstr "Körib çiqişni qölda yangilaş"
+
+#: previewwidget.cpp:57
+#, kde-format
+msgid ""
+"Disable automatic updates of the preview to the current document content"
+msgstr "Joriy hujjat kontentiga qarab avtomatik yangilanişni öçiriş"
+
+#: previewwidget.cpp:62
+#, kde-format
+msgid "Update Preview"
+msgstr "Körib çiqişni yangilaş"
+
+#: previewwidget.cpp:63
+#, kde-format
+msgid "Update the preview to the current document content"
+msgstr "Körib çiqişni joriy hujjat kontentiga yangilaş"
+
+#: previewwidget.cpp:71
+#, kde-format
+msgid "View"
+msgstr "Köriniş"
+
+#: previewwidget.cpp:96
+#, kde-format
+msgid "No preview available."
+msgstr "Körib çiqişni iloji yöq."
+
+#: previewwidget.cpp:241
+#, kde-format
+msgid "About %1"
+msgstr "%1 haqida"

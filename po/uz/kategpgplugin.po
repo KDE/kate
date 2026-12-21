@@ -1,0 +1,224 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kategpgplugin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-06-07 00:48+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: gpgmeppwrapper.cpp:83
+#, kde-format
+msgid "Error! No keys found..."
+msgstr "Xato! Kalitlar topilmadi..."
+
+#: gpgmeppwrapper.cpp:133 gpgmeppwrapper.cpp:135
+#, kde-format
+msgid "Error finding key: "
+msgstr "Kalitni topişda xatolik: "
+
+#: gpgmeppwrapper.cpp:223 gpgmeppwrapper.cpp:225
+#, kde-format
+msgid "Error in symmetric encryption: "
+msgstr "Simmetrik şifrlaşda xatolik: "
+
+#: gpgmeppwrapper.cpp:241 gpgmeppwrapper.cpp:243
+#, kde-format
+msgid "Encryption Failed: "
+msgstr "Şifrlaş muvaffaqiyatsiz tugadi: "
+
+#: kategpgplugin.cpp:70
+#, kde-format
+msgid "GPG Plugin"
+msgstr "GPG plagini"
+
+#: kategpgplugin.cpp:75
+#, kde-format
+msgid "GPG Decrypt current document"
+msgstr "Joriy hujjatni GPG bilan şifrsizlaş"
+
+#: kategpgplugin.cpp:76
+#, kde-format
+msgid "GPG Encrypt current document"
+msgstr "Joriy hujjatni GPG bilan şifrlaş"
+
+#: kategpgplugin.cpp:80
+#, kde-format
+msgid "<b>GPG Plugin Settings</b>"
+msgstr "<b>GPG plagini sozlamalari</b>"
+
+#: kategpgplugin.cpp:83
+#, kde-format
+msgid "Key ID"
+msgstr "Kalit ID"
+
+#: kategpgplugin.cpp:84
+#, kde-format
+msgid "A search string used to filter keys by available email addresses"
+msgstr ""
+"Mavjud elektron poçta manzillari böyiça kalitlarni filtrlaş uçun qidiruv "
+"satri"
+
+#: kategpgplugin.cpp:87
+#, kde-format
+msgid "Selected GPG Key finerprint for encryption"
+msgstr "Şifrlaş uçun tanlangan GPG kalit barmoq izi"
+
+#: kategpgplugin.cpp:88
+#, kde-format
+msgid "<b>To: Email address used for encryption</b>"
+msgstr "<b>Kimga: Şifrlaş uçun foydalanilgan elektron poçta</b>"
+
+#: kategpgplugin.cpp:97
+#, kde-format
+msgid ""
+"Select an email address to which to encrypt.\n"
+"Only mail addresses associated with your currently selected\n"
+"key fingerprint are available."
+msgstr ""
+"Şifrlaş uçun elektron poçta manzilini tanlang.\n"
+"Faqat joriy tanlangan kalit barmoq iziga boğlangan\n"
+"elektron poçta manzillari mavjud."
+
+#: kategpgplugin.cpp:101
+#, kde-format
+msgid ""
+"This is your currently selected GPG key fingerprint that will be used for "
+"encryption."
+msgstr ""
+"Bu şifrlaş uçun işlatiladigan joriy tanlangan GPG kalit barmoq izingiz."
+
+#: kategpgplugin.cpp:104
+#, kde-format
+msgid "Enable symmetric encryption"
+msgstr "Simmetrik şifrlaşni yoqiş"
+
+#: kategpgplugin.cpp:107
+#, kde-format
+msgid "Show only keys for which a private key is available"
+msgstr "Faqat maxfiy kaliti mavjud bölgan kalitlarni körsatiş"
+
+#: kategpgplugin.cpp:110
+#, kde-format
+msgid "Hide Expired Keys"
+msgstr "Muddati ötgan kalitlarni yaşiriş"
+
+#: kategpgplugin.cpp:223
+#, kde-format
+msgid "  Decrypted  "
+msgstr "  Şifrsizlandi  "
+
+#: kategpgplugin.cpp:229
+#, kde-format
+msgid "  Encrypted  "
+msgstr "  Şifrlandi  "
+
+#: kategpgplugin.cpp:320 kategpgplugin.cpp:451
+#, kde-format
+msgid "Error Decrypting Text! No fingerprint selected..."
+msgstr "Şifrsizlaşda xato! Barmoq izi tanlanmadi..."
+
+#: kategpgplugin.cpp:326 kategpgplugin.cpp:456
+#, kde-format
+msgid ""
+"Error Decrypting Text!\n"
+"No matching fingerprint found!\n"
+"Or this is not a GPG encrypted text..."
+msgstr ""
+"Matnni şifrdan çiqarişda xatolik!\n"
+"Mos barmoq izi topilmadi!\n"
+"Yoki bu GPG bilan şifrlangan matn emas..."
+
+#: kategpgplugin.cpp:334 kategpgplugin.cpp:464
+#, kde-format
+msgid "Error Decrypting Text!\n"
+msgstr "Matnni şifrdan çiqarişda xatolik!\n"
+
+#: kategpgplugin.cpp:416 kategpgplugin.cpp:503
+#, kde-format
+msgid ""
+"Error Encrypting Text!\n"
+"No fingerprint selected..."
+msgstr ""
+"Matnni şifrlaşda xatolik!\n"
+"Barmoq izi tanlanmagan..."
+
+#: kategpgplugin.cpp:423 kategpgplugin.cpp:547
+#, kde-format
+msgid "Error Encrypting Text! No Matching Fingerprint found...\n"
+msgstr "Matnni şifrlaşda xatolik! Mos barmoq izi topilmadi...\n"
+
+#: kategpgplugin.cpp:427 kategpgplugin.cpp:551
+#, kde-format
+msgid "Error Encrypting Text!"
+msgstr "Matnni şifrlaşda xatolik!"
+
+#: kategpgplugin.cpp:443 kategpgplugin.cpp:490
+#, kde-format
+msgid "Error! No views available..."
+msgstr "Xato! Körinişlar mavjud emas..."
+
+#: kategpgplugin.cpp:447
+#, kde-format
+msgid "Error Decrypting Text! Document is empty..."
+msgstr "Şifrsizlaşda xato! Hujjat böş..."
+
+#: kategpgplugin.cpp:495
+#, kde-format
+msgid "Error Encrypting Text! No document available..."
+msgstr "Şifrlaşda xato! Hujjat mavjud emas..."
+
+#: kategpgplugin.cpp:499
+#, kde-format
+msgid "Error Encrypting Text! Document is empty..."
+msgstr "Şifrlaşda xato! Hujjat böş..."
+
+#: kategpgplugin.cpp:507
+#, kde-format
+msgid ""
+"Attempted double encryption detected! Encrypting twice is disabled for now..."
+msgstr "Ikki marta şifrlaş aniqlandi! Ikki marta şifrlaş hozirça öçirilgan..."
+
+#: kategpgplugin.cpp:528
+#, kde-format
+msgid "Save Encrypted File As"
+msgstr "Şifrlangan faylni saqlaş..."
+
+#: kategpgplugin.cpp:530
+#, kde-format
+msgid "GPG Files (*.gpg *.asc)"
+msgstr "GPG fayllari (*.gpg *.asc)"
+
+#: kategpgplugin.cpp:619
+#, kde-format
+msgid "Key Fingerprint"
+msgstr "Kalit barmoq izi"
+
+#: kategpgplugin.cpp:619
+#, kde-format
+msgid "Creation Date"
+msgstr "Yaratiş"
+
+#: kategpgplugin.cpp:619
+#, kde-format
+msgid "Expiry Date"
+msgstr "Muddati tugaş sanasi"
+
+#: kategpgplugin.cpp:619
+#, kde-format
+msgid "Key Length"
+msgstr "Kalit uzunligi"
+
+#: kategpgplugin.cpp:619
+#, kde-format
+msgid "User IDs"
+msgstr "Sertifikat tafsilotlari..."

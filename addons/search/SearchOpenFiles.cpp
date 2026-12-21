@@ -195,16 +195,11 @@ int SearchOpenFiles::searchMultiLineRegExp(KTextEditor::Document *doc, const QRe
             continue;
         }
         column = match.capturedStart();
-        // search for the line number of the match
-        int i;
-        startLine = -1;
-        for (i = 1; i < m_lineStart.size(); i++) {
-            if (m_lineStart[i] > column) {
-                startLine = i - 1;
-                break;
-            }
+        // Global matches are ordered, so continue from the previous match's line.
+        while (startLine + 1 < m_lineStart.size() && m_lineStart.at(startLine + 1) <= column) {
+            ++startLine;
         }
-        if (startLine == -1) {
+        if (startLine + 1 == m_lineStart.size()) {
             break;
         }
 

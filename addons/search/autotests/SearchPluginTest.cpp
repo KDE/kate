@@ -46,6 +46,7 @@ private Q_SLOTS:
     void testReplaceInFolder();
     void testReplaceSingleMatch();
     void testZeroLengthRegExp();
+    void testMultiLineMatchPositions();
 
 private:
     // write text into the file fileName in the temp dir and open it
@@ -434,6 +435,35 @@ void SearchPluginTest::testZeroLengthRegExp()
     QCOMPARE(results(),
              u"regex_ml/c.txt\n"
              u"  1:2: -[1]\ny\n"_s);
+
+    useRegExp->setChecked(false);
+}
+
+void SearchPluginTest::testMultiLineMatchPositions()
+{
+    auto useRegExp = m_toolView->findChild<QToolButton *>(u"useRegExp"_s);
+    QVERIFY(useRegExp);
+    useRegExp->setChecked(true);
+
+    const auto text = u"ab\ncd\n\nxab\ncd\ntail"_s;
+    const auto pattern = u"ab\\ncd"_s;
+    QVERIFY(openText(text, u"open.txt"_s));
+    QVERIFY(search(pattern, MatchModel::OpenFiles));
+    QCOMPARE(results(),
+             u"open.txt\n"
+             u"  1:1: [ab\ncd]\n"
+             u"  4:2: x[ab\ncd]\n"_s);
+
+    QVERIFY(m_app->closeAllDocuments());
+    QVERIFY(!m_app->writeFile(u"multiline/disk.txt"_s, text).isEmpty());
+    auto folderRequester = m_toolView->findChild<QWidget *>(u"folderRequester"_s);
+    QVERIFY(folderRequester);
+    QVERIFY(folderRequester->setProperty("url", QUrl::fromLocalFile(m_app->tempDir() + u"/multiline"_s)));
+    QVERIFY(search(pattern, MatchModel::Folder));
+    QCOMPARE(results(),
+             u"multiline/disk.txt\n"
+             u"  1:1: [ab\ncd]\n\nxab\ncd\ntail\n"
+             u"  4:2: x[ab\ncd]\ntail\n"_s);
 
     useRegExp->setChecked(false);
 }

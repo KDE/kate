@@ -170,16 +170,11 @@ QList<KateSearchMatch> SearchDiskFiles::searchMultiLineRegExp(QFile &file)
             continue;
         }
         const int column = match.capturedStart();
-        // search for the line number of the match
-        int i;
-        line = -1;
-        for (i = 1; i < lineStart.size(); i++) {
-            if (lineStart[i] > column) {
-                line = i - 1;
-                break;
-            }
+        // Global matches are ordered, so continue from the previous match's line.
+        while (line + 1 < lineStart.size() && lineStart.at(line + 1) <= column) {
+            ++line;
         }
-        if (line == -1) {
+        if (line + 1 == lineStart.size()) {
             break;
         }
         int startColumn = (column - lineStart[line]);

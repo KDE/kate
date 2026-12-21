@@ -266,8 +266,16 @@ void SearchPluginTest::testGoToNextMatch()
 
 void SearchPluginTest::testSearchInFolder()
 {
-    // files on disk only, not opened
-    QVERIFY(!m_app->writeFile(u"folder/x.txt"_s, u"needle\n"_s).isEmpty());
+    // Exercise the indexed search with open documents outside the folder.
+    for (int i = 0; i < 8; ++i) {
+        QVERIFY(openText(u"needle\n"_s, u"other/open%1.txt"_s.arg(i)));
+    }
+    for (int i = 0; i < 32; ++i) {
+        QVERIFY(!m_app->writeFile(u"folder/extra%1.txt"_s.arg(i), u"hay\n"_s).isEmpty());
+    }
+    auto *view = openText(u"disk needle\n"_s, u"folder/x.txt"_s);
+    QVERIFY(view);
+    QVERIFY(view->document()->setText(u"edited needle\n"_s));
     QVERIFY(!m_app->writeFile(u"folder/sub/y.txt"_s, u"hay\nhay needle\n"_s).isEmpty());
     QVERIFY(!m_app->writeFile(u"other/z.txt"_s, u"needle\n"_s).isEmpty());
 
@@ -284,7 +292,7 @@ void SearchPluginTest::testSearchInFolder()
              u"folder/sub/y.txt\n"
              u"  2:5: hay [needle]\n"
              u"folder/x.txt\n"
-             u"  1:1: [needle]\n"_s);
+             u"  1:8: edited [needle]\n"_s);
 }
 
 void SearchPluginTest::testReplaceChecked()

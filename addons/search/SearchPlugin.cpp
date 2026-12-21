@@ -37,6 +37,7 @@
 #include <QComboBox>
 #include <QCompleter>
 #include <QFileInfo>
+#include <QHash>
 #include <QKeyEvent>
 #include <QMenu>
 #include <QPoint>
@@ -849,6 +850,54 @@ QStringList KatePluginSearchView::filterFiles(const QStringList &files) const
     return filteredFiles;
 }
 
+static QList<KTextEditor::Document *> takeOpenDocuments(QStringList &files, const QList<KTextEditor::Document *> &documents)
+{
+    QList<KTextEditor::Document *> open;
+    if (files.isEmpty() || documents.isEmpty()) {
+        return open;
+    }
+
+    // Avoid building a hash when either list is small.
+    if (files.size() <= 32 || documents.size() <= 8) {
+        for (auto *doc : documents) {
+            if (files.removeOne(doc->url().toLocalFile())) {
+                open.append(doc);
+            }
+        }
+        return open;
+    }
+
+    struct Counts {
+        qsizetype available = 0;
+        qsizetype matched = 0;
+    };
+    QHash<QString, Counts> counts;
+    counts.reserve(documents.size());
+    for (auto *doc : documents) {
+        ++counts[doc->url().toLocalFile()].available;
+    }
+
+    // Consume one file per open document, even when paths occur more than once.
+    files.removeIf([&counts](const QString &file) {
+        auto it = counts.find(file);
+        if (it == counts.end() || it->matched == it->available) {
+            return false;
+        }
+        ++it->matched;
+        return true;
+    });
+
+    // Search open documents in application order, independent of file order.
+    for (auto *doc : documents) {
+        auto &count = counts[doc->url().toLocalFile()];
+        if (count.matched > 0) {
+            --count.matched;
+            open.append(doc);
+        }
+    }
+    return open;
+}
+
 void KatePluginSearchView::folderFileListChanged()
 {
     if (!m_searchingTab) {
@@ -863,16 +912,7 @@ void KatePluginSearchView::folderFileListChanged()
         return;
     }
 
-    QList<KTextEditor::Document *> openList;
-    const auto documents = m_kateApp->documents();
-    for (int i = 0; i < documents.size(); i++) {
-        int index = fileList.indexOf(documents[i]->url().toLocalFile());
-        if (index != -1) {
-            openList << documents[i];
-            fileList.removeAt(index);
-        }
-    }
-
+    const auto openList = takeOpenDocuments(fileList, m_kateApp->documents());
     // search order is important: Open files starts immediately and should finish
     // earliest after first event loop.
     // The DiskFile might finish immediately
@@ -1241,16 +1281,7 @@ void KatePluginSearchView::startSearch()
         }
         m_searchingTab->matchModel.setBaseSearchPath(m_resultBaseDir);
 
-        QList<KTextEditor::Document *> openList;
-        const auto docs = m_kateApp->documents();
-        for (const auto doc : docs) {
-            // match project file's list toLocalFile()
-            int index = files.indexOf(doc->url().toLocalFile());
-            if (index != -1) {
-                openList << doc;
-                files.removeAt(index);
-            }
-        }
+        const auto openList = takeOpenDocuments(files, m_kateApp->documents());
         // search order is important: Open files starts immediately and should finish
         // earliest after first event loop.
         // The DiskFile might finish immediately

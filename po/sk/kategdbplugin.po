@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kategdbplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <opensuse-translation@opensuse.org>\n"
@@ -27,67 +27,67 @@ msgstr ""
 "Prebieha sedenie ladenia. Prosím, použite opätovné spustenie alebo zastavte "
 "aktuálne sedenie."
 
-#: breakpointview.cpp:363
+#: breakpointview.cpp:364
 #, kde-format
 msgid "Line Breakpoints"
 msgstr "Bod prerušenia"
 
-#: breakpointview.cpp:365
+#: breakpointview.cpp:366
 #, kde-format
 msgid "Function Breakpoints"
 msgstr "body prerušenia funkcie"
 
-#: breakpointview.cpp:367
+#: breakpointview.cpp:368
 #, kde-format
 msgid "Exception Breakpoints"
 msgstr "body prerušenia funkcie"
 
-#: breakpointview.cpp:426
+#: breakpointview.cpp:427
 #, kde-format
 msgid "verified"
 msgstr "verified"
 
-#: breakpointview.cpp:426 breakpointview.cpp:431
+#: breakpointview.cpp:427 breakpointview.cpp:432
 #, kde-format
 msgid "pending"
 msgstr "pending"
 
-#: breakpointview.cpp:989
+#: breakpointview.cpp:990
 #, kde-format
 msgid "Add Function Breakpoint…"
 msgstr "body prerušenia funkcie"
 
-#: breakpointview.cpp:993
+#: breakpointview.cpp:994
 #, kde-format
 msgid "Clear All Function Breakpoints"
 msgstr "Bod prerušenia"
 
-#: breakpointview.cpp:1000
+#: breakpointview.cpp:1001
 #, kde-format
 msgid "Remove Breakpoint"
 msgstr "Odstrániť bod prerušenia"
 
-#: breakpointview.cpp:1525
+#: breakpointview.cpp:1526
 #, kde-format
 msgid "Breakpoint"
 msgstr "Bod prerušenia"
 
-#: breakpointview.cpp:1588
+#: breakpointview.cpp:1589
 #, kde-format
 msgid "line %1 already has a breakpoint"
 msgstr "line %1 already has a breakpoint"
 
-#: breakpointview.cpp:1596
+#: breakpointview.cpp:1597
 #, kde-format
 msgid "No breakpoints set"
 msgstr "bod prerušenia nastavený"
 
-#: breakpointview.cpp:1655
+#: breakpointview.cpp:1656
 #, kde-format
 msgid "Add Function Breakpoint"
 msgstr "body prerušenia funkcie"
 
-#: breakpointview.cpp:1656
+#: breakpointview.cpp:1657
 #, kde-format
 msgid "Function name:"
 msgstr "Function name:"
@@ -550,156 +550,156 @@ msgstr "Symbol"
 msgid "Copy Value"
 msgstr "Kopírovať hodnotu"
 
-#: plugin_kategdb.cpp:112
+#: plugin_kategdb.cpp:121
 #, kde-format
 msgid "Kate Debug"
 msgstr "Kate GDB"
 
-#: plugin_kategdb.cpp:116
+#: plugin_kategdb.cpp:125
 #, kde-format
 msgid "Debug View"
 msgstr "Zobrazenie ladenia"
 
-#: plugin_kategdb.cpp:116 plugin_kategdb.cpp:347
+#: plugin_kategdb.cpp:125 plugin_kategdb.cpp:356
 #, kde-format
 msgid "Debug"
 msgstr "Ladenie"
 
-#: plugin_kategdb.cpp:119 plugin_kategdb.cpp:122
+#: plugin_kategdb.cpp:128 plugin_kategdb.cpp:131
 #, kde-format
 msgid "Locals and Stack"
 msgstr "Miestne a zásobník"
 
-#: plugin_kategdb.cpp:128
+#: plugin_kategdb.cpp:137
 #, kde-format
 msgid "Breakpoints"
 msgstr "Bod prerušenia"
 
-#: plugin_kategdb.cpp:215
+#: plugin_kategdb.cpp:224
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>Could not open file:</title><nl/>%1"
 msgstr "<title>Could not open file:</title><nl/>%1"
 
-#: plugin_kategdb.cpp:229
+#: plugin_kategdb.cpp:238
 #, kde-format
 msgid "Targets"
 msgstr "Ciele"
 
-#: plugin_kategdb.cpp:234
+#: plugin_kategdb.cpp:243
 #, kde-format
 msgid "Start Debugging"
 msgstr "Spustiť ladenie"
 
-#: plugin_kategdb.cpp:244
+#: plugin_kategdb.cpp:253
 #, kde-format
 msgid "Kill / Stop Debugging"
 msgstr "Zabiť / Zastaviť ladenie"
 
-#: plugin_kategdb.cpp:251
+#: plugin_kategdb.cpp:260
 #, kde-format
 msgid "Continue"
 msgstr "Pokračovať"
 
-#: plugin_kategdb.cpp:257
+#: plugin_kategdb.cpp:266
 #, kde-format
 msgid "Toggle Breakpoint / Break"
 msgstr "Prepnúť Breakpoint / Break"
 
-#: plugin_kategdb.cpp:264
+#: plugin_kategdb.cpp:273
 #, kde-format
 msgid "Clear All Breakpoints"
 msgstr "Bod prerušenia"
 
-#: plugin_kategdb.cpp:269
+#: plugin_kategdb.cpp:278
 #, kde-format
 msgid "Step In"
 msgstr "Krok do"
 
-#: plugin_kategdb.cpp:276
+#: plugin_kategdb.cpp:285
 #, kde-format
 msgid "Step Over"
 msgstr "Krok cez"
 
-#: plugin_kategdb.cpp:283
+#: plugin_kategdb.cpp:292
 #, kde-format
 msgid "Step Out"
 msgstr "Krok von"
 
-#: plugin_kategdb.cpp:290 plugin_kategdb.cpp:354
+#: plugin_kategdb.cpp:299 plugin_kategdb.cpp:363
 #, kde-format
 msgid "Run To Cursor"
 msgstr "Bežať na kurzor"
 
-#: plugin_kategdb.cpp:297
+#: plugin_kategdb.cpp:306
 #, kde-format
 msgid "Restart Debugging"
 msgstr "Reštartovať ladenie"
 
-#: plugin_kategdb.cpp:304
+#: plugin_kategdb.cpp:313
 #, kde-format
 msgid "Clear Output"
 msgstr "GDB výstup"
 
-#: plugin_kategdb.cpp:312
+#: plugin_kategdb.cpp:321
 #, kde-format
 msgid "Hot Reload"
 msgstr "Hot Reload"
 
-#: plugin_kategdb.cpp:319
+#: plugin_kategdb.cpp:328
 #, kde-format
 msgid "Hot Restart"
 msgstr "Hot Restart"
 
-#: plugin_kategdb.cpp:328
+#: plugin_kategdb.cpp:337
 #, kde-format
 msgid "Enable Hot Reload on Save"
 msgstr "Enable Hot Reload on Save"
 
-#: plugin_kategdb.cpp:337 plugin_kategdb.cpp:356
+#: plugin_kategdb.cpp:346 plugin_kategdb.cpp:365
 #, kde-format
 msgctxt "Move Program Counter (next execution)"
 msgid "Move PC"
 msgstr "Presunúť PC"
 
-#: plugin_kategdb.cpp:342
+#: plugin_kategdb.cpp:351
 #, kde-format
 msgid "Print Value"
 msgstr "Vytlačiť hodnotu"
 
-#: plugin_kategdb.cpp:407
+#: plugin_kategdb.cpp:416
 #, kde-format
 msgid "Error: %1"
 msgstr "Chyba: %1"
 
-#: plugin_kategdb.cpp:438
+#: plugin_kategdb.cpp:447
 #, kde-format
 msgid "Insert breakpoint"
 msgstr "Vložiť bod prerušenia"
 
-#: plugin_kategdb.cpp:444
+#: plugin_kategdb.cpp:453
 #, kde-format
 msgid "Toggle breakpoint"
 msgstr "Odstrániť bod prerušenia"
 
-#: plugin_kategdb.cpp:559
+#: plugin_kategdb.cpp:568
 #, kde-format
 msgid "Execution point"
 msgstr "Bod vykonania"
 
-#: plugin_kategdb.cpp:668
+#: plugin_kategdb.cpp:677
 #, kde-format
 msgctxt "Tab label"
 msgid "Debug Output"
 msgstr "GDB výstup"
 
-#: plugin_kategdb.cpp:669
+#: plugin_kategdb.cpp:678
 #, kde-format
 msgctxt "Tab label"
 msgid "Settings"
 msgstr "Nastavenia"
 
-#: plugin_kategdb.cpp:704
+#: plugin_kategdb.cpp:713
 #, kde-format
 msgid "IO"
 msgstr "IO"

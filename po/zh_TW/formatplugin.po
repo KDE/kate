@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 16:26+0000\n"
+"POT-Creation-Date: 2026-12-22 12:31+0000\n"
 "PO-Revision-Date: 2026-11-03 22:09+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -18,8 +18,8 @@ msgstr ""
 "X-Generator: Lokalize 26.11.70\n"
 
 #: FormatApply.h:22 FormatApply.h:40 FormatApply.h:45 FormatPlugin.cpp:88
-#: FormatPlugin.cpp:234 Formatters.cpp:286 Formatters.cpp:306
-#: Formatters.cpp:329 Formatters.cpp:363
+#: FormatPlugin.cpp:234 Formatters.cpp:287 Formatters.cpp:307
+#: Formatters.cpp:330 Formatters.cpp:364
 #, kde-format
 msgid "Format"
 msgstr "格式"
@@ -69,43 +69,43 @@ msgstr "儲存時格式化"
 msgid "Disable formatting on save without persisting it in settings"
 msgstr "暫時停用儲存檔案時的格式化，不記住此設定"
 
-#: Formatters.cpp:130
+#: Formatters.cpp:131
 #, kde-format
 msgid "%1: Unexpected empty command!"
 msgstr "%1：未預期的空白命令！"
 
-#: Formatters.cpp:137
+#: Formatters.cpp:138
 #, kde-format
 msgid ""
 "%1 is not installed, please install it to be able to format this document!"
 msgstr "%1 未安裝，請安裝它才能格式化這個文件！"
 
-#: Formatters.cpp:154
+#: Formatters.cpp:155
 #, kde-format
 msgid "%1 crashed"
 msgstr "%1 已崩潰"
 
-#: Formatters.cpp:154
+#: Formatters.cpp:155
 #, kde-format
 msgid "%1 failed with exit code %2"
 msgstr "%1 已失敗，結束碼 %2"
 
-#: Formatters.cpp:286
+#: Formatters.cpp:287
 #, kde-format
 msgid "Unknown formatterForJson: %1"
 msgstr "未知的 JSON 格式器：%1"
 
-#: Formatters.cpp:306
+#: Formatters.cpp:307
 #, kde-format
 msgid "Unknown formatterForPython: %1"
 msgstr "未知的 Python 格式器：%1"
 
-#: Formatters.cpp:329
+#: Formatters.cpp:330
 #, kde-format
 msgid "Unknown formatterForYaml: %1, falling back to yamlfmt"
 msgstr "未知的 JSON 格式器：%1，將退回改用 yamlfmt"
 
-#: Formatters.cpp:363
+#: Formatters.cpp:364
 #, kde-format
 msgid "Failed to run formatter. Unsupported language %1"
 msgstr "執行格式器時失敗。不支援的語言 %1"

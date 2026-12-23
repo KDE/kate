@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kategdbplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2026-08-25 16:37+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -34,67 +34,67 @@ msgstr ""
 "Une session de débogage est en cours. Veuillez utiliser relancer ou arrêter "
 "la session courante."
 
-#: breakpointview.cpp:363
+#: breakpointview.cpp:364
 #, kde-format
 msgid "Line Breakpoints"
 msgstr "Points d'arrêt sur ligne"
 
-#: breakpointview.cpp:365
+#: breakpointview.cpp:366
 #, kde-format
 msgid "Function Breakpoints"
 msgstr "Points d'arrêt sur fonction"
 
-#: breakpointview.cpp:367
+#: breakpointview.cpp:368
 #, kde-format
 msgid "Exception Breakpoints"
 msgstr "Points d'arrêt sur exception"
 
-#: breakpointview.cpp:426
+#: breakpointview.cpp:427
 #, kde-format
 msgid "verified"
 msgstr "Vérifiée"
 
-#: breakpointview.cpp:426 breakpointview.cpp:431
+#: breakpointview.cpp:427 breakpointview.cpp:432
 #, kde-format
 msgid "pending"
 msgstr "En attente"
 
-#: breakpointview.cpp:989
+#: breakpointview.cpp:990
 #, kde-format
 msgid "Add Function Breakpoint…"
 msgstr "Ajouter un point d'arrêt sur fonction..."
 
-#: breakpointview.cpp:993
+#: breakpointview.cpp:994
 #, kde-format
 msgid "Clear All Function Breakpoints"
 msgstr "Effacer tous les points d'arrêt sur fonction"
 
-#: breakpointview.cpp:1000
+#: breakpointview.cpp:1001
 #, kde-format
 msgid "Remove Breakpoint"
 msgstr "Supprimer un point d'arrêt"
 
-#: breakpointview.cpp:1525
+#: breakpointview.cpp:1526
 #, kde-format
 msgid "Breakpoint"
 msgstr "Point d'arrêt"
 
-#: breakpointview.cpp:1588
+#: breakpointview.cpp:1589
 #, kde-format
 msgid "line %1 already has a breakpoint"
 msgstr "La ligne %1 est toujours marquée par un point d'arrêt."
 
-#: breakpointview.cpp:1596
+#: breakpointview.cpp:1597
 #, kde-format
 msgid "No breakpoints set"
 msgstr "Aucun point d'arrêt n'est défini"
 
-#: breakpointview.cpp:1655
+#: breakpointview.cpp:1656
 #, kde-format
 msgid "Add Function Breakpoint"
 msgstr "Ajouter un point d'arrêt sur fonction"
 
-#: breakpointview.cpp:1656
+#: breakpointview.cpp:1657
 #, kde-format
 msgid "Function name:"
 msgstr "Nom de la fonction :"
@@ -560,156 +560,156 @@ msgstr "Copier le symbole"
 msgid "Copy Value"
 msgstr "Copier la valeur"
 
-#: plugin_kategdb.cpp:112
+#: plugin_kategdb.cpp:121
 #, kde-format
 msgid "Kate Debug"
 msgstr "Débogueur de Kate"
 
-#: plugin_kategdb.cpp:116
+#: plugin_kategdb.cpp:125
 #, kde-format
 msgid "Debug View"
 msgstr "Vue du débogage"
 
-#: plugin_kategdb.cpp:116 plugin_kategdb.cpp:347
+#: plugin_kategdb.cpp:125 plugin_kategdb.cpp:356
 #, kde-format
 msgid "Debug"
 msgstr "Déboguer"
 
-#: plugin_kategdb.cpp:119 plugin_kategdb.cpp:122
+#: plugin_kategdb.cpp:128 plugin_kategdb.cpp:131
 #, kde-format
 msgid "Locals and Stack"
 msgstr "Symboles locaux et pile d'appels"
 
-#: plugin_kategdb.cpp:128
+#: plugin_kategdb.cpp:137
 #, kde-format
 msgid "Breakpoints"
 msgstr "Points d'arrêt"
 
-#: plugin_kategdb.cpp:215
+#: plugin_kategdb.cpp:224
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>Could not open file:</title><nl/>%1"
 msgstr "<title>Impossible d'ouvrir le fichier : </title><nl/>%1"
 
-#: plugin_kategdb.cpp:229
+#: plugin_kategdb.cpp:238
 #, kde-format
 msgid "Targets"
 msgstr "Cibles"
 
-#: plugin_kategdb.cpp:234
+#: plugin_kategdb.cpp:243
 #, kde-format
 msgid "Start Debugging"
 msgstr "Démarrer le débogage"
 
-#: plugin_kategdb.cpp:244
+#: plugin_kategdb.cpp:253
 #, kde-format
 msgid "Kill / Stop Debugging"
 msgstr "Interrompre / Arrêter le débogage"
 
-#: plugin_kategdb.cpp:251
+#: plugin_kategdb.cpp:260
 #, kde-format
 msgid "Continue"
 msgstr "Continuer"
 
-#: plugin_kategdb.cpp:257
+#: plugin_kategdb.cpp:266
 #, kde-format
 msgid "Toggle Breakpoint / Break"
 msgstr "(Dés)Activer le point d'arrêt / Interrompre"
 
-#: plugin_kategdb.cpp:264
+#: plugin_kategdb.cpp:273
 #, kde-format
 msgid "Clear All Breakpoints"
 msgstr "Effacer tous les points d'arrêt"
 
-#: plugin_kategdb.cpp:269
+#: plugin_kategdb.cpp:278
 #, kde-format
 msgid "Step In"
 msgstr "Déplacer le débogueur dans la prochaine instruction"
 
-#: plugin_kategdb.cpp:276
+#: plugin_kategdb.cpp:285
 #, kde-format
 msgid "Step Over"
 msgstr "Avancer"
 
-#: plugin_kategdb.cpp:283
+#: plugin_kategdb.cpp:292
 #, kde-format
 msgid "Step Out"
 msgstr "Pas à pas en sortant"
 
-#: plugin_kategdb.cpp:290 plugin_kategdb.cpp:354
+#: plugin_kategdb.cpp:299 plugin_kategdb.cpp:363
 #, kde-format
 msgid "Run To Cursor"
 msgstr "Exécuter jusqu'au curseur"
 
-#: plugin_kategdb.cpp:297
+#: plugin_kategdb.cpp:306
 #, kde-format
 msgid "Restart Debugging"
 msgstr "Redémarrer le débogage"
 
-#: plugin_kategdb.cpp:304
+#: plugin_kategdb.cpp:313
 #, kde-format
 msgid "Clear Output"
 msgstr "Effacer la sortie"
 
-#: plugin_kategdb.cpp:312
+#: plugin_kategdb.cpp:321
 #, kde-format
 msgid "Hot Reload"
 msgstr "Rechargement à chaud"
 
-#: plugin_kategdb.cpp:319
+#: plugin_kategdb.cpp:328
 #, kde-format
 msgid "Hot Restart"
 msgstr "Redémarrage à chaud"
 
-#: plugin_kategdb.cpp:328
+#: plugin_kategdb.cpp:337
 #, kde-format
 msgid "Enable Hot Reload on Save"
 msgstr "Activer le rechargement à chaud lors de l'enregistrement"
 
-#: plugin_kategdb.cpp:337 plugin_kategdb.cpp:356
+#: plugin_kategdb.cpp:346 plugin_kategdb.cpp:365
 #, kde-format
 msgctxt "Move Program Counter (next execution)"
 msgid "Move PC"
 msgstr "Modifier le compteur d'instructions"
 
-#: plugin_kategdb.cpp:342
+#: plugin_kategdb.cpp:351
 #, kde-format
 msgid "Print Value"
 msgstr "Afficher une valeur"
 
-#: plugin_kategdb.cpp:407
+#: plugin_kategdb.cpp:416
 #, kde-format
 msgid "Error: %1"
 msgstr "Erreur : %1"
 
-#: plugin_kategdb.cpp:438
+#: plugin_kategdb.cpp:447
 #, kde-format
 msgid "Insert breakpoint"
 msgstr "Insérer un point d'arrêt"
 
-#: plugin_kategdb.cpp:444
+#: plugin_kategdb.cpp:453
 #, kde-format
 msgid "Toggle breakpoint"
 msgstr "Activer / Désactiver un point d'arrêt"
 
-#: plugin_kategdb.cpp:559
+#: plugin_kategdb.cpp:568
 #, kde-format
 msgid "Execution point"
 msgstr "Point d'exécution"
 
-#: plugin_kategdb.cpp:668
+#: plugin_kategdb.cpp:677
 #, kde-format
 msgctxt "Tab label"
 msgid "Debug Output"
 msgstr "Sortie du débogueur"
 
-#: plugin_kategdb.cpp:669
+#: plugin_kategdb.cpp:678
 #, kde-format
 msgctxt "Tab label"
 msgid "Settings"
 msgstr "Configuration"
 
-#: plugin_kategdb.cpp:704
+#: plugin_kategdb.cpp:713
 #, kde-format
 msgid "IO"
 msgstr "E / S"

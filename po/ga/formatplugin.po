@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 16:26+0000\n"
+"POT-Creation-Date: 2026-12-22 12:31+0000\n"
 "PO-Revision-Date: 2026-02-13 11:00+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>\n"
 "Language-Team: Irish Gaelic <kde-i18n-doc@kde.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "3 : 4\n"
 
 #: FormatApply.h:22 FormatApply.h:40 FormatApply.h:45 FormatPlugin.cpp:88
-#: FormatPlugin.cpp:234 Formatters.cpp:286 Formatters.cpp:306
-#: Formatters.cpp:329 Formatters.cpp:363
+#: FormatPlugin.cpp:234 Formatters.cpp:287 Formatters.cpp:307
+#: Formatters.cpp:330 Formatters.cpp:364
 #, kde-format
 msgid "Format"
 msgstr "Formáid"
@@ -66,12 +66,12 @@ msgstr "Formáidigh ar Shábháil"
 msgid "Disable formatting on save without persisting it in settings"
 msgstr "Díchumasaigh formáidiú ar shábháil gan é a choinneáil sna socruithe"
 
-#: Formatters.cpp:130
+#: Formatters.cpp:131
 #, kde-format
 msgid "%1: Unexpected empty command!"
 msgstr "%1: Ordú folamh gan choinne!"
 
-#: Formatters.cpp:137
+#: Formatters.cpp:138
 #, kde-format
 msgid ""
 "%1 is not installed, please install it to be able to format this document!"
@@ -79,32 +79,32 @@ msgstr ""
 "Níl %1 suiteáilte, suiteáil é le go mbeidh tú in ann an doiciméad seo a "
 "fhormáidiú!"
 
-#: Formatters.cpp:154
+#: Formatters.cpp:155
 #, kde-format
 msgid "%1 crashed"
 msgstr ""
 
-#: Formatters.cpp:154
+#: Formatters.cpp:155
 #, kde-format
 msgid "%1 failed with exit code %2"
 msgstr ""
 
-#: Formatters.cpp:286
+#: Formatters.cpp:287
 #, kde-format
 msgid "Unknown formatterForJson: %1"
 msgstr "Formáideoir anaithnidDoJson: %1"
 
-#: Formatters.cpp:306
+#: Formatters.cpp:307
 #, kde-format
 msgid "Unknown formatterForPython: %1"
 msgstr "Formáideoir anaithnidDoPython: %1"
 
-#: Formatters.cpp:329
+#: Formatters.cpp:330
 #, kde-format
 msgid "Unknown formatterForYaml: %1, falling back to yamlfmt"
 msgstr "Unknown formatterForYaml: %1, ag titim ar ais go yamlfmtmt"
 
-#: Formatters.cpp:363
+#: Formatters.cpp:364
 #, kde-format
 msgid "Failed to run formatter. Unsupported language %1"
 msgstr "Theip ar an fhormáideoir a rith. Teanga nach dtacaítear léi %1"

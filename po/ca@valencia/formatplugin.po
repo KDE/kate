@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 16:26+0000\n"
+"POT-Creation-Date: 2026-12-22 12:31+0000\n"
 "PO-Revision-Date: 2026-10-15 09:29+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -20,8 +20,8 @@ msgstr ""
 "X-Generator: Lokalize 25.04.0\n"
 
 #: FormatApply.h:22 FormatApply.h:40 FormatApply.h:45 FormatPlugin.cpp:88
-#: FormatPlugin.cpp:234 Formatters.cpp:286 Formatters.cpp:306
-#: Formatters.cpp:329 Formatters.cpp:363
+#: FormatPlugin.cpp:234 Formatters.cpp:287 Formatters.cpp:307
+#: Formatters.cpp:330 Formatters.cpp:364
 #, kde-format
 msgid "Format"
 msgstr "Format"
@@ -71,12 +71,12 @@ msgstr "Format en guardar"
 msgid "Disable formatting on save without persisting it in settings"
 msgstr "Desactiva donar format en guardar sense persistir en la configuració"
 
-#: Formatters.cpp:130
+#: Formatters.cpp:131
 #, kde-format
 msgid "%1: Unexpected empty command!"
 msgstr "%1: Ordre buida inesperada!"
 
-#: Formatters.cpp:137
+#: Formatters.cpp:138
 #, kde-format
 msgid ""
 "%1 is not installed, please install it to be able to format this document!"
@@ -84,32 +84,32 @@ msgstr ""
 "%1 no està instal·lat. Instal·leu-lo per a poder donar format a este "
 "document!"
 
-#: Formatters.cpp:154
+#: Formatters.cpp:155
 #, kde-format
 msgid "%1 crashed"
 msgstr "%1 ha fallat"
 
-#: Formatters.cpp:154
+#: Formatters.cpp:155
 #, kde-format
 msgid "%1 failed with exit code %2"
 msgstr "%1 ha fallat amb el codi d'eixida %2"
 
-#: Formatters.cpp:286
+#: Formatters.cpp:287
 #, kde-format
 msgid "Unknown formatterForJson: %1"
 msgstr "«formatterForJson» desconegut: %1"
 
-#: Formatters.cpp:306
+#: Formatters.cpp:307
 #, kde-format
 msgid "Unknown formatterForPython: %1"
 msgstr "«formatterForPython» desconegut: %1"
 
-#: Formatters.cpp:329
+#: Formatters.cpp:330
 #, kde-format
 msgid "Unknown formatterForYaml: %1, falling back to yamlfmt"
 msgstr "«formatterForYaml» desconegut: %1, es torna de nou al «yamlfmt»"
 
-#: Formatters.cpp:363
+#: Formatters.cpp:364
 #, kde-format
 msgid "Failed to run formatter. Unsupported language %1"
 msgstr ""

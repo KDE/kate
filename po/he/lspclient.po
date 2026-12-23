@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 01:04+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2026-11-20 10:30+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -34,7 +34,7 @@ msgid "Default Server Settings"
 msgstr "הגדרות שרת כברירת מחדל"
 
 #: lspclientconfigpage.cpp:88 lspclientconfigpage.cpp:93
-#: lspclientpluginview.cpp:492 lspclientpluginview.cpp:644
+#: lspclientpluginview.cpp:493 lspclientpluginview.cpp:645
 #, kde-format
 msgid "LSP Client"
 msgstr "לקוח LSP"
@@ -73,302 +73,302 @@ msgstr ""
 "המשתמש חסם לצמיתות את ההתחלה של: ‚%1’\n"
 "אפשר להשתמש בעמוד ההגדרות של התוסף כדי לבטל את החסימה הזאת."
 
-#: lspclientpluginview.cpp:419 lspclientpluginview.cpp:706
+#: lspclientpluginview.cpp:420 lspclientpluginview.cpp:707
 #, kde-format
 msgid "LSP"
 msgstr "LSP"
 
-#: lspclientpluginview.cpp:522
+#: lspclientpluginview.cpp:523
 #, kde-format
 msgid "Go to Definition"
 msgstr "מעבר להגדרה"
 
-#: lspclientpluginview.cpp:524
+#: lspclientpluginview.cpp:525
 #, kde-format
 msgid "Go to Declaration"
 msgstr "מעבר להכרזה"
 
-#: lspclientpluginview.cpp:526
+#: lspclientpluginview.cpp:527
 #, kde-format
 msgid "Go to Type Definition"
 msgstr "מעבר להגדרת טיפוס"
 
-#: lspclientpluginview.cpp:528
+#: lspclientpluginview.cpp:529
 #, kde-format
 msgid "Find References"
 msgstr "איתור הפניות"
 
-#: lspclientpluginview.cpp:531
+#: lspclientpluginview.cpp:532
 #, kde-format
 msgid "Find Implementations"
 msgstr "איתור מימושים"
 
-#: lspclientpluginview.cpp:533
+#: lspclientpluginview.cpp:534
 #, kde-format
 msgid "Highlight"
 msgstr "הדגשה"
 
-#: lspclientpluginview.cpp:535
+#: lspclientpluginview.cpp:536
 #, kde-format
 msgid "Symbol Info"
 msgstr "פרטי סמל"
 
-#: lspclientpluginview.cpp:537
+#: lspclientpluginview.cpp:538
 #, kde-format
 msgid "Search and Go to Symbol"
 msgstr "חיפוש ומעבר לסמל"
 
-#: lspclientpluginview.cpp:542
+#: lspclientpluginview.cpp:543
 #, kde-format
 msgid "Format"
 msgstr "תבנית"
 
-#: lspclientpluginview.cpp:545
+#: lspclientpluginview.cpp:546
 #, kde-format
 msgid "Rename"
 msgstr "שינוי שם"
 
-#: lspclientpluginview.cpp:548
+#: lspclientpluginview.cpp:549
 #, kde-format
 msgid "Expand Selection"
 msgstr "הרחבת הבחירה"
 
-#: lspclientpluginview.cpp:551
+#: lspclientpluginview.cpp:552
 #, kde-format
 msgid "Shrink Selection"
 msgstr "צמצום הבחירה"
 
-#: lspclientpluginview.cpp:554
+#: lspclientpluginview.cpp:555
 #, kde-format
 msgid "Switch Source Header"
 msgstr "החלפת כותרת מקור"
 
-#: lspclientpluginview.cpp:557
+#: lspclientpluginview.cpp:558
 #, kde-format
 msgid "Expand Macro"
 msgstr "הרחבת מאקרו"
 
-#: lspclientpluginview.cpp:559
+#: lspclientpluginview.cpp:560
 #, kde-format
 msgid "Code Action"
 msgstr "פעולת קוד"
 
-#: lspclientpluginview.cpp:574
+#: lspclientpluginview.cpp:575
 #, kde-format
 msgid "Show lsp completions"
 msgstr "הצגת השלמות lsp"
 
-#: lspclientpluginview.cpp:577
+#: lspclientpluginview.cpp:578
 #, kde-format
 msgid "Show selected completion documentation"
 msgstr "הצגת תיעוד ההשלמה הנבחר"
 
-#: lspclientpluginview.cpp:580
+#: lspclientpluginview.cpp:581
 #, kde-format
 msgid "Enable signature help with auto completion"
 msgstr "הפעלת עזרת חתימות עם השלמה אוטומטית"
 
-#: lspclientpluginview.cpp:583
+#: lspclientpluginview.cpp:584
 #, kde-format
 msgid "Include declaration in references"
 msgstr "הכללת ההכרזה בהפניות"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkComplParens)
-#: lspclientpluginview.cpp:586 lspconfigwidget.ui:131
+#: lspclientpluginview.cpp:587 lspconfigwidget.ui:131
 #, kde-format
 msgid "Add parentheses upon function completion"
 msgstr "הוספת סוגריים עם השלמת הפונקציה"
 
-#: lspclientpluginview.cpp:589
+#: lspclientpluginview.cpp:590
 #, kde-format
 msgid "Show hover information"
 msgstr "הצגת פרטים במעבר על"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkOnTypeFormatting)
-#: lspclientpluginview.cpp:592 lspconfigwidget.ui:75
+#: lspclientpluginview.cpp:593 lspconfigwidget.ui:75
 #, kde-format
 msgid "Format on typing"
 msgstr "עיצוב תוך כדי הקלדה"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkFmtOnSave)
-#: lspclientpluginview.cpp:595 lspconfigwidget.ui:82
+#: lspclientpluginview.cpp:596 lspconfigwidget.ui:82
 #, kde-format
 msgid "Format on save"
 msgstr "עיצוב בעת השמירה"
 
-#: lspclientpluginview.cpp:598
+#: lspclientpluginview.cpp:599
 #, kde-format
 msgid "Incremental document synchronization"
 msgstr "סנכרון מסמך מצטבר"
 
-#: lspclientpluginview.cpp:601
+#: lspclientpluginview.cpp:602
 #, kde-format
 msgid "Highlight goto location"
 msgstr "הדגשת מקום goto (הפניה פנימית)"
 
-#: lspclientpluginview.cpp:610
+#: lspclientpluginview.cpp:611
 #, kde-format
 msgid "Show Inlay Hints"
 msgstr "הצגת רמזים פנימיים"
 
-#: lspclientpluginview.cpp:614
+#: lspclientpluginview.cpp:615
 #, kde-format
 msgid "Show Diagnostics Notifications"
 msgstr "הצגת התראות אבחון"
 
-#: lspclientpluginview.cpp:619
+#: lspclientpluginview.cpp:620
 #, kde-format
 msgid "Show Messages"
 msgstr "הצגת הודעות"
 
-#: lspclientpluginview.cpp:624
+#: lspclientpluginview.cpp:625
 #, kde-format
 msgid "Server Memory Usage"
 msgstr "שימוש בזיכרון בשרת"
 
-#: lspclientpluginview.cpp:628
+#: lspclientpluginview.cpp:629
 #, kde-format
 msgid "Close All Dynamic Reference Tabs"
 msgstr "לסגור את כל לשוניות ההפניה הדינמיות"
 
-#: lspclientpluginview.cpp:630
+#: lspclientpluginview.cpp:631
 #, kde-format
 msgid "Restart LSP Server"
 msgstr "הפעלת שרת LSP מחדש"
 
-#: lspclientpluginview.cpp:632
+#: lspclientpluginview.cpp:633
 #, kde-format
 msgid "Restart All LSP Servers"
 msgstr "הפעלת כל שרתי ה־LSP מחדש"
 
-#: lspclientpluginview.cpp:636
+#: lspclientpluginview.cpp:637
 #, kde-format
 msgid "Suspend All"
 msgstr "השהיה של הכול"
 
-#: lspclientpluginview.cpp:640
+#: lspclientpluginview.cpp:641
 #, kde-format
 msgid "Go To"
 msgstr "מעבר אל"
 
-#: lspclientpluginview.cpp:660
+#: lspclientpluginview.cpp:661
 #, kde-format
 msgid "More options"
 msgstr "אפשרויות נוספות"
 
-#: lspclientpluginview.cpp:887 lspclientsymbolview.cpp:393
+#: lspclientpluginview.cpp:888 lspclientsymbolview.cpp:393
 #, kde-format
 msgid "Expand All"
 msgstr "הרחבה של הכול"
 
-#: lspclientpluginview.cpp:888 lspclientsymbolview.cpp:394
+#: lspclientpluginview.cpp:889 lspclientsymbolview.cpp:394
 #, kde-format
 msgid "Collapse All"
 msgstr "צמצום של הכול"
 
-#: lspclientpluginview.cpp:1096
+#: lspclientpluginview.cpp:1097
 #, kde-format
 msgid "RangeHighLight"
 msgstr "הדגשת טווח"
 
-#: lspclientpluginview.cpp:1381
+#: lspclientpluginview.cpp:1382
 #, kde-format
 msgid "Line: %1: "
 msgstr "שורה: %1: "
 
-#: lspclientpluginview.cpp:1533 lspclientpluginview.cpp:1882
-#: lspclientpluginview.cpp:2002
+#: lspclientpluginview.cpp:1534 lspclientpluginview.cpp:1883
+#: lspclientpluginview.cpp:2003
 #, kde-format
 msgid "No results"
 msgstr "אין תוצאות"
 
-#: lspclientpluginview.cpp:1592
+#: lspclientpluginview.cpp:1593
 #, kde-format
 msgctxt "@title:tab"
 msgid "Definition: %1"
 msgstr "הגדרה: %1"
 
-#: lspclientpluginview.cpp:1598
+#: lspclientpluginview.cpp:1599
 #, kde-format
 msgctxt "@title:tab"
 msgid "Declaration: %1"
 msgstr "הכרזה: %1"
 
-#: lspclientpluginview.cpp:1604
+#: lspclientpluginview.cpp:1605
 #, kde-format
 msgctxt "@title:tab"
 msgid "Type Definition: %1"
 msgstr "הגדרת טיפוס: %1"
 
-#: lspclientpluginview.cpp:1610
+#: lspclientpluginview.cpp:1611
 #, kde-format
 msgctxt "@title:tab"
 msgid "References: %1"
 msgstr "הפניות: %1"
 
-#: lspclientpluginview.cpp:1622
+#: lspclientpluginview.cpp:1623
 #, kde-format
 msgctxt "@title:tab"
 msgid "Implementation: %1"
 msgstr "מימוש: %1"
 
-#: lspclientpluginview.cpp:1635
+#: lspclientpluginview.cpp:1636
 #, kde-format
 msgctxt "@title:tab"
 msgid "Highlight: %1"
 msgstr "הדגשה: %1"
 
-#: lspclientpluginview.cpp:1659 lspclientpluginview.cpp:1670
-#: lspclientpluginview.cpp:1683
+#: lspclientpluginview.cpp:1660 lspclientpluginview.cpp:1671
+#: lspclientpluginview.cpp:1684
 #, kde-format
 msgid "No Actions"
 msgstr "אין פעולות"
 
-#: lspclientpluginview.cpp:1674
+#: lspclientpluginview.cpp:1675
 #, kde-format
 msgid "Loading..."
 msgstr "בטעינה…"
 
-#: lspclientpluginview.cpp:1766
+#: lspclientpluginview.cpp:1767
 #, kde-format
 msgid "No edits"
 msgstr "אין עריכות"
 
-#: lspclientpluginview.cpp:1841
+#: lspclientpluginview.cpp:1842
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename"
 msgstr "שינוי שם"
 
-#: lspclientpluginview.cpp:1842
+#: lspclientpluginview.cpp:1843
 #, kde-format
 msgctxt "@label:textbox"
 msgid "New name (caution: not all references may be replaced)"
 msgstr "שם חדש (אזהרה: לא את כל ההפניות אפשר להחליף)"
 
-#: lspclientpluginview.cpp:1888
+#: lspclientpluginview.cpp:1889
 #, kde-format
 msgid "Not enough results"
 msgstr "אין מספיק תוצאות"
 
-#: lspclientpluginview.cpp:1957
+#: lspclientpluginview.cpp:1958
 #, kde-format
 msgid "Corresponding Header/Source not found"
 msgstr "לא נמצאו כותרת/מקור מתאימים"
 
-#: lspclientpluginview.cpp:2155 lspclientpluginview.cpp:2198
+#: lspclientpluginview.cpp:2156 lspclientpluginview.cpp:2199
 #, kde-format
 msgctxt "@info"
 msgid "LSP Server"
 msgstr "שרת LSP"
 
-#: lspclientpluginview.cpp:2221
+#: lspclientpluginview.cpp:2222
 #, kde-format
 msgctxt "@info"
 msgid "LSP Client"
 msgstr "לקוח LSP"
 
-#: lspclientpluginview.cpp:2486
+#: lspclientpluginview.cpp:2487
 #, kde-format
 msgid "Question from LSP server"
 msgstr "שאלה משרת LSP"

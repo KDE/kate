@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2026-09-17 00:59+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -26,67 +26,67 @@ msgid ""
 "session."
 msgstr "有執行中的除錯工作階段。請使用重新執行或是停止目前的工作階段。"
 
-#: breakpointview.cpp:363
+#: breakpointview.cpp:364
 #, kde-format
 msgid "Line Breakpoints"
 msgstr "行數中斷點"
 
-#: breakpointview.cpp:365
+#: breakpointview.cpp:366
 #, kde-format
 msgid "Function Breakpoints"
 msgstr "函式中斷點"
 
-#: breakpointview.cpp:367
+#: breakpointview.cpp:368
 #, kde-format
 msgid "Exception Breakpoints"
 msgstr "例外中斷點"
 
-#: breakpointview.cpp:426
+#: breakpointview.cpp:427
 #, kde-format
 msgid "verified"
 msgstr "已驗證"
 
-#: breakpointview.cpp:426 breakpointview.cpp:431
+#: breakpointview.cpp:427 breakpointview.cpp:432
 #, kde-format
 msgid "pending"
 msgstr "待處理"
 
-#: breakpointview.cpp:989
+#: breakpointview.cpp:990
 #, kde-format
 msgid "Add Function Breakpoint…"
 msgstr "新增函式中斷點…"
 
-#: breakpointview.cpp:993
+#: breakpointview.cpp:994
 #, kde-format
 msgid "Clear All Function Breakpoints"
 msgstr "清除所有函式中斷點"
 
-#: breakpointview.cpp:1000
+#: breakpointview.cpp:1001
 #, kde-format
 msgid "Remove Breakpoint"
 msgstr "移除中斷點"
 
-#: breakpointview.cpp:1525
+#: breakpointview.cpp:1526
 #, kde-format
 msgid "Breakpoint"
 msgstr "中斷點"
 
-#: breakpointview.cpp:1588
+#: breakpointview.cpp:1589
 #, kde-format
 msgid "line %1 already has a breakpoint"
 msgstr "第 %1 行已經有中斷點"
 
-#: breakpointview.cpp:1596
+#: breakpointview.cpp:1597
 #, kde-format
 msgid "No breakpoints set"
 msgstr "未設定中斷點"
 
-#: breakpointview.cpp:1655
+#: breakpointview.cpp:1656
 #, kde-format
 msgid "Add Function Breakpoint"
 msgstr "新增函式中斷點"
 
-#: breakpointview.cpp:1656
+#: breakpointview.cpp:1657
 #, kde-format
 msgid "Function name:"
 msgstr "函式名稱："
@@ -555,156 +555,156 @@ msgstr "複製符號"
 msgid "Copy Value"
 msgstr "複製數值"
 
-#: plugin_kategdb.cpp:112
+#: plugin_kategdb.cpp:121
 #, kde-format
 msgid "Kate Debug"
 msgstr "Kate 除錯"
 
-#: plugin_kategdb.cpp:116
+#: plugin_kategdb.cpp:125
 #, kde-format
 msgid "Debug View"
 msgstr "除錯檢視"
 
-#: plugin_kategdb.cpp:116 plugin_kategdb.cpp:347
+#: plugin_kategdb.cpp:125 plugin_kategdb.cpp:356
 #, kde-format
 msgid "Debug"
 msgstr "除錯"
 
-#: plugin_kategdb.cpp:119 plugin_kategdb.cpp:122
+#: plugin_kategdb.cpp:128 plugin_kategdb.cpp:131
 #, kde-format
 msgid "Locals and Stack"
 msgstr "本地變數與堆疊"
 
-#: plugin_kategdb.cpp:128
+#: plugin_kategdb.cpp:137
 #, kde-format
 msgid "Breakpoints"
 msgstr "中斷點"
 
-#: plugin_kategdb.cpp:215
+#: plugin_kategdb.cpp:224
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>Could not open file:</title><nl/>%1"
 msgstr "<title>無法開啟檔案：</title><nl/>%1"
 
-#: plugin_kategdb.cpp:229
+#: plugin_kategdb.cpp:238
 #, kde-format
 msgid "Targets"
 msgstr "目標"
 
-#: plugin_kategdb.cpp:234
+#: plugin_kategdb.cpp:243
 #, kde-format
 msgid "Start Debugging"
 msgstr "開始除錯"
 
-#: plugin_kategdb.cpp:244
+#: plugin_kategdb.cpp:253
 #, kde-format
 msgid "Kill / Stop Debugging"
 msgstr "砍掉 / 停止除錯"
 
-#: plugin_kategdb.cpp:251
+#: plugin_kategdb.cpp:260
 #, kde-format
 msgid "Continue"
 msgstr "繼續"
 
-#: plugin_kategdb.cpp:257
+#: plugin_kategdb.cpp:266
 #, kde-format
 msgid "Toggle Breakpoint / Break"
 msgstr "切換中斷點 / 中斷"
 
-#: plugin_kategdb.cpp:264
+#: plugin_kategdb.cpp:273
 #, kde-format
 msgid "Clear All Breakpoints"
 msgstr "清除所有中斷點"
 
-#: plugin_kategdb.cpp:269
+#: plugin_kategdb.cpp:278
 #, kde-format
 msgid "Step In"
 msgstr "單步進入"
 
-#: plugin_kategdb.cpp:276
+#: plugin_kategdb.cpp:285
 #, kde-format
 msgid "Step Over"
 msgstr "單步"
 
-#: plugin_kategdb.cpp:283
+#: plugin_kategdb.cpp:292
 #, kde-format
 msgid "Step Out"
 msgstr "單步跳出"
 
-#: plugin_kategdb.cpp:290 plugin_kategdb.cpp:354
+#: plugin_kategdb.cpp:299 plugin_kategdb.cpp:363
 #, kde-format
 msgid "Run To Cursor"
 msgstr "執行到游標處"
 
-#: plugin_kategdb.cpp:297
+#: plugin_kategdb.cpp:306
 #, kde-format
 msgid "Restart Debugging"
 msgstr "重新開始除錯"
 
-#: plugin_kategdb.cpp:304
+#: plugin_kategdb.cpp:313
 #, kde-format
 msgid "Clear Output"
 msgstr "清除輸出"
 
-#: plugin_kategdb.cpp:312
+#: plugin_kategdb.cpp:321
 #, kde-format
 msgid "Hot Reload"
 msgstr "熱重載 (Hot Reload)"
 
-#: plugin_kategdb.cpp:319
+#: plugin_kategdb.cpp:328
 #, kde-format
 msgid "Hot Restart"
 msgstr "熱重啟 (Hot Restart)"
 
-#: plugin_kategdb.cpp:328
+#: plugin_kategdb.cpp:337
 #, kde-format
 msgid "Enable Hot Reload on Save"
 msgstr "啟用儲存時熱重載"
 
-#: plugin_kategdb.cpp:337 plugin_kategdb.cpp:356
+#: plugin_kategdb.cpp:346 plugin_kategdb.cpp:365
 #, kde-format
 msgctxt "Move Program Counter (next execution)"
 msgid "Move PC"
 msgstr "移動程式計數器（PC）"
 
-#: plugin_kategdb.cpp:342
+#: plugin_kategdb.cpp:351
 #, kde-format
 msgid "Print Value"
 msgstr "印出數值"
 
-#: plugin_kategdb.cpp:407
+#: plugin_kategdb.cpp:416
 #, kde-format
 msgid "Error: %1"
 msgstr "錯誤：%1"
 
-#: plugin_kategdb.cpp:438
+#: plugin_kategdb.cpp:447
 #, kde-format
 msgid "Insert breakpoint"
 msgstr "插入中斷點"
 
-#: plugin_kategdb.cpp:444
+#: plugin_kategdb.cpp:453
 #, kde-format
 msgid "Toggle breakpoint"
 msgstr "切換中斷點"
 
-#: plugin_kategdb.cpp:559
+#: plugin_kategdb.cpp:568
 #, kde-format
 msgid "Execution point"
 msgstr "執行點"
 
-#: plugin_kategdb.cpp:668
+#: plugin_kategdb.cpp:677
 #, kde-format
 msgctxt "Tab label"
 msgid "Debug Output"
 msgstr "除錯輸出"
 
-#: plugin_kategdb.cpp:669
+#: plugin_kategdb.cpp:678
 #, kde-format
 msgctxt "Tab label"
 msgid "Settings"
 msgstr "設定"
 
-#: plugin_kategdb.cpp:704
+#: plugin_kategdb.cpp:713
 #, kde-format
 msgid "IO"
 msgstr "IO"

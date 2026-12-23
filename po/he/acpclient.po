@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 01:06+0000\n"
-"PO-Revision-Date: 2026-12-17 10:06+0200\n"
+"PO-Revision-Date: 2026-12-22 09:57+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -388,7 +388,7 @@ msgstr "אסימונים: %1 / %2"
 #, kde-format
 msgctxt "@label:listbox name of a session setting"
 msgid "%1:"
-msgstr ""
+msgstr "%1:"
 
 #: acpclientchatwidget.cpp:2228
 #, fuzzy, kde-format
@@ -407,7 +407,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label:listbox the model the agent uses"
 msgid "Model"
-msgstr ""
+msgstr "מודל"
 
 #: acpclientchatwidget.cpp:2244
 #, kde-format
@@ -418,7 +418,7 @@ msgstr ""
 #: acpclientchatwidget.cpp:2358
 #, kde-format
 msgid "Input: %1"
-msgstr ""
+msgstr "קלט: %1"
 
 #: acpclientchatwidget.cpp:2458
 #, kde-format
@@ -435,7 +435,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button send the message to the agent"
 msgid "Send"
-msgstr ""
+msgstr "שליחה"
 
 #: acpclientchatwidget.cpp:2502
 #, kde-format

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2026-09-22 22:31+0200\n"
 "Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -30,67 +30,67 @@ msgid ""
 msgstr ""
 "Сеанс отладки уже выполняется. Перезапустите или остановите текущий сеанс."
 
-#: breakpointview.cpp:363
+#: breakpointview.cpp:364
 #, kde-format
 msgid "Line Breakpoints"
 msgstr "Точки останова по строкам"
 
-#: breakpointview.cpp:365
+#: breakpointview.cpp:366
 #, kde-format
 msgid "Function Breakpoints"
 msgstr "Точки останова функций"
 
-#: breakpointview.cpp:367
+#: breakpointview.cpp:368
 #, kde-format
 msgid "Exception Breakpoints"
 msgstr "Точки останова исключений"
 
-#: breakpointview.cpp:426
+#: breakpointview.cpp:427
 #, kde-format
 msgid "verified"
 msgstr "проверено"
 
-#: breakpointview.cpp:426 breakpointview.cpp:431
+#: breakpointview.cpp:427 breakpointview.cpp:432
 #, kde-format
 msgid "pending"
 msgstr "ожидает"
 
-#: breakpointview.cpp:989
+#: breakpointview.cpp:990
 #, kde-format
 msgid "Add Function Breakpoint…"
 msgstr "Добавить точку останова функции…"
 
-#: breakpointview.cpp:993
+#: breakpointview.cpp:994
 #, kde-format
 msgid "Clear All Function Breakpoints"
 msgstr "Очистить все точки останова функций"
 
-#: breakpointview.cpp:1000
+#: breakpointview.cpp:1001
 #, kde-format
 msgid "Remove Breakpoint"
 msgstr "Удалить точку останова"
 
-#: breakpointview.cpp:1525
+#: breakpointview.cpp:1526
 #, kde-format
 msgid "Breakpoint"
 msgstr "Точка останова"
 
-#: breakpointview.cpp:1588
+#: breakpointview.cpp:1589
 #, kde-format
 msgid "line %1 already has a breakpoint"
 msgstr "в строке %1 уже есть точка останова"
 
-#: breakpointview.cpp:1596
+#: breakpointview.cpp:1597
 #, kde-format
 msgid "No breakpoints set"
 msgstr "Точки останова не заданы"
 
-#: breakpointview.cpp:1655
+#: breakpointview.cpp:1656
 #, kde-format
 msgid "Add Function Breakpoint"
 msgstr "Добавить точку останова функции"
 
-#: breakpointview.cpp:1656
+#: breakpointview.cpp:1657
 #, kde-format
 msgid "Function name:"
 msgstr "Имя функции:"
@@ -555,157 +555,157 @@ msgstr "Копировать символ"
 msgid "Copy Value"
 msgstr "Копировать значение"
 
-#: plugin_kategdb.cpp:112
+#: plugin_kategdb.cpp:121
 #, kde-format
 msgid "Kate Debug"
 msgstr "Отладка в Kate"
 
-#: plugin_kategdb.cpp:116
+#: plugin_kategdb.cpp:125
 #, kde-format
 msgid "Debug View"
 msgstr "Отладка"
 
-#: plugin_kategdb.cpp:116 plugin_kategdb.cpp:347
+#: plugin_kategdb.cpp:125 plugin_kategdb.cpp:356
 #, kde-format
 msgid "Debug"
 msgstr "Отладка"
 
 # well-spelled: Лок
-#: plugin_kategdb.cpp:119 plugin_kategdb.cpp:122
+#: plugin_kategdb.cpp:128 plugin_kategdb.cpp:131
 #, kde-format
 msgid "Locals and Stack"
 msgstr "Лок. переменные и стек"
 
-#: plugin_kategdb.cpp:128
+#: plugin_kategdb.cpp:137
 #, kde-format
 msgid "Breakpoints"
 msgstr "Точки останова"
 
-#: plugin_kategdb.cpp:215
+#: plugin_kategdb.cpp:224
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>Could not open file:</title><nl/>%1"
 msgstr "<title>Не удалось открыть файл:</title><nl/>%1"
 
-#: plugin_kategdb.cpp:229
+#: plugin_kategdb.cpp:238
 #, kde-format
 msgid "Targets"
 msgstr "Цели"
 
-#: plugin_kategdb.cpp:234
+#: plugin_kategdb.cpp:243
 #, kde-format
 msgid "Start Debugging"
 msgstr "Начать отладку"
 
-#: plugin_kategdb.cpp:244
+#: plugin_kategdb.cpp:253
 #, kde-format
 msgid "Kill / Stop Debugging"
 msgstr "Завершить отладку"
 
-#: plugin_kategdb.cpp:251
+#: plugin_kategdb.cpp:260
 #, kde-format
 msgid "Continue"
 msgstr "Продолжить"
 
-#: plugin_kategdb.cpp:257
+#: plugin_kategdb.cpp:266
 #, kde-format
 msgid "Toggle Breakpoint / Break"
 msgstr "Поставить точку останова / Прервать"
 
-#: plugin_kategdb.cpp:264
+#: plugin_kategdb.cpp:273
 #, kde-format
 msgid "Clear All Breakpoints"
 msgstr "Очистить все точки останова"
 
-#: plugin_kategdb.cpp:269
+#: plugin_kategdb.cpp:278
 #, kde-format
 msgid "Step In"
 msgstr "Войти"
 
-#: plugin_kategdb.cpp:276
+#: plugin_kategdb.cpp:285
 #, kde-format
 msgid "Step Over"
 msgstr "Перейти к следующей строке"
 
-#: plugin_kategdb.cpp:283
+#: plugin_kategdb.cpp:292
 #, kde-format
 msgid "Step Out"
 msgstr "Выйти"
 
-#: plugin_kategdb.cpp:290 plugin_kategdb.cpp:354
+#: plugin_kategdb.cpp:299 plugin_kategdb.cpp:363
 #, kde-format
 msgid "Run To Cursor"
 msgstr "Выполнить до курсора"
 
-#: plugin_kategdb.cpp:297
+#: plugin_kategdb.cpp:306
 #, kde-format
 msgid "Restart Debugging"
 msgstr "Начать отладку заново"
 
-#: plugin_kategdb.cpp:304
+#: plugin_kategdb.cpp:313
 #, kde-format
 msgid "Clear Output"
 msgstr "Очистить вывод"
 
-#: plugin_kategdb.cpp:312
+#: plugin_kategdb.cpp:321
 #, kde-format
 msgid "Hot Reload"
 msgstr "Горячая перезагрузка"
 
-#: plugin_kategdb.cpp:319
+#: plugin_kategdb.cpp:328
 #, kde-format
 msgid "Hot Restart"
 msgstr "Горячий перезапуск"
 
-#: plugin_kategdb.cpp:328
+#: plugin_kategdb.cpp:337
 #, kde-format
 msgid "Enable Hot Reload on Save"
 msgstr "Разрешить горячую перезагрузку при сохранении"
 
-#: plugin_kategdb.cpp:337 plugin_kategdb.cpp:356
+#: plugin_kategdb.cpp:346 plugin_kategdb.cpp:365
 #, kde-format
 msgctxt "Move Program Counter (next execution)"
 msgid "Move PC"
 msgstr "Перейти в позицию курсора"
 
-#: plugin_kategdb.cpp:342
+#: plugin_kategdb.cpp:351
 #, kde-format
 msgid "Print Value"
 msgstr "Показать значение"
 
-#: plugin_kategdb.cpp:407
+#: plugin_kategdb.cpp:416
 #, kde-format
 msgid "Error: %1"
 msgstr "Ошибка: %1"
 
-#: plugin_kategdb.cpp:438
+#: plugin_kategdb.cpp:447
 #, kde-format
 msgid "Insert breakpoint"
 msgstr "Вставить точку останова"
 
-#: plugin_kategdb.cpp:444
+#: plugin_kategdb.cpp:453
 #, kde-format
 msgid "Toggle breakpoint"
 msgstr "Поставить или убрать точку останова"
 
-#: plugin_kategdb.cpp:559
+#: plugin_kategdb.cpp:568
 #, kde-format
 msgid "Execution point"
 msgstr "Точка выполнения"
 
-#: plugin_kategdb.cpp:668
+#: plugin_kategdb.cpp:677
 #, kde-format
 msgctxt "Tab label"
 msgid "Debug Output"
 msgstr "Вывод отладки"
 
-#: plugin_kategdb.cpp:669
+#: plugin_kategdb.cpp:678
 #, kde-format
 msgctxt "Tab label"
 msgid "Settings"
 msgstr "Параметры"
 
-#: plugin_kategdb.cpp:704
+#: plugin_kategdb.cpp:713
 #, kde-format
 msgid "IO"
 msgstr "Ввод и вывод"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 16:26+0000\n"
+"POT-Creation-Date: 2026-12-22 12:31+0000\n"
 "PO-Revision-Date: 2024-06-28 12:00+0000\n"
 "Last-Translator: Gummi <gudmundure@gmail.com>\n"
 "Language-Team: Icelandic <kde-i18n-doc@kde.org>\n"
@@ -18,8 +18,8 @@ msgstr ""
 "X-Generator: Lokalize 23.08.5\n"
 
 #: FormatApply.h:22 FormatApply.h:40 FormatApply.h:45 FormatPlugin.cpp:88
-#: FormatPlugin.cpp:234 Formatters.cpp:286 Formatters.cpp:306
-#: Formatters.cpp:329 Formatters.cpp:363
+#: FormatPlugin.cpp:234 Formatters.cpp:287 Formatters.cpp:307
+#: Formatters.cpp:330 Formatters.cpp:364
 #, kde-format
 msgid "Format"
 msgstr "Snið"
@@ -70,43 +70,43 @@ msgstr "Forsníða við vistun"
 msgid "Disable formatting on save without persisting it in settings"
 msgstr "Gera forsnið við vistun óvirka án þess að festa það í stillingum"
 
-#: Formatters.cpp:130
+#: Formatters.cpp:131
 #, kde-format
 msgid "%1: Unexpected empty command!"
 msgstr "%1: Óvænt auð skipun!"
 
-#: Formatters.cpp:137
+#: Formatters.cpp:138
 #, kde-format
 msgid ""
 "%1 is not installed, please install it to be able to format this document!"
 msgstr "%1 er ekki uppsett. Settu það upp til að geta forsniðið þetta skjal!"
 
-#: Formatters.cpp:154
+#: Formatters.cpp:155
 #, kde-format
 msgid "%1 crashed"
 msgstr ""
 
-#: Formatters.cpp:154
+#: Formatters.cpp:155
 #, kde-format
 msgid "%1 failed with exit code %2"
 msgstr ""
 
-#: Formatters.cpp:286
+#: Formatters.cpp:287
 #, kde-format
 msgid "Unknown formatterForJson: %1"
 msgstr "Óþekkt formatterForJson: %1"
 
-#: Formatters.cpp:306
+#: Formatters.cpp:307
 #, kde-format
 msgid "Unknown formatterForPython: %1"
 msgstr "Óþekkt formatterForPython: %1"
 
-#: Formatters.cpp:329
+#: Formatters.cpp:330
 #, kde-format
 msgid "Unknown formatterForYaml: %1, falling back to yamlfmt"
 msgstr "Óþekkt formatterForYaml: %1, nota í staðinn yamlfmt"
 
-#: Formatters.cpp:363
+#: Formatters.cpp:364
 #, kde-format
 msgid "Failed to run formatter. Unsupported language %1"
 msgstr "Mistókst að keyra forsnið. %1 er ekki stutt"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:09+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2025-03-19 13:16+0100\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -86,8 +86,8 @@ msgstr[1] "Seguro que quere eliminar as ramas seleccionadas?"
 msgid "Select Branch..."
 msgstr "Seleccionar unha rama…"
 
-#: branchesdialog.cpp:108 gitwidget.cpp:551 kateprojectconfigpage.cpp:32
-#: kateprojectpluginview.cpp:78
+#: branchesdialog.cpp:108 gitwidget.cpp:552 kateprojectconfigpage.cpp:32
+#: kateprojectpluginview.cpp:80
 #, kde-format
 msgid "Git"
 msgstr "Git"
@@ -238,46 +238,46 @@ msgstr ""
 msgid "Service could not be detected; select it manually."
 msgstr ""
 
-#: git/gitstatus.cpp:159
+#: git/gitstatus.cpp:163
 #, fuzzy, kde-format
 #| msgid "Modified"
 msgid " ‣ Modified"
 msgstr "Modificado"
 
-#: git/gitstatus.cpp:161
+#: git/gitstatus.cpp:165
 #, fuzzy, kde-format
 #| msgid "Untracked"
 msgid " ‣ Untracked"
 msgstr "Sen seguimento"
 
-#: git/gitstatus.cpp:163
+#: git/gitstatus.cpp:167
 #, fuzzy, kde-format
 #| msgid "&Rename"
 msgid " ‣ Renamed"
 msgstr "&Renomear"
 
-#: git/gitstatus.cpp:166
+#: git/gitstatus.cpp:170
 #, fuzzy, kde-format
 #| msgid "Delete"
 msgid " ‣ Deleted"
 msgstr "Eliminar"
 
-#: git/gitstatus.cpp:169
+#: git/gitstatus.cpp:173
 #, kde-format
 msgid " ‣ Added"
 msgstr ""
 
-#: git/gitstatus.cpp:171
+#: git/gitstatus.cpp:175
 #, kde-format
 msgid " ‣ Copied"
 msgstr ""
 
-#: git/gitstatus.cpp:173
+#: git/gitstatus.cpp:177
 #, kde-format
 msgid " ‣ Ignored"
 msgstr ""
 
-#: git/gitstatus.cpp:181
+#: git/gitstatus.cpp:185
 #, fuzzy, kde-format
 #| msgid "Conflict"
 msgid " ‣ Conflicted"
@@ -288,8 +288,8 @@ msgstr "Conflito"
 msgid "Commit Changes"
 msgstr "Remitir os cambios"
 
-#: gitcommitdialog.cpp:74 gitcommitdialog.cpp:120 gitwidget.cpp:265
-#: gitwidget.cpp:1097
+#: gitcommitdialog.cpp:74 gitcommitdialog.cpp:120 gitwidget.cpp:266
+#: gitwidget.cpp:1098
 #, kde-format
 msgid "Commit"
 msgstr "Remitir"
@@ -320,7 +320,7 @@ msgstr "Asinar"
 msgid "Amend"
 msgstr "Emendar"
 
-#: gitcommitdialog.cpp:113 gitwidget.cpp:1050
+#: gitcommitdialog.cpp:113 gitwidget.cpp:1051
 #, kde-format
 msgid "Amend Last Commit"
 msgstr "Emendar a última remisión"
@@ -362,332 +362,332 @@ msgstr "Conflito"
 msgid "Modified"
 msgstr "Modificado"
 
-#: gitwidget.cpp:273
+#: gitwidget.cpp:274
 #, kde-format
 msgid "Git Push"
 msgstr "Puxar con Git"
 
-#: gitwidget.cpp:286
+#: gitwidget.cpp:287
 #, kde-format
 msgid "Git Pull"
 msgstr "Pular con Git"
 
-#: gitwidget.cpp:299
+#: gitwidget.cpp:300
 #, kde-format
 msgid "Cancel Operation"
 msgstr "Cancelar a operación"
 
-#: gitwidget.cpp:307
+#: gitwidget.cpp:308
 #, kde-format
 msgid " canceled."
 msgstr " cancelouse."
 
-#: gitwidget.cpp:315
+#: gitwidget.cpp:316
 #, kde-format
 msgid "Refresh git status"
 msgstr "Actualizar «git status»"
 
-#: gitwidget.cpp:337 kateprojectview.cpp:61
+#: gitwidget.cpp:338 kateprojectview.cpp:61
 #, kde-format
 msgid "Filter…"
 msgstr "Filtrar…"
 
-#: gitwidget.cpp:428
+#: gitwidget.cpp:429
 #, kde-format
 msgid "Failed to find .git directory for '%1', things may not work correctly"
 msgstr ""
 "Non foi posíbel atopar o cartafol «.git» de «%1», pode que algunhas cousas "
 "non funcionen correctamente."
 
-#: gitwidget.cpp:648
+#: gitwidget.cpp:649
 #, kde-format
 msgid " error: %1"
 msgstr " erro: %1"
 
-#: gitwidget.cpp:654
+#: gitwidget.cpp:655
 #, kde-format
 msgid "\"%1\" executed successfully: %2"
 msgstr "«%1» executouse correctamente: %2"
 
-#: gitwidget.cpp:674
+#: gitwidget.cpp:675
 #, kde-format
 msgid "Failed to stage file. Error:"
 msgstr "Non foi posíbel preseleccionar o ficheiro. Erro:"
 
 # skip-rule: trasno-remove_reverse
-#: gitwidget.cpp:687
+#: gitwidget.cpp:688
 #, kde-format
 msgid "Failed to unstage file. Error:"
 msgstr "Non foi posíbel retirar o ficheiro da preselección. Erro:"
 
-#: gitwidget.cpp:698
+#: gitwidget.cpp:699
 #, kde-format
 msgid "Failed to discard changes. Error:"
 msgstr "Non foi posíbel descartar os cambios. Erro:"
 
-#: gitwidget.cpp:709
+#: gitwidget.cpp:710
 #, kde-format
 msgid "Failed to remove. Error:"
 msgstr "Non foi posíbel retirar. Erro:"
 
-#: gitwidget.cpp:724
+#: gitwidget.cpp:725
 #, kde-format
 msgid "Failed to open file at HEAD: %1"
 msgstr "Non foi posíbel abrir o ficheiro na CABECEIRA: %1"
 
-#: gitwidget.cpp:757
+#: gitwidget.cpp:758
 #, kde-format
 msgid "Failed to get Diff of file: %1"
 msgstr "Non foi posíbel obter a diferenza do ficheiro: %1"
 
-#: gitwidget.cpp:827
+#: gitwidget.cpp:828
 #, kde-format
 msgid "Failed to commit: %1"
 msgstr "Non foi posíbel remitir: %1"
 
-#: gitwidget.cpp:831
+#: gitwidget.cpp:832
 #, kde-format
 msgid "Changes committed successfully."
 msgstr "Os cambios remitíronse correctamente."
 
-#: gitwidget.cpp:841
+#: gitwidget.cpp:842
 #, kde-format
 msgid "Nothing to commit. Please stage your changes first."
 msgstr "Non hai nada que remitir. Preseleccione primeiro os cambios."
 
-#: gitwidget.cpp:855
+#: gitwidget.cpp:856
 #, kde-format
 msgid "Commit message cannot be empty."
 msgstr "A mensaxe da remisión non pode quedar baleira."
 
-#: gitwidget.cpp:986
+#: gitwidget.cpp:987
 #, kde-format
 msgid "No diff for %1...%2"
 msgstr "Non hai diferenza entre %1 e %2."
 
-#: gitwidget.cpp:992
+#: gitwidget.cpp:993
 #, kde-format
 msgid "Failed to compare %1...%2"
 msgstr "Non foi posíbel comparar %1 con %2."
 
-#: gitwidget.cpp:1007
+#: gitwidget.cpp:1008
 #, kde-format
 msgid "Failed to get numstat when diffing %1...%2"
 msgstr ""
 "Non foi posíbel obter as estatísticas numéricas ao determinar a diferenza "
 "entre %1 e %2."
 
-#: gitwidget.cpp:1042
+#: gitwidget.cpp:1043
 #, kde-format
 msgid "Refresh"
 msgstr "Actualizar"
 
-#: gitwidget.cpp:1059
+#: gitwidget.cpp:1060
 #, kde-format
 msgid "Checkout Branch"
 msgstr "Cargar a rama"
 
-#: gitwidget.cpp:1071
+#: gitwidget.cpp:1072
 #, kde-format
 msgid "Delete Branch"
 msgstr "Eliminar a rama"
 
-#: gitwidget.cpp:1085
+#: gitwidget.cpp:1086
 #, kde-format
 msgid "Compare Branch with..."
 msgstr "Comparar a rama con…"
 
-#: gitwidget.cpp:1091
+#: gitwidget.cpp:1092
 #, kde-format
 msgid "Show Commit"
 msgstr "Amosar a remisión"
 
-#: gitwidget.cpp:1109
+#: gitwidget.cpp:1110
 #, kde-format
 msgid "Show Last Commit"
 msgstr "Amosar a última remisión"
 
-#: gitwidget.cpp:1127
+#: gitwidget.cpp:1128
 #, kde-format
 msgid "Open Commit..."
 msgstr "Abrir unha remisión…"
 
-#: gitwidget.cpp:1130 gitwidget.cpp:1164
+#: gitwidget.cpp:1131 gitwidget.cpp:1165
 #, kde-format
 msgid "Stash"
 msgstr "Reservar"
 
-#: gitwidget.cpp:1134
+#: gitwidget.cpp:1135
 #, kde-format
 msgid "Show history"
 msgstr "Amosar o historial"
 
-#: gitwidget.cpp:1168
+#: gitwidget.cpp:1169
 #, kde-format
 msgid "Pop Last Stash"
 msgstr "Sacar a última reserva"
 
-#: gitwidget.cpp:1172
+#: gitwidget.cpp:1173
 #, kde-format
 msgid "Pop Stash"
 msgstr "Sacar da reserva"
 
-#: gitwidget.cpp:1176
+#: gitwidget.cpp:1177
 #, kde-format
 msgid "Apply Last Stash"
 msgstr "Aplicar a última reserva"
 
-#: gitwidget.cpp:1178
+#: gitwidget.cpp:1179
 #, kde-format
 msgid "Stash (Keep Staged)"
 msgstr "Reservar (manter na reserva)"
 
-#: gitwidget.cpp:1182
+#: gitwidget.cpp:1183
 #, kde-format
 msgid "Stash (Include Untracked)"
 msgstr "Reservar (incluír sen seguimento)"
 
-#: gitwidget.cpp:1186
+#: gitwidget.cpp:1187
 #, kde-format
 msgid "Apply Stash"
 msgstr "Aplicar a reserva"
 
-#: gitwidget.cpp:1187
+#: gitwidget.cpp:1188
 #, kde-format
 msgid "Drop Stash"
 msgstr "Eliminar da reserva"
 
-#: gitwidget.cpp:1191
+#: gitwidget.cpp:1192
 #, fuzzy, kde-format
 #| msgid "Pop Stash"
 msgid "Show Stash"
 msgstr "Sacar da reserva"
 
-#: gitwidget.cpp:1195
+#: gitwidget.cpp:1196
 #, fuzzy, kde-format
 #| msgid "Show Diff"
 msgid "Show Stash Diff"
 msgstr "Amosar a diferenza"
 
-#: gitwidget.cpp:1233
+#: gitwidget.cpp:1234
 #, kde-format
 msgid "Stage All"
 msgstr "Preseleccionalo todo"
 
-#: gitwidget.cpp:1235
+#: gitwidget.cpp:1236
 #, kde-format
 msgid "Remove All"
 msgstr "Retiralo todo"
 
-#: gitwidget.cpp:1235
+#: gitwidget.cpp:1236
 #, kde-format
 msgid "Discard All"
 msgstr "Descartalo todo"
 
-#: gitwidget.cpp:1238
+#: gitwidget.cpp:1239
 #, kde-format
 msgid "Open .gitignore"
 msgstr "Abrir «.gitignore»"
 
-#: gitwidget.cpp:1239 gitwidget.cpp:1288 gitwidget.cpp:1339
+#: gitwidget.cpp:1240 gitwidget.cpp:1289 gitwidget.cpp:1340
 #: kateprojectconfigpage.cpp:137 kateprojectconfigpage.cpp:149
 #, kde-format
 msgid "Show Diff"
 msgstr "Amosar a diferenza"
 
-#: gitwidget.cpp:1256
+#: gitwidget.cpp:1257
 #, kde-format
 msgid "Are you sure you want to discard all changes?"
 msgstr "Seguro que quere descartar estes cambios?"
 
-#: gitwidget.cpp:1261
+#: gitwidget.cpp:1262
 #, kde-format
 msgid "Are you sure you want to remove these files?"
 msgstr "Seguro que quere eliminar estes ficheiros?"
 
-#: gitwidget.cpp:1279
+#: gitwidget.cpp:1280
 #, kde-format
 msgid "Open File"
 msgstr "Abrir o ficheiro"
 
 # skip-rule: trasno-remove_reverse
-#: gitwidget.cpp:1280
+#: gitwidget.cpp:1281
 #, kde-format
 msgid "Unstage File"
 msgstr "Retirar o ficheiro da preselección"
 
-#: gitwidget.cpp:1280
+#: gitwidget.cpp:1281
 #, kde-format
 msgid "Stage File"
 msgstr "Preseleccionar o ficheiro"
 
-#: gitwidget.cpp:1281
+#: gitwidget.cpp:1282
 #, kde-format
 msgid "Remove"
 msgstr "Retirar"
 
-#: gitwidget.cpp:1281
+#: gitwidget.cpp:1282
 #, kde-format
 msgid "Discard"
 msgstr "Descartar"
 
-#: gitwidget.cpp:1289
+#: gitwidget.cpp:1290
 #, kde-format
 msgid "Show in External Git Diff Tool"
 msgstr "Amosar nunha ferramenta externa de diferenza de Git"
 
-#: gitwidget.cpp:1290
+#: gitwidget.cpp:1291
 #, kde-format
 msgid "Open at HEAD"
 msgstr "Abrir na CABECEIRA"
 
-#: gitwidget.cpp:1294
+#: gitwidget.cpp:1295
 #, kde-format
 msgid "Show History"
 msgstr "Amosar o historial"
 
-#: gitwidget.cpp:1310
+#: gitwidget.cpp:1311
 #, kde-format
 msgid "Are you sure you want to discard the changes in this file?"
 msgstr "Seguro que quere descartar os cambios neste ficheiro?"
 
-#: gitwidget.cpp:1321
+#: gitwidget.cpp:1322
 #, kde-format
 msgid "Are you sure you want to remove this file?"
 msgstr "Seguro que quere retirar o ficheiro?"
 
-#: gitwidget.cpp:1338
+#: gitwidget.cpp:1339
 #, kde-format
 msgid "Unstage All"
 msgstr "Baleirar a preselección"
 
 # skip-rule: trasno-remove_reverse
-#: gitwidget.cpp:1405
+#: gitwidget.cpp:1406
 #, kde-format
 msgid "Unstage Selected Files"
 msgstr "Retirar os ficheiros seleccionados da preselección"
 
-#: gitwidget.cpp:1405
+#: gitwidget.cpp:1406
 #, kde-format
 msgid "Stage Selected Files"
 msgstr "Preseleccionar os ficheiros seleccionados"
 
-#: gitwidget.cpp:1406
+#: gitwidget.cpp:1407
 #, kde-format
 msgid "Discard Selected Files"
 msgstr "Descartar os ficheiros seleccionados"
 
-#: gitwidget.cpp:1410
+#: gitwidget.cpp:1411
 #, kde-format
 msgid "Remove Selected Files"
 msgstr "Retirar os ficheiros seleccionados"
 
-#: gitwidget.cpp:1423
+#: gitwidget.cpp:1424
 #, kde-format
 msgid "Are you sure you want to discard the changes?"
 msgstr "Seguro que quere descartar os cambios?"
 
-#: gitwidget.cpp:1428
+#: gitwidget.cpp:1429
 #, kde-format
 msgid "Are you sure you want to remove these untracked changes?"
 msgstr "Seguro que quere eliminar estes cambios sen seguimento?"
@@ -731,8 +731,8 @@ msgstr "Non foi posíbel crear o ficheiro: %1. Erro: %2"
 msgid "Malformed JSON file '%1': %2"
 msgstr "O ficheiro JSON «%1» ten erros de sintaxe: %2"
 
-#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:83
-#: kateprojectpluginview.cpp:239 kateprojectviewtree.cpp:384
+#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:85
+#: kateprojectpluginview.cpp:241 kateprojectviewtree.cpp:384
 #: kateprojectviewtree.cpp:395 kateprojectviewtree.cpp:425
 #: kateprojectviewtree.cpp:432
 #, kde-format
@@ -744,7 +744,7 @@ msgstr "Proxecto"
 msgid "<untracked>"
 msgstr "<non seguido>"
 
-#: kateprojectcompletion.cpp:46
+#: kateprojectcompletion.cpp:48
 #, kde-format
 msgid "Project Completion"
 msgstr "Completado do proxecto"
@@ -859,7 +859,7 @@ msgstr "Índice do proxecto"
 msgid "Project ctags index settings"
 msgstr "Configuración do índice de ctags do proxecto"
 
-#: kateprojectconfigpage.cpp:93 kateprojectinfoviewindex.cpp:208
+#: kateprojectconfigpage.cpp:93 kateprojectinfoviewindex.cpp:212
 #, kde-format
 msgid "Enable indexing"
 msgstr "Activar a indexación"
@@ -956,7 +956,7 @@ msgctxt "Groupbox title"
 msgid "Git Hosting"
 msgstr "Ferramentas do Git"
 
-#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:77
+#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:79
 #: kateprojecttreeviewcontextmenu.cpp:315
 #, kde-format
 msgid "Projects"
@@ -1061,37 +1061,37 @@ msgstr[1] "[%1] Rematou a análise de %2 ficheiros."
 msgid "Analysis failed with exit code %1, Error: %2"
 msgstr "A análise fallou co código de saída %1. Erro: %2"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "Name"
 msgstr "Nome"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "Kind"
 msgstr "Tipo"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "File"
 msgstr "Ficheiro"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "Line"
 msgstr "Liña"
 
-#: kateprojectinfoviewindex.cpp:37
+#: kateprojectinfoviewindex.cpp:41
 #, kde-format
 msgid "Search"
 msgstr "Buscar"
 
-#: kateprojectinfoviewindex.cpp:197
+#: kateprojectinfoviewindex.cpp:201
 #, kde-format
 msgid "The index could not be created. Please install 'ctags'."
 msgstr "Non foi posíbel crear o índice. Instale «ctags»."
 
-#: kateprojectinfoviewindex.cpp:207
+#: kateprojectinfoviewindex.cpp:211
 #, kde-format
 msgid "Indexing is not enabled"
 msgstr "A indexación non está activada."
@@ -1125,137 +1125,137 @@ msgstr ""
 msgid "File path relative to the project directory"
 msgstr ""
 
-#: kateprojectpluginview.cpp:67
+#: kateprojectpluginview.cpp:69
 #, kde-format
 msgid "Project Manager"
 msgstr "Xestor de proxectos"
 
-#: kateprojectpluginview.cpp:88
+#: kateprojectpluginview.cpp:90
 #, fuzzy, kde-format
 #| msgid "Close Project"
 msgid "Current Project"
 msgstr "Pechar o proxecto"
 
-#: kateprojectpluginview.cpp:90
+#: kateprojectpluginview.cpp:92
 #, kde-format
 msgid "Open projects list"
 msgstr "Lista de proxectos abertos"
 
-#: kateprojectpluginview.cpp:98
+#: kateprojectpluginview.cpp:100
 #, kde-format
 msgid "Reload project"
 msgstr "Recargar o proxecto"
 
-#: kateprojectpluginview.cpp:101
+#: kateprojectpluginview.cpp:103
 #, kde-format
 msgid "Close project"
 msgstr "Pechar o proxecto"
 
-#: kateprojectpluginview.cpp:177
+#: kateprojectpluginview.cpp:179
 #, kde-format
 msgid "Open &Folder..."
 msgstr "Abrir o carta&fol…"
 
-#: kateprojectpluginview.cpp:183
+#: kateprojectpluginview.cpp:185
 #, kde-format
 msgid "Project TODOs"
 msgstr "Tarefas pendentes do proxecto"
 
-#: kateprojectpluginview.cpp:188
+#: kateprojectpluginview.cpp:190
 #, kde-format
 msgid "Activate Previous Project"
 msgstr "Activar o proxecto anterior"
 
-#: kateprojectpluginview.cpp:194
+#: kateprojectpluginview.cpp:196
 #, kde-format
 msgid "Activate Next Project"
 msgstr "Activar o seguinte proxecto"
 
-#: kateprojectpluginview.cpp:200
+#: kateprojectpluginview.cpp:202
 #, kde-format
 msgid "Lookup"
 msgstr "Consulta"
 
-#: kateprojectpluginview.cpp:205
+#: kateprojectpluginview.cpp:207
 #, kde-format
 msgid "Close Project"
 msgstr "Pechar o proxecto"
 
-#: kateprojectpluginview.cpp:210
+#: kateprojectpluginview.cpp:212
 #, kde-format
 msgid "Close All Projects"
 msgstr "Pechar todos os proxectos"
 
-#: kateprojectpluginview.cpp:215
+#: kateprojectpluginview.cpp:217
 #, kde-format
 msgid "Close Orphaned Projects"
 msgstr "Pechar os proxectos orfos"
 
-#: kateprojectpluginview.cpp:220
+#: kateprojectpluginview.cpp:222
 #, kde-format
 msgid "Reload Project"
 msgstr "Recargar o proxecto"
 
-#: kateprojectpluginview.cpp:225
+#: kateprojectpluginview.cpp:227
 #, fuzzy, kde-format
 #| msgid "Reload Project"
 msgid "Reload All Projects"
 msgstr "Recargar o proxecto"
 
-#: kateprojectpluginview.cpp:236
+#: kateprojectpluginview.cpp:238
 #, kde-format
 msgid "Checkout Git Branch"
 msgstr "Gardar unha rama de Git"
 
-#: kateprojectpluginview.cpp:242 kateprojectpluginview.cpp:898
+#: kateprojectpluginview.cpp:244 kateprojectpluginview.cpp:900
 #, kde-format
 msgid "Lookup: %1"
 msgstr "Buscar: %1"
 
-#: kateprojectpluginview.cpp:243 kateprojectpluginview.cpp:899
+#: kateprojectpluginview.cpp:245 kateprojectpluginview.cpp:901
 #, kde-format
 msgid "Goto: %1"
 msgstr "Destino: %1"
 
-#: kateprojectpluginview.cpp:245 kateprojecttreeviewcontextmenu.cpp:330
+#: kateprojectpluginview.cpp:247 kateprojecttreeviewcontextmenu.cpp:330
 #, fuzzy, kde-format
 #| msgid "Git Tools"
 msgid "Git Hosting"
 msgstr "Ferramentas do Git"
 
-#: kateprojectpluginview.cpp:249 kateprojectpluginview.cpp:913
-#: kateprojectpluginview.cpp:943
+#: kateprojectpluginview.cpp:251 kateprojectpluginview.cpp:915
+#: kateprojectpluginview.cpp:945
 #, kde-format
 msgid "Open on Git Hosting Service"
 msgstr ""
 
-#: kateprojectpluginview.cpp:250 kateprojectpluginview.cpp:909
+#: kateprojectpluginview.cpp:252 kateprojectpluginview.cpp:911
 #, kde-format
 msgid "Copy Git Hosting Link"
 msgstr ""
 
-#: kateprojectpluginview.cpp:337
+#: kateprojectpluginview.cpp:339
 #, kde-format
 msgid "Projects Index"
 msgstr "Índice de proxectos"
 
-#: kateprojectpluginview.cpp:908 kateprojecttreeviewcontextmenu.cpp:204
+#: kateprojectpluginview.cpp:910 kateprojecttreeviewcontextmenu.cpp:204
 #, kde-format
 msgid "Detecting Git hosting service…"
 msgstr ""
 
-#: kateprojectpluginview.cpp:940 kateprojecttreeviewcontextmenu.cpp:217
+#: kateprojectpluginview.cpp:942 kateprojecttreeviewcontextmenu.cpp:217
 #, kde-format
 msgid "Open on %1"
 msgstr ""
 
-#: kateprojectpluginview.cpp:941 kateprojecttreeviewcontextmenu.cpp:220
+#: kateprojectpluginview.cpp:943 kateprojecttreeviewcontextmenu.cpp:220
 #, fuzzy, kde-format
 #| msgid "Copy Location"
 msgid "Copy %1 Link"
 msgstr "Copiar a localización"
 
-#: kateprojectpluginview.cpp:1006
+#: kateprojectpluginview.cpp:1008
 #, kde-format
 msgid "Choose a directory"
 msgstr "Escoller un cartafol"
@@ -1465,17 +1465,17 @@ msgstr "Non foi posíbel amosar a reserva. Erro: "
 msgid "Diff - stash"
 msgstr "Diferenza coa reserva"
 
-#: tools/clazy.h:25
+#: tools/clazy.h:26
 #, kde-format
 msgid "Clazy (Qt/C++)"
 msgstr ""
 
-#: tools/clazy.h:30
+#: tools/clazy.h:31
 #, kde-format
 msgid "Clazy is a static analysis tool for Qt/C++ code"
 msgstr ""
 
-#: tools/clazy.h:71
+#: tools/clazy.h:72
 #, fuzzy, kde-format
 #| msgid "Please install 'cppcheck'."
 msgid "Please install 'clazy'"
@@ -1491,17 +1491,17 @@ msgstr ""
 msgid "clang-tidy is a clang-based C++ “linter” tool"
 msgstr ""
 
-#: tools/clippy.h:27
+#: tools/clippy.h:28
 #, kde-format
 msgid "Clippy (Rust)"
 msgstr ""
 
-#: tools/clippy.h:32
+#: tools/clippy.h:33
 #, kde-format
 msgid "Clippy is a static analysis tool for Rust code"
 msgstr ""
 
-#: tools/clippy.h:95
+#: tools/clippy.h:96
 #, fuzzy, kde-format
 #| msgid "Please install 'cppcheck'."
 msgid "Please install 'cargo'"

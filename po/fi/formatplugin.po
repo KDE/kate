@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 16:26+0000\n"
+"POT-Creation-Date: 2026-12-22 12:31+0000\n"
 "PO-Revision-Date: 2026-11-05 14:42+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -18,8 +18,8 @@ msgstr ""
 "X-Generator: Lokalize 25.04.0\n"
 
 #: FormatApply.h:22 FormatApply.h:40 FormatApply.h:45 FormatPlugin.cpp:88
-#: FormatPlugin.cpp:234 Formatters.cpp:286 Formatters.cpp:306
-#: Formatters.cpp:329 Formatters.cpp:363
+#: FormatPlugin.cpp:234 Formatters.cpp:287 Formatters.cpp:307
+#: Formatters.cpp:330 Formatters.cpp:364
 #, kde-format
 msgid "Format"
 msgstr "Muoto"
@@ -69,43 +69,43 @@ msgstr "Muotoile tallennettaessa"
 msgid "Disable formatting on save without persisting it in settings"
 msgstr "Poista muotoilu tallennettaessa, mutta säästä se asetuksissa"
 
-#: Formatters.cpp:130
+#: Formatters.cpp:131
 #, kde-format
 msgid "%1: Unexpected empty command!"
 msgstr "%1: odottamaton tyhjä komento!"
 
-#: Formatters.cpp:137
+#: Formatters.cpp:138
 #, kde-format
 msgid ""
 "%1 is not installed, please install it to be able to format this document!"
 msgstr "%1 ei ole asennettu: asenna se, jotta tiedoston voi muotoilla!"
 
-#: Formatters.cpp:154
+#: Formatters.cpp:155
 #, kde-format
 msgid "%1 crashed"
 msgstr "%1 kaatui"
 
-#: Formatters.cpp:154
+#: Formatters.cpp:155
 #, kde-format
 msgid "%1 failed with exit code %2"
 msgstr "%1 epäonnistui paluukoodilla %2"
 
-#: Formatters.cpp:286
+#: Formatters.cpp:287
 #, kde-format
 msgid "Unknown formatterForJson: %1"
 msgstr "Tuntematon JSON-muotoilija: %1"
 
-#: Formatters.cpp:306
+#: Formatters.cpp:307
 #, kde-format
 msgid "Unknown formatterForPython: %1"
 msgstr "Tuntematon Python-muotoilija: %1"
 
-#: Formatters.cpp:329
+#: Formatters.cpp:330
 #, kde-format
 msgid "Unknown formatterForYaml: %1, falling back to yamlfmt"
 msgstr "Tuntematon Yaml-muotoilija: %1, palautaan yamlfmt:n käyttöön"
 
-#: Formatters.cpp:363
+#: Formatters.cpp:364
 #, kde-format
 msgid "Failed to run formatter. Unsupported language %1"
 msgstr "Muotoilukomennon suorittaminen epäonnistui. Ei-tuettu kieli %1"

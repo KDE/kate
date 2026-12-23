@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2026-08-29 21:16+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -27,67 +27,67 @@ msgid ""
 msgstr ""
 "Trwa sesja diagnostyczna. Uruchom ponownie, aby zatrzymać bieżącą sesję."
 
-#: breakpointview.cpp:363
+#: breakpointview.cpp:364
 #, kde-format
 msgid "Line Breakpoints"
 msgstr "Pułapki na wierszach"
 
-#: breakpointview.cpp:365
+#: breakpointview.cpp:366
 #, kde-format
 msgid "Function Breakpoints"
 msgstr "Pułapki na funkcjach"
 
-#: breakpointview.cpp:367
+#: breakpointview.cpp:368
 #, kde-format
 msgid "Exception Breakpoints"
 msgstr "Pułapki na wyjątkach"
 
-#: breakpointview.cpp:426
+#: breakpointview.cpp:427
 #, kde-format
 msgid "verified"
 msgstr "potwierdzona"
 
-#: breakpointview.cpp:426 breakpointview.cpp:431
+#: breakpointview.cpp:427 breakpointview.cpp:432
 #, kde-format
 msgid "pending"
 msgstr "oczekująca"
 
-#: breakpointview.cpp:989
+#: breakpointview.cpp:990
 #, kde-format
 msgid "Add Function Breakpoint…"
 msgstr "Dodaj pułapkę na funkcji…"
 
-#: breakpointview.cpp:993
+#: breakpointview.cpp:994
 #, kde-format
 msgid "Clear All Function Breakpoints"
 msgstr "Wyczyść wszystkie pułapki na funkcjach"
 
-#: breakpointview.cpp:1000
+#: breakpointview.cpp:1001
 #, kde-format
 msgid "Remove Breakpoint"
 msgstr "Usuń pułapkę"
 
-#: breakpointview.cpp:1525
+#: breakpointview.cpp:1526
 #, kde-format
 msgid "Breakpoint"
 msgstr "Pułapka"
 
-#: breakpointview.cpp:1588
+#: breakpointview.cpp:1589
 #, kde-format
 msgid "line %1 already has a breakpoint"
 msgstr "wiersz %1 ma już pułapkę"
 
-#: breakpointview.cpp:1596
+#: breakpointview.cpp:1597
 #, kde-format
 msgid "No breakpoints set"
 msgstr "Nie ustawiono żadnej pułapki"
 
-#: breakpointview.cpp:1655
+#: breakpointview.cpp:1656
 #, kde-format
 msgid "Add Function Breakpoint"
 msgstr "Dodaj pułapkę na funkcji"
 
-#: breakpointview.cpp:1656
+#: breakpointview.cpp:1657
 #, kde-format
 msgid "Function name:"
 msgstr "Nazwa funkcji:"
@@ -551,156 +551,156 @@ msgstr "Skopiuj symbol"
 msgid "Copy Value"
 msgstr "Skopiuj wartość"
 
-#: plugin_kategdb.cpp:112
+#: plugin_kategdb.cpp:121
 #, kde-format
 msgid "Kate Debug"
 msgstr "Kate Debug"
 
-#: plugin_kategdb.cpp:116
+#: plugin_kategdb.cpp:125
 #, kde-format
 msgid "Debug View"
 msgstr "Widok diagnostyczny"
 
-#: plugin_kategdb.cpp:116 plugin_kategdb.cpp:347
+#: plugin_kategdb.cpp:125 plugin_kategdb.cpp:356
 #, kde-format
 msgid "Debug"
 msgstr "Diagnozuj"
 
-#: plugin_kategdb.cpp:119 plugin_kategdb.cpp:122
+#: plugin_kategdb.cpp:128 plugin_kategdb.cpp:131
 #, kde-format
 msgid "Locals and Stack"
 msgstr "Lokalne i stos"
 
-#: plugin_kategdb.cpp:128
+#: plugin_kategdb.cpp:137
 #, kde-format
 msgid "Breakpoints"
 msgstr "Pułapki"
 
-#: plugin_kategdb.cpp:215
+#: plugin_kategdb.cpp:224
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>Could not open file:</title><nl/>%1"
 msgstr "<title>Nie można otworzyć pliku:</title><nl/>%1"
 
-#: plugin_kategdb.cpp:229
+#: plugin_kategdb.cpp:238
 #, kde-format
 msgid "Targets"
 msgstr "Cele"
 
-#: plugin_kategdb.cpp:234
+#: plugin_kategdb.cpp:243
 #, kde-format
 msgid "Start Debugging"
 msgstr "Rozpocznij diagnozowanie"
 
-#: plugin_kategdb.cpp:244
+#: plugin_kategdb.cpp:253
 #, kde-format
 msgid "Kill / Stop Debugging"
 msgstr "Zakończ / Przestań diagnozować"
 
-#: plugin_kategdb.cpp:251
+#: plugin_kategdb.cpp:260
 #, kde-format
 msgid "Continue"
 msgstr "Kontynuuj"
 
-#: plugin_kategdb.cpp:257
+#: plugin_kategdb.cpp:266
 #, kde-format
 msgid "Toggle Breakpoint / Break"
 msgstr "Włącz pułapkę / przerwę"
 
-#: plugin_kategdb.cpp:264
+#: plugin_kategdb.cpp:273
 #, kde-format
 msgid "Clear All Breakpoints"
 msgstr "Wyczyść wszystkie pułapki"
 
-#: plugin_kategdb.cpp:269
+#: plugin_kategdb.cpp:278
 #, kde-format
 msgid "Step In"
 msgstr "Wejdź wgłąb"
 
-#: plugin_kategdb.cpp:276
+#: plugin_kategdb.cpp:285
 #, kde-format
 msgid "Step Over"
 msgstr "Przejdź ponad"
 
-#: plugin_kategdb.cpp:283
+#: plugin_kategdb.cpp:292
 #, kde-format
 msgid "Step Out"
 msgstr "Wyjdź stąd"
 
-#: plugin_kategdb.cpp:290 plugin_kategdb.cpp:354
+#: plugin_kategdb.cpp:299 plugin_kategdb.cpp:363
 #, kde-format
 msgid "Run To Cursor"
 msgstr "Wykonaj do kursora"
 
-#: plugin_kategdb.cpp:297
+#: plugin_kategdb.cpp:306
 #, kde-format
 msgid "Restart Debugging"
 msgstr "Zdiagnozuj ponownie"
 
-#: plugin_kategdb.cpp:304
+#: plugin_kategdb.cpp:313
 #, kde-format
 msgid "Clear Output"
 msgstr "Wyczyść wynik"
 
-#: plugin_kategdb.cpp:312
+#: plugin_kategdb.cpp:321
 #, kde-format
 msgid "Hot Reload"
 msgstr "Wczytaj ponownie na gorąco"
 
-#: plugin_kategdb.cpp:319
+#: plugin_kategdb.cpp:328
 #, kde-format
 msgid "Hot Restart"
 msgstr "Uruchom ponownie na gorąco"
 
-#: plugin_kategdb.cpp:328
+#: plugin_kategdb.cpp:337
 #, kde-format
 msgid "Enable Hot Reload on Save"
 msgstr "Włącz ponowne wczytywanie na gorąco przy zapisie"
 
-#: plugin_kategdb.cpp:337 plugin_kategdb.cpp:356
+#: plugin_kategdb.cpp:346 plugin_kategdb.cpp:365
 #, kde-format
 msgctxt "Move Program Counter (next execution)"
 msgid "Move PC"
 msgstr "Przenieś PC"
 
-#: plugin_kategdb.cpp:342
+#: plugin_kategdb.cpp:351
 #, kde-format
 msgid "Print Value"
 msgstr "Wyświetl wartość"
 
-#: plugin_kategdb.cpp:407
+#: plugin_kategdb.cpp:416
 #, kde-format
 msgid "Error: %1"
 msgstr "Błąd: %1"
 
-#: plugin_kategdb.cpp:438
+#: plugin_kategdb.cpp:447
 #, kde-format
 msgid "Insert breakpoint"
 msgstr "Wstaw pułapkę"
 
-#: plugin_kategdb.cpp:444
+#: plugin_kategdb.cpp:453
 #, kde-format
 msgid "Toggle breakpoint"
 msgstr "Przełącz pułapkę"
 
-#: plugin_kategdb.cpp:559
+#: plugin_kategdb.cpp:568
 #, kde-format
 msgid "Execution point"
 msgstr "Punkt wykonania"
 
-#: plugin_kategdb.cpp:668
+#: plugin_kategdb.cpp:677
 #, kde-format
 msgctxt "Tab label"
 msgid "Debug Output"
 msgstr "Wyjście diagnostyczne"
 
-#: plugin_kategdb.cpp:669
+#: plugin_kategdb.cpp:678
 #, kde-format
 msgctxt "Tab label"
 msgid "Settings"
 msgstr "Ustawienia"
 
-#: plugin_kategdb.cpp:704
+#: plugin_kategdb.cpp:713
 #, kde-format
 msgid "IO"
 msgstr "WE/WY"

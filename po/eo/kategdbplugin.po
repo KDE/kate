@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2025-03-01 17:55+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: esperanto <kde-i18n-eo@kde.org>\n"
@@ -27,75 +27,75 @@ msgstr ""
 "Sencimiga seanco estas en kurso. Bonvolu uzi re-run aŭ ĉesigi la nunan "
 "seancon."
 
-#: breakpointview.cpp:363
+#: breakpointview.cpp:364
 #, fuzzy, kde-format
 #| msgid "Breakpoint"
 msgid "Line Breakpoints"
 msgstr "Paŭzopunkto"
 
-#: breakpointview.cpp:365
+#: breakpointview.cpp:366
 #, fuzzy, kde-format
 #| msgid "function breakpoints"
 msgid "Function Breakpoints"
 msgstr "funkciaj paŭzopunktoj"
 
-#: breakpointview.cpp:367
+#: breakpointview.cpp:368
 #, fuzzy, kde-format
 #| msgid "function breakpoints"
 msgid "Exception Breakpoints"
 msgstr "funkciaj paŭzopunktoj"
 
-#: breakpointview.cpp:426
+#: breakpointview.cpp:427
 #, kde-format
 msgid "verified"
 msgstr ""
 
-#: breakpointview.cpp:426 breakpointview.cpp:431
+#: breakpointview.cpp:427 breakpointview.cpp:432
 #, kde-format
 msgid "pending"
 msgstr ""
 
-#: breakpointview.cpp:989
+#: breakpointview.cpp:990
 #, fuzzy, kde-format
 #| msgid "function breakpoints"
 msgid "Add Function Breakpoint…"
 msgstr "funkciaj paŭzopunktoj"
 
-#: breakpointview.cpp:993
+#: breakpointview.cpp:994
 #, fuzzy, kde-format
 #| msgid "Clear All Breakpoints"
 msgid "Clear All Function Breakpoints"
 msgstr "Viŝi Ĉiujn Paŭzopunktojn"
 
-#: breakpointview.cpp:1000
+#: breakpointview.cpp:1001
 #, fuzzy, kde-format
 #| msgid "Remove breakpoint"
 msgid "Remove Breakpoint"
 msgstr "Forigi paŭzopunkton"
 
-#: breakpointview.cpp:1525
+#: breakpointview.cpp:1526
 #, kde-format
 msgid "Breakpoint"
 msgstr "Paŭzopunkto"
 
-#: breakpointview.cpp:1588
+#: breakpointview.cpp:1589
 #, kde-format
 msgid "line %1 already has a breakpoint"
 msgstr "linio %1 jam havas paŭzopunkton"
 
-#: breakpointview.cpp:1596
+#: breakpointview.cpp:1597
 #, fuzzy, kde-format
 #| msgid "breakpoint set"
 msgid "No breakpoints set"
 msgstr "paŭzopunkto aro"
 
-#: breakpointview.cpp:1655
+#: breakpointview.cpp:1656
 #, fuzzy, kde-format
 #| msgid "function breakpoints"
 msgid "Add Function Breakpoint"
 msgstr "funkciaj paŭzopunktoj"
 
-#: breakpointview.cpp:1656
+#: breakpointview.cpp:1657
 #, fuzzy, kde-format
 #| msgctxt "Column label"
 #| msgid "Function"
@@ -564,159 +564,159 @@ msgstr "Kopii Simbolon"
 msgid "Copy Value"
 msgstr "Kopii Valoron"
 
-#: plugin_kategdb.cpp:112
+#: plugin_kategdb.cpp:121
 #, kde-format
 msgid "Kate Debug"
 msgstr "Kate sencimigo"
 
-#: plugin_kategdb.cpp:116
+#: plugin_kategdb.cpp:125
 #, kde-format
 msgid "Debug View"
 msgstr "Sencimiga Vido"
 
-#: plugin_kategdb.cpp:116 plugin_kategdb.cpp:347
+#: plugin_kategdb.cpp:125 plugin_kategdb.cpp:356
 #, kde-format
 msgid "Debug"
 msgstr "Sencimigi"
 
-#: plugin_kategdb.cpp:119 plugin_kategdb.cpp:122
+#: plugin_kategdb.cpp:128 plugin_kategdb.cpp:131
 #, kde-format
 msgid "Locals and Stack"
 msgstr "Lokuloj kaj Stako"
 
-#: plugin_kategdb.cpp:128
+#: plugin_kategdb.cpp:137
 #, fuzzy, kde-format
 #| msgid "Breakpoint"
 msgid "Breakpoints"
 msgstr "Paŭzopunkto"
 
-#: plugin_kategdb.cpp:215
+#: plugin_kategdb.cpp:224
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>Could not open file:</title><nl/>%1"
 msgstr ""
 
-#: plugin_kategdb.cpp:229
+#: plugin_kategdb.cpp:238
 #, kde-format
 msgid "Targets"
 msgstr "Celoj"
 
-#: plugin_kategdb.cpp:234
+#: plugin_kategdb.cpp:243
 #, kde-format
 msgid "Start Debugging"
 msgstr "Komenci Sencimigon"
 
-#: plugin_kategdb.cpp:244
+#: plugin_kategdb.cpp:253
 #, kde-format
 msgid "Kill / Stop Debugging"
 msgstr "Mortigi / Ĉesi Sencimigon"
 
-#: plugin_kategdb.cpp:251
+#: plugin_kategdb.cpp:260
 #, kde-format
 msgid "Continue"
 msgstr "Daŭrigi"
 
-#: plugin_kategdb.cpp:257
+#: plugin_kategdb.cpp:266
 #, kde-format
 msgid "Toggle Breakpoint / Break"
 msgstr "Baskuligi Paŭzpunkton/Paŭzon"
 
-#: plugin_kategdb.cpp:264
+#: plugin_kategdb.cpp:273
 #, kde-format
 msgid "Clear All Breakpoints"
 msgstr "Viŝi Ĉiujn Paŭzopunktojn"
 
-#: plugin_kategdb.cpp:269
+#: plugin_kategdb.cpp:278
 #, kde-format
 msgid "Step In"
 msgstr "Enpaŝi"
 
-#: plugin_kategdb.cpp:276
+#: plugin_kategdb.cpp:285
 #, kde-format
 msgid "Step Over"
 msgstr "Paŝi super"
 
-#: plugin_kategdb.cpp:283
+#: plugin_kategdb.cpp:292
 #, kde-format
 msgid "Step Out"
 msgstr "Elpaŝi"
 
-#: plugin_kategdb.cpp:290 plugin_kategdb.cpp:354
+#: plugin_kategdb.cpp:299 plugin_kategdb.cpp:363
 #, kde-format
 msgid "Run To Cursor"
 msgstr "Ruli Al Kursoro"
 
-#: plugin_kategdb.cpp:297
+#: plugin_kategdb.cpp:306
 #, kde-format
 msgid "Restart Debugging"
 msgstr "Rekomenci Sencimigon"
 
-#: plugin_kategdb.cpp:304
+#: plugin_kategdb.cpp:313
 #, kde-format
 msgid "Clear Output"
 msgstr "Viŝi Eligon"
 
-#: plugin_kategdb.cpp:312
+#: plugin_kategdb.cpp:321
 #, kde-format
 msgid "Hot Reload"
 msgstr "Varma Reŝargo"
 
-#: plugin_kategdb.cpp:319
+#: plugin_kategdb.cpp:328
 #, kde-format
 msgid "Hot Restart"
 msgstr "Varma Rekomenco"
 
-#: plugin_kategdb.cpp:328
+#: plugin_kategdb.cpp:337
 #, kde-format
 msgid "Enable Hot Reload on Save"
 msgstr "Ebligi Varman Reŝargon je Konservado"
 
-#: plugin_kategdb.cpp:337 plugin_kategdb.cpp:356
+#: plugin_kategdb.cpp:346 plugin_kategdb.cpp:365
 #, kde-format
 msgctxt "Move Program Counter (next execution)"
 msgid "Move PC"
 msgstr "Movi programindekson (PC)"
 
-#: plugin_kategdb.cpp:342
+#: plugin_kategdb.cpp:351
 #, kde-format
 msgid "Print Value"
 msgstr "Printi Valoron"
 
-#: plugin_kategdb.cpp:407
+#: plugin_kategdb.cpp:416
 #, fuzzy, kde-format
 #| msgid "syntax error: %1"
 msgid "Error: %1"
 msgstr "sintaksa eraro: %1"
 
-#: plugin_kategdb.cpp:438
+#: plugin_kategdb.cpp:447
 #, kde-format
 msgid "Insert breakpoint"
 msgstr "Enigi paŭzopunkton"
 
-#: plugin_kategdb.cpp:444
+#: plugin_kategdb.cpp:453
 #, fuzzy, kde-format
 #| msgid "Remove breakpoint"
 msgid "Toggle breakpoint"
 msgstr "Forigi paŭzopunkton"
 
-#: plugin_kategdb.cpp:559
+#: plugin_kategdb.cpp:568
 #, kde-format
 msgid "Execution point"
 msgstr "Programrula punkto"
 
-#: plugin_kategdb.cpp:668
+#: plugin_kategdb.cpp:677
 #, kde-format
 msgctxt "Tab label"
 msgid "Debug Output"
 msgstr "Sencimiga eligo"
 
-#: plugin_kategdb.cpp:669
+#: plugin_kategdb.cpp:678
 #, kde-format
 msgctxt "Tab label"
 msgid "Settings"
 msgstr "Agordoj"
 
-#: plugin_kategdb.cpp:704
+#: plugin_kategdb.cpp:713
 #, kde-format
 msgid "IO"
 msgstr "IO"

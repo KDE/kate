@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: applications-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:09+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2026-12-04 17:20+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -88,8 +88,8 @@ msgstr[1] "Seçili dalları silmek istediğinizden emin misiniz?"
 msgid "Select Branch..."
 msgstr "Dal Seç…"
 
-#: branchesdialog.cpp:108 gitwidget.cpp:551 kateprojectconfigpage.cpp:32
-#: kateprojectpluginview.cpp:78
+#: branchesdialog.cpp:108 gitwidget.cpp:552 kateprojectconfigpage.cpp:32
+#: kateprojectpluginview.cpp:80
 #, kde-format
 msgid "Git"
 msgstr "Git"
@@ -250,42 +250,42 @@ msgstr "Eşlem değişti; algılama sonucu yok sayılıyor."
 msgid "Service could not be detected; select it manually."
 msgstr "Hizmet algılanamadı; lütfen hizmeti elle seçin."
 
-#: git/gitstatus.cpp:159
+#: git/gitstatus.cpp:163
 #, kde-format
 msgid " ‣ Modified"
 msgstr " ‣ Değişiklik yapıldı"
 
-#: git/gitstatus.cpp:161
+#: git/gitstatus.cpp:165
 #, kde-format
 msgid " ‣ Untracked"
 msgstr " ‣ İzlenmiyor"
 
-#: git/gitstatus.cpp:163
+#: git/gitstatus.cpp:167
 #, kde-format
 msgid " ‣ Renamed"
 msgstr " ‣ Yeniden adlandırıldı"
 
-#: git/gitstatus.cpp:166
+#: git/gitstatus.cpp:170
 #, kde-format
 msgid " ‣ Deleted"
 msgstr " ‣ Silindi"
 
-#: git/gitstatus.cpp:169
+#: git/gitstatus.cpp:173
 #, kde-format
 msgid " ‣ Added"
 msgstr " ‣ Eklendi"
 
-#: git/gitstatus.cpp:171
+#: git/gitstatus.cpp:175
 #, kde-format
 msgid " ‣ Copied"
 msgstr " ‣ Kopyalandı"
 
-#: git/gitstatus.cpp:173
+#: git/gitstatus.cpp:177
 #, kde-format
 msgid " ‣ Ignored"
 msgstr " ‣ Yok sayıldı"
 
-#: git/gitstatus.cpp:181
+#: git/gitstatus.cpp:185
 #, kde-format
 msgid " ‣ Conflicted"
 msgstr " ‣ Çakışmalı"
@@ -295,8 +295,8 @@ msgstr " ‣ Çakışmalı"
 msgid "Commit Changes"
 msgstr "Değişiklikleri İşle"
 
-#: gitcommitdialog.cpp:74 gitcommitdialog.cpp:120 gitwidget.cpp:265
-#: gitwidget.cpp:1097
+#: gitcommitdialog.cpp:74 gitcommitdialog.cpp:120 gitwidget.cpp:266
+#: gitwidget.cpp:1098
 #, kde-format
 msgid "Commit"
 msgstr "İşle"
@@ -326,7 +326,7 @@ msgstr "Çıkış yap"
 msgid "Amend"
 msgstr "Değiştir"
 
-#: gitcommitdialog.cpp:113 gitwidget.cpp:1050
+#: gitcommitdialog.cpp:113 gitwidget.cpp:1051
 #, kde-format
 msgid "Amend Last Commit"
 msgstr "Son İşlemeyi Değiştir"
@@ -368,323 +368,323 @@ msgstr "Çakışma"
 msgid "Modified"
 msgstr "Değiştirildi"
 
-#: gitwidget.cpp:273
+#: gitwidget.cpp:274
 #, kde-format
 msgid "Git Push"
 msgstr "Git İt"
 
-#: gitwidget.cpp:286
+#: gitwidget.cpp:287
 #, kde-format
 msgid "Git Pull"
 msgstr "Git Çek"
 
-#: gitwidget.cpp:299
+#: gitwidget.cpp:300
 #, kde-format
 msgid "Cancel Operation"
 msgstr "İşlemi İptal Et"
 
-#: gitwidget.cpp:307
+#: gitwidget.cpp:308
 #, kde-format
 msgid " canceled."
 msgstr " iptal edildi."
 
-#: gitwidget.cpp:315
+#: gitwidget.cpp:316
 #, kde-format
 msgid "Refresh git status"
 msgstr "Git durumunu yenile"
 
-#: gitwidget.cpp:337 kateprojectview.cpp:61
+#: gitwidget.cpp:338 kateprojectview.cpp:61
 #, kde-format
 msgid "Filter…"
 msgstr "Süz…"
 
-#: gitwidget.cpp:428
+#: gitwidget.cpp:429
 #, kde-format
 msgid "Failed to find .git directory for '%1', things may not work correctly"
 msgstr "“%1“ için .git dizini bulunamadı, düzgün çalışmayabilir"
 
-#: gitwidget.cpp:648
+#: gitwidget.cpp:649
 #, kde-format
 msgid " error: %1"
 msgstr " hatası: %1"
 
-#: gitwidget.cpp:654
+#: gitwidget.cpp:655
 #, kde-format
 msgid "\"%1\" executed successfully: %2"
 msgstr "“%1” başarıyla yürütüldü: %2"
 
-#: gitwidget.cpp:674
+#: gitwidget.cpp:675
 #, kde-format
 msgid "Failed to stage file. Error:"
 msgstr "Dosya hazırlanamadı. Hata:"
 
-#: gitwidget.cpp:687
+#: gitwidget.cpp:688
 #, kde-format
 msgid "Failed to unstage file. Error:"
 msgstr "Dosya hazırlıktan çıkarılamadı. Hata:"
 
-#: gitwidget.cpp:698
+#: gitwidget.cpp:699
 #, kde-format
 msgid "Failed to discard changes. Error:"
 msgstr "Değişiklikler atılamadı. Hata:"
 
-#: gitwidget.cpp:709
+#: gitwidget.cpp:710
 #, kde-format
 msgid "Failed to remove. Error:"
 msgstr "Kaldırılamadı. Hata:"
 
-#: gitwidget.cpp:724
+#: gitwidget.cpp:725
 #, kde-format
 msgid "Failed to open file at HEAD: %1"
 msgstr "HEAD’deki dosya açılamadı: %1"
 
-#: gitwidget.cpp:757
+#: gitwidget.cpp:758
 #, kde-format
 msgid "Failed to get Diff of file: %1"
 msgstr "Şu dosyanın diff’i alınamadı: %1"
 
-#: gitwidget.cpp:827
+#: gitwidget.cpp:828
 #, kde-format
 msgid "Failed to commit: %1"
 msgstr "İşlenemedi: %1"
 
-#: gitwidget.cpp:831
+#: gitwidget.cpp:832
 #, kde-format
 msgid "Changes committed successfully."
 msgstr "Değişiklikler başarıyla işlendi."
 
-#: gitwidget.cpp:841
+#: gitwidget.cpp:842
 #, kde-format
 msgid "Nothing to commit. Please stage your changes first."
 msgstr "İşlenecek bir şey yok. Lütfen önce değişikliklerinizi hazırlayın."
 
-#: gitwidget.cpp:855
+#: gitwidget.cpp:856
 #, kde-format
 msgid "Commit message cannot be empty."
 msgstr "İşleme iletisi boş olamaz."
 
-#: gitwidget.cpp:986
+#: gitwidget.cpp:987
 #, kde-format
 msgid "No diff for %1...%2"
 msgstr "%1…%2 için diff yok"
 
-#: gitwidget.cpp:992
+#: gitwidget.cpp:993
 #, kde-format
 msgid "Failed to compare %1...%2"
 msgstr "%1…%2 karşılaştırılamadı"
 
-#: gitwidget.cpp:1007
+#: gitwidget.cpp:1008
 #, kde-format
 msgid "Failed to get numstat when diffing %1...%2"
 msgstr "%1…%2 diff yapılırken sayı istatistikleri alınamadı"
 
-#: gitwidget.cpp:1042
+#: gitwidget.cpp:1043
 #, kde-format
 msgid "Refresh"
 msgstr "Yenile"
 
-#: gitwidget.cpp:1059
+#: gitwidget.cpp:1060
 #, kde-format
 msgid "Checkout Branch"
 msgstr "Dalı Çıkış Yap"
 
-#: gitwidget.cpp:1071
+#: gitwidget.cpp:1072
 #, kde-format
 msgid "Delete Branch"
 msgstr "Dalı Sil"
 
-#: gitwidget.cpp:1085
+#: gitwidget.cpp:1086
 #, kde-format
 msgid "Compare Branch with..."
 msgstr "Dalı Şununla Karşılaştır…"
 
-#: gitwidget.cpp:1091
+#: gitwidget.cpp:1092
 #, kde-format
 msgid "Show Commit"
 msgstr "İşlemeyi Göster"
 
-#: gitwidget.cpp:1109
+#: gitwidget.cpp:1110
 #, kde-format
 msgid "Show Last Commit"
 msgstr "Son İşlemeyi Göster"
 
-#: gitwidget.cpp:1127
+#: gitwidget.cpp:1128
 #, kde-format
 msgid "Open Commit..."
 msgstr "İşleme Aç…"
 
-#: gitwidget.cpp:1130 gitwidget.cpp:1164
+#: gitwidget.cpp:1131 gitwidget.cpp:1165
 #, kde-format
 msgid "Stash"
 msgstr "Zulala"
 
-#: gitwidget.cpp:1134
+#: gitwidget.cpp:1135
 #, kde-format
 msgid "Show history"
 msgstr "Geçmişi göster"
 
-#: gitwidget.cpp:1168
+#: gitwidget.cpp:1169
 #, kde-format
 msgid "Pop Last Stash"
 msgstr "Son Zulayı Patlat"
 
-#: gitwidget.cpp:1172
+#: gitwidget.cpp:1173
 #, kde-format
 msgid "Pop Stash"
 msgstr "Zulayı Patlat"
 
-#: gitwidget.cpp:1176
+#: gitwidget.cpp:1177
 #, kde-format
 msgid "Apply Last Stash"
 msgstr "Son Zulayı Uygula"
 
-#: gitwidget.cpp:1178
+#: gitwidget.cpp:1179
 #, kde-format
 msgid "Stash (Keep Staged)"
 msgstr "Zulala (Hazırlıkta Tut)"
 
-#: gitwidget.cpp:1182
+#: gitwidget.cpp:1183
 #, kde-format
 msgid "Stash (Include Untracked)"
 msgstr "Zulala (İzlenmeyenleri İçer)"
 
-#: gitwidget.cpp:1186
+#: gitwidget.cpp:1187
 #, kde-format
 msgid "Apply Stash"
 msgstr "Zulayı Uygula"
 
-#: gitwidget.cpp:1187
+#: gitwidget.cpp:1188
 #, kde-format
 msgid "Drop Stash"
 msgstr "Zulayı Bırak"
 
-#: gitwidget.cpp:1191
+#: gitwidget.cpp:1192
 #, kde-format
 msgid "Show Stash"
 msgstr "Zulayı Göster"
 
-#: gitwidget.cpp:1195
+#: gitwidget.cpp:1196
 #, kde-format
 msgid "Show Stash Diff"
 msgstr "Zula Diff’ini Göster"
 
-#: gitwidget.cpp:1233
+#: gitwidget.cpp:1234
 #, kde-format
 msgid "Stage All"
 msgstr "Tümünü Zulala"
 
-#: gitwidget.cpp:1235
+#: gitwidget.cpp:1236
 #, kde-format
 msgid "Remove All"
 msgstr "Tümünü Kaldır"
 
-#: gitwidget.cpp:1235
+#: gitwidget.cpp:1236
 #, kde-format
 msgid "Discard All"
 msgstr "Tümünü At"
 
-#: gitwidget.cpp:1238
+#: gitwidget.cpp:1239
 #, kde-format
 msgid "Open .gitignore"
 msgstr ".gitignore’u Aç"
 
-#: gitwidget.cpp:1239 gitwidget.cpp:1288 gitwidget.cpp:1339
+#: gitwidget.cpp:1240 gitwidget.cpp:1289 gitwidget.cpp:1340
 #: kateprojectconfigpage.cpp:137 kateprojectconfigpage.cpp:149
 #, kde-format
 msgid "Show Diff"
 msgstr "Diff’i Göster"
 
-#: gitwidget.cpp:1256
+#: gitwidget.cpp:1257
 #, kde-format
 msgid "Are you sure you want to discard all changes?"
 msgstr "Tüm değişiklikleri atmak istediğinizden emin misiniz?"
 
-#: gitwidget.cpp:1261
+#: gitwidget.cpp:1262
 #, kde-format
 msgid "Are you sure you want to remove these files?"
 msgstr "Bu dosyaları kaldırmak istediğinizden emin misiniz?"
 
-#: gitwidget.cpp:1279
+#: gitwidget.cpp:1280
 #, kde-format
 msgid "Open File"
 msgstr "Dosyayı Aç"
 
-#: gitwidget.cpp:1280
+#: gitwidget.cpp:1281
 #, kde-format
 msgid "Unstage File"
 msgstr "Dosyayı Hazırlıktan Çıkar"
 
-#: gitwidget.cpp:1280
+#: gitwidget.cpp:1281
 #, kde-format
 msgid "Stage File"
 msgstr "Dosyayı Hazırla"
 
-#: gitwidget.cpp:1281
+#: gitwidget.cpp:1282
 #, kde-format
 msgid "Remove"
 msgstr "Kaldır"
 
-#: gitwidget.cpp:1281
+#: gitwidget.cpp:1282
 #, kde-format
 msgid "Discard"
 msgstr "At"
 
-#: gitwidget.cpp:1289
+#: gitwidget.cpp:1290
 #, kde-format
 msgid "Show in External Git Diff Tool"
 msgstr "Dış Git Diff Aracında Göster"
 
-#: gitwidget.cpp:1290
+#: gitwidget.cpp:1291
 #, kde-format
 msgid "Open at HEAD"
 msgstr "HEAD’de Aç"
 
-#: gitwidget.cpp:1294
+#: gitwidget.cpp:1295
 #, kde-format
 msgid "Show History"
 msgstr "Geçmişi Göster"
 
-#: gitwidget.cpp:1310
+#: gitwidget.cpp:1311
 #, kde-format
 msgid "Are you sure you want to discard the changes in this file?"
 msgstr "Bu dosyadaki değişiklikleri atmak istediğinizden emin misiniz?"
 
-#: gitwidget.cpp:1321
+#: gitwidget.cpp:1322
 #, kde-format
 msgid "Are you sure you want to remove this file?"
 msgstr "Bu dosyayı kaldırmak istediğinizden emin misiniz?"
 
-#: gitwidget.cpp:1338
+#: gitwidget.cpp:1339
 #, kde-format
 msgid "Unstage All"
 msgstr "Tümünü Hazırlıktan Çıkar"
 
-#: gitwidget.cpp:1405
+#: gitwidget.cpp:1406
 #, kde-format
 msgid "Unstage Selected Files"
 msgstr "Seçili Dosyaları Hazırlıktan Çıkar"
 
-#: gitwidget.cpp:1405
+#: gitwidget.cpp:1406
 #, kde-format
 msgid "Stage Selected Files"
 msgstr "Seçili Dosyaları Hazırla"
 
-#: gitwidget.cpp:1406
+#: gitwidget.cpp:1407
 #, kde-format
 msgid "Discard Selected Files"
 msgstr "Seçili Dosyaları At"
 
-#: gitwidget.cpp:1410
+#: gitwidget.cpp:1411
 #, kde-format
 msgid "Remove Selected Files"
 msgstr "Seçili Dosyaları Kaldır"
 
-#: gitwidget.cpp:1423
+#: gitwidget.cpp:1424
 #, kde-format
 msgid "Are you sure you want to discard the changes?"
 msgstr "Değişiklikleri atmak istediğinizden emin misiniz?"
 
-#: gitwidget.cpp:1428
+#: gitwidget.cpp:1429
 #, kde-format
 msgid "Are you sure you want to remove these untracked changes?"
 msgstr "Bu izlenmeyen değişiklikleri kaldırmak istediğinizden emin misiniz?"
@@ -724,8 +724,8 @@ msgstr "“%1” dosyası, “%2” olarak yeniden adlandırılamadı: %3"
 msgid "Malformed JSON file '%1': %2"
 msgstr "Hatalı oluşturulmuş JSON dosyası “%1“: %2"
 
-#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:83
-#: kateprojectpluginview.cpp:239 kateprojectviewtree.cpp:384
+#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:85
+#: kateprojectpluginview.cpp:241 kateprojectviewtree.cpp:384
 #: kateprojectviewtree.cpp:395 kateprojectviewtree.cpp:425
 #: kateprojectviewtree.cpp:432
 #, kde-format
@@ -737,7 +737,7 @@ msgstr "Proje"
 msgid "<untracked>"
 msgstr "<untracked>"
 
-#: kateprojectcompletion.cpp:46
+#: kateprojectcompletion.cpp:48
 #, kde-format
 msgid "Project Completion"
 msgstr "Proje Tamamlama"
@@ -858,7 +858,7 @@ msgstr "Proje İndeksi"
 msgid "Project ctags index settings"
 msgstr "Proje ctags indeks ayarları"
 
-#: kateprojectconfigpage.cpp:93 kateprojectinfoviewindex.cpp:208
+#: kateprojectconfigpage.cpp:93 kateprojectinfoviewindex.cpp:212
 #, kde-format
 msgid "Enable indexing"
 msgstr "İndekslemeyi etkinleştir"
@@ -954,7 +954,7 @@ msgctxt "Groupbox title"
 msgid "Git Hosting"
 msgstr "Git Barındırma"
 
-#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:77
+#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:79
 #: kateprojecttreeviewcontextmenu.cpp:315
 #, kde-format
 msgid "Projects"
@@ -1058,37 +1058,37 @@ msgstr[1] "[%1]%2 dosya üzerinde çözümleme tamamlandı."
 msgid "Analysis failed with exit code %1, Error: %2"
 msgstr "Çözümleme, %1 çıkış kodunu döndürerek başarısız oldu; Hata: %2"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "Name"
 msgstr "Ad"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "Kind"
 msgstr "Tür"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "File"
 msgstr "Dosya"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "Line"
 msgstr "Satır"
 
-#: kateprojectinfoviewindex.cpp:37
+#: kateprojectinfoviewindex.cpp:41
 #, kde-format
 msgid "Search"
 msgstr "Ara"
 
-#: kateprojectinfoviewindex.cpp:197
+#: kateprojectinfoviewindex.cpp:201
 #, kde-format
 msgid "The index could not be created. Please install 'ctags'."
 msgstr "İndeks oluşturulamadı. Lütfen “ctags”i kurun."
 
-#: kateprojectinfoviewindex.cpp:207
+#: kateprojectinfoviewindex.cpp:211
 #, kde-format
 msgid "Indexing is not enabled"
 msgstr "İndeksleme etkinleştirilmemiş"
@@ -1122,133 +1122,133 @@ msgstr ""
 msgid "File path relative to the project directory"
 msgstr "Proje dizinine göreceli olan dosya yolu"
 
-#: kateprojectpluginview.cpp:67
+#: kateprojectpluginview.cpp:69
 #, kde-format
 msgid "Project Manager"
 msgstr "Proje Yöneticisi"
 
-#: kateprojectpluginview.cpp:88
+#: kateprojectpluginview.cpp:90
 #, kde-format
 msgid "Current Project"
 msgstr "Geçerli Proje"
 
-#: kateprojectpluginview.cpp:90
+#: kateprojectpluginview.cpp:92
 #, kde-format
 msgid "Open projects list"
 msgstr "Projeler listesini aç"
 
-#: kateprojectpluginview.cpp:98
+#: kateprojectpluginview.cpp:100
 #, kde-format
 msgid "Reload project"
 msgstr "Projeyi yeniden yükle"
 
-#: kateprojectpluginview.cpp:101
+#: kateprojectpluginview.cpp:103
 #, kde-format
 msgid "Close project"
 msgstr "Projeyi kapat"
 
-#: kateprojectpluginview.cpp:177
+#: kateprojectpluginview.cpp:179
 #, kde-format
 msgid "Open &Folder..."
 msgstr "&Klasör Aç…"
 
-#: kateprojectpluginview.cpp:183
+#: kateprojectpluginview.cpp:185
 #, kde-format
 msgid "Project TODOs"
 msgstr "Proje Yapılacakları"
 
-#: kateprojectpluginview.cpp:188
+#: kateprojectpluginview.cpp:190
 #, kde-format
 msgid "Activate Previous Project"
 msgstr "Önceki Projeyi Etkinleştir"
 
-#: kateprojectpluginview.cpp:194
+#: kateprojectpluginview.cpp:196
 #, kde-format
 msgid "Activate Next Project"
 msgstr "Sonraki Projeyi Etkinleştir"
 
-#: kateprojectpluginview.cpp:200
+#: kateprojectpluginview.cpp:202
 #, kde-format
 msgid "Lookup"
 msgstr "Ara"
 
-#: kateprojectpluginview.cpp:205
+#: kateprojectpluginview.cpp:207
 #, kde-format
 msgid "Close Project"
 msgstr "Projeyi Kapat"
 
-#: kateprojectpluginview.cpp:210
+#: kateprojectpluginview.cpp:212
 #, kde-format
 msgid "Close All Projects"
 msgstr "Tüm Projeleri Kapat"
 
-#: kateprojectpluginview.cpp:215
+#: kateprojectpluginview.cpp:217
 #, kde-format
 msgid "Close Orphaned Projects"
 msgstr "Yetim Projeleri Kapat"
 
-#: kateprojectpluginview.cpp:220
+#: kateprojectpluginview.cpp:222
 #, kde-format
 msgid "Reload Project"
 msgstr "Projeyi Yeniden Yükle"
 
-#: kateprojectpluginview.cpp:225
+#: kateprojectpluginview.cpp:227
 #, kde-format
 msgid "Reload All Projects"
 msgstr "Tüm Projeleri Yeniden Yükle"
 
-#: kateprojectpluginview.cpp:236
+#: kateprojectpluginview.cpp:238
 #, kde-format
 msgid "Checkout Git Branch"
 msgstr "Git Dalını Çıkış Yap"
 
-#: kateprojectpluginview.cpp:242 kateprojectpluginview.cpp:898
+#: kateprojectpluginview.cpp:244 kateprojectpluginview.cpp:900
 #, kde-format
 msgid "Lookup: %1"
 msgstr "Ara: %1"
 
-#: kateprojectpluginview.cpp:243 kateprojectpluginview.cpp:899
+#: kateprojectpluginview.cpp:245 kateprojectpluginview.cpp:901
 #, kde-format
 msgid "Goto: %1"
 msgstr "Git: %1"
 
-#: kateprojectpluginview.cpp:245 kateprojecttreeviewcontextmenu.cpp:330
+#: kateprojectpluginview.cpp:247 kateprojecttreeviewcontextmenu.cpp:330
 #, kde-format
 msgid "Git Hosting"
 msgstr "Git Barındırma"
 
-#: kateprojectpluginview.cpp:249 kateprojectpluginview.cpp:913
-#: kateprojectpluginview.cpp:943
+#: kateprojectpluginview.cpp:251 kateprojectpluginview.cpp:915
+#: kateprojectpluginview.cpp:945
 #, kde-format
 msgid "Open on Git Hosting Service"
 msgstr "Git Barındırma Hizmetinde Aç"
 
-#: kateprojectpluginview.cpp:250 kateprojectpluginview.cpp:909
+#: kateprojectpluginview.cpp:252 kateprojectpluginview.cpp:911
 #, kde-format
 msgid "Copy Git Hosting Link"
 msgstr "Git Barındırma Bağlantısını Kopyala"
 
-#: kateprojectpluginview.cpp:337
+#: kateprojectpluginview.cpp:339
 #, kde-format
 msgid "Projects Index"
 msgstr "Projeler İndeksi"
 
-#: kateprojectpluginview.cpp:908 kateprojecttreeviewcontextmenu.cpp:204
+#: kateprojectpluginview.cpp:910 kateprojecttreeviewcontextmenu.cpp:204
 #, kde-format
 msgid "Detecting Git hosting service…"
 msgstr "Git barındırma hizmeti algılanıyor…"
 
-#: kateprojectpluginview.cpp:940 kateprojecttreeviewcontextmenu.cpp:217
+#: kateprojectpluginview.cpp:942 kateprojecttreeviewcontextmenu.cpp:217
 #, kde-format
 msgid "Open on %1"
 msgstr "%1 Üzerinde Aç"
 
-#: kateprojectpluginview.cpp:941 kateprojecttreeviewcontextmenu.cpp:220
+#: kateprojectpluginview.cpp:943 kateprojecttreeviewcontextmenu.cpp:220
 #, kde-format
 msgid "Copy %1 Link"
 msgstr "%1 Bağlantısını Kopyala"
 
-#: kateprojectpluginview.cpp:1006
+#: kateprojectpluginview.cpp:1008
 #, kde-format
 msgid "Choose a directory"
 msgstr "Bir dizin seç"
@@ -1456,17 +1456,17 @@ msgstr "Zula gösterme başarısız. Hata: "
 msgid "Diff - stash"
 msgstr "Diff — Zulala"
 
-#: tools/clazy.h:25
+#: tools/clazy.h:26
 #, kde-format
 msgid "Clazy (Qt/C++)"
 msgstr "Clazy (Qt/C++)"
 
-#: tools/clazy.h:30
+#: tools/clazy.h:31
 #, kde-format
 msgid "Clazy is a static analysis tool for Qt/C++ code"
 msgstr "Clazy, Qt/C++ kodu için bir durağan çözümleme aracıdır"
 
-#: tools/clazy.h:71
+#: tools/clazy.h:72
 #, kde-format
 msgid "Please install 'clazy'"
 msgstr "Lütfen “clazy”i kurun"
@@ -1481,17 +1481,17 @@ msgstr "Clazy — Geçerli Dosya"
 msgid "clang-tidy is a clang-based C++ “linter” tool"
 msgstr "clang-tidy, clang tabanlı bir C++ “linter” aracıdır"
 
-#: tools/clippy.h:27
+#: tools/clippy.h:28
 #, kde-format
 msgid "Clippy (Rust)"
 msgstr "Clippy (Rust)"
 
-#: tools/clippy.h:32
+#: tools/clippy.h:33
 #, kde-format
 msgid "Clippy is a static analysis tool for Rust code"
 msgstr "Clippy, Rust kodu için bir durağan çözümleme aracıdır"
 
-#: tools/clippy.h:95
+#: tools/clippy.h:96
 #, kde-format
 msgid "Please install 'cargo'"
 msgstr "Lütfen “cargo”yu kurun"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kateproject\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:09+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2026-12-17 10:00+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -89,8 +89,8 @@ msgstr[3] "למחוק את הענפים הנבחרים?"
 msgid "Select Branch..."
 msgstr "בחירת ענף…"
 
-#: branchesdialog.cpp:108 gitwidget.cpp:551 kateprojectconfigpage.cpp:32
-#: kateprojectpluginview.cpp:78
+#: branchesdialog.cpp:108 gitwidget.cpp:552 kateprojectconfigpage.cpp:32
+#: kateprojectpluginview.cpp:80
 #, kde-format
 msgid "Git"
 msgstr "Git"
@@ -242,42 +242,42 @@ msgstr "המיפוי השתנה, תוצאת הזיהוי נפסחה."
 msgid "Service could not be detected; select it manually."
 msgstr "לא ניתן לזהות את השירות, נא לבחור אותו ידנית."
 
-#: git/gitstatus.cpp:159
+#: git/gitstatus.cpp:163
 #, kde-format
 msgid " ‣ Modified"
 msgstr " 🞀 נערך"
 
-#: git/gitstatus.cpp:161
+#: git/gitstatus.cpp:165
 #, kde-format
 msgid " ‣ Untracked"
 msgstr " 🞀 לא במעקב"
 
-#: git/gitstatus.cpp:163
+#: git/gitstatus.cpp:167
 #, kde-format
 msgid " ‣ Renamed"
 msgstr " 🞀 שם שונה"
 
-#: git/gitstatus.cpp:166
+#: git/gitstatus.cpp:170
 #, kde-format
 msgid " ‣ Deleted"
 msgstr " 🞀 נמחק"
 
-#: git/gitstatus.cpp:169
+#: git/gitstatus.cpp:173
 #, kde-format
 msgid " ‣ Added"
 msgstr " 🞀 נוסף"
 
-#: git/gitstatus.cpp:171
+#: git/gitstatus.cpp:175
 #, kde-format
 msgid " ‣ Copied"
 msgstr " 🞀הועתק"
 
-#: git/gitstatus.cpp:173
+#: git/gitstatus.cpp:177
 #, kde-format
 msgid " ‣ Ignored"
 msgstr " 🞀 נפסח"
 
-#: git/gitstatus.cpp:181
+#: git/gitstatus.cpp:185
 #, kde-format
 msgid " ‣ Conflicted"
 msgstr " 🞀 נסתר"
@@ -287,8 +287,8 @@ msgstr " 🞀 נסתר"
 msgid "Commit Changes"
 msgstr "הגשת השינויים"
 
-#: gitcommitdialog.cpp:74 gitcommitdialog.cpp:120 gitwidget.cpp:265
-#: gitwidget.cpp:1097
+#: gitcommitdialog.cpp:74 gitcommitdialog.cpp:120 gitwidget.cpp:266
+#: gitwidget.cpp:1098
 #, kde-format
 msgid "Commit"
 msgstr "הגשה"
@@ -318,7 +318,7 @@ msgstr "אישור סופי"
 msgid "Amend"
 msgstr "שילוב"
 
-#: gitcommitdialog.cpp:113 gitwidget.cpp:1050
+#: gitcommitdialog.cpp:113 gitwidget.cpp:1051
 #, kde-format
 msgid "Amend Last Commit"
 msgstr "שילוב הקיבוע האחרון"
@@ -360,323 +360,323 @@ msgstr "סתירה"
 msgid "Modified"
 msgstr "נערכו"
 
-#: gitwidget.cpp:273
+#: gitwidget.cpp:274
 #, kde-format
 msgid "Git Push"
 msgstr "דחיפה ב־Git"
 
-#: gitwidget.cpp:286
+#: gitwidget.cpp:287
 #, kde-format
 msgid "Git Pull"
 msgstr "משיכה ב־Git"
 
-#: gitwidget.cpp:299
+#: gitwidget.cpp:300
 #, kde-format
 msgid "Cancel Operation"
 msgstr "ביטול פעולה"
 
-#: gitwidget.cpp:307
+#: gitwidget.cpp:308
 #, kde-format
 msgid " canceled."
 msgstr " בוטל."
 
-#: gitwidget.cpp:315
+#: gitwidget.cpp:316
 #, kde-format
 msgid "Refresh git status"
 msgstr "ריענון מצב ה־git"
 
-#: gitwidget.cpp:337 kateprojectview.cpp:61
+#: gitwidget.cpp:338 kateprojectview.cpp:61
 #, kde-format
 msgid "Filter…"
 msgstr "סינון…"
 
-#: gitwidget.cpp:428
+#: gitwidget.cpp:429
 #, kde-format
 msgid "Failed to find .git directory for '%1', things may not work correctly"
 msgstr "לא ניתן למצוא תיקיית ‎.git עבור ‚%1’, ייתכן שדברים לא יעבדו כראוי"
 
-#: gitwidget.cpp:648
+#: gitwidget.cpp:649
 #, kde-format
 msgid " error: %1"
 msgstr " שגיאה: %1"
 
-#: gitwidget.cpp:654
+#: gitwidget.cpp:655
 #, kde-format
 msgid "\"%1\" executed successfully: %2"
 msgstr "„%1” הופעל בהצלחה: %2"
 
-#: gitwidget.cpp:674
+#: gitwidget.cpp:675
 #, kde-format
 msgid "Failed to stage file. Error:"
 msgstr "העלאת קובץ לבימוי נכשלה. שגיאה:"
 
-#: gitwidget.cpp:687
+#: gitwidget.cpp:688
 #, kde-format
 msgid "Failed to unstage file. Error:"
 msgstr "הורדת קובץ מבימוי נכשלה. שגיאה:"
 
-#: gitwidget.cpp:698
+#: gitwidget.cpp:699
 #, kde-format
 msgid "Failed to discard changes. Error:"
 msgstr "התעלמות מהשינויים נכשלה. שגיאה:"
 
-#: gitwidget.cpp:709
+#: gitwidget.cpp:710
 #, kde-format
 msgid "Failed to remove. Error:"
 msgstr "הסרה נכשלה. שגיאה:"
 
-#: gitwidget.cpp:724
+#: gitwidget.cpp:725
 #, kde-format
 msgid "Failed to open file at HEAD: %1"
 msgstr "פתיחת קובץ ב־HEAD נכשלה: %1"
 
-#: gitwidget.cpp:757
+#: gitwidget.cpp:758
 #, kde-format
 msgid "Failed to get Diff of file: %1"
 msgstr "משיכת הבדלים לקובץ נכשלה: %1"
 
-#: gitwidget.cpp:827
+#: gitwidget.cpp:828
 #, kde-format
 msgid "Failed to commit: %1"
 msgstr "קיבוע נכשל: %1"
 
-#: gitwidget.cpp:831
+#: gitwidget.cpp:832
 #, kde-format
 msgid "Changes committed successfully."
 msgstr "השינויים קובעו בהצלחה."
 
-#: gitwidget.cpp:841
+#: gitwidget.cpp:842
 #, kde-format
 msgid "Nothing to commit. Please stage your changes first."
 msgstr "אין מה לקבע. נא לשים את השינויים שלך בבימוי קודם."
 
-#: gitwidget.cpp:855
+#: gitwidget.cpp:856
 #, kde-format
 msgid "Commit message cannot be empty."
 msgstr "הודעת ההגשה לא יכולה להישאר ריקה."
 
-#: gitwidget.cpp:986
+#: gitwidget.cpp:987
 #, kde-format
 msgid "No diff for %1...%2"
 msgstr "לא תועדו הבדלים בפער %1…%2"
 
-#: gitwidget.cpp:992
+#: gitwidget.cpp:993
 #, kde-format
 msgid "Failed to compare %1...%2"
 msgstr "ההשוואה %1…%2 נכשלה"
 
-#: gitwidget.cpp:1007
+#: gitwidget.cpp:1008
 #, kde-format
 msgid "Failed to get numstat when diffing %1...%2"
 msgstr "קבלת numstat נכשלה בעת בחינת ההבדלים %1…%2"
 
-#: gitwidget.cpp:1042
+#: gitwidget.cpp:1043
 #, kde-format
 msgid "Refresh"
 msgstr "ריענון"
 
-#: gitwidget.cpp:1059
+#: gitwidget.cpp:1060
 #, kde-format
 msgid "Checkout Branch"
 msgstr "משיכת ענף"
 
-#: gitwidget.cpp:1071
+#: gitwidget.cpp:1072
 #, kde-format
 msgid "Delete Branch"
 msgstr "מחיקת ענף"
 
-#: gitwidget.cpp:1085
+#: gitwidget.cpp:1086
 #, kde-format
 msgid "Compare Branch with..."
 msgstr "השוואת ענף מול…"
 
-#: gitwidget.cpp:1091
+#: gitwidget.cpp:1092
 #, kde-format
 msgid "Show Commit"
 msgstr "הצגת הגשה"
 
-#: gitwidget.cpp:1109
+#: gitwidget.cpp:1110
 #, kde-format
 msgid "Show Last Commit"
 msgstr "הצגת ההגשה האחרונה"
 
-#: gitwidget.cpp:1127
+#: gitwidget.cpp:1128
 #, kde-format
 msgid "Open Commit..."
 msgstr "פתיחת הגשה…"
 
-#: gitwidget.cpp:1130 gitwidget.cpp:1164
+#: gitwidget.cpp:1131 gitwidget.cpp:1165
 #, kde-format
 msgid "Stash"
 msgstr "הטמנה"
 
-#: gitwidget.cpp:1134
+#: gitwidget.cpp:1135
 #, kde-format
 msgid "Show history"
 msgstr "הצגת היסטוריה"
 
-#: gitwidget.cpp:1168
+#: gitwidget.cpp:1169
 #, kde-format
 msgid "Pop Last Stash"
 msgstr "שליפת ההטמנה האחרונה"
 
-#: gitwidget.cpp:1172
+#: gitwidget.cpp:1173
 #, kde-format
 msgid "Pop Stash"
 msgstr "שליפת ההטמנה (Pop Stash)"
 
-#: gitwidget.cpp:1176
+#: gitwidget.cpp:1177
 #, kde-format
 msgid "Apply Last Stash"
 msgstr "החלת ההטמנה (Stash) האחרונה"
 
-#: gitwidget.cpp:1178
+#: gitwidget.cpp:1179
 #, kde-format
 msgid "Stash (Keep Staged)"
 msgstr "הטמנה (להשאיר בבימוי)"
 
-#: gitwidget.cpp:1182
+#: gitwidget.cpp:1183
 #, kde-format
 msgid "Stash (Include Untracked)"
 msgstr "הטמנה (כולל לא במעקב)"
 
-#: gitwidget.cpp:1186
+#: gitwidget.cpp:1187
 #, kde-format
 msgid "Apply Stash"
 msgstr "החלת הטמנה"
 
-#: gitwidget.cpp:1187
+#: gitwidget.cpp:1188
 #, kde-format
 msgid "Drop Stash"
 msgstr "השמטת הטמנה"
 
-#: gitwidget.cpp:1191
+#: gitwidget.cpp:1192
 #, kde-format
 msgid "Show Stash"
 msgstr "הצגת הטמנה"
 
-#: gitwidget.cpp:1195
+#: gitwidget.cpp:1196
 #, kde-format
 msgid "Show Stash Diff"
 msgstr "הצגת הבדלי הטמנה"
 
-#: gitwidget.cpp:1233
+#: gitwidget.cpp:1234
 #, kde-format
 msgid "Stage All"
 msgstr "הטמנה של הכול"
 
-#: gitwidget.cpp:1235
+#: gitwidget.cpp:1236
 #, kde-format
 msgid "Remove All"
 msgstr "הסרה של הכול"
 
-#: gitwidget.cpp:1235
+#: gitwidget.cpp:1236
 #, kde-format
 msgid "Discard All"
 msgstr "התעלמות מהכול"
 
-#: gitwidget.cpp:1238
+#: gitwidget.cpp:1239
 #, kde-format
 msgid "Open .gitignore"
 msgstr "פתיחת ‎.gitignore"
 
-#: gitwidget.cpp:1239 gitwidget.cpp:1288 gitwidget.cpp:1339
+#: gitwidget.cpp:1240 gitwidget.cpp:1289 gitwidget.cpp:1340
 #: kateprojectconfigpage.cpp:137 kateprojectconfigpage.cpp:149
 #, kde-format
 msgid "Show Diff"
 msgstr "הצגת הבדל"
 
-#: gitwidget.cpp:1256
+#: gitwidget.cpp:1257
 #, kde-format
 msgid "Are you sure you want to discard all changes?"
 msgstr "להתעלם מכל השינויים?"
 
-#: gitwidget.cpp:1261
+#: gitwidget.cpp:1262
 #, kde-format
 msgid "Are you sure you want to remove these files?"
 msgstr "להסיר את הקבצים האלה?"
 
-#: gitwidget.cpp:1279
+#: gitwidget.cpp:1280
 #, kde-format
 msgid "Open File"
 msgstr "פתיחת קובץ"
 
-#: gitwidget.cpp:1280
+#: gitwidget.cpp:1281
 #, kde-format
 msgid "Unstage File"
 msgstr "הורדת קובץ מבימוי"
 
-#: gitwidget.cpp:1280
+#: gitwidget.cpp:1281
 #, kde-format
 msgid "Stage File"
 msgstr "העלאת קובץ לבימוי"
 
-#: gitwidget.cpp:1281
+#: gitwidget.cpp:1282
 #, kde-format
 msgid "Remove"
 msgstr "הסרה"
 
-#: gitwidget.cpp:1281
+#: gitwidget.cpp:1282
 #, kde-format
 msgid "Discard"
 msgstr "התעלמות"
 
-#: gitwidget.cpp:1289
+#: gitwidget.cpp:1290
 #, kde-format
 msgid "Show in External Git Diff Tool"
 msgstr "הצגה בכלי הבדלי Git חיצוני"
 
-#: gitwidget.cpp:1290
+#: gitwidget.cpp:1291
 #, kde-format
 msgid "Open at HEAD"
 msgstr "פתיחה ב־HEAD"
 
-#: gitwidget.cpp:1294
+#: gitwidget.cpp:1295
 #, kde-format
 msgid "Show History"
 msgstr "הצגת היסטוריה"
 
-#: gitwidget.cpp:1310
+#: gitwidget.cpp:1311
 #, kde-format
 msgid "Are you sure you want to discard the changes in this file?"
 msgstr "להתעלם מהשינויים בקובץ הזה?"
 
-#: gitwidget.cpp:1321
+#: gitwidget.cpp:1322
 #, kde-format
 msgid "Are you sure you want to remove this file?"
 msgstr "להסיר את הקובץ הזה?"
 
-#: gitwidget.cpp:1338
+#: gitwidget.cpp:1339
 #, kde-format
 msgid "Unstage All"
 msgstr "הורדת הכול מבימוי"
 
-#: gitwidget.cpp:1405
+#: gitwidget.cpp:1406
 #, kde-format
 msgid "Unstage Selected Files"
 msgstr "הורדת הנבחרים מבימוי"
 
-#: gitwidget.cpp:1405
+#: gitwidget.cpp:1406
 #, kde-format
 msgid "Stage Selected Files"
 msgstr "העלאת הקבצים הנבחרים לבימוי"
 
-#: gitwidget.cpp:1406
+#: gitwidget.cpp:1407
 #, kde-format
 msgid "Discard Selected Files"
 msgstr "התעלמות מהקבצים נבחרים"
 
-#: gitwidget.cpp:1410
+#: gitwidget.cpp:1411
 #, kde-format
 msgid "Remove Selected Files"
 msgstr "הסרת הקבצים הנבחרים"
 
-#: gitwidget.cpp:1423
+#: gitwidget.cpp:1424
 #, kde-format
 msgid "Are you sure you want to discard the changes?"
 msgstr "להתעלם מהשינויים?"
 
-#: gitwidget.cpp:1428
+#: gitwidget.cpp:1429
 #, kde-format
 msgid "Are you sure you want to remove these untracked changes?"
 msgstr "להסיר את השינויים הלא מתועדים האלה?"
@@ -716,8 +716,8 @@ msgstr "שינוי שם הקובץ ‚%1’ ל־‚%2’: %3"
 msgid "Malformed JSON file '%1': %2"
 msgstr "קובץ ה־JSON‏ ‚%1’ פגום: %2"
 
-#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:83
-#: kateprojectpluginview.cpp:239 kateprojectviewtree.cpp:384
+#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:85
+#: kateprojectpluginview.cpp:241 kateprojectviewtree.cpp:384
 #: kateprojectviewtree.cpp:395 kateprojectviewtree.cpp:425
 #: kateprojectviewtree.cpp:432
 #, kde-format
@@ -729,7 +729,7 @@ msgstr "מיזם"
 msgid "<untracked>"
 msgstr "<לא במעקב>"
 
-#: kateprojectcompletion.cpp:46
+#: kateprojectcompletion.cpp:48
 #, kde-format
 msgid "Project Completion"
 msgstr "השלמת מיזם"
@@ -849,7 +849,7 @@ msgstr "מפתח מיזמים"
 msgid "Project ctags index settings"
 msgstr "הגדרות מפתח ctags של מיזם"
 
-#: kateprojectconfigpage.cpp:93 kateprojectinfoviewindex.cpp:208
+#: kateprojectconfigpage.cpp:93 kateprojectinfoviewindex.cpp:212
 #, kde-format
 msgid "Enable indexing"
 msgstr "הפעלת סידור במפתח"
@@ -943,7 +943,7 @@ msgctxt "Groupbox title"
 msgid "Git Hosting"
 msgstr "אירוח Git"
 
-#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:77
+#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:79
 #: kateprojecttreeviewcontextmenu.cpp:315
 #, kde-format
 msgid "Projects"
@@ -1048,37 +1048,37 @@ msgstr[3] "[%1]ניתוח של %2 קבצים הסתיים."
 msgid "Analysis failed with exit code %1, Error: %2"
 msgstr "האבחון נכשל עם קוד היציאה %1, שגיאה: %2"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "Name"
 msgstr "שם"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "Kind"
 msgstr "סוג"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "File"
 msgstr "קובץ"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "Line"
 msgstr "שורה"
 
-#: kateprojectinfoviewindex.cpp:37
+#: kateprojectinfoviewindex.cpp:41
 #, kde-format
 msgid "Search"
 msgstr "חיפוש"
 
-#: kateprojectinfoviewindex.cpp:197
+#: kateprojectinfoviewindex.cpp:201
 #, kde-format
 msgid "The index could not be created. Please install 'ctags'."
 msgstr "אין אפשרות ליצור את המפתח. נא להתקין את ‚ctags’."
 
-#: kateprojectinfoviewindex.cpp:207
+#: kateprojectinfoviewindex.cpp:211
 #, kde-format
 msgid "Indexing is not enabled"
 msgstr "רישום במפתח לא פעיל"
@@ -1112,133 +1112,133 @@ msgstr ""
 msgid "File path relative to the project directory"
 msgstr "נתיב הקובץ ביחס לתיקיית המיזם"
 
-#: kateprojectpluginview.cpp:67
+#: kateprojectpluginview.cpp:69
 #, kde-format
 msgid "Project Manager"
 msgstr "הנהלת המיזם"
 
-#: kateprojectpluginview.cpp:88
+#: kateprojectpluginview.cpp:90
 #, kde-format
 msgid "Current Project"
 msgstr "המיזם הנוכחי"
 
-#: kateprojectpluginview.cpp:90
+#: kateprojectpluginview.cpp:92
 #, kde-format
 msgid "Open projects list"
 msgstr "פתיחת רשימת מיזמים"
 
-#: kateprojectpluginview.cpp:98
+#: kateprojectpluginview.cpp:100
 #, kde-format
 msgid "Reload project"
 msgstr "ריענון המיזם"
 
-#: kateprojectpluginview.cpp:101
+#: kateprojectpluginview.cpp:103
 #, kde-format
 msgid "Close project"
 msgstr "סגירת המיזם"
 
-#: kateprojectpluginview.cpp:177
+#: kateprojectpluginview.cpp:179
 #, kde-format
 msgid "Open &Folder..."
 msgstr "&פתיחת תיקייה…"
 
-#: kateprojectpluginview.cpp:183
+#: kateprojectpluginview.cpp:185
 #, kde-format
 msgid "Project TODOs"
 msgstr "המטלות של המיזם"
 
-#: kateprojectpluginview.cpp:188
+#: kateprojectpluginview.cpp:190
 #, kde-format
 msgid "Activate Previous Project"
 msgstr "הפעלת המיזם הקודם"
 
-#: kateprojectpluginview.cpp:194
+#: kateprojectpluginview.cpp:196
 #, kde-format
 msgid "Activate Next Project"
 msgstr "הפעלת המיזם הבא"
 
-#: kateprojectpluginview.cpp:200
+#: kateprojectpluginview.cpp:202
 #, kde-format
 msgid "Lookup"
 msgstr "איתור"
 
-#: kateprojectpluginview.cpp:205
+#: kateprojectpluginview.cpp:207
 #, kde-format
 msgid "Close Project"
 msgstr "סגירת המיזם"
 
-#: kateprojectpluginview.cpp:210
+#: kateprojectpluginview.cpp:212
 #, kde-format
 msgid "Close All Projects"
 msgstr "סגירת כל המיזמים"
 
-#: kateprojectpluginview.cpp:215
+#: kateprojectpluginview.cpp:217
 #, kde-format
 msgid "Close Orphaned Projects"
 msgstr "סגירת מיזמים יתומים"
 
-#: kateprojectpluginview.cpp:220
+#: kateprojectpluginview.cpp:222
 #, kde-format
 msgid "Reload Project"
 msgstr "ריענון מיזם"
 
-#: kateprojectpluginview.cpp:225
+#: kateprojectpluginview.cpp:227
 #, kde-format
 msgid "Reload All Projects"
 msgstr "ריענון כל המיזמים"
 
-#: kateprojectpluginview.cpp:236
+#: kateprojectpluginview.cpp:238
 #, kde-format
 msgid "Checkout Git Branch"
 msgstr "משיכת ענף Git"
 
-#: kateprojectpluginview.cpp:242 kateprojectpluginview.cpp:898
+#: kateprojectpluginview.cpp:244 kateprojectpluginview.cpp:900
 #, kde-format
 msgid "Lookup: %1"
 msgstr "איתור: %1"
 
-#: kateprojectpluginview.cpp:243 kateprojectpluginview.cpp:899
+#: kateprojectpluginview.cpp:245 kateprojectpluginview.cpp:901
 #, kde-format
 msgid "Goto: %1"
 msgstr "מעבר אל: %1"
 
-#: kateprojectpluginview.cpp:245 kateprojecttreeviewcontextmenu.cpp:330
+#: kateprojectpluginview.cpp:247 kateprojecttreeviewcontextmenu.cpp:330
 #, kde-format
 msgid "Git Hosting"
 msgstr "אירוח Git"
 
-#: kateprojectpluginview.cpp:249 kateprojectpluginview.cpp:913
-#: kateprojectpluginview.cpp:943
+#: kateprojectpluginview.cpp:251 kateprojectpluginview.cpp:915
+#: kateprojectpluginview.cpp:945
 #, kde-format
 msgid "Open on Git Hosting Service"
 msgstr "פתיחה בשירות אירוח Git"
 
-#: kateprojectpluginview.cpp:250 kateprojectpluginview.cpp:909
+#: kateprojectpluginview.cpp:252 kateprojectpluginview.cpp:911
 #, kde-format
 msgid "Copy Git Hosting Link"
 msgstr "העתקת קישור אירוח Git"
 
-#: kateprojectpluginview.cpp:337
+#: kateprojectpluginview.cpp:339
 #, kde-format
 msgid "Projects Index"
 msgstr "מפתח מיזמים"
 
-#: kateprojectpluginview.cpp:908 kateprojecttreeviewcontextmenu.cpp:204
+#: kateprojectpluginview.cpp:910 kateprojecttreeviewcontextmenu.cpp:204
 #, kde-format
 msgid "Detecting Git hosting service…"
 msgstr "שירות אירוח ה־Git מזוהה…"
 
-#: kateprojectpluginview.cpp:940 kateprojecttreeviewcontextmenu.cpp:217
+#: kateprojectpluginview.cpp:942 kateprojecttreeviewcontextmenu.cpp:217
 #, kde-format
 msgid "Open on %1"
 msgstr "פתיחה ב־%1"
 
-#: kateprojectpluginview.cpp:941 kateprojecttreeviewcontextmenu.cpp:220
+#: kateprojectpluginview.cpp:943 kateprojecttreeviewcontextmenu.cpp:220
 #, kde-format
 msgid "Copy %1 Link"
 msgstr "העתקת קישור %1"
 
-#: kateprojectpluginview.cpp:1006
+#: kateprojectpluginview.cpp:1008
 #, kde-format
 msgid "Choose a directory"
 msgstr "בחירת תיקייה"
@@ -1445,17 +1445,17 @@ msgstr "הצגת ההטמנה (stash) נכשלה. שגיאה: "
 msgid "Diff - stash"
 msgstr "הבדל - הטמנה"
 
-#: tools/clazy.h:25
+#: tools/clazy.h:26
 #, kde-format
 msgid "Clazy (Qt/C++)"
 msgstr "Clazy (Qt/C++)"
 
-#: tools/clazy.h:30
+#: tools/clazy.h:31
 #, kde-format
 msgid "Clazy is a static analysis tool for Qt/C++ code"
 msgstr "Clazy הוא כלי לניתוח קוד סטטי בשפות Qt/C++‏"
 
-#: tools/clazy.h:71
+#: tools/clazy.h:72
 #, kde-format
 msgid "Please install 'clazy'"
 msgstr "נא להתקין את ‚clazy’"
@@ -1470,17 +1470,17 @@ msgstr "Clazy - הקובץ הנוכחי"
 msgid "clang-tidy is a clang-based C++ “linter” tool"
 msgstr "clang-tidy הוא כלי לינט (סימון תחביר ושגיאות) מבוסס clang לשפת C++‎"
 
-#: tools/clippy.h:27
+#: tools/clippy.h:28
 #, kde-format
 msgid "Clippy (Rust)"
 msgstr "Clippy (Rust)"
 
-#: tools/clippy.h:32
+#: tools/clippy.h:33
 #, kde-format
 msgid "Clippy is a static analysis tool for Rust code"
 msgstr "Clippy הוא כלי לניתוח קוד סטטי בשפת Rust"
 
-#: tools/clippy.h:95
+#: tools/clippy.h:96
 #, kde-format
 msgid "Please install 'cargo'"
 msgstr "נא להתקין את ‚cargo’"

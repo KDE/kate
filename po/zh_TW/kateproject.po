@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:09+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2026-12-08 23:08+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -86,8 +86,8 @@ msgstr[0] "您確定要刪除選取的分支嗎？"
 msgid "Select Branch..."
 msgstr "選取分支..."
 
-#: branchesdialog.cpp:108 gitwidget.cpp:551 kateprojectconfigpage.cpp:32
-#: kateprojectpluginview.cpp:78
+#: branchesdialog.cpp:108 gitwidget.cpp:552 kateprojectconfigpage.cpp:32
+#: kateprojectpluginview.cpp:80
 #, kde-format
 msgid "Git"
 msgstr "Git"
@@ -239,42 +239,42 @@ msgstr "對應已變更；偵測結果已忽略。"
 msgid "Service could not be detected; select it manually."
 msgstr "無法偵測到服務；請手動選取。"
 
-#: git/gitstatus.cpp:159
+#: git/gitstatus.cpp:163
 #, kde-format
 msgid " ‣ Modified"
 msgstr " ‣ 已修改"
 
-#: git/gitstatus.cpp:161
+#: git/gitstatus.cpp:165
 #, kde-format
 msgid " ‣ Untracked"
 msgstr " ‣ 未追蹤"
 
-#: git/gitstatus.cpp:163
+#: git/gitstatus.cpp:167
 #, kde-format
 msgid " ‣ Renamed"
 msgstr " ‣ 已重新命名"
 
-#: git/gitstatus.cpp:166
+#: git/gitstatus.cpp:170
 #, kde-format
 msgid " ‣ Deleted"
 msgstr " ‣ 已刪除"
 
-#: git/gitstatus.cpp:169
+#: git/gitstatus.cpp:173
 #, kde-format
 msgid " ‣ Added"
 msgstr " ‣ 已加入"
 
-#: git/gitstatus.cpp:171
+#: git/gitstatus.cpp:175
 #, kde-format
 msgid " ‣ Copied"
 msgstr " ‣ 已複製"
 
-#: git/gitstatus.cpp:173
+#: git/gitstatus.cpp:177
 #, kde-format
 msgid " ‣ Ignored"
 msgstr " ‣ 已忽略"
 
-#: git/gitstatus.cpp:181
+#: git/gitstatus.cpp:185
 #, kde-format
 msgid " ‣ Conflicted"
 msgstr " ‣ 有衝突"
@@ -284,8 +284,8 @@ msgstr " ‣ 有衝突"
 msgid "Commit Changes"
 msgstr "提交變更"
 
-#: gitcommitdialog.cpp:74 gitcommitdialog.cpp:120 gitwidget.cpp:265
-#: gitwidget.cpp:1097
+#: gitcommitdialog.cpp:74 gitcommitdialog.cpp:120 gitwidget.cpp:266
+#: gitwidget.cpp:1098
 #, kde-format
 msgid "Commit"
 msgstr "提交"
@@ -315,7 +315,7 @@ msgstr "簽署 (Sign off)"
 msgid "Amend"
 msgstr "編輯 (amend)"
 
-#: gitcommitdialog.cpp:113 gitwidget.cpp:1050
+#: gitcommitdialog.cpp:113 gitwidget.cpp:1051
 #, kde-format
 msgid "Amend Last Commit"
 msgstr "編輯 (amend) 上一個提交"
@@ -357,323 +357,323 @@ msgstr "衝突"
 msgid "Modified"
 msgstr "已修改"
 
-#: gitwidget.cpp:273
+#: gitwidget.cpp:274
 #, kde-format
 msgid "Git Push"
 msgstr "Git 推送"
 
-#: gitwidget.cpp:286
+#: gitwidget.cpp:287
 #, kde-format
 msgid "Git Pull"
 msgstr "Git 拉取"
 
-#: gitwidget.cpp:299
+#: gitwidget.cpp:300
 #, kde-format
 msgid "Cancel Operation"
 msgstr "取消動作"
 
-#: gitwidget.cpp:307
+#: gitwidget.cpp:308
 #, kde-format
 msgid " canceled."
 msgstr " 已取消。"
 
-#: gitwidget.cpp:315
+#: gitwidget.cpp:316
 #, kde-format
 msgid "Refresh git status"
 msgstr "重新整理 git 狀態"
 
-#: gitwidget.cpp:337 kateprojectview.cpp:61
+#: gitwidget.cpp:338 kateprojectview.cpp:61
 #, kde-format
 msgid "Filter…"
 msgstr "過濾…"
 
-#: gitwidget.cpp:428
+#: gitwidget.cpp:429
 #, kde-format
 msgid "Failed to find .git directory for '%1', things may not work correctly"
 msgstr "找不到 '%1' 的 .git 目錄，可能不會正常運作"
 
-#: gitwidget.cpp:648
+#: gitwidget.cpp:649
 #, kde-format
 msgid " error: %1"
 msgstr " 錯誤：%1"
 
-#: gitwidget.cpp:654
+#: gitwidget.cpp:655
 #, kde-format
 msgid "\"%1\" executed successfully: %2"
 msgstr "\"%1\" 成功執行：%2"
 
-#: gitwidget.cpp:674
+#: gitwidget.cpp:675
 #, kde-format
 msgid "Failed to stage file. Error:"
 msgstr "暫存檔案時失敗。錯誤："
 
-#: gitwidget.cpp:687
+#: gitwidget.cpp:688
 #, kde-format
 msgid "Failed to unstage file. Error:"
 msgstr "取消暫存檔案時失敗。錯誤："
 
-#: gitwidget.cpp:698
+#: gitwidget.cpp:699
 #, kde-format
 msgid "Failed to discard changes. Error:"
 msgstr "放棄變更時失敗。錯誤："
 
-#: gitwidget.cpp:709
+#: gitwidget.cpp:710
 #, kde-format
 msgid "Failed to remove. Error:"
 msgstr "移除時失敗。錯誤："
 
-#: gitwidget.cpp:724
+#: gitwidget.cpp:725
 #, kde-format
 msgid "Failed to open file at HEAD: %1"
 msgstr "開啟在 HEAD 的檔案時失敗：%1"
 
-#: gitwidget.cpp:757
+#: gitwidget.cpp:758
 #, kde-format
 msgid "Failed to get Diff of file: %1"
 msgstr "取得檔案差異時失敗：%1"
 
-#: gitwidget.cpp:827
+#: gitwidget.cpp:828
 #, kde-format
 msgid "Failed to commit: %1"
 msgstr "提交失敗：%1"
 
-#: gitwidget.cpp:831
+#: gitwidget.cpp:832
 #, kde-format
 msgid "Changes committed successfully."
 msgstr "變更已成功提交。"
 
-#: gitwidget.cpp:841
+#: gitwidget.cpp:842
 #, kde-format
 msgid "Nothing to commit. Please stage your changes first."
 msgstr "無可提交。請先將您的變更加入暫存區。"
 
-#: gitwidget.cpp:855
+#: gitwidget.cpp:856
 #, kde-format
 msgid "Commit message cannot be empty."
 msgstr "提交訊息不能是空的。"
 
-#: gitwidget.cpp:986
+#: gitwidget.cpp:987
 #, kde-format
 msgid "No diff for %1...%2"
 msgstr "%1...%2 之間沒有差異"
 
-#: gitwidget.cpp:992
+#: gitwidget.cpp:993
 #, kde-format
 msgid "Failed to compare %1...%2"
 msgstr "比對 %1...%2 差異時失敗"
 
-#: gitwidget.cpp:1007
+#: gitwidget.cpp:1008
 #, kde-format
 msgid "Failed to get numstat when diffing %1...%2"
 msgstr "比對 %1...%2 差異時無法取得 numstat"
 
-#: gitwidget.cpp:1042
+#: gitwidget.cpp:1043
 #, kde-format
 msgid "Refresh"
 msgstr "重新整理"
 
-#: gitwidget.cpp:1059
+#: gitwidget.cpp:1060
 #, kde-format
 msgid "Checkout Branch"
 msgstr "簽出分支"
 
-#: gitwidget.cpp:1071
+#: gitwidget.cpp:1072
 #, kde-format
 msgid "Delete Branch"
 msgstr "刪除分支"
 
-#: gitwidget.cpp:1085
+#: gitwidget.cpp:1086
 #, kde-format
 msgid "Compare Branch with..."
 msgstr "比對分支..."
 
-#: gitwidget.cpp:1091
+#: gitwidget.cpp:1092
 #, kde-format
 msgid "Show Commit"
 msgstr "顯示提交"
 
-#: gitwidget.cpp:1109
+#: gitwidget.cpp:1110
 #, kde-format
 msgid "Show Last Commit"
 msgstr "顯示最新提交"
 
-#: gitwidget.cpp:1127
+#: gitwidget.cpp:1128
 #, kde-format
 msgid "Open Commit..."
 msgstr "開啟提交..."
 
-#: gitwidget.cpp:1130 gitwidget.cpp:1164
+#: gitwidget.cpp:1131 gitwidget.cpp:1165
 #, kde-format
 msgid "Stash"
 msgstr "貯存"
 
-#: gitwidget.cpp:1134
+#: gitwidget.cpp:1135
 #, kde-format
 msgid "Show history"
 msgstr "顯示歷史紀錄"
 
-#: gitwidget.cpp:1168
+#: gitwidget.cpp:1169
 #, kde-format
 msgid "Pop Last Stash"
 msgstr "彈出上一個貯存"
 
-#: gitwidget.cpp:1172
+#: gitwidget.cpp:1173
 #, kde-format
 msgid "Pop Stash"
 msgstr "彈出貯存"
 
-#: gitwidget.cpp:1176
+#: gitwidget.cpp:1177
 #, kde-format
 msgid "Apply Last Stash"
 msgstr "套用上一個貯存"
 
-#: gitwidget.cpp:1178
+#: gitwidget.cpp:1179
 #, kde-format
 msgid "Stash (Keep Staged)"
 msgstr "貯存（保留暫存區）"
 
-#: gitwidget.cpp:1182
+#: gitwidget.cpp:1183
 #, kde-format
 msgid "Stash (Include Untracked)"
 msgstr "貯存（包含未追蹤）"
 
-#: gitwidget.cpp:1186
+#: gitwidget.cpp:1187
 #, kde-format
 msgid "Apply Stash"
 msgstr "套用貯存"
 
-#: gitwidget.cpp:1187
+#: gitwidget.cpp:1188
 #, kde-format
 msgid "Drop Stash"
 msgstr "捨棄貯存"
 
-#: gitwidget.cpp:1191
+#: gitwidget.cpp:1192
 #, kde-format
 msgid "Show Stash"
 msgstr "顯示貯存"
 
-#: gitwidget.cpp:1195
+#: gitwidget.cpp:1196
 #, kde-format
 msgid "Show Stash Diff"
 msgstr "顯示貯存差異"
 
-#: gitwidget.cpp:1233
+#: gitwidget.cpp:1234
 #, kde-format
 msgid "Stage All"
 msgstr "暫存全部"
 
-#: gitwidget.cpp:1235
+#: gitwidget.cpp:1236
 #, kde-format
 msgid "Remove All"
 msgstr "全部移除"
 
-#: gitwidget.cpp:1235
+#: gitwidget.cpp:1236
 #, kde-format
 msgid "Discard All"
 msgstr "捨棄全部"
 
-#: gitwidget.cpp:1238
+#: gitwidget.cpp:1239
 #, kde-format
 msgid "Open .gitignore"
 msgstr "開啟 .gitignore"
 
-#: gitwidget.cpp:1239 gitwidget.cpp:1288 gitwidget.cpp:1339
+#: gitwidget.cpp:1240 gitwidget.cpp:1289 gitwidget.cpp:1340
 #: kateprojectconfigpage.cpp:137 kateprojectconfigpage.cpp:149
 #, kde-format
 msgid "Show Diff"
 msgstr "顯示差異"
 
-#: gitwidget.cpp:1256
+#: gitwidget.cpp:1257
 #, kde-format
 msgid "Are you sure you want to discard all changes?"
 msgstr "您確定要捨棄所有變更嗎？"
 
-#: gitwidget.cpp:1261
+#: gitwidget.cpp:1262
 #, kde-format
 msgid "Are you sure you want to remove these files?"
 msgstr "您確定要移除這些檔案嗎？"
 
-#: gitwidget.cpp:1279
+#: gitwidget.cpp:1280
 #, kde-format
 msgid "Open File"
 msgstr "開啟檔案"
 
-#: gitwidget.cpp:1280
+#: gitwidget.cpp:1281
 #, kde-format
 msgid "Unstage File"
 msgstr "取消暫存檔案"
 
-#: gitwidget.cpp:1280
+#: gitwidget.cpp:1281
 #, kde-format
 msgid "Stage File"
 msgstr "暫存檔案"
 
-#: gitwidget.cpp:1281
+#: gitwidget.cpp:1282
 #, kde-format
 msgid "Remove"
 msgstr "移除"
 
-#: gitwidget.cpp:1281
+#: gitwidget.cpp:1282
 #, kde-format
 msgid "Discard"
 msgstr "捨棄"
 
-#: gitwidget.cpp:1289
+#: gitwidget.cpp:1290
 #, kde-format
 msgid "Show in External Git Diff Tool"
 msgstr "在外部 Git 差異檢視工具中顯示"
 
-#: gitwidget.cpp:1290
+#: gitwidget.cpp:1291
 #, kde-format
 msgid "Open at HEAD"
 msgstr "在 HEAD 開啟"
 
-#: gitwidget.cpp:1294
+#: gitwidget.cpp:1295
 #, kde-format
 msgid "Show History"
 msgstr "顯示歷史紀錄"
 
-#: gitwidget.cpp:1310
+#: gitwidget.cpp:1311
 #, kde-format
 msgid "Are you sure you want to discard the changes in this file?"
 msgstr "您確定要捨棄這個檔案的變更嗎？"
 
-#: gitwidget.cpp:1321
+#: gitwidget.cpp:1322
 #, kde-format
 msgid "Are you sure you want to remove this file?"
 msgstr "您確定要移除這個檔案嗎？"
 
-#: gitwidget.cpp:1338
+#: gitwidget.cpp:1339
 #, kde-format
 msgid "Unstage All"
 msgstr "取消暫存全部"
 
-#: gitwidget.cpp:1405
+#: gitwidget.cpp:1406
 #, kde-format
 msgid "Unstage Selected Files"
 msgstr "取消暫存已選的檔案"
 
-#: gitwidget.cpp:1405
+#: gitwidget.cpp:1406
 #, kde-format
 msgid "Stage Selected Files"
 msgstr "暫存已選的檔案"
 
-#: gitwidget.cpp:1406
+#: gitwidget.cpp:1407
 #, kde-format
 msgid "Discard Selected Files"
 msgstr "捨棄已選的檔案"
 
-#: gitwidget.cpp:1410
+#: gitwidget.cpp:1411
 #, kde-format
 msgid "Remove Selected Files"
 msgstr "移除已選的檔案"
 
-#: gitwidget.cpp:1423
+#: gitwidget.cpp:1424
 #, kde-format
 msgid "Are you sure you want to discard the changes?"
 msgstr "您確定要捨棄變更嗎？"
 
-#: gitwidget.cpp:1428
+#: gitwidget.cpp:1429
 #, kde-format
 msgid "Are you sure you want to remove these untracked changes?"
 msgstr "您確定要移除這些未追蹤的變更嗎？"
@@ -713,8 +713,8 @@ msgstr "將 '%1' 重新命名為 '%2' 時失敗：%3"
 msgid "Malformed JSON file '%1': %2"
 msgstr "格式不正確的 JSON 檔案 '%1'：%2"
 
-#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:83
-#: kateprojectpluginview.cpp:239 kateprojectviewtree.cpp:384
+#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:85
+#: kateprojectpluginview.cpp:241 kateprojectviewtree.cpp:384
 #: kateprojectviewtree.cpp:395 kateprojectviewtree.cpp:425
 #: kateprojectviewtree.cpp:432
 #, kde-format
@@ -726,7 +726,7 @@ msgstr "專案"
 msgid "<untracked>"
 msgstr "<未追蹤>"
 
-#: kateprojectcompletion.cpp:46
+#: kateprojectcompletion.cpp:48
 #, kde-format
 msgid "Project Completion"
 msgstr "專案補完"
@@ -846,7 +846,7 @@ msgstr "專案索引"
 msgid "Project ctags index settings"
 msgstr "專案 ctags 索引設定"
 
-#: kateprojectconfigpage.cpp:93 kateprojectinfoviewindex.cpp:208
+#: kateprojectconfigpage.cpp:93 kateprojectinfoviewindex.cpp:212
 #, kde-format
 msgid "Enable indexing"
 msgstr "啟用索引"
@@ -938,7 +938,7 @@ msgctxt "Groupbox title"
 msgid "Git Hosting"
 msgstr "Git 託管"
 
-#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:77
+#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:79
 #: kateprojecttreeviewcontextmenu.cpp:315
 #, kde-format
 msgid "Projects"
@@ -1040,37 +1040,37 @@ msgstr[0] "[%1]已完成對 %2 個檔案的分析。"
 msgid "Analysis failed with exit code %1, Error: %2"
 msgstr "分析失敗，結束碼為 %1，錯誤：%2"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "Name"
 msgstr "名稱"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "Kind"
 msgstr "種類"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "File"
 msgstr "檔案"
 
-#: kateprojectinfoviewindex.cpp:36
+#: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "Line"
 msgstr "行"
 
-#: kateprojectinfoviewindex.cpp:37
+#: kateprojectinfoviewindex.cpp:41
 #, kde-format
 msgid "Search"
 msgstr "搜尋"
 
-#: kateprojectinfoviewindex.cpp:197
+#: kateprojectinfoviewindex.cpp:201
 #, kde-format
 msgid "The index could not be created. Please install 'ctags'."
 msgstr "無法建立索引。請安裝 ctags。"
 
-#: kateprojectinfoviewindex.cpp:207
+#: kateprojectinfoviewindex.cpp:211
 #, kde-format
 msgid "Indexing is not enabled"
 msgstr "未啟用索引"
@@ -1104,133 +1104,133 @@ msgstr ""
 msgid "File path relative to the project directory"
 msgstr "相對於專案目錄的檔案路徑"
 
-#: kateprojectpluginview.cpp:67
+#: kateprojectpluginview.cpp:69
 #, kde-format
 msgid "Project Manager"
 msgstr "專案管理員"
 
-#: kateprojectpluginview.cpp:88
+#: kateprojectpluginview.cpp:90
 #, kde-format
 msgid "Current Project"
 msgstr "目前專案"
 
-#: kateprojectpluginview.cpp:90
+#: kateprojectpluginview.cpp:92
 #, kde-format
 msgid "Open projects list"
 msgstr "開啟專案列表"
 
-#: kateprojectpluginview.cpp:98
+#: kateprojectpluginview.cpp:100
 #, kde-format
 msgid "Reload project"
 msgstr "重新載入專案"
 
-#: kateprojectpluginview.cpp:101
+#: kateprojectpluginview.cpp:103
 #, kde-format
 msgid "Close project"
 msgstr "關閉專案"
 
-#: kateprojectpluginview.cpp:177
+#: kateprojectpluginview.cpp:179
 #, kde-format
 msgid "Open &Folder..."
 msgstr "開啟資料夾(&F)…"
 
-#: kateprojectpluginview.cpp:183
+#: kateprojectpluginview.cpp:185
 #, kde-format
 msgid "Project TODOs"
 msgstr "專案待辦事項"
 
-#: kateprojectpluginview.cpp:188
+#: kateprojectpluginview.cpp:190
 #, kde-format
 msgid "Activate Previous Project"
 msgstr "啟用前一個專案"
 
-#: kateprojectpluginview.cpp:194
+#: kateprojectpluginview.cpp:196
 #, kde-format
 msgid "Activate Next Project"
 msgstr "啟用下一個專案"
 
-#: kateprojectpluginview.cpp:200
+#: kateprojectpluginview.cpp:202
 #, kde-format
 msgid "Lookup"
 msgstr "尋找"
 
-#: kateprojectpluginview.cpp:205
+#: kateprojectpluginview.cpp:207
 #, kde-format
 msgid "Close Project"
 msgstr "關閉專案"
 
-#: kateprojectpluginview.cpp:210
+#: kateprojectpluginview.cpp:212
 #, kde-format
 msgid "Close All Projects"
 msgstr "關閉所有專案"
 
-#: kateprojectpluginview.cpp:215
+#: kateprojectpluginview.cpp:217
 #, kde-format
 msgid "Close Orphaned Projects"
 msgstr "關閉沒有開啟文件的專案"
 
-#: kateprojectpluginview.cpp:220
+#: kateprojectpluginview.cpp:222
 #, kde-format
 msgid "Reload Project"
 msgstr "重新載入專案"
 
-#: kateprojectpluginview.cpp:225
+#: kateprojectpluginview.cpp:227
 #, kde-format
 msgid "Reload All Projects"
 msgstr "重新載入所有專案"
 
-#: kateprojectpluginview.cpp:236
+#: kateprojectpluginview.cpp:238
 #, kde-format
 msgid "Checkout Git Branch"
 msgstr "簽出 Git 分支"
 
-#: kateprojectpluginview.cpp:242 kateprojectpluginview.cpp:898
+#: kateprojectpluginview.cpp:244 kateprojectpluginview.cpp:900
 #, kde-format
 msgid "Lookup: %1"
 msgstr "尋找：%1"
 
-#: kateprojectpluginview.cpp:243 kateprojectpluginview.cpp:899
+#: kateprojectpluginview.cpp:245 kateprojectpluginview.cpp:901
 #, kde-format
 msgid "Goto: %1"
 msgstr "前往：%1"
 
-#: kateprojectpluginview.cpp:245 kateprojecttreeviewcontextmenu.cpp:330
+#: kateprojectpluginview.cpp:247 kateprojecttreeviewcontextmenu.cpp:330
 #, kde-format
 msgid "Git Hosting"
 msgstr "Git 託管"
 
-#: kateprojectpluginview.cpp:249 kateprojectpluginview.cpp:913
-#: kateprojectpluginview.cpp:943
+#: kateprojectpluginview.cpp:251 kateprojectpluginview.cpp:915
+#: kateprojectpluginview.cpp:945
 #, kde-format
 msgid "Open on Git Hosting Service"
 msgstr "在 Git 託管服務上開啟"
 
-#: kateprojectpluginview.cpp:250 kateprojectpluginview.cpp:909
+#: kateprojectpluginview.cpp:252 kateprojectpluginview.cpp:911
 #, kde-format
 msgid "Copy Git Hosting Link"
 msgstr "複製 Git 託管服務連結"
 
-#: kateprojectpluginview.cpp:337
+#: kateprojectpluginview.cpp:339
 #, kde-format
 msgid "Projects Index"
 msgstr "專案索引"
 
-#: kateprojectpluginview.cpp:908 kateprojecttreeviewcontextmenu.cpp:204
+#: kateprojectpluginview.cpp:910 kateprojecttreeviewcontextmenu.cpp:204
 #, kde-format
 msgid "Detecting Git hosting service…"
 msgstr "正在偵測 Git 託管服務…"
 
-#: kateprojectpluginview.cpp:940 kateprojecttreeviewcontextmenu.cpp:217
+#: kateprojectpluginview.cpp:942 kateprojecttreeviewcontextmenu.cpp:217
 #, kde-format
 msgid "Open on %1"
 msgstr "在 %1 開啟"
 
-#: kateprojectpluginview.cpp:941 kateprojecttreeviewcontextmenu.cpp:220
+#: kateprojectpluginview.cpp:943 kateprojecttreeviewcontextmenu.cpp:220
 #, kde-format
 msgid "Copy %1 Link"
 msgstr "複製 %1 連結"
 
-#: kateprojectpluginview.cpp:1006
+#: kateprojectpluginview.cpp:1008
 #, kde-format
 msgid "Choose a directory"
 msgstr "選擇目錄"
@@ -1436,17 +1436,17 @@ msgstr "顯示貯存時失敗。錯誤："
 msgid "Diff - stash"
 msgstr "差異 - 貯存"
 
-#: tools/clazy.h:25
+#: tools/clazy.h:26
 #, kde-format
 msgid "Clazy (Qt/C++)"
 msgstr "Clazy (Qt/C++)"
 
-#: tools/clazy.h:30
+#: tools/clazy.h:31
 #, kde-format
 msgid "Clazy is a static analysis tool for Qt/C++ code"
 msgstr "Clazy 是一個 Qt/C++ 程式碼用的靜態分析工具"
 
-#: tools/clazy.h:71
+#: tools/clazy.h:72
 #, kde-format
 msgid "Please install 'clazy'"
 msgstr "請安裝 'clazy'"
@@ -1461,17 +1461,17 @@ msgstr "Clazy - 目前檔案"
 msgid "clang-tidy is a clang-based C++ “linter” tool"
 msgstr "clang-tidy 是一個基於 clang 的 C++ linter 工具"
 
-#: tools/clippy.h:27
+#: tools/clippy.h:28
 #, kde-format
 msgid "Clippy (Rust)"
 msgstr "Clippy (Rust)"
 
-#: tools/clippy.h:32
+#: tools/clippy.h:33
 #, kde-format
 msgid "Clippy is a static analysis tool for Rust code"
 msgstr "Clippy 是一個 Rust 程式碼用的靜態分析工具"
 
-#: tools/clippy.h:95
+#: tools/clippy.h:96
 #, kde-format
 msgid "Please install 'cargo'"
 msgstr "請安裝 'cargo'"

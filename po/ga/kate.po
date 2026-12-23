@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 01:04+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2026-07-04 12:52+0100\n"
 "Last-Translator: deck <altronic25@protonmail.com>\n"
 "Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>\n"
@@ -166,13 +166,13 @@ msgstr "KWrite"
 msgid "KWrite - Text Editor"
 msgstr "KWrite - Eagarthóir Téacs"
 
-#: lib/autotests/basic_ui_tests.cpp:111 lib/katemainwindow.cpp:1399
+#: lib/autotests/basic_ui_tests.cpp:111 lib/katemainwindow.cpp:1401
 #, kde-format
 msgid " [read only]"
 msgstr " [léamh amháin]"
 
 #: lib/commitfilesview.cpp:475 lib/diagnostics/diagnosticview.cpp:553
-#: lib/filehistorywidget.cpp:645 lib/kateconfigdialog.cpp:519
+#: lib/filehistorywidget.cpp:645 lib/kateconfigdialog.cpp:525
 #: lib/kateconfigplugindialogpage.cpp:109
 #, kde-format
 msgid "Filter…"
@@ -184,7 +184,7 @@ msgstr "Scagaire…"
 msgid "Open File"
 msgstr "Oscail Comhad"
 
-#: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:463
+#: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:465
 #: lib/kateviewspace.cpp:1363
 #, kde-format
 msgid "Copy Location"
@@ -364,7 +364,7 @@ msgstr "Glan an Scagaire Diagnóisic"
 msgid "Show Hover Info"
 msgstr "Taispeáin Eolas Luiche"
 
-#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:402
+#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:408
 #, kde-format
 msgid "Diagnostics"
 msgstr "Diagnóisic"
@@ -385,13 +385,13 @@ msgctxt "@info:tooltip"
 msgid "Clear diagnostics"
 msgstr "Diagnóisic shoiléir"
 
-#: lib/diagnostics/diagnosticview.cpp:1238 lib/kateconfigdialog.cpp:175
+#: lib/diagnostics/diagnosticview.cpp:1238 lib/kateconfigdialog.cpp:181
 #, kde-format
 msgid "Error"
 msgstr "Earráid"
 
-#: lib/diagnostics/diagnosticview.cpp:1242 lib/kateconfigdialog.cpp:175
-#: lib/kateconfigdialog.cpp:952
+#: lib/diagnostics/diagnosticview.cpp:1242 lib/kateconfigdialog.cpp:181
+#: lib/kateconfigdialog.cpp:958
 #, kde-format
 msgid "Warning"
 msgstr "Rabhadh"
@@ -457,32 +457,32 @@ msgstr "Cumasaigh Cosc"
 msgid "Show fixes"
 msgstr "Taispeáin paiste"
 
-#: lib/diff/diffeditor.cpp:203
+#: lib/diff/diffeditor.cpp:204
 #, kde-format
 msgid "Change Style"
 msgstr "Athraigh Stíl"
 
-#: lib/diff/diffeditor.cpp:205 lib/kateconfigdialog.cpp:382
+#: lib/diff/diffeditor.cpp:206 lib/kateconfigdialog.cpp:388
 #, kde-format
 msgid "Side By Side"
 msgstr "Taobh le Taobh"
 
-#: lib/diff/diffeditor.cpp:208 lib/kateconfigdialog.cpp:383
+#: lib/diff/diffeditor.cpp:209 lib/kateconfigdialog.cpp:389
 #, kde-format
 msgid "Unified"
 msgstr "Aontaithe"
 
-#: lib/diff/diffeditor.cpp:211 lib/kateconfigdialog.cpp:384
+#: lib/diff/diffeditor.cpp:212 lib/kateconfigdialog.cpp:390
 #, kde-format
 msgid "Raw"
 msgstr "Amh"
 
-#: lib/diff/diffeditor.cpp:222
+#: lib/diff/diffeditor.cpp:223
 #, kde-format
 msgid "Edit Line"
 msgstr "Líne a Chur in Eagar"
 
-#: lib/diff/diffeditor.cpp:287
+#: lib/diff/diffeditor.cpp:288
 #, kde-format
 msgid "Stage Line"
 msgid_plural "Stage Lines"
@@ -492,12 +492,12 @@ msgstr[2] "Línte Stáitse"
 msgstr[3] "Línte Stáitse"
 msgstr[4] "Línte Stáitse"
 
-#: lib/diff/diffeditor.cpp:292
+#: lib/diff/diffeditor.cpp:293
 #, kde-format
 msgid "Stage Hunk"
 msgstr "Hunk Céime"
 
-#: lib/diff/diffeditor.cpp:299
+#: lib/diff/diffeditor.cpp:300
 #, kde-format
 msgid "Discard Line"
 msgid_plural "Discard Lines"
@@ -507,12 +507,12 @@ msgstr[2] "Línte a Scriosadh"
 msgstr[3] "Línte a Scriosadh"
 msgstr[4] "Línte a Scriosadh"
 
-#: lib/diff/diffeditor.cpp:304
+#: lib/diff/diffeditor.cpp:305
 #, kde-format
 msgid "Discard Hunk"
 msgstr "Scrios an Hunk"
 
-#: lib/diff/diffeditor.cpp:311
+#: lib/diff/diffeditor.cpp:312
 #, kde-format
 msgid "Unstage Line"
 msgid_plural "Unstage Lines"
@@ -522,22 +522,22 @@ msgstr[2] "Línte Gan Stáid"
 msgstr[3] "Línte Gan Stáid"
 msgstr[4] "Línte Gan Stáid"
 
-#: lib/diff/diffeditor.cpp:316
+#: lib/diff/diffeditor.cpp:317
 #, kde-format
 msgid "Unstage Hunk"
 msgstr "Hunk Gan Stádas"
 
-#: lib/diff/diffwidget.cpp:52
+#: lib/diff/diffwidget.cpp:53
 #, kde-format
 msgid "Diff - %1"
 msgstr "Difríocht - %1"
 
-#: lib/diff/diffwidget.cpp:55
+#: lib/diff/diffwidget.cpp:56
 #, kde-format
 msgid "Diff - %1..%2"
 msgstr "Difríocht - %1..%2"
 
-#: lib/diff/diffwidget.cpp:61
+#: lib/diff/diffwidget.cpp:62
 #, kde-format
 msgid ""
 "<b>git</b> not found. Git is needed to diff the documents. If git is already "
@@ -548,49 +548,49 @@ msgstr ""
 "Má tá git suiteáilte cheana féin, déan cinnte gurb é d'athróg PATH é. Féach "
 "https://git-scm.com/downloads"
 
-#: lib/diff/diffwidget.cpp:64 lib/diff/diffwidget.cpp:1306
-#: lib/kateconfigdialog.cpp:376
+#: lib/diff/diffwidget.cpp:65 lib/diff/diffwidget.cpp:1307
+#: lib/kateconfigdialog.cpp:382
 #, kde-format
 msgid "Diff"
 msgstr "Difríocht"
 
-#: lib/diff/diffwidget.cpp:131
+#: lib/diff/diffwidget.cpp:132
 #, kde-format
 msgid "Diff %1 .. %2"
 msgstr "Difríocht %1 .. %2"
 
-#: lib/diff/diffwidget.cpp:161
+#: lib/diff/diffwidget.cpp:162
 #, kde-format
 msgid "Show/Hide Commit Info"
 msgstr "Taispeáin/Folaigh Eolas Tiomnaithe"
 
-#: lib/diff/diffwidget.cpp:166
+#: lib/diff/diffwidget.cpp:167
 #, kde-format
 msgid "Jump to Next File"
 msgstr "Léim go dtí an chéad chomhad eile"
 
-#: lib/diff/diffwidget.cpp:170
+#: lib/diff/diffwidget.cpp:171
 #, kde-format
 msgid "Jump to Previous File"
 msgstr "Léim go dtí an Comhad Roimhe Seo"
 
-#: lib/diff/diffwidget.cpp:174
+#: lib/diff/diffwidget.cpp:175
 #, kde-format
 msgid "Jump to Next Hunk"
 msgstr "Léim go dtí an chéad cheann eile"
 
-#: lib/diff/diffwidget.cpp:178
+#: lib/diff/diffwidget.cpp:179
 #, kde-format
 msgid "Jump to Previous Hunk"
 msgstr "Léim go dtí an Hunk Roimhe Seo"
 
-#: lib/diff/diffwidget.cpp:182
+#: lib/diff/diffwidget.cpp:183
 #, kde-format
 msgctxt "Tooltip for a button, clicking the button reloads the diff"
 msgid "Reload Diff"
 msgstr "Athlódáil Difríocht"
 
-#: lib/diff/diffwidget.cpp:186
+#: lib/diff/diffwidget.cpp:187
 #, kde-format
 msgctxt "Tooltip for a button"
 msgid "Show diff with full context, not just the changed lines"
@@ -598,17 +598,17 @@ msgstr ""
 "Taispeáin an difríocht leis an gcomhthéacs iomlán, ní hamháin na línte "
 "athraithe"
 
-#: lib/diff/diffwidget.cpp:912 lib/diff/diffwidget.cpp:1118
+#: lib/diff/diffwidget.cpp:913 lib/diff/diffwidget.cpp:1119
 #, kde-format
 msgid "New file %1"
 msgstr "Comhad nua %1"
 
-#: lib/diff/diffwidget.cpp:914 lib/diff/diffwidget.cpp:1120
+#: lib/diff/diffwidget.cpp:915 lib/diff/diffwidget.cpp:1121
 #, kde-format
 msgid "Deleted file %1"
 msgstr "Scriosadh an comhad %1"
 
-#: lib/diff/diffwidget.cpp:1289 lib/diff/diffwidget.cpp:1290
+#: lib/diff/diffwidget.cpp:1290 lib/diff/diffwidget.cpp:1291
 #, kde-format
 msgid "No differences found"
 msgstr "Níor aimsíodh aon difríochtaí"
@@ -713,7 +713,7 @@ msgstr "Tá an sonraí JSON neamhbhailí: gan ní JSON"
 msgid "JSON data is invalid: %1"
 msgstr "Tá an sonraí JSON neamhbhailí: %1"
 
-#: lib/kateapp.cpp:147
+#: lib/kateapp.cpp:148
 msgid ""
 "Running this editor with sudo can cause bugs and expose you to security "
 "vulnerabilities. Instead use this editor normally and you will be prompted "
@@ -724,7 +724,7 @@ msgstr ""
 "eagarthóir seo de ghnáth agus iarrfar ort ceadanna ardaithe a thabhairt agus "
 "doiciméid á sábháil agat más gá."
 
-#: lib/kateapp.cpp:154
+#: lib/kateapp.cpp:155
 msgid ""
 "Running this editor with kdesu can cause bugs and expose you to security "
 "vulnerabilities. Instead use this editor normally and you will be prompted "
@@ -735,357 +735,357 @@ msgstr ""
 "eagarthóir seo de ghnáth agus iarrfar ort ceadanna ardaithe a thabhairt agus "
 "doiciméid á sábháil agat más gá."
 
-#: lib/kateapp.cpp:392
+#: lib/kateapp.cpp:393
 #, kde-format
 msgid "Christoph Cullmann"
 msgstr "Christoph Cullmann"
 
-#: lib/kateapp.cpp:392
+#: lib/kateapp.cpp:393
 #, kde-format
 msgid "Maintainer"
 msgstr "Cothaitheoir"
 
-#: lib/kateapp.cpp:393
+#: lib/kateapp.cpp:394
 #, kde-format
 msgid "Dominik Haumann"
 msgstr "Dominik Haumann"
 
-#: lib/kateapp.cpp:393 lib/kateapp.cpp:396 lib/kateapp.cpp:397
-#: lib/kateapp.cpp:398 lib/kateapp.cpp:399 lib/kateapp.cpp:405
+#: lib/kateapp.cpp:394 lib/kateapp.cpp:397 lib/kateapp.cpp:398
+#: lib/kateapp.cpp:399 lib/kateapp.cpp:400 lib/kateapp.cpp:406
 #, kde-format
 msgid "Core Developer"
 msgstr "Bunfhorbróir"
 
-#: lib/kateapp.cpp:394
+#: lib/kateapp.cpp:395
 #, kde-format
 msgid "Sven Brauch"
 msgstr "Sven Brauch"
 
-#: lib/kateapp.cpp:394 lib/kateapp.cpp:395 lib/kateapp.cpp:400
+#: lib/kateapp.cpp:395 lib/kateapp.cpp:396 lib/kateapp.cpp:401
 #, kde-format
 msgid "Developer"
 msgstr "Forbróir"
 
-#: lib/kateapp.cpp:395
+#: lib/kateapp.cpp:396
 #, kde-format
 msgid "Kåre Särs"
 msgstr "Kåre Särs"
 
-#: lib/kateapp.cpp:396
+#: lib/kateapp.cpp:397
 #, kde-format
 msgid "Waqar Ahmed"
 msgstr "Waqar Ahmed"
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:398
 #, kde-format
 msgid "Anders Lund"
 msgstr "Anders Lund"
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:399
 #, kde-format
 msgid "Joseph Wenninger"
 msgstr "Joseph Wenninger"
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:400
 #, kde-format
 msgid "Hamish Rodda"
 msgstr "Hamish Rodda"
 
-#: lib/kateapp.cpp:400
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "Alexander Neundorf"
 msgstr "Alexander Neundorf"
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "Waldo Bastian"
 msgstr "Waldo Bastian"
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "The cool buffersystem"
 msgstr "An córas maoláin thar barr"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "Charles Samuels"
 msgstr "Charles Samuels"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "The Editing Commands"
 msgstr "Na hOrduithe Eagarthóireachta"
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Matt Newell"
 msgstr "Matt Newell"
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Testing, ..."
 msgstr "Tástáil, ..."
 
-#: lib/kateapp.cpp:404
+#: lib/kateapp.cpp:405
 #, kde-format
 msgid "Michael Bartl"
 msgstr "Michael Bartl"
 
-#: lib/kateapp.cpp:404
+#: lib/kateapp.cpp:405
 #, kde-format
 msgid "Former Core Developer"
 msgstr "Iar-bhunfhorbhróir"
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "Michael McCallum"
 msgstr "Michael McCallum"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "Jochen Wilhemly"
 msgstr "Jochen Wilhemly"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "KWrite Author"
 msgstr "Údar KWrite"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "Michael Koch"
 msgstr "Michael Koch"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "KWrite port to KParts"
 msgstr "Leagan KWrite le haghaidh KParts"
 
-#: lib/kateapp.cpp:408
+#: lib/kateapp.cpp:409
 #, kde-format
 msgid "Christian Gebauer"
 msgstr "Christian Gebauer"
 
-#: lib/kateapp.cpp:409
+#: lib/kateapp.cpp:410
 #, kde-format
 msgid "Simon Hausmann"
 msgstr "Simon Hausmann"
 
-#: lib/kateapp.cpp:410
+#: lib/kateapp.cpp:411
 #, kde-format
 msgid "Glen Parker"
 msgstr "Glen Parker"
 
-#: lib/kateapp.cpp:410
+#: lib/kateapp.cpp:411
 #, kde-format
 msgid "KWrite Undo History, Kspell integration"
 msgstr "Stair Cealaithe KWrite, Comhtháthú Kspell"
 
-#: lib/kateapp.cpp:411
+#: lib/kateapp.cpp:412
 #, kde-format
 msgid "Scott Manson"
 msgstr "Scott Manson"
 
-#: lib/kateapp.cpp:411
+#: lib/kateapp.cpp:412
 #, kde-format
 msgid "KWrite XML Syntax highlighting support"
 msgstr "Aibhsiú Comhréire XML i KWrite"
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:413
 #, kde-format
 msgid "John Firebaugh"
 msgstr "John Firebaugh"
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:413
 #, kde-format
 msgid "Patches and more"
 msgstr "Paistí agus tuilleadh"
 
-#: lib/kateapp.cpp:413
+#: lib/kateapp.cpp:414
 #, kde-format
 msgid "Pablo Martín"
 msgstr "Pablo Martín"
 
-#: lib/kateapp.cpp:414
+#: lib/kateapp.cpp:415
 #, kde-format
 msgid "Python Plugin Developer"
 msgstr "Forbróir Breiseán Python"
 
-#: lib/kateapp.cpp:417
+#: lib/kateapp.cpp:418
 #, kde-format
 msgid "Gerald Senarclens de Grancy"
 msgstr "Gearóid Seanclens de Grancy"
 
-#: lib/kateapp.cpp:417
+#: lib/kateapp.cpp:418
 #, kde-format
 msgid "QA and Scripting"
 msgstr "QA agus Scriptiú"
 
-#: lib/kateapp.cpp:420
+#: lib/kateapp.cpp:421
 #, kde-format
 msgid "Tyson Tan"
 msgstr "Tyson Tan"
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:422
 #, kde-format
 msgid "Designer of Kate's mascot 'Kate the Cyber Woodpecker'"
 msgstr "Dearthóir mascot Kate 'Kate the Cyber ​​Woodpecker'"
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Matteo Merli"
 msgstr "Matteo Merli"
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Highlighting for RPM Spec-Files, Perl, Diff and more"
 msgstr "Aibhsiú le haghaidh comhad RPM, Perl, Diff, agus cinn eile"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Rocky Scaletta"
 msgstr "Rocky Scaletta"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Highlighting for VHDL"
 msgstr "Aibhsiú VHDL"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Yury Lebedev"
 msgstr "Yury Lebedev"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Highlighting for SQL"
 msgstr "Aibhsiú SQL"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Chris Ross"
 msgstr "Chris Ross"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Highlighting for Ferite"
 msgstr "Aibhsiú Ferite"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Nick Roux"
 msgstr "Nick Roux"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Highlighting for ILERPG"
 msgstr "Aibhsiú ILERPG"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Carsten Niehaus"
 msgstr "Carsten Niehaus"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Highlighting for LaTeX"
 msgstr "Aibhsiú LaTeX"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Per Wigren"
 msgstr "Per Wigren"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Highlighting for Makefiles, Python"
 msgstr "Aibhsiú Makefile, Python"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:432
 #, kde-format
 msgid "Jan Fritz"
 msgstr "Jan Fritz"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:432
 #, kde-format
 msgid "Highlighting for Python"
 msgstr "Aibhsiú Python"
 
-#: lib/kateapp.cpp:432
+#: lib/kateapp.cpp:433
 #, kde-format
 msgid "Daniel Naber"
 msgstr "Daniel Naber"
 
-#: lib/kateapp.cpp:433
+#: lib/kateapp.cpp:434
 #, kde-format
 msgid "Roland Pabel"
 msgstr "Roland Pabel"
 
-#: lib/kateapp.cpp:433
+#: lib/kateapp.cpp:434
 #, kde-format
 msgid "Highlighting for Scheme"
 msgstr "Aibhsiú Scheme"
 
-#: lib/kateapp.cpp:434
+#: lib/kateapp.cpp:435
 #, kde-format
 msgid "Cristi Dumitrescu"
 msgstr "Cristi Dumitrescu"
 
-#: lib/kateapp.cpp:434
+#: lib/kateapp.cpp:435
 #, kde-format
 msgid "PHP Keyword/Datatype list"
 msgstr "Liosta lorgfhocal/cineálacha sonraí le haghaidh PHP"
 
-#: lib/kateapp.cpp:435
+#: lib/kateapp.cpp:436
 #, kde-format
 msgid "Carsten Pfeiffer"
 msgstr "Carsten Pfeiffer"
 
-#: lib/kateapp.cpp:435
+#: lib/kateapp.cpp:436
 #, kde-format
 msgid "Very nice help"
 msgstr "Cabhair an-deas"
 
-#: lib/kateapp.cpp:436
+#: lib/kateapp.cpp:437
 #, kde-format
 msgid "All people who have contributed and I have forgotten to mention"
 msgstr "Na rannpháirtithe uile a rinne mé dearmaid glan iad a lua"
 
-#: lib/kateapp.cpp:607
+#: lib/kateapp.cpp:608
 #, kde-format
 msgid "Folders can only be opened when the projects plugin is enabled"
 msgstr ""
 "Ní féidir fillteáin a oscailt ach amháin nuair a bhíonn an breiseán "
 "tionscadal cumasaithe"
 
-#: lib/kateapp.cpp:700
+#: lib/kateapp.cpp:701
 #, kde-format
 msgid ""
 "The file '%1' could not be opened: it is not a normal file, it is a folder."
 msgstr ""
 "Níorbh fhéidir comhad '%1' a oscailt; ní gnáthchomhad é, is fillteán é."
 
-#: lib/kateconfigdialog.cpp:64
+#: lib/kateconfigdialog.cpp:70
 #, kde-format
 msgid "Configure"
 msgstr "Cumraigh"
 
-#: lib/kateconfigdialog.cpp:121
+#: lib/kateconfigdialog.cpp:127
 #, kde-format
 msgid "Behavior"
 msgstr "Oibriú"
 
-#: lib/kateconfigdialog.cpp:123
+#: lib/kateconfigdialog.cpp:129
 #, kde-format
 msgid "Behavior Options"
 msgstr "Roghanna Iompraíochta"
 
-#: lib/kateconfigdialog.cpp:130
+#: lib/kateconfigdialog.cpp:136
 #, kde-format
 msgid "PATH"
 msgstr "COSÁN"
 
-#: lib/kateconfigdialog.cpp:136
+#: lib/kateconfigdialog.cpp:142
 #, kde-format
 msgid ""
 "List of %1 separated directories where Kate will look for programs to run. "
@@ -1096,17 +1096,17 @@ msgstr ""
 "an liosta seo le do athróg timpeallachta PATH. M.sh. '/home/USER/myapps/"
 "bin/:/home/USER/.local/bin'"
 
-#: lib/kateconfigdialog.cpp:152
+#: lib/kateconfigdialog.cpp:158
 #, kde-format
 msgid "&Behavior"
 msgstr "Oi&briú"
 
-#: lib/kateconfigdialog.cpp:157
+#: lib/kateconfigdialog.cpp:163
 #, kde-format
 msgid "Open each document in its own window"
 msgstr "Oscail gach doiciméad ina fhuinneog féin"
 
-#: lib/kateconfigdialog.cpp:160
+#: lib/kateconfigdialog.cpp:166
 #, kde-format
 msgid ""
 "If enabled, each document will be opened in its own window. If not enabled, "
@@ -1115,46 +1115,46 @@ msgstr ""
 "Má tá sé cumasaithe, osclófar gach doiciméad ina fhuinneog féin. Mura bhfuil "
 "sé cumasaithe, osclófar gach doiciméad i gcluaisín nua sa fhuinneog reatha."
 
-#: lib/kateconfigdialog.cpp:170
+#: lib/kateconfigdialog.cpp:176
 #, kde-format
 msgid "&Switch to output view upon message type:"
 msgstr ""
 "&Athraigh go dtí an radharc aschuir nuair a dhéantar an teachtaireacht a "
 "chineáláil:"
 
-#: lib/kateconfigdialog.cpp:175
+#: lib/kateconfigdialog.cpp:181
 #, kde-format
 msgid "Never"
 msgstr "NeverChoíche"
 
-#: lib/kateconfigdialog.cpp:175
+#: lib/kateconfigdialog.cpp:181
 #, kde-format
 msgid "Info"
 msgstr "Eolas"
 
-#: lib/kateconfigdialog.cpp:175
+#: lib/kateconfigdialog.cpp:181
 #, kde-format
 msgid "Log"
 msgstr "Logáil"
 
-#: lib/kateconfigdialog.cpp:181
+#: lib/kateconfigdialog.cpp:187
 #, kde-format
 msgid "&Limit output view history:"
 msgstr "&Teorainn a chur le stair radhairc aschuir:"
 
-#: lib/kateconfigdialog.cpp:187 lib/kateconfigdialog.cpp:258
-#: lib/kateconfigdialog.cpp:410
+#: lib/kateconfigdialog.cpp:193 lib/kateconfigdialog.cpp:264
+#: lib/kateconfigdialog.cpp:416
 #, kde-format
 msgid "Unlimited"
 msgstr "Gan teorainn"
 
-#: lib/kateconfigdialog.cpp:194
+#: lib/kateconfigdialog.cpp:200
 #, kde-format
 msgid "Use a separate &dialog for handling externally modified files"
 msgstr ""
 "Úsáid dialóg &ar leith chun comhaid atá modhnaithe go seachtrach a láimhseáil"
 
-#: lib/kateconfigdialog.cpp:197
+#: lib/kateconfigdialog.cpp:203
 #, kde-format
 msgid ""
 "If enabled, a modal dialog will be used to show all of the modified files. "
@@ -1166,12 +1166,12 @@ msgstr ""
 "cad atá le déanamh do gach comhad modhnaithe ach amháin nuair a bheidh fócas "
 "ar radharc an chomhaid sin."
 
-#: lib/kateconfigdialog.cpp:202
+#: lib/kateconfigdialog.cpp:208
 #, kde-format
 msgid "Output timestamps with date"
 msgstr "Aschur stampaí ama le dáta"
 
-#: lib/kateconfigdialog.cpp:204
+#: lib/kateconfigdialog.cpp:210
 #, kde-format
 msgid ""
 "When enabled, the output line timestamp headers will be prefixed with date."
@@ -1179,17 +1179,17 @@ msgstr ""
 "Nuair a bheidh sé cumasaithe, cuirfear dáta roimh cheanntásca stampa ama na "
 "líne aschuir."
 
-#: lib/kateconfigdialog.cpp:212
+#: lib/kateconfigdialog.cpp:218
 #, kde-format
 msgid "&Sidebars"
 msgstr "&Barraí Taobh"
 
-#: lib/kateconfigdialog.cpp:215
+#: lib/kateconfigdialog.cpp:221
 #, kde-format
 msgid "Sync section size with tab positions"
 msgstr "Sioncrónaigh méid na rannóige le suíomhanna na gcluaisíní"
 
-#: lib/kateconfigdialog.cpp:218
+#: lib/kateconfigdialog.cpp:224
 #, kde-format
 msgid ""
 "When enabled the section size will be determined by the position of the "
@@ -1199,27 +1199,27 @@ msgstr ""
 "Nuair a bheidh sé cumasaithe, cinnfidh suíomh na gcluaisíní méid na coda.\n"
 "Ní dhéanann an rogha seo difear don bharra taoibh bun."
 
-#: lib/kateconfigdialog.cpp:223
+#: lib/kateconfigdialog.cpp:229
 #, kde-format
 msgid "Show text for left and right sidebar buttons"
 msgstr "Taispeáin téacs do na cnaipí taobhchláir chlé agus dheis"
 
-#: lib/kateconfigdialog.cpp:228
+#: lib/kateconfigdialog.cpp:234
 #, kde-format
 msgid "Icon size for left and right sidebar buttons:"
 msgstr "Méid deilbhín do chnaipí taobhchláir chlé agus dheis:"
 
-#: lib/kateconfigdialog.cpp:248
+#: lib/kateconfigdialog.cpp:254
 #, kde-format
 msgid "&Tabs"
 msgstr "&Cluaisíní"
 
-#: lib/kateconfigdialog.cpp:252
+#: lib/kateconfigdialog.cpp:258
 #, kde-format
 msgid "&Limit number of tabs:"
 msgstr "&Teorainn a chur ar líon na gcluaisíní:"
 
-#: lib/kateconfigdialog.cpp:263
+#: lib/kateconfigdialog.cpp:269
 #, kde-format
 msgid ""
 "A high limit can increase the window size, please enable 'Allow tab "
@@ -1229,69 +1229,69 @@ msgstr ""
 "scrollú cluaisíní' le cosc ​​a chur air. Is féidir cluaisíní gan teorainn a "
 "scrollú i gcónaí."
 
-#: lib/kateconfigdialog.cpp:267
+#: lib/kateconfigdialog.cpp:273
 #, kde-format
 msgid "&Auto hide tabs"
 msgstr "&Folaigh cluaisíní go huathoibríoch"
 
-#: lib/kateconfigdialog.cpp:269
+#: lib/kateconfigdialog.cpp:275
 #, kde-format
 msgid "When checked tabs will be hidden if only one document is open."
 msgstr ""
 "Nuair a bheidh sé seo seiceáilte, beidh na cluaisíní i bhfolach mura bhfuil "
 "ach doiciméad amháin oscailte."
 
-#: lib/kateconfigdialog.cpp:273
+#: lib/kateconfigdialog.cpp:279
 #, kde-format
 msgid "&Show close button"
 msgstr "&Taispeáin an cnaipe dúnta"
 
-#: lib/kateconfigdialog.cpp:275
+#: lib/kateconfigdialog.cpp:281
 #, kde-format
 msgid "When checked each tab will display a close button."
 msgstr ""
 "Nuair a bheidh sé seiceáilte taispeánfar cnaipe dúnta i ngach cluaisín."
 
-#: lib/kateconfigdialog.cpp:279
+#: lib/kateconfigdialog.cpp:285
 #, kde-format
 msgid "&Expand tabs"
 msgstr "&Leathnaigh na cluaisíní"
 
-#: lib/kateconfigdialog.cpp:281
+#: lib/kateconfigdialog.cpp:287
 #, kde-format
 msgid "When checked tabs take as much size as possible."
 msgstr ""
 "Nuair a bhíonn siad seiceáilte, glacann na cluaisíní an oiread méide agus is "
 "féidir."
 
-#: lib/kateconfigdialog.cpp:285
+#: lib/kateconfigdialog.cpp:291
 #, kde-format
 msgid "&Double click opens a new document"
 msgstr "Osclaíonn cliceáil faoi dhó doiciméad nua"
 
-#: lib/kateconfigdialog.cpp:287
+#: lib/kateconfigdialog.cpp:293
 #, kde-format
 msgid "When checked double click opens a new document."
 msgstr ""
 "Nuair a dhéantar tic a chur leis, osclaítear doiciméad nua le cliceáil faoi "
 "dhó."
 
-#: lib/kateconfigdialog.cpp:291
+#: lib/kateconfigdialog.cpp:297
 #, kde-format
 msgid "&Middle click closes a document"
 msgstr "Dúnann cliceáil lár doiciméad"
 
-#: lib/kateconfigdialog.cpp:293
+#: lib/kateconfigdialog.cpp:299
 #, kde-format
 msgid "When checked middle click closes a document."
 msgstr "Nuair a bhíonn sé seiceáilte, dúnann cliceáil lár doiciméad."
 
-#: lib/kateconfigdialog.cpp:297
+#: lib/kateconfigdialog.cpp:303
 #, kde-format
 msgid "Allow tab scrolling"
 msgstr "Ceadaigh scrollú cluaisíní"
 
-#: lib/kateconfigdialog.cpp:299
+#: lib/kateconfigdialog.cpp:305
 #, kde-format
 msgid ""
 "When checked this will allow scrolling in tab bar when number of tabs is "
@@ -1300,34 +1300,34 @@ msgstr ""
 "Nuair a bheidh sé seo roghnaithe, ceadóidh sé scrollú sa bharra cluaisíní "
 "nuair a bhíonn líon mór cluaisíní ann."
 
-#: lib/kateconfigdialog.cpp:303
+#: lib/kateconfigdialog.cpp:309
 #, kde-format
 msgid "Elide tab text"
 msgstr "Téacs cluaisín Elide"
 
-#: lib/kateconfigdialog.cpp:305
+#: lib/kateconfigdialog.cpp:311
 #, kde-format
 msgid "When checked tab text might be elided if it is too long."
 msgstr ""
 "Nuair a bhíonn sé seo seiceáilte, d’fhéadfadh téacs an chluaisín a bheith ar "
 "lár má tá sé rófhada."
 
-#: lib/kateconfigdialog.cpp:309
+#: lib/kateconfigdialog.cpp:315
 #, kde-format
 msgid "Open new tabs to the right of the current tab"
 msgstr "Oscail cluaisíní nua ar dheis an chluaisín reatha"
 
-#: lib/kateconfigdialog.cpp:311
+#: lib/kateconfigdialog.cpp:317
 #, kde-format
 msgid "If unchecked the new tab will open at the end."
 msgstr "Mura bhfuil tic curtha ann, osclófar an cluaisín nua ag an deireadh."
 
-#: lib/kateconfigdialog.cpp:322
+#: lib/kateconfigdialog.cpp:328
 #, kde-format
 msgid "Allow cycling through tabs"
 msgstr "Ceadaigh rothlú trí chluaisíní"
 
-#: lib/kateconfigdialog.cpp:324
+#: lib/kateconfigdialog.cpp:330
 #, kde-format
 msgctxt "If 'Allow cycling through tabs' is disabled."
 msgid ""
@@ -1337,88 +1337,88 @@ msgstr ""
 "Mura bhfuil an rogha seo roghnaithe, ní rachaidh an gníomh '%1'/'%2' go dtí "
 "an chéad chluaisín/an cluaisín deireanach tar éis an deireadh a bhaint amach."
 
-#: lib/kateconfigdialog.cpp:347
+#: lib/kateconfigdialog.cpp:353
 #, kde-format
 msgid "&Mouse"
 msgstr "&Luch"
 
-#: lib/kateconfigdialog.cpp:352
+#: lib/kateconfigdialog.cpp:358
 #, kde-format
 msgid "&Backward button pressed:"
 msgstr "Cnaipe &Ar Ais brúite:"
 
-#: lib/kateconfigdialog.cpp:357
+#: lib/kateconfigdialog.cpp:363
 #, kde-format
 msgid "Previous tab"
 msgstr "Táb roimhe seo"
 
-#: lib/kateconfigdialog.cpp:357
+#: lib/kateconfigdialog.cpp:363
 #, kde-format
 msgid "History back"
 msgstr "Stair siar"
 
-#: lib/kateconfigdialog.cpp:363
+#: lib/kateconfigdialog.cpp:369
 #, kde-format
 msgid "&Forward button pressed:"
 msgstr "Cnaipe &Ar Aghaidh brúite:"
 
-#: lib/kateconfigdialog.cpp:368
+#: lib/kateconfigdialog.cpp:374
 #, kde-format
 msgid "Next tab"
 msgstr "An chéad chluaisín eile"
 
-#: lib/kateconfigdialog.cpp:368
+#: lib/kateconfigdialog.cpp:374
 #, kde-format
 msgid "History forward"
 msgstr "Stair ar aghaidh"
 
-#: lib/kateconfigdialog.cpp:385
+#: lib/kateconfigdialog.cpp:391
 #, kde-format
 msgid "Diff Style:"
 msgstr "Stíl Difríochta:"
 
-#: lib/kateconfigdialog.cpp:392
+#: lib/kateconfigdialog.cpp:398
 #, kde-format
 msgid "Navigation Bar"
 msgstr "Barra Nascleanúna"
 
-#: lib/kateconfigdialog.cpp:397
+#: lib/kateconfigdialog.cpp:403
 #, kde-format
 msgid "Show current symbol in navigation bar"
 msgstr "Taispeáin an tsiombail reatha sa bharra nascleanúna"
 
-#: lib/kateconfigdialog.cpp:407
+#: lib/kateconfigdialog.cpp:413
 #, kde-format
 msgid "Diagnostics limit:"
 msgstr "Teorainn diagnóisice:"
 
-#: lib/kateconfigdialog.cpp:412
+#: lib/kateconfigdialog.cpp:418
 #, kde-format
 msgid "Max number of diagnostics allowed in the Diagnostics toolview."
 msgstr "Uasmhéid na ndiagnóisic a cheadaítear san amharc uirlis Diagnóisic."
 
-#: lib/kateconfigdialog.cpp:417
+#: lib/kateconfigdialog.cpp:423
 #, kde-format
 msgid "Show diagnostic messages at the end of the line"
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:419
+#: lib/kateconfigdialog.cpp:425
 #, kde-format
 msgid ""
 "Show the message of the most severe diagnostic of a line after its text."
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:423 lib/texthint/hintview.cpp:25
+#: lib/kateconfigdialog.cpp:429 lib/texthint/hintview.cpp:25
 #, kde-format
 msgid "Context"
 msgstr "Comhthéacs"
 
-#: lib/kateconfigdialog.cpp:428
+#: lib/kateconfigdialog.cpp:434
 #, kde-format
 msgid "Enable tool view"
 msgstr "Cumasaigh radharc uirlisí"
 
-#: lib/kateconfigdialog.cpp:430
+#: lib/kateconfigdialog.cpp:436
 #, kde-format
 msgid ""
 "A tool view to display context associated with the current cursor position "
@@ -1427,45 +1427,45 @@ msgstr ""
 "Radharc uirlise chun comhthéacs a bhaineann le suíomh reatha an chúrsóra a "
 "thaispeáint (leideanna LSP, diagnóisic)"
 
-#: lib/kateconfigdialog.cpp:442 lib/kateconfigdialog.cpp:444
+#: lib/kateconfigdialog.cpp:448 lib/kateconfigdialog.cpp:450
 #, fuzzy, kde-format
 #| msgid "Context"
 msgid "Context Menus"
 msgstr "Comhthéacs"
 
-#: lib/kateconfigdialog.cpp:452
+#: lib/kateconfigdialog.cpp:458
 #, kde-format
 msgid "Select which entries should be shown in the context menus:"
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:485
+#: lib/kateconfigdialog.cpp:491
 #, fuzzy, kde-format
 #| msgid "&Edit"
 msgid "Editor"
 msgstr "&Eagar"
 
-#: lib/kateconfigdialog.cpp:499
+#: lib/kateconfigdialog.cpp:505
 #, kde-format
 msgid "Open a document to configure the entries of this menu."
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:547
+#: lib/kateconfigdialog.cpp:553
 #, kde-format
 msgid "Session"
 msgstr "Seisiún"
 
-#: lib/kateconfigdialog.cpp:549
+#: lib/kateconfigdialog.cpp:555
 #, kde-format
 msgid "Session Management"
 msgstr "Bainisteoireacht an tSeisiúin"
 
-#: lib/kateconfigdialog.cpp:561
+#: lib/kateconfigdialog.cpp:567
 #, kde-format
 msgctxt "The special case of 'Delete unused meta-information after'"
 msgid "(never)"
 msgstr "(riamh)"
 
-#: lib/kateconfigdialog.cpp:563
+#: lib/kateconfigdialog.cpp:569
 #, kde-format
 msgctxt "The suffix of 'Delete unused meta-information after'"
 msgid "%v day"
@@ -1476,7 +1476,7 @@ msgstr[2] "%v laethanta"
 msgstr[3] "%v laethanta"
 msgstr[4] "%v laethanta"
 
-#: lib/kateconfigdialog.cpp:593
+#: lib/kateconfigdialog.cpp:599
 #, kde-format
 msgid ""
 "When a window is closed the documents opened only in this window are closed "
@@ -1485,32 +1485,32 @@ msgstr ""
 "Nuair a dhúntar fuinneog, dúntar na doiciméid nach n-osclaítear ach sa "
 "fhuinneog sin freisin."
 
-#: lib/kateconfigdialog.cpp:628
+#: lib/kateconfigdialog.cpp:634
 #, kde-format
 msgid "Plugins"
 msgstr "Breiseáin"
 
-#: lib/kateconfigdialog.cpp:630
+#: lib/kateconfigdialog.cpp:636
 #, kde-format
 msgid "Plugin Manager"
 msgstr "Bainisteoir Breiseán"
 
-#: lib/kateconfigdialog.cpp:648 lib/kateconfigdialog.cpp:650
+#: lib/kateconfigdialog.cpp:654 lib/kateconfigdialog.cpp:656
 #, kde-format
 msgid "User Feedback"
 msgstr "Aiseolas Úsáideora"
 
-#: lib/kateconfigdialog.cpp:875
+#: lib/kateconfigdialog.cpp:881
 #, kde-format
 msgid "Bad PATH value"
 msgstr "Drochluach PATH"
 
-#: lib/kateconfigdialog.cpp:875
+#: lib/kateconfigdialog.cpp:881
 #, kde-format
 msgid "The path '%1' doesn't exist"
 msgstr "Níl an cosán '%1' ann"
 
-#: lib/kateconfigdialog.cpp:951
+#: lib/kateconfigdialog.cpp:957
 #, kde-format
 msgid ""
 "You have unsaved changes. Do you want to apply the changes or discard them?"
@@ -1600,97 +1600,97 @@ msgstr "Níorbh fhéidir an comhad \"%1\" a scriosadh."
 msgid "&Other Application..."
 msgstr "Feidhmchlár Eile..."
 
-#: lib/katemainwindow.cpp:306
+#: lib/katemainwindow.cpp:308
 #, kde-format
 msgid "Use this command to show or hide the view's statusbar"
 msgstr ""
 "Úsáid an t-ordú seo chun barra stádais an amhairc a thaispeáint nó a chur i "
 "bhfolach"
 
-#: lib/katemainwindow.cpp:312
+#: lib/katemainwindow.cpp:314
 #, kde-format
 msgid "Show &Tabs"
 msgstr "Taispeáin &Cluaisíní"
 
-#: lib/katemainwindow.cpp:315
+#: lib/katemainwindow.cpp:317
 #, kde-format
 msgid "Use this command to show or hide the tabs for the views"
 msgstr ""
 "Úsáid an t-ordú seo chun na cluaisíní do na radhairc a thaispeáint nó a "
 "cheilt"
 
-#: lib/katemainwindow.cpp:317
+#: lib/katemainwindow.cpp:319
 #, kde-format
 msgid "Sho&w Path in Titlebar"
 msgstr "Taispeáin an Cosán sa Bharra Teidil"
 
-#: lib/katemainwindow.cpp:322
+#: lib/katemainwindow.cpp:324
 #, kde-format
 msgid "Show the complete document path in the window caption"
 msgstr "Taispeáin conair iomlán na cáipéise i bhfotheideal na fuinneoige"
 
-#: lib/katemainwindow.cpp:324
+#: lib/katemainwindow.cpp:326
 #, kde-format
 msgid "Show Navigation Bar"
 msgstr "Taispeáin Barra Nascleanúna"
 
-#: lib/katemainwindow.cpp:342
+#: lib/katemainwindow.cpp:344
 #, kde-format
 msgid "&Window Color Scheme"
 msgstr "&Scéim Dathanna Fuinneoige"
 
-#: lib/katemainwindow.cpp:346
+#: lib/katemainwindow.cpp:348
 #, kde-format
 msgid "&Previous Tab"
 msgstr "&Cluaisín Roimhe Seo"
 
-#: lib/katemainwindow.cpp:347
+#: lib/katemainwindow.cpp:349
 #, kde-format
 msgid "Focus the previous tab."
 msgstr "Dírigh ar an táb roimhe seo."
 
-#: lib/katemainwindow.cpp:354
+#: lib/katemainwindow.cpp:356
 #, kde-format
 msgid "&Next Tab"
 msgstr "&An Chéad Chluaisín Eile"
 
-#: lib/katemainwindow.cpp:355
+#: lib/katemainwindow.cpp:357
 #, kde-format
 msgid "Focus the next tab."
 msgstr "Dírigh ar an chéad chluaisín eile."
 
-#: lib/katemainwindow.cpp:364
+#: lib/katemainwindow.cpp:366
 #, kde-format
 msgctxt "@action Shortcut entry"
 msgid "Switch to Tab %1"
 msgstr "Athraigh go Tab %1"
 
-#: lib/katemainwindow.cpp:384
+#: lib/katemainwindow.cpp:386
 #, kde-format
 msgid "&Quick Open"
 msgstr "Oscail go &Tapa"
 
-#: lib/katemainwindow.cpp:387
+#: lib/katemainwindow.cpp:389
 #, kde-format
 msgid "Open a form to quick open documents."
 msgstr "Oscail foirm chun doiciméid a oscailt go tapa."
 
-#: lib/katemainwindow.cpp:424
+#: lib/katemainwindow.cpp:426
 #, kde-format
 msgid "Output"
 msgstr "Aschur"
 
-#: lib/katemainwindow.cpp:435
+#: lib/katemainwindow.cpp:437
 #, kde-format
 msgid "Create a new document"
 msgstr "Cruthaigh cáipéis nua"
 
-#: lib/katemainwindow.cpp:437
+#: lib/katemainwindow.cpp:439
 #, kde-format
 msgid "Open an existing document for editing"
 msgstr "Oscail cáipéis atá ann cheana agus cuir í in eagar"
 
-#: lib/katemainwindow.cpp:447
+#: lib/katemainwindow.cpp:449
 #, kde-format
 msgid ""
 "This lists files which you have opened recently, and allows you to easily "
@@ -1699,102 +1699,102 @@ msgstr ""
 "Taispeánann sé seo na comhaid a d'oscail tú le déanaí, agus ceadaíonn duit "
 "iad a oscailt arís gan stró."
 
-#: lib/katemainwindow.cpp:451
+#: lib/katemainwindow.cpp:453
 #, kde-format
 msgid "Sa&ve All"
 msgstr "Sá&bháil Gach Rud"
 
-#: lib/katemainwindow.cpp:454
+#: lib/katemainwindow.cpp:456
 #, kde-format
 msgid "Save all open, modified documents to disk."
 msgstr "Sábháil gach cáipéis atá oscailte agus athraithe ar an diosca."
 
-#: lib/katemainwindow.cpp:457
+#: lib/katemainwindow.cpp:459
 #, kde-format
 msgid "Reload A&ll"
 msgstr "Athlódáil Gach Rud"
 
-#: lib/katemainwindow.cpp:459
+#: lib/katemainwindow.cpp:461
 #, kde-format
 msgid "Reload all open documents."
 msgstr "Athluchtaigh gach cáipéis oscailte."
 
-#: lib/katemainwindow.cpp:468
+#: lib/katemainwindow.cpp:470
 #, kde-format
 msgid "Copies the file path of the current file to clipboard."
 msgstr "Cóipeálann sé cosán comhaid an chomhaid reatha chuig an ghearrthaisce."
 
-#: lib/katemainwindow.cpp:472
+#: lib/katemainwindow.cpp:474
 #, kde-format
 msgid "Copy Filename"
 msgstr "Cóipeáil Ainm Comhaid"
 
-#: lib/katemainwindow.cpp:478
+#: lib/katemainwindow.cpp:480
 #, fuzzy, kde-format
 #| msgid "Copies the file path of the current file to clipboard."
 msgid "Copies the file name of the current file to clipboard."
 msgstr "Cóipeálann sé cosán comhaid an chomhaid reatha chuig an ghearrthaisce."
 
-#: lib/katemainwindow.cpp:482 lib/welcomeview/welcomeview.cpp:275
+#: lib/katemainwindow.cpp:484 lib/welcomeview/welcomeview.cpp:275
 #, kde-format
 msgid "&Open Containing Folder"
 msgstr "&Oscail an Fillteán ina bhfuil"
 
-#: lib/katemainwindow.cpp:487
+#: lib/katemainwindow.cpp:489
 #, fuzzy, kde-format
 #| msgid "Open new tabs to the right of the current tab"
 msgid "Opens containing folder of the current file."
 msgstr "Oscail cluaisíní nua ar dheis an chluaisín reatha"
 
-#: lib/katemainwindow.cpp:491
+#: lib/katemainwindow.cpp:493
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Rename..."
 msgstr "Athainmnigh..."
 
-#: lib/katemainwindow.cpp:496
+#: lib/katemainwindow.cpp:498
 #, kde-format
 msgid "Renames the file belonging to the current document."
 msgstr "Athainmníonn sé an comhad a bhaineann leis an doiciméad reatha."
 
-#: lib/katemainwindow.cpp:500
+#: lib/katemainwindow.cpp:502
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete"
 msgstr "Scrios"
 
-#: lib/katemainwindow.cpp:505 lib/katemainwindow.cpp:514
+#: lib/katemainwindow.cpp:507 lib/katemainwindow.cpp:516
 #, kde-format
 msgid "Deletes the file belonging to the current document."
 msgstr "Scriosann sé an comhad a bhaineann leis an doiciméad reatha."
 
-#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1366
+#: lib/katemainwindow.cpp:511 lib/kateviewspace.cpp:1366
 #, kde-format
 msgid "Properties"
 msgstr "Airíonna"
 
-#: lib/katemainwindow.cpp:517 lib/katemainwindow.cpp:519
+#: lib/katemainwindow.cpp:519 lib/katemainwindow.cpp:521
 #, kde-format
 msgid "Compare"
 msgstr "Déan comparáid"
 
-#: lib/katemainwindow.cpp:519
+#: lib/katemainwindow.cpp:521
 #, kde-format
 msgid "Use the Tabbar context menu to compare two documents"
 msgstr ""
 "Úsáid roghchlár comhthéacs an Tabbar chun dhá dhoiciméad a chur i gcomparáid"
 
-#: lib/katemainwindow.cpp:521
+#: lib/katemainwindow.cpp:523
 #, kde-format
 msgid "Shows a hint how to compare documents."
 msgstr "Taispeánann sé leid maidir le conas doiciméid a chur i gcomparáid."
 
-#: lib/katemainwindow.cpp:524
+#: lib/katemainwindow.cpp:526
 #, kde-format
 msgid "Close Orp&haned"
 msgstr "Dún Orp&handed"
 
-#: lib/katemainwindow.cpp:526
+#: lib/katemainwindow.cpp:528
 #, kde-format
 msgid ""
 "Close all documents in the file list that could not be reopened, because "
@@ -1803,72 +1803,72 @@ msgstr ""
 "Dún na doiciméid uile sa liosta comhad nárbh fhéidir a athoscailt, mar nach "
 "bhfuil rochtain orthu a thuilleadh."
 
-#: lib/katemainwindow.cpp:530
+#: lib/katemainwindow.cpp:532
 #, kde-format
 msgid "Close the current document."
 msgstr "Dún an cháipéis reatha."
 
-#: lib/katemainwindow.cpp:533
+#: lib/katemainwindow.cpp:535
 #, kde-format
 msgid "Close O&ther"
 msgstr "Dún &Eile"
 
-#: lib/katemainwindow.cpp:537
+#: lib/katemainwindow.cpp:539
 #, kde-format
 msgid "Close other open documents."
 msgstr "Dún gach cáipéis eile atá oscailte."
 
-#: lib/katemainwindow.cpp:540
+#: lib/katemainwindow.cpp:542
 #, kde-format
 msgid "Clos&e All"
 msgstr "Dún Uil&e"
 
-#: lib/katemainwindow.cpp:542
+#: lib/katemainwindow.cpp:544
 #, kde-format
 msgid "Close all open documents."
 msgstr "Dún gach cáipéis oscailte."
 
-#: lib/katemainwindow.cpp:545
+#: lib/katemainwindow.cpp:547
 #, kde-format
 msgid "&Reopen Latest Closed Document(s)"
 msgstr "&Athoscail an/na Doiciméad/na Doiciméid Dúnta is Déanaí"
 
-#: lib/katemainwindow.cpp:547
+#: lib/katemainwindow.cpp:549
 #, kde-format
 msgid "Reopen the document or documents that were most recently closed"
 msgstr "Athoscail an doiciméad nó na doiciméid a dúnadh le déanaí"
 
-#: lib/katemainwindow.cpp:550
+#: lib/katemainwindow.cpp:552
 #, kde-format
 msgid "Close &Window"
 msgstr "Dún &Fuinneog"
 
-#: lib/katemainwindow.cpp:554
+#: lib/katemainwindow.cpp:556
 #, kde-format
 msgid "Close this window"
 msgstr "Dún an fhuinneog seo"
 
-#: lib/katemainwindow.cpp:559
+#: lib/katemainwindow.cpp:561
 #, kde-format
 msgid "Quit the application"
 msgstr "Scoir an feidhmchlár"
 
-#: lib/katemainwindow.cpp:563
+#: lib/katemainwindow.cpp:565
 #, kde-format
 msgid "New &Window"
 msgstr "&Fuinneog Nua"
 
-#: lib/katemainwindow.cpp:566
+#: lib/katemainwindow.cpp:568
 #, kde-format
 msgid "Create a new window."
 msgstr "Cruthaigh fuinneog nua."
 
-#: lib/katemainwindow.cpp:577
+#: lib/katemainwindow.cpp:579
 #, kde-format
 msgid "Open W&ith"
 msgstr "&Oscail le"
 
-#: lib/katemainwindow.cpp:579
+#: lib/katemainwindow.cpp:581
 #, kde-format
 msgid ""
 "Open the current document using another application registered for its file "
@@ -1877,17 +1877,17 @@ msgstr ""
 "Oscail an doiciméad reatha ag baint úsáide as feidhmchlár eile atá cláraithe "
 "dá chineál comhaid, nó feidhmchlár de do rogha féin."
 
-#: lib/katemainwindow.cpp:587
+#: lib/katemainwindow.cpp:589
 #, kde-format
 msgid "Configure the application's keyboard shortcut assignments."
 msgstr "Cumraigh aicearraí an fheidhmchláir."
 
-#: lib/katemainwindow.cpp:590
+#: lib/katemainwindow.cpp:592
 #, kde-format
 msgid "Configure which items should appear in the toolbar(s)."
 msgstr "Cumraigh na míreanna a thaispeánfar sa bharra/sna barraí uirlisí."
 
-#: lib/katemainwindow.cpp:593
+#: lib/katemainwindow.cpp:595
 #, kde-format
 msgid ""
 "Configure various aspects of this application and the editing component."
@@ -1895,101 +1895,101 @@ msgstr ""
 "Cumraigh gnéithe éagsúla den fheidhmchlár seo agus den chomhpháirt "
 "eagarthóireachta."
 
-#: lib/katemainwindow.cpp:597
+#: lib/katemainwindow.cpp:599
 #, kde-format
 msgid "&Plugins Handbook"
 msgstr "&Lámhleabhar na mBreiseán"
 
-#: lib/katemainwindow.cpp:599
+#: lib/katemainwindow.cpp:601
 #, kde-format
 msgid "This shows help files for various available plugins."
 msgstr ""
 "Taispeánann sé seo comhaid chabhrach do bhreiseáin éagsúla atá ar fáil."
 
-#: lib/katemainwindow.cpp:620
+#: lib/katemainwindow.cpp:622
 #, kde-format
 msgid "Sess&ions"
 msgstr "Se&isiúin"
 
-#: lib/katemainwindow.cpp:626
+#: lib/katemainwindow.cpp:628
 #, kde-format
 msgctxt "Menu entry Session->New Session"
 msgid "&New Session"
 msgstr "Seisiún &Nua"
 
-#: lib/katemainwindow.cpp:631
+#: lib/katemainwindow.cpp:633
 #, kde-format
 msgid "&Recent Sessions"
 msgstr "&Seisiúin Le Déanaí"
 
-#: lib/katemainwindow.cpp:636
+#: lib/katemainwindow.cpp:638
 #, kde-format
 msgid "&All Sessions"
 msgstr "&Gach Seisiún"
 
-#: lib/katemainwindow.cpp:643
+#: lib/katemainwindow.cpp:645
 #, kde-format
 msgid "&Manage Sessions..."
 msgstr "&Bainistigh Seisiúin..."
 
-#: lib/katemainwindow.cpp:652
+#: lib/katemainwindow.cpp:654
 #, kde-format
 msgid "&Save Session"
 msgstr "&Sábháil an Seisiún"
 
-#: lib/katemainwindow.cpp:658
+#: lib/katemainwindow.cpp:660
 #, kde-format
 msgid "Save Session &As..."
 msgstr "Sábháil an Seisiún M&ar..."
 
-#: lib/katemainwindow.cpp:666
+#: lib/katemainwindow.cpp:668
 #, kde-format
 msgid "Pin/Unpin Active Document"
 msgstr "Priontáil/Díphionáil Doiciméad Gníomhach"
 
-#: lib/katemainwindow.cpp:675
+#: lib/katemainwindow.cpp:677
 #, kde-format
 msgid "Open Next Pinned Document"
 msgstr "Oscail an Chéad Doiciméad Prionáilte Eile"
 
-#: lib/katemainwindow.cpp:682 lib/kateviewspace.cpp:73
+#: lib/katemainwindow.cpp:684 lib/kateviewspace.cpp:73
 #, kde-format
 msgid "Go to Previous Location"
 msgstr "Téigh go dtí an Suíomh Roimhe Seo"
 
-#: lib/katemainwindow.cpp:691 lib/kateviewspace.cpp:85
+#: lib/katemainwindow.cpp:693 lib/kateviewspace.cpp:85
 #, kde-format
 msgid "Go to Next Location"
 msgstr "Téigh go dtí an chéad suíomh eile"
 
-#: lib/katemainwindow.cpp:699
+#: lib/katemainwindow.cpp:701
 #, kde-format
 msgid "Show File Git History"
 msgstr "Taispeáin Stair Git an Chomhaid"
 
-#: lib/katemainwindow.cpp:710
+#: lib/katemainwindow.cpp:712
 #, kde-format
 msgid "&Windows"
 msgstr "&Fuinneoga"
 
-#: lib/katemainwindow.cpp:749
+#: lib/katemainwindow.cpp:751
 #, kde-format
 msgid "This will close all open documents. Are you sure you want to continue?"
 msgstr ""
 "Dúnfaidh sé seo gach doiciméad oscailte. An bhfuil tú cinnte gur mian leat "
 "leanúint ar aghaidh?"
 
-#: lib/katemainwindow.cpp:750
+#: lib/katemainwindow.cpp:752
 #, kde-format
 msgid "Close all documents?"
 msgstr "Gach doiciméad a dhúnadh?"
 
-#: lib/katemainwindow.cpp:751
+#: lib/katemainwindow.cpp:753
 #, kde-format
 msgid "Close All"
 msgstr "Dún Gach Rud"
 
-#: lib/katemainwindow.cpp:765
+#: lib/katemainwindow.cpp:767
 #, kde-format
 msgid ""
 "This will close all open documents beside the current one. Are you sure you "
@@ -1998,29 +1998,29 @@ msgstr ""
 "Dúnfaidh sé seo gach doiciméad oscailte seachas an ceann reatha. An bhfuil "
 "tú cinnte gur mian leat leanúint ar aghaidh?"
 
-#: lib/katemainwindow.cpp:766
+#: lib/katemainwindow.cpp:768
 #, kde-format
 msgid "Close all documents beside current one?"
 msgstr "Gach doiciméad seachas an ceann reatha a dhúnadh?"
 
-#: lib/katemainwindow.cpp:767
+#: lib/katemainwindow.cpp:769
 #, kde-format
 msgid "Close Others"
 msgstr "Dún Eile"
 
-#: lib/katemainwindow.cpp:842
+#: lib/katemainwindow.cpp:844
 #, kde-format
 msgid "New file opened while trying to close Kate, closing aborted."
 msgstr ""
 "Osclaíodh comhad nua agus iarracht á déanamh Kate a dhúnadh, cuireadh "
 "deireadh leis an dúnadh."
 
-#: lib/katemainwindow.cpp:842
+#: lib/katemainwindow.cpp:844
 #, kde-format
 msgid "Closing Aborted"
 msgstr "Dúnadh Ar Ceal"
 
-#: lib/katemainwindow.cpp:997
+#: lib/katemainwindow.cpp:999
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
@@ -2028,12 +2028,12 @@ msgstr ""
 "Cuirfidh sé seo an barra roghchláir i bhfolach go hiomlán. Is féidir leat é "
 "a thaispeáint arís trí %1 a chlóscríobh."
 
-#: lib/katemainwindow.cpp:1000
+#: lib/katemainwindow.cpp:1002
 #, kde-format
 msgid "Hide menu bar"
 msgstr "Folaigh an barra roghchláir"
 
-#: lib/katemainwindow.cpp:1181
+#: lib/katemainwindow.cpp:1183
 #, kde-format
 msgid ""
 "You dropped the directory %1 into Kate. Do you want to open all files "
@@ -2042,124 +2042,124 @@ msgstr ""
 "Chuir tú an eolaire %1 i Kate. Ar mhaith leat na comhaid go léir atá ann a "
 "oscailt?"
 
-#: lib/katemainwindow.cpp:1184
+#: lib/katemainwindow.cpp:1186
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Files Recursively"
 msgstr "Oscail Comhaid go hAthchúrsach"
 
-#: lib/katemainwindow.cpp:1185
+#: lib/katemainwindow.cpp:1187
 #, kde-format
 msgctxt "@action:button"
 msgid "Open All Files"
 msgstr "Oscail Gach Comhad"
 
-#: lib/katemdi.cpp:83
+#: lib/katemdi.cpp:84
 #, kde-format
 msgid "Toolview Manager"
 msgstr "Bainisteoir Amharc Uirlisí"
 
-#: lib/katemdi.cpp:101
+#: lib/katemdi.cpp:102
 #, kde-format
 msgid "Sidebar Buttons"
 msgstr "Cnaipí Barra Taoibh"
 
-#: lib/katemdi.cpp:104
+#: lib/katemdi.cpp:105
 #, kde-format
 msgid "Focus Toolview"
 msgstr "Radharc Uirlisí Fócas"
 
-#: lib/katemdi.cpp:107
+#: lib/katemdi.cpp:108
 #, kde-format
 msgid "Tool &Views"
 msgstr "&Amhairc Uirlisí"
 
-#: lib/katemdi.cpp:109
+#: lib/katemdi.cpp:110
 #, kde-format
 msgid "Show Side&bars"
 msgstr "Taispeáin &Barraí Taoibh"
 
-#: lib/katemdi.cpp:117
+#: lib/katemdi.cpp:118
 #, kde-format
 msgid "Hide All Tool Views"
 msgstr "Folaigh Gach Radharc Uirlis"
 
-#: lib/katemdi.cpp:165
+#: lib/katemdi.cpp:166
 #, kde-format
 msgid "Show %1"
 msgstr "Taispeáin %1"
 
-#: lib/katemdi.cpp:187
+#: lib/katemdi.cpp:188
 #, kde-format
 msgid "Show %1 Button"
 msgstr "Taispeáin Cnaipe %1"
 
-#: lib/katemdi.cpp:206
+#: lib/katemdi.cpp:207
 #, kde-format
 msgid "Focus %1"
 msgstr "Fócas %1"
 
-#: lib/katemdi.cpp:1127
+#: lib/katemdi.cpp:1128
 #, kde-format
 msgid "Configure..."
 msgstr "Cumraigh..."
 
-#: lib/katemdi.cpp:1131
+#: lib/katemdi.cpp:1132
 #, kde-format
 msgid "Hide Button"
 msgstr "Folaigh an Cnaipe"
 
-#: lib/katemdi.cpp:1133
+#: lib/katemdi.cpp:1134
 #, kde-format
 msgid "Move To"
 msgstr "Bog Go"
 
-#: lib/katemdi.cpp:1138
+#: lib/katemdi.cpp:1139
 #, kde-format
 msgid "Own Section"
 msgstr "Roinn Féin"
 
-#: lib/katemdi.cpp:1144 lib/katemdi.cpp:1152
+#: lib/katemdi.cpp:1145 lib/katemdi.cpp:1153
 #, kde-format
 msgid "One Down"
 msgstr "Ceann Síos"
 
-#: lib/katemdi.cpp:1146 lib/katemdi.cpp:1157
+#: lib/katemdi.cpp:1147 lib/katemdi.cpp:1158
 #, kde-format
 msgid "One Right"
 msgstr "Aon Cheart"
 
-#: lib/katemdi.cpp:1150
+#: lib/katemdi.cpp:1151
 #, kde-format
 msgid "One Up"
 msgstr "Ceann Suas"
 
-#: lib/katemdi.cpp:1155
+#: lib/katemdi.cpp:1156
 #, kde-format
 msgid "One Left"
 msgstr "Ceann amháin ar chlé"
 
-#: lib/katemdi.cpp:1164
+#: lib/katemdi.cpp:1165
 #, kde-format
 msgid "Left Sidebar"
 msgstr "Barra Taoibh Ar Chlé"
 
-#: lib/katemdi.cpp:1168
+#: lib/katemdi.cpp:1169
 #, kde-format
 msgid "Right Sidebar"
 msgstr "Barra Taoibh Ar Dheis"
 
-#: lib/katemdi.cpp:1172
+#: lib/katemdi.cpp:1173
 #, kde-format
 msgid "Top Sidebar"
 msgstr "Barra Taobh"
 
-#: lib/katemdi.cpp:1176
+#: lib/katemdi.cpp:1177
 #, kde-format
 msgid "Bottom Sidebar"
 msgstr "Barra Taobh Bun"
 
-#: lib/katemdi.cpp:1793
+#: lib/katemdi.cpp:1794
 #, kde-format
 msgid ""
 "<qt>You are about to hide the sidebars. With hidden sidebars it is not "
@@ -2933,7 +2933,7 @@ msgstr "Scagadh Fiáin"
 msgid "Match Folder Names"
 msgstr ""
 
-#: lib/quickopen/katequickopenmodel.cpp:174
+#: lib/quickopen/katequickopenmodel.cpp:176
 #, kde-format
 msgid "Project: %1"
 msgstr "Tionscadal: %1"

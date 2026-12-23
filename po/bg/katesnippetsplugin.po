@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-04 00:47+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2026-11-22 18:43+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -250,12 +250,12 @@ msgstr ""
 "Kate трябва да бъде компилиран с KTExtEditor версия 6.15.0 или по-нова, за "
 "използване на този тип снипети."
 
-#: snippetrepository.cpp:45
+#: snippetrepository.cpp:46
 #, kde-format
 msgid "<empty repository>"
 msgstr "<празно хранилище>"
 
-#: snippetrepository.cpp:232
+#: snippetrepository.cpp:233
 #, kde-format
 msgid ""
 "You have edited a snippet repository file not located in your personal "
@@ -266,28 +266,28 @@ msgstr ""
 "вашата лична директория; поради това копие на оригиналния файл беше "
 "създадено във вашата директория за лични данни."
 
-#: snippetrepository.cpp:238
+#: snippetrepository.cpp:239
 #, kde-format
 msgid "Output file '%1' could not be opened for writing"
 msgstr "Изходният файл '%1' не можа да бъде отворен за запис"
 
-#: snippetrepository.cpp:273
+#: snippetrepository.cpp:274
 #, kde-format
 msgid "Cannot open snippet repository %1."
 msgstr "Не може да се отвори хранилището за снипети %1."
 
-#: snippetrepository.cpp:280
+#: snippetrepository.cpp:281
 #, kde-format
 msgid ""
 "<qt>The error <b>%4</b><br /> has been detected in the file %1 at %2/%3</qt>"
 msgstr "<qt>Открита е грешка <b>%4</b><br /> във файл %1 на ред %2/%3</qt>"
 
-#: snippetrepository.cpp:291
+#: snippetrepository.cpp:292
 #, kde-format
 msgid "Invalid XML snippet file: %1"
 msgstr "Невалиден XML файл с снипети: %1"
 
-#: snippetrepository.cpp:360
+#: snippetrepository.cpp:361
 #, kde-format
 msgid ""
 "Repository is disabled, the contained snippets will not be shown during code-"
@@ -296,12 +296,12 @@ msgstr ""
 "Репозиторият е деактивиран; съдържащите се в него снипети няма да се "
 "показват при автоматичното допълване на код."
 
-#: snippetrepository.cpp:363
+#: snippetrepository.cpp:364
 #, kde-format
 msgid "Applies to all filetypes"
 msgstr "Прилагане към всички типове файлове"
 
-#: snippetrepository.cpp:365
+#: snippetrepository.cpp:366
 #, kde-format
 msgid "Applies to the following filetypes: %1"
 msgstr "Прилага се за следните типове файлове: %1"

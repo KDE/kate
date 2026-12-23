@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katebuild-plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-14 00:51+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2023-02-07 18:21+0100\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
 "Language-Team: Slovak <opensuse-translation@opensuse.org>\n"
@@ -107,66 +107,66 @@ msgstr "Zobraziť priebeh zostavy ako správu, keď je panel výstupu skrytý"
 msgid "Allowed && Blocked Commands"
 msgstr "Povolené && blokované príkazy"
 
-#: plugin_katebuild.cpp:266 plugin_katebuild.cpp:273 plugin_katebuild.cpp:757
-#: plugin_katebuild.cpp:1003 plugin_katebuild.cpp:1016
+#: plugin_katebuild.cpp:267 plugin_katebuild.cpp:274 plugin_katebuild.cpp:758
+#: plugin_katebuild.cpp:1004 plugin_katebuild.cpp:1017
 #, kde-format
 msgid "Build"
 msgstr "Zostavenie"
 
-#: plugin_katebuild.cpp:276
+#: plugin_katebuild.cpp:277
 #, kde-format
 msgid "Select Target..."
 msgstr "Vyberte cieľ..."
 
-#: plugin_katebuild.cpp:281
+#: plugin_katebuild.cpp:282
 #, kde-format
 msgid "Build Selected Target"
 msgstr "Zostaviť vybraný cieľ"
 
-#: plugin_katebuild.cpp:286
+#: plugin_katebuild.cpp:287
 #, kde-format
 msgid "Build and Run Selected Target"
 msgstr "Zostaviť a spustiť vybraný cieľ"
 
-#: plugin_katebuild.cpp:291
+#: plugin_katebuild.cpp:292
 #, kde-format
 msgid "Compile Current File"
 msgstr "Kompilovať aktuálny súbor"
 
-#: plugin_katebuild.cpp:292
+#: plugin_katebuild.cpp:293
 #, kde-format
 msgid "Try to compile the current file by searching a compile_commands.json"
 msgstr "Pokúsiť sa kompilovať aktuálny súbor vyhľadaním compile_commands.json"
 
-#: plugin_katebuild.cpp:297
+#: plugin_katebuild.cpp:298
 #, kde-format
 msgid "Stop"
 msgstr "Zastaviť"
 
-#: plugin_katebuild.cpp:302
+#: plugin_katebuild.cpp:303
 #, kde-format
 msgid "Load targets from CMake Build Dir"
 msgstr "Načítať ciele z adresára zostavy CMake"
 
-#: plugin_katebuild.cpp:306
+#: plugin_katebuild.cpp:307
 #, kde-format
 msgctxt "Left is also left in RTL mode"
 msgid "Focus Next Tab to the Left"
 msgstr "Aktivovať ďalšiu kartu doľava"
 
-#: plugin_katebuild.cpp:326
+#: plugin_katebuild.cpp:327
 #, kde-format
 msgctxt "Right is right also in RTL mode"
 msgid "Focus Next Tab to the Right"
 msgstr "Aktivovať ďalšiu kartu doprava"
 
-#: plugin_katebuild.cpp:359
+#: plugin_katebuild.cpp:360
 #, kde-format
 msgctxt "Tab label"
 msgid "Target Settings"
 msgstr "Nastavenie cieľa"
 
-#: plugin_katebuild.cpp:408
+#: plugin_katebuild.cpp:409
 #, kde-format
 msgid ""
 "<b>File not found:</b> %1<br><b>Search paths:</b><br>%2<br>Try adding a "
@@ -175,29 +175,29 @@ msgstr ""
 "<b>File not found:</b> %1<br><b>Search paths:</b><br>%2<br>Try adding a "
 "search path to the \"Working Directory\""
 
-#: plugin_katebuild.cpp:505
+#: plugin_katebuild.cpp:506
 #, kde-format
 msgid "Build Information"
 msgstr "Zostaviť znova"
 
-#: plugin_katebuild.cpp:764
+#: plugin_katebuild.cpp:765
 #, kde-format
 msgid "There is no file or directory specified for building."
 msgstr "Nie je žiadny súbor alebo adresár určený na vybudovanie."
 
-#: plugin_katebuild.cpp:768
+#: plugin_katebuild.cpp:769
 #, kde-format
 msgid ""
 "The file \"%1\" is not a local file. Non-local files cannot be compiled."
 msgstr ""
 "Súbor \"%1\" nie je miestny súbor. Nemiestne súbory nie je možné kompilovať."
 
-#: plugin_katebuild.cpp:844
+#: plugin_katebuild.cpp:845
 #, kde-format
 msgid "Create directory"
 msgstr "Vytvoriť priečinok"
 
-#: plugin_katebuild.cpp:847
+#: plugin_katebuild.cpp:848
 #, kde-format
 msgid ""
 "The configured working directory <b>%1</b> for the targetset <b>%2</b> does "
@@ -206,32 +206,32 @@ msgstr ""
 "Nakonfigurovaný pracovný priečinok <b>%1</b> pre sadu cieľov <b>%2</b> "
 "neexistuje.<br><br>Vytvoriť priečinok?"
 
-#: plugin_katebuild.cpp:855
+#: plugin_katebuild.cpp:856
 #, kde-format
 msgid "Failed to create the directory <b>%1</b>"
 msgstr "Nepodarilo sa vytvoriť priečinok <b>%1</b>"
 
-#: plugin_katebuild.cpp:880
+#: plugin_katebuild.cpp:881
 #, kde-format
 msgid "Failed to run \"%1\". exitStatus = %2"
 msgstr "Nepodarilo sa spustiť \"%1\". exitStatus = %2"
 
-#: plugin_katebuild.cpp:896
+#: plugin_katebuild.cpp:897
 #, kde-format
 msgid "Building <b>%1: %2</b> cancelled"
 msgstr "Building <b>%1: %2</b> cancelled"
 
-#: plugin_katebuild.cpp:1002
+#: plugin_katebuild.cpp:1003
 #, kde-format
 msgid "Did not find a compile_commands.json for file \"%1\". "
 msgstr "Nenašiel sa súbor compile_commands.json pre súbor \"%1\". "
 
-#: plugin_katebuild.cpp:1015
+#: plugin_katebuild.cpp:1016
 #, kde-format
 msgid "Did not find a compile command for file \"%1\" in \"%2\". "
 msgstr "Nenašiel sa príkaz kompilácie pre súbor \"%1\" v \"%2\". "
 
-#: plugin_katebuild.cpp:1034
+#: plugin_katebuild.cpp:1035
 #, kde-format
 msgid ""
 "Cannot make \"%f\" substitution. No open file or the current file is "
@@ -240,7 +240,7 @@ msgstr ""
 "Nie je možné vykonať substitúciu \"%f\". Žiadny otvorený súbor alebo "
 "aktuálny súbor nemá názov!"
 
-#: plugin_katebuild.cpp:1038
+#: plugin_katebuild.cpp:1039
 #, kde-format
 msgid ""
 "Cannot make \"%d\" substitution. No open file or the current file is "
@@ -249,7 +249,7 @@ msgstr ""
 "Nie je možné vykonať substitúciu \"%d\". Žiadny otvorený súbor alebo "
 "aktuálny súbor nemá názov!"
 
-#: plugin_katebuild.cpp:1042
+#: plugin_katebuild.cpp:1043
 #, kde-format
 msgid ""
 "Cannot make \"%n\" substitution. No open file or the current file is "
@@ -258,18 +258,18 @@ msgstr ""
 "Nie je možné vykonať substitúciu \"%n\". Žiadny otvorený súbor alebo "
 "aktuálny súbor nemá názov!"
 
-#: plugin_katebuild.cpp:1053
+#: plugin_katebuild.cpp:1054
 #, kde-format
 msgid "Cannot make project substitution (%B). No open project!"
 msgstr ""
 "Nie je možné vykonať projektovú substitúciu (%B). Žiadny otvorený projekt!"
 
-#: plugin_katebuild.cpp:1066
+#: plugin_katebuild.cpp:1067
 #, kde-format
 msgid "Already building..."
 msgstr "Už sa zostavuje..."
 
-#: plugin_katebuild.cpp:1104
+#: plugin_katebuild.cpp:1105
 #, kde-format
 msgid ""
 "Cannot execute: %1: %2 No working directory set.\n"
@@ -278,12 +278,12 @@ msgstr ""
 "Cannot execute: %1: %2 No working directory set.\n"
 "Existuje no local file or directory specified for building."
 
-#: plugin_katebuild.cpp:1225
+#: plugin_katebuild.cpp:1226
 #, kde-format
 msgid "Building target <b>%1: %2</b> ..."
 msgstr "Building target <b>%1: %2</b> ..."
 
-#: plugin_katebuild.cpp:1262
+#: plugin_katebuild.cpp:1263
 #, kde-format
 msgid ""
 "Cannot load targets, the file %1 does not contain a proper CMAKE_COMMAND "
@@ -291,18 +291,18 @@ msgid ""
 msgstr ""
 "Nie je možné načítať ciele, súbor %1 neobsahuje správny záznam CMAKE_COMMAND!"
 
-#: plugin_katebuild.cpp:1275
+#: plugin_katebuild.cpp:1276
 #, kde-format
 msgid "Could not write CMake File API query files for build directory %1 !"
 msgstr ""
 "Nepodarilo sa zapísať súbory dopytov CMake File API pre adresár zostavy %1!"
 
-#: plugin_katebuild.cpp:1281
+#: plugin_katebuild.cpp:1282
 #, kde-format
 msgid "Could not run CMake (%2) for build directory %1 !"
 msgstr "Nepodarilo sa spustiť CMake (%2) pre adresár zostavy %1 !"
 
-#: plugin_katebuild.cpp:1290
+#: plugin_katebuild.cpp:1291
 #, kde-format
 msgid ""
 "Generating CMake File API reply files for build directory %1 failed (using "
@@ -311,12 +311,12 @@ msgstr ""
 "Generovanie súborov odpovedí CMake File API pre adresár zostavy %1 zlyhalo "
 "(používa sa %2) !"
 
-#: plugin_katebuild.cpp:1415
+#: plugin_katebuild.cpp:1416
 #, kde-format
 msgid "Build plugin wants to execute program"
 msgstr "Zásuvný modul zostavy chce spustiť program"
 
-#: plugin_katebuild.cpp:1418
+#: plugin_katebuild.cpp:1419
 #, kde-format
 msgid ""
 "The Kate build plugin needs to execute an external command to read the "
@@ -329,19 +329,19 @@ msgstr ""
 "b><br><br>Pokračovať a povoliť spustenie tohto príkazu?<br><br>Voľbu je "
 "možné zmeniť na konfiguračnej stránke zásuvného modulu."
 
-#: plugin_katebuild.cpp:1450
+#: plugin_katebuild.cpp:1451
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>Build Finished:</title>%1"
 msgstr "<title>Výsledky Make:</title><nl/>%1"
 
-#: plugin_katebuild.cpp:1513
+#: plugin_katebuild.cpp:1514
 #, kde-format
 msgid "Build <b>%1: %2</b> completed. %3 error(s), %4 warning(s), %5 note(s)"
 msgstr ""
 "Zostava <b>%1: %2</b> dokončená. Počet chýb: %3, varovaní: %4, poznámok: %5"
 
-#: plugin_katebuild.cpp:1525
+#: plugin_katebuild.cpp:1526
 #, kde-format
 msgid "Found one error."
 msgid_plural "Found %1 errors."
@@ -349,7 +349,7 @@ msgstr[0] "Nájdená jedna chyba."
 msgstr[1] "Nájdené %1 chyby."
 msgstr[2] "Nájdených %1 chýb."
 
-#: plugin_katebuild.cpp:1529
+#: plugin_katebuild.cpp:1530
 #, kde-format
 msgid "Found one warning."
 msgid_plural "Found %1 warnings."
@@ -357,7 +357,7 @@ msgstr[0] "Nájdené jedno upozornenie."
 msgstr[1] "Nájdené %1 upozornenia."
 msgstr[2] "Nájdených %1 upozornení."
 
-#: plugin_katebuild.cpp:1532
+#: plugin_katebuild.cpp:1533
 #, kde-format
 msgid "Found one note."
 msgid_plural "Found %1 notes."
@@ -365,52 +365,52 @@ msgstr[0] "Nájdená jedna chyba."
 msgstr[1] "Nájdené %1 chyby."
 msgstr[2] "Nájdených %1 chýb."
 
-#: plugin_katebuild.cpp:1536
+#: plugin_katebuild.cpp:1537
 #, kde-format
 msgid "Build canceled."
 msgstr "Vybudovanie zlyhalo."
 
-#: plugin_katebuild.cpp:1540
+#: plugin_katebuild.cpp:1541
 #, kde-format
 msgid "Build failed."
 msgstr "Vybudovanie zlyhalo."
 
-#: plugin_katebuild.cpp:1542
+#: plugin_katebuild.cpp:1543
 #, kde-format
 msgid "Build completed without problems."
 msgstr "Vybudovanie ukončené bez problémov."
 
-#: plugin_katebuild.cpp:1546
+#: plugin_katebuild.cpp:1547
 #, kde-format
 msgid "Build <b>%1: %2 canceled</b>. %3 error(s), %4 warning(s), %5 note(s)"
 msgstr ""
 "Zostava <b>%1: %2 zrušená</b>. Počet chýb: %3, varovaní: %4, poznámok: %5"
 
-#: plugin_katebuild.cpp:1831
+#: plugin_katebuild.cpp:1832
 #, kde-format
 msgctxt "The same word as 'gcc' uses for an error."
 msgid "error"
 msgstr "chyba"
 
-#: plugin_katebuild.cpp:1834
+#: plugin_katebuild.cpp:1835
 #, kde-format
 msgctxt "The same word as 'gcc' uses for a warning."
 msgid "warning"
 msgstr "upozornenie"
 
-#: plugin_katebuild.cpp:1837
+#: plugin_katebuild.cpp:1838
 #, kde-format
 msgctxt "The same words as 'gcc' uses for note or info."
 msgid "note|info"
 msgstr "poznámka|info"
 
-#: plugin_katebuild.cpp:1840
+#: plugin_katebuild.cpp:1841
 #, kde-format
 msgctxt "The same word as 'ld' uses to mark an ..."
 msgid "undefined reference"
 msgstr "nedefinovaná referencia"
 
-#: plugin_katebuild.cpp:2144
+#: plugin_katebuild.cpp:2145
 #, kde-format
 msgid "Cannot save build targets in: %1"
 msgstr "Nie je možné uložiť ciele zostavy v: %1"
@@ -462,7 +462,7 @@ msgstr ""
 "\"%d\" pre adresár aktuálneho súboru\n"
 "\"%n\" pre aktuálny názov súboru bez prípony"
 
-#: TargetModel.cpp:315 TargetModel.cpp:327 targets.cpp:254
+#: TargetModel.cpp:315 TargetModel.cpp:327 targets.cpp:262
 #, kde-format
 msgid "Target Set"
 msgstr "Sada cieľov"
@@ -492,75 +492,75 @@ msgstr "Príkaz zostavy / Pracovný adresár"
 msgid "Run Command"
 msgstr "Spustiť príkaz"
 
-#: targets.cpp:28
+#: targets.cpp:36
 #, kde-format
 msgid "Filter targets, use arrow keys to select, Enter to execute"
 msgstr ""
 "Filtrovanie cieľov, výber pomocou klávesov so šípkami, vykonanie pomocou "
 "klávesu Enter"
 
-#: targets.cpp:32
+#: targets.cpp:40
 #, kde-format
 msgid "Create new set of targets"
 msgstr "Vytvoriť novú sadu cieľov"
 
-#: targets.cpp:36
+#: targets.cpp:44
 #, kde-format
 msgid "Clone command or target set"
 msgstr "Kopírovať príkaz alebo cieľovú sadu"
 
-#: targets.cpp:40
+#: targets.cpp:48
 #, kde-format
 msgid "Delete current target or current set of targets"
 msgstr "Odstrániť aktuálny cieľ alebo aktuálnu skupinu cieľov"
 
-#: targets.cpp:45
+#: targets.cpp:53
 #, kde-format
 msgid "Add new target"
 msgstr "Pridať nový cieľ"
 
-#: targets.cpp:49
+#: targets.cpp:57
 #, kde-format
 msgid "Build selected target"
 msgstr "Zostaviť vybraný cieľ"
 
-#: targets.cpp:53
+#: targets.cpp:61
 #, kde-format
 msgid "Build and run selected target"
 msgstr "Zostaviť a spustiť vybraný cieľ"
 
-#: targets.cpp:57
+#: targets.cpp:65
 #, kde-format
 msgid "Move selected target up"
 msgstr "Posunúť vybraný cieľ nahor"
 
-#: targets.cpp:61
+#: targets.cpp:69
 #, kde-format
 msgid "Move selected target down"
 msgstr "Posunúť vybraný cieľ nadol"
 
-#: targets.cpp:203
+#: targets.cpp:211
 #, kde-format
 msgid "Copy"
 msgstr "Kopírovať"
 
-#: targets.cpp:207
+#: targets.cpp:215
 #, kde-format
 msgid "Cut"
 msgstr "Vystrihnúť"
 
-#: targets.cpp:211
+#: targets.cpp:219
 #, kde-format
 msgid "Paste after"
 msgstr "Vložiť za"
 
-#: targets.cpp:229 targets.cpp:256
+#: targets.cpp:237 targets.cpp:264
 #, kde-format
 msgctxt "Name/Label for a compilation or build command"
 msgid "Build Command"
 msgstr "Spustiť príkaz"
 
-#: targets.cpp:255
+#: targets.cpp:263
 #, kde-format
 msgctxt "Name/Label for a command to configure a build"
 msgid "Configure"

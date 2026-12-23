@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-14 00:51+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -106,66 +106,66 @@ msgstr ""
 msgid "Allowed && Blocked Commands"
 msgstr "अनुमत && अवरुद्ध आदेश"
 
-#: plugin_katebuild.cpp:266 plugin_katebuild.cpp:273 plugin_katebuild.cpp:757
-#: plugin_katebuild.cpp:1003 plugin_katebuild.cpp:1016
+#: plugin_katebuild.cpp:267 plugin_katebuild.cpp:274 plugin_katebuild.cpp:758
+#: plugin_katebuild.cpp:1004 plugin_katebuild.cpp:1017
 #, kde-format
 msgid "Build"
 msgstr "निर्मिमीते"
 
-#: plugin_katebuild.cpp:276
+#: plugin_katebuild.cpp:277
 #, kde-format
 msgid "Select Target..."
 msgstr "लक्ष्यं चयनं कुर्वन्तु..."
 
-#: plugin_katebuild.cpp:281
+#: plugin_katebuild.cpp:282
 #, kde-format
 msgid "Build Selected Target"
 msgstr "चयनितं लक्ष्यं निर्मायताम्"
 
-#: plugin_katebuild.cpp:286
+#: plugin_katebuild.cpp:287
 #, kde-format
 msgid "Build and Run Selected Target"
 msgstr "चयनितं लक्ष्यं निर्माय चालयन्तु"
 
-#: plugin_katebuild.cpp:291
+#: plugin_katebuild.cpp:292
 #, kde-format
 msgid "Compile Current File"
 msgstr "वर्तमान सञ्चिकायाः संकलनं कुर्वन्तु"
 
-#: plugin_katebuild.cpp:292
+#: plugin_katebuild.cpp:293
 #, kde-format
 msgid "Try to compile the current file by searching a compile_commands.json"
 msgstr "compile_commands.json इत्येतत् अन्वेष्य वर्तमानसञ्चिकां संकलितुं प्रयतध्वम्"
 
-#: plugin_katebuild.cpp:297
+#: plugin_katebuild.cpp:298
 #, kde-format
 msgid "Stop"
 msgstr "विरमतु"
 
-#: plugin_katebuild.cpp:302
+#: plugin_katebuild.cpp:303
 #, kde-format
 msgid "Load targets from CMake Build Dir"
 msgstr "CMake Build Dir इत्यस्मात् लक्ष्यं लोड् कुर्वन्तु"
 
-#: plugin_katebuild.cpp:306
+#: plugin_katebuild.cpp:307
 #, kde-format
 msgctxt "Left is also left in RTL mode"
 msgid "Focus Next Tab to the Left"
 msgstr "Focus Next Tab वामभागे"
 
-#: plugin_katebuild.cpp:326
+#: plugin_katebuild.cpp:327
 #, kde-format
 msgctxt "Right is right also in RTL mode"
 msgid "Focus Next Tab to the Right"
 msgstr "Focus Next Tab दक्षिणतः"
 
-#: plugin_katebuild.cpp:359
+#: plugin_katebuild.cpp:360
 #, kde-format
 msgctxt "Tab label"
 msgid "Target Settings"
 msgstr "लक्ष्य सेटिंग्स्"
 
-#: plugin_katebuild.cpp:408
+#: plugin_katebuild.cpp:409
 #, kde-format
 msgid ""
 "<b>File not found:</b> %1<br><b>Search paths:</b><br>%2<br>Try adding a "
@@ -174,28 +174,28 @@ msgstr ""
 "<b>सञ्चिका न प्राप्ता:</b> %1<br> <b>अन्वेषणमार्गाः : १.</b><br> %2<br> &quot;"
 "कार्यनिर्देशिका&quot; इत्यत्र अन्वेषणमार्गं योजयितुं प्रयतध्वम् ।"
 
-#: plugin_katebuild.cpp:505
+#: plugin_katebuild.cpp:506
 #, kde-format
 msgid "Build Information"
 msgstr "सूचनां निर्मायताम्"
 
-#: plugin_katebuild.cpp:764
+#: plugin_katebuild.cpp:765
 #, kde-format
 msgid "There is no file or directory specified for building."
 msgstr "निर्माणार्थं सञ्चिका निर्देशिका वा निर्दिष्टा नास्ति ।"
 
-#: plugin_katebuild.cpp:768
+#: plugin_katebuild.cpp:769
 #, kde-format
 msgid ""
 "The file \"%1\" is not a local file. Non-local files cannot be compiled."
 msgstr "\"%1\" इति सञ्चिका स्थानीयसञ्चिका नास्ति । अस्थानीयसञ्चिकाः संकलितुं न शक्यन्ते ।"
 
-#: plugin_katebuild.cpp:844
+#: plugin_katebuild.cpp:845
 #, kde-format
 msgid "Create directory"
 msgstr "निर्देशिकां रचयन्तु"
 
-#: plugin_katebuild.cpp:847
+#: plugin_katebuild.cpp:848
 #, kde-format
 msgid ""
 "The configured working directory <b>%1</b> for the targetset <b>%2</b> does "
@@ -204,64 +204,64 @@ msgstr ""
 "लक्ष्यसमूहस्य <b>%2</b> विन्यस्तं कार्यनिर्देशिका <b>%1</b> नास्ति ।<br><br> निर्देशिकां "
 "रचयन्तु ?"
 
-#: plugin_katebuild.cpp:855
+#: plugin_katebuild.cpp:856
 #, kde-format
 msgid "Failed to create the directory <b>%1</b>"
 msgstr "<b>%1</b> निर्देशिकां निर्मातुं असफलम्"
 
-#: plugin_katebuild.cpp:880
+#: plugin_katebuild.cpp:881
 #, kde-format
 msgid "Failed to run \"%1\". exitStatus = %2"
 msgstr "\"%1\" चालयितुं असफलम् । exitStatus = %2"
 
-#: plugin_katebuild.cpp:896
+#: plugin_katebuild.cpp:897
 #, fuzzy, kde-format
 #| msgid "Building <b>%1</b> cancelled"
 msgid "Building <b>%1: %2</b> cancelled"
 msgstr "भवन <b>%1</b> रद्दः"
 
-#: plugin_katebuild.cpp:1002
+#: plugin_katebuild.cpp:1003
 #, kde-format
 msgid "Did not find a compile_commands.json for file \"%1\". "
 msgstr "\"%1\" सञ्चिकायाः कृते compile_commands.json न प्राप्तम् । "
 
-#: plugin_katebuild.cpp:1015
+#: plugin_katebuild.cpp:1016
 #, kde-format
 msgid "Did not find a compile command for file \"%1\" in \"%2\". "
 msgstr "\"%2\" मध्ये \"%1\" सञ्चिकायाः कृते संकलन आदेशः न प्राप्तः । "
 
-#: plugin_katebuild.cpp:1034
+#: plugin_katebuild.cpp:1035
 #, kde-format
 msgid ""
 "Cannot make \"%f\" substitution. No open file or the current file is "
 "untitled!"
 msgstr ""
 
-#: plugin_katebuild.cpp:1038
+#: plugin_katebuild.cpp:1039
 #, kde-format
 msgid ""
 "Cannot make \"%d\" substitution. No open file or the current file is "
 "untitled!"
 msgstr ""
 
-#: plugin_katebuild.cpp:1042
+#: plugin_katebuild.cpp:1043
 #, kde-format
 msgid ""
 "Cannot make \"%n\" substitution. No open file or the current file is "
 "untitled!"
 msgstr ""
 
-#: plugin_katebuild.cpp:1053
+#: plugin_katebuild.cpp:1054
 #, kde-format
 msgid "Cannot make project substitution (%B). No open project!"
 msgstr ""
 
-#: plugin_katebuild.cpp:1066
+#: plugin_katebuild.cpp:1067
 #, kde-format
 msgid "Already building..."
 msgstr "पूर्वमेव निर्माणं कुर्वन्..."
 
-#: plugin_katebuild.cpp:1104
+#: plugin_katebuild.cpp:1105
 #, fuzzy, kde-format
 #| msgid "There is no local file or directory specified for building."
 msgid ""
@@ -269,13 +269,13 @@ msgid ""
 "There is no local file or directory specified for building."
 msgstr "निर्माणार्थं स्थानीयसञ्चिका निर्देशिका वा निर्दिष्टा नास्ति ।"
 
-#: plugin_katebuild.cpp:1225
+#: plugin_katebuild.cpp:1226
 #, fuzzy, kde-format
 #| msgid "Building target <b>%1</b> ..."
 msgid "Building target <b>%1: %2</b> ..."
 msgstr "लक्ष्यं निर्माणं <b>%1</b> ..."
 
-#: plugin_katebuild.cpp:1262
+#: plugin_katebuild.cpp:1263
 #, kde-format
 msgid ""
 "Cannot load targets, the file %1 does not contain a proper CMAKE_COMMAND "
@@ -283,17 +283,17 @@ msgid ""
 msgstr ""
 "लक्ष्याणि लोड् कर्तुं न शक्यते, %1 सञ्चिकायां सम्यक् CMAKE_COMMAND प्रविष्टिः नास्ति !"
 
-#: plugin_katebuild.cpp:1275
+#: plugin_katebuild.cpp:1276
 #, kde-format
 msgid "Could not write CMake File API query files for build directory %1 !"
 msgstr "%1 निर्माणनिर्देशिकायाः कृते CMake File API प्रश्नसञ्चिकाः लिखितुं न शक्तम् !"
 
-#: plugin_katebuild.cpp:1281
+#: plugin_katebuild.cpp:1282
 #, kde-format
 msgid "Could not run CMake (%2) for build directory %1 !"
 msgstr "%1 निर्माणनिर्देशिकायाः कृते CMake (%2) चालयितुं न शक्यते !"
 
-#: plugin_katebuild.cpp:1290
+#: plugin_katebuild.cpp:1291
 #, kde-format
 msgid ""
 "Generating CMake File API reply files for build directory %1 failed (using "
@@ -302,12 +302,12 @@ msgstr ""
 "%1 निर्माणनिर्देशिकायाः कृते CMake File API उत्तरसञ्चिकानां जननं विफलम् (%2 इत्यस्य "
 "उपयोगेन) !"
 
-#: plugin_katebuild.cpp:1415
+#: plugin_katebuild.cpp:1416
 #, kde-format
 msgid "Build plugin wants to execute program"
 msgstr "बिल्ड प्लगिन् प्रोग्राम् निष्पादयितुम् इच्छति"
 
-#: plugin_katebuild.cpp:1418
+#: plugin_katebuild.cpp:1419
 #, kde-format
 msgid ""
 "The Kate build plugin needs to execute an external command to read the "
@@ -320,7 +320,7 @@ msgstr ""
 "एतत् आदेशं चालयितुं अनुमन्यताम् ?<br><br> प्लगिन् इत्यस्य config पृष्ठद्वारा विकल्पं "
 "परिवर्तयितुं शक्यते ।"
 
-#: plugin_katebuild.cpp:1450
+#: plugin_katebuild.cpp:1451
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid "<title>Make Results:</title><nl/>%1"
@@ -328,80 +328,80 @@ msgctxt "@info"
 msgid "<title>Build Finished:</title>%1"
 msgstr "<title>परिणामान् कुरुत : १.</title><nl/> %1"
 
-#: plugin_katebuild.cpp:1513
+#: plugin_katebuild.cpp:1514
 #, fuzzy, kde-format
 #| msgid "Build <b>%1</b> completed. %2 error(s), %3 warning(s), %4 note(s)"
 msgid "Build <b>%1: %2</b> completed. %3 error(s), %4 warning(s), %5 note(s)"
 msgstr "<b>%1</b> निर्माणं सम्पन्नम् । %2 त्रुटि(s), %3 चेतावनी(s), %4 टिप्पणी(s)"
 
-#: plugin_katebuild.cpp:1525
+#: plugin_katebuild.cpp:1526
 #, kde-format
 msgid "Found one error."
 msgid_plural "Found %1 errors."
 msgstr[0] "एकः दोषः प्राप्तः।"
 msgstr[1] "%1 त्रुटयः प्राप्ताः।"
 
-#: plugin_katebuild.cpp:1529
+#: plugin_katebuild.cpp:1530
 #, kde-format
 msgid "Found one warning."
 msgid_plural "Found %1 warnings."
 msgstr[0] "एकं चेतावनीम् अवाप्तवान्।"
 msgstr[1] "%1 चेतावनी प्राप्ता।"
 
-#: plugin_katebuild.cpp:1532
+#: plugin_katebuild.cpp:1533
 #, kde-format
 msgid "Found one note."
 msgid_plural "Found %1 notes."
 msgstr[0] "एकं टिप्पणं प्राप्तम्।"
 msgstr[1] "%1 टिप्पण्यानि प्राप्तानि।"
 
-#: plugin_katebuild.cpp:1536
+#: plugin_katebuild.cpp:1537
 #, fuzzy, kde-format
 #| msgid "Build failed."
 msgid "Build canceled."
 msgstr "निर्माणं विफलम् अभवत्।"
 
-#: plugin_katebuild.cpp:1540
+#: plugin_katebuild.cpp:1541
 #, kde-format
 msgid "Build failed."
 msgstr "निर्माणं विफलम् अभवत्।"
 
-#: plugin_katebuild.cpp:1542
+#: plugin_katebuild.cpp:1543
 #, kde-format
 msgid "Build completed without problems."
 msgstr "निर्माणं समस्यां विना सम्पन्नम्।"
 
-#: plugin_katebuild.cpp:1546
+#: plugin_katebuild.cpp:1547
 #, fuzzy, kde-format
 #| msgid "Build <b>%1 canceled</b>. %2 error(s), %3 warning(s), %4 note(s)"
 msgid "Build <b>%1: %2 canceled</b>. %3 error(s), %4 warning(s), %5 note(s)"
 msgstr "<b>%1 निर्माणं रद्दं कृतम्</b> . %2 त्रुटि(s), %3 चेतावनी(s), %4 टिप्पणी(s)"
 
-#: plugin_katebuild.cpp:1831
+#: plugin_katebuild.cpp:1832
 #, kde-format
 msgctxt "The same word as 'gcc' uses for an error."
 msgid "error"
 msgstr "त्रुटि"
 
-#: plugin_katebuild.cpp:1834
+#: plugin_katebuild.cpp:1835
 #, kde-format
 msgctxt "The same word as 'gcc' uses for a warning."
 msgid "warning"
 msgstr "चेतवानी"
 
-#: plugin_katebuild.cpp:1837
+#: plugin_katebuild.cpp:1838
 #, kde-format
 msgctxt "The same words as 'gcc' uses for note or info."
 msgid "note|info"
 msgstr "नोट|सूचना"
 
-#: plugin_katebuild.cpp:1840
+#: plugin_katebuild.cpp:1841
 #, kde-format
 msgctxt "The same word as 'ld' uses to mark an ..."
 msgid "undefined reference"
 msgstr "अनिर्धारितः सन्दर्भः"
 
-#: plugin_katebuild.cpp:2144
+#: plugin_katebuild.cpp:2145
 #, kde-format
 msgid "Cannot save build targets in: %1"
 msgstr "निर्माणलक्ष्याणि रक्षितुं न शक्यते: %1"
@@ -460,7 +460,7 @@ msgstr ""
 "वर्तमानसञ्चिकायाः निर्देशिकायाः कृते \"%d\"\n"
 "प्रत्ययरहितं वर्तमानसञ्चिकानामस्य कृते \"%n\""
 
-#: TargetModel.cpp:315 TargetModel.cpp:327 targets.cpp:254
+#: TargetModel.cpp:315 TargetModel.cpp:327 targets.cpp:262
 #, kde-format
 msgid "Target Set"
 msgstr "लक्ष्य सेट्"
@@ -490,74 +490,74 @@ msgstr ""
 msgid "Run Command"
 msgstr "Run Command इति"
 
-#: targets.cpp:28
+#: targets.cpp:36
 #, kde-format
 msgid "Filter targets, use arrow keys to select, Enter to execute"
 msgstr ""
 "लक्ष्याणि फ़िल्टर कुर्वन्तु, चयनार्थं बाणकुंजीनां उपयोगं कुर्वन्तु, निष्पादयितुं Enter कुर्वन्तु"
 
-#: targets.cpp:32
+#: targets.cpp:40
 #, kde-format
 msgid "Create new set of targets"
 msgstr "लक्ष्यस्य नूतनसमूहं रचयन्तु"
 
-#: targets.cpp:36
+#: targets.cpp:44
 #, kde-format
 msgid "Clone command or target set"
 msgstr "आदेशं वा लक्ष्यसमूहं वा क्लोन कुर्वन्तु"
 
-#: targets.cpp:40
+#: targets.cpp:48
 #, kde-format
 msgid "Delete current target or current set of targets"
 msgstr "वर्तमान लक्ष्यं अथवा लक्ष्यस्य वर्तमानसमूहं विलोपयन्तु"
 
-#: targets.cpp:45
+#: targets.cpp:53
 #, kde-format
 msgid "Add new target"
 msgstr "नूतनं लक्ष्यं योजयन्तु"
 
-#: targets.cpp:49
+#: targets.cpp:57
 #, kde-format
 msgid "Build selected target"
 msgstr "चयनितं लक्ष्यं निर्मायताम्"
 
-#: targets.cpp:53
+#: targets.cpp:61
 #, kde-format
 msgid "Build and run selected target"
 msgstr "चयनितं लक्ष्यं निर्माय चालयन्तु"
 
-#: targets.cpp:57
+#: targets.cpp:65
 #, kde-format
 msgid "Move selected target up"
 msgstr "चयनितं लक्ष्यं उपरि चालयन्तु"
 
-#: targets.cpp:61
+#: targets.cpp:69
 #, kde-format
 msgid "Move selected target down"
 msgstr "चयनितं लक्ष्यं अधः स्थापयन्तु"
 
-#: targets.cpp:203
+#: targets.cpp:211
 #, kde-format
 msgid "Copy"
 msgstr "प्रतिलिपि"
 
-#: targets.cpp:207
+#: targets.cpp:215
 #, kde-format
 msgid "Cut"
 msgstr "छिन्न"
 
-#: targets.cpp:211
+#: targets.cpp:219
 #, kde-format
 msgid "Paste after"
 msgstr "पश्चात् चिनोतु"
 
-#: targets.cpp:229 targets.cpp:256
+#: targets.cpp:237 targets.cpp:264
 #, kde-format
 msgctxt "Name/Label for a compilation or build command"
 msgid "Build Command"
 msgstr "बिल्ड कमाण्ड"
 
-#: targets.cpp:255
+#: targets.cpp:263
 #, kde-format
 msgctxt "Name/Label for a command to configure a build"
 msgid "Configure"

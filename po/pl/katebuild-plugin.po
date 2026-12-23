@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-14 00:51+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2025-09-06 05:52+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -108,66 +108,66 @@ msgstr "Pokaż postęp w budowaniu jako wiadomość, gdy panel wyniku jest ukryt
 msgid "Allowed && Blocked Commands"
 msgstr "Dozwolone i blokowane polecenia"
 
-#: plugin_katebuild.cpp:266 plugin_katebuild.cpp:273 plugin_katebuild.cpp:757
-#: plugin_katebuild.cpp:1003 plugin_katebuild.cpp:1016
+#: plugin_katebuild.cpp:267 plugin_katebuild.cpp:274 plugin_katebuild.cpp:758
+#: plugin_katebuild.cpp:1004 plugin_katebuild.cpp:1017
 #, kde-format
 msgid "Build"
 msgstr "Buduj"
 
-#: plugin_katebuild.cpp:276
+#: plugin_katebuild.cpp:277
 #, kde-format
 msgid "Select Target..."
 msgstr "Wybierz cel..."
 
-#: plugin_katebuild.cpp:281
+#: plugin_katebuild.cpp:282
 #, kde-format
 msgid "Build Selected Target"
 msgstr "Zbuduj wybrany cel"
 
-#: plugin_katebuild.cpp:286
+#: plugin_katebuild.cpp:287
 #, kde-format
 msgid "Build and Run Selected Target"
 msgstr "Zbuduj i uruchom wybrany cel"
 
-#: plugin_katebuild.cpp:291
+#: plugin_katebuild.cpp:292
 #, kde-format
 msgid "Compile Current File"
 msgstr "Zbuduj bieżący plik"
 
-#: plugin_katebuild.cpp:292
+#: plugin_katebuild.cpp:293
 #, kde-format
 msgid "Try to compile the current file by searching a compile_commands.json"
 msgstr "Spróbuj zbudować bieżący plik, wyszukując compile_commands.json"
 
-#: plugin_katebuild.cpp:297
+#: plugin_katebuild.cpp:298
 #, kde-format
 msgid "Stop"
 msgstr "Zatrzymaj"
 
-#: plugin_katebuild.cpp:302
+#: plugin_katebuild.cpp:303
 #, kde-format
 msgid "Load targets from CMake Build Dir"
 msgstr "Wczytaj cele z katalogu budowania CMake"
 
-#: plugin_katebuild.cpp:306
+#: plugin_katebuild.cpp:307
 #, kde-format
 msgctxt "Left is also left in RTL mode"
 msgid "Focus Next Tab to the Left"
 msgstr "Przełącz na następną kartę po lewej"
 
-#: plugin_katebuild.cpp:326
+#: plugin_katebuild.cpp:327
 #, kde-format
 msgctxt "Right is right also in RTL mode"
 msgid "Focus Next Tab to the Right"
 msgstr "Przełącz na następną kartę po lewej"
 
-#: plugin_katebuild.cpp:359
+#: plugin_katebuild.cpp:360
 #, kde-format
 msgctxt "Tab label"
 msgid "Target Settings"
 msgstr "Ustawienia celu"
 
-#: plugin_katebuild.cpp:408
+#: plugin_katebuild.cpp:409
 #, kde-format
 msgid ""
 "<b>File not found:</b> %1<br><b>Search paths:</b><br>%2<br>Try adding a "
@@ -176,29 +176,29 @@ msgstr ""
 "<b>Nie znaleziono pliku:</b> %1<br><b>Ścieżki do wyszukiwania:</b><br>"
 "%2<br>Spróbuj dodać do wspomnianych ścieżek \"Katalog Pracy\""
 
-#: plugin_katebuild.cpp:505
+#: plugin_katebuild.cpp:506
 #, kde-format
 msgid "Build Information"
 msgstr "Informacja z budowy"
 
-#: plugin_katebuild.cpp:764
+#: plugin_katebuild.cpp:765
 #, kde-format
 msgid "There is no file or directory specified for building."
 msgstr "Nie wybrano pliku lub katalogu dla kompilacji."
 
-#: plugin_katebuild.cpp:768
+#: plugin_katebuild.cpp:769
 #, kde-format
 msgid ""
 "The file \"%1\" is not a local file. Non-local files cannot be compiled."
 msgstr ""
 "Plik \"%1\" nie jest plikiem lokalnym. Kompilować można tylko pliki lokalne."
 
-#: plugin_katebuild.cpp:844
+#: plugin_katebuild.cpp:845
 #, kde-format
 msgid "Create directory"
 msgstr "Utwórz katalog"
 
-#: plugin_katebuild.cpp:847
+#: plugin_katebuild.cpp:848
 #, kde-format
 msgid ""
 "The configured working directory <b>%1</b> for the targetset <b>%2</b> does "
@@ -207,32 +207,32 @@ msgstr ""
 "Ustawiony katalog roboczy <b>%1</b> dla zestawu docelowego <b>%2</b> nie "
 "istnieje.<br><br>Czy utworzyć ten katalog?"
 
-#: plugin_katebuild.cpp:855
+#: plugin_katebuild.cpp:856
 #, kde-format
 msgid "Failed to create the directory <b>%1</b>"
 msgstr "Nie udało się utworzyć katalogu <b>%1</b>"
 
-#: plugin_katebuild.cpp:880
+#: plugin_katebuild.cpp:881
 #, kde-format
 msgid "Failed to run \"%1\". exitStatus = %2"
 msgstr "Nie udało się uruchomić \"%1\". Wynik = %2"
 
-#: plugin_katebuild.cpp:896
+#: plugin_katebuild.cpp:897
 #, kde-format
 msgid "Building <b>%1: %2</b> cancelled"
 msgstr "Przerwano budowanie <b>%1: %2</b>"
 
-#: plugin_katebuild.cpp:1002
+#: plugin_katebuild.cpp:1003
 #, kde-format
 msgid "Did not find a compile_commands.json for file \"%1\". "
 msgstr "Nie znaleziono compile_commands.json dla pliku \"%1\". "
 
-#: plugin_katebuild.cpp:1015
+#: plugin_katebuild.cpp:1016
 #, kde-format
 msgid "Did not find a compile command for file \"%1\" in \"%2\". "
 msgstr "Nie znaleziono polecenia budowania dla pliku \"%1\" w \"%2\". "
 
-#: plugin_katebuild.cpp:1034
+#: plugin_katebuild.cpp:1035
 #, kde-format
 msgid ""
 "Cannot make \"%f\" substitution. No open file or the current file is "
@@ -241,7 +241,7 @@ msgstr ""
 "Nie można wykonać podmiany \"%f\". Żaden plik nie jest otwarty lub bieżący "
 "plik jest nienazwany!"
 
-#: plugin_katebuild.cpp:1038
+#: plugin_katebuild.cpp:1039
 #, kde-format
 msgid ""
 "Cannot make \"%d\" substitution. No open file or the current file is "
@@ -250,7 +250,7 @@ msgstr ""
 "Nie można wykonać podmiany \"%d\". Żaden plik nie jest otwarty lub bieżący "
 "plik jest nienazwany!"
 
-#: plugin_katebuild.cpp:1042
+#: plugin_katebuild.cpp:1043
 #, kde-format
 msgid ""
 "Cannot make \"%n\" substitution. No open file or the current file is "
@@ -259,18 +259,18 @@ msgstr ""
 "Nie można wykonać podmiany \"%n\". Żaden plik nie jest otwarty lub bieżący "
 "plik jest nienazwany!"
 
-#: plugin_katebuild.cpp:1053
+#: plugin_katebuild.cpp:1054
 #, kde-format
 msgid "Cannot make project substitution (%B). No open project!"
 msgstr ""
 "Nie można wykonać podmiany projektu (%B). Nie jest otwarty żaden projekt!"
 
-#: plugin_katebuild.cpp:1066
+#: plugin_katebuild.cpp:1067
 #, kde-format
 msgid "Already building..."
 msgstr "Już w trakcie budowy..."
 
-#: plugin_katebuild.cpp:1104
+#: plugin_katebuild.cpp:1105
 #, kde-format
 msgid ""
 "Cannot execute: %1: %2 No working directory set.\n"
@@ -279,12 +279,12 @@ msgstr ""
 "Nie można wykonać: %1: %2 nie ustawiono katalogu pracy.\n"
 "Nie wybrano lokalnego pliku lub katalogu dla budowania."
 
-#: plugin_katebuild.cpp:1225
+#: plugin_katebuild.cpp:1226
 #, kde-format
 msgid "Building target <b>%1: %2</b> ..."
 msgstr "Budowanie celu <b>%1: %2</b> …"
 
-#: plugin_katebuild.cpp:1262
+#: plugin_katebuild.cpp:1263
 #, kde-format
 msgid ""
 "Cannot load targets, the file %1 does not contain a proper CMAKE_COMMAND "
@@ -293,19 +293,19 @@ msgstr ""
 "Nie udało się wczytać celów, plik %1 nie zawiera poprawnego wpisu "
 "CMAKE_COMMAND!"
 
-#: plugin_katebuild.cpp:1275
+#: plugin_katebuild.cpp:1276
 #, kde-format
 msgid "Could not write CMake File API query files for build directory %1 !"
 msgstr ""
 "Nie udało się zapisać plików odpytujących API CMake dla katalogu budowania "
 "%1!"
 
-#: plugin_katebuild.cpp:1281
+#: plugin_katebuild.cpp:1282
 #, kde-format
 msgid "Could not run CMake (%2) for build directory %1 !"
 msgstr "Nie udało się uruchomić CMake (%2) dla katalogu budowania %1!"
 
-#: plugin_katebuild.cpp:1290
+#: plugin_katebuild.cpp:1291
 #, kde-format
 msgid ""
 "Generating CMake File API reply files for build directory %1 failed (using "
@@ -314,12 +314,12 @@ msgstr ""
 "Nie udało się utworzyć plików odpowiedzi API CMake dla katalogu budowania %1 "
 "(użyto%2)!"
 
-#: plugin_katebuild.cpp:1415
+#: plugin_katebuild.cpp:1416
 #, kde-format
 msgid "Build plugin wants to execute program"
 msgstr "Wtyczka budowania chce wykonać program"
 
-#: plugin_katebuild.cpp:1418
+#: plugin_katebuild.cpp:1419
 #, kde-format
 msgid ""
 "The Kate build plugin needs to execute an external command to read the "
@@ -332,18 +332,18 @@ msgstr ""
 "b><br><br>Czy zatwierdzasz i wykonujemy to polecenie?<br><br>Wybór można "
 "później zmienić na stronie ustawień wtyczki."
 
-#: plugin_katebuild.cpp:1450
+#: plugin_katebuild.cpp:1451
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>Build Finished:</title>%1"
 msgstr "<title>Ukończono budowanie:</title>%1"
 
-#: plugin_katebuild.cpp:1513
+#: plugin_katebuild.cpp:1514
 #, kde-format
 msgid "Build <b>%1: %2</b> completed. %3 error(s), %4 warning(s), %5 note(s)"
 msgstr "Ukończono budowanie <b>%1: %2</b>. %3 błędy, %4 ostrzeżenia, %5 uwagi"
 
-#: plugin_katebuild.cpp:1525
+#: plugin_katebuild.cpp:1526
 #, kde-format
 msgid "Found one error."
 msgid_plural "Found %1 errors."
@@ -351,7 +351,7 @@ msgstr[0] "Znaleziono jeden błąd."
 msgstr[1] "Znaleziono %1 błędy."
 msgstr[2] "Znaleziono %1 błędów."
 
-#: plugin_katebuild.cpp:1529
+#: plugin_katebuild.cpp:1530
 #, kde-format
 msgid "Found one warning."
 msgid_plural "Found %1 warnings."
@@ -359,7 +359,7 @@ msgstr[0] "Znaleziono jedno ostrzeżenie."
 msgstr[1] "Znaleziono %1 ostrzeżenia."
 msgstr[2] "Znaleziono %1 ostrzeżeń."
 
-#: plugin_katebuild.cpp:1532
+#: plugin_katebuild.cpp:1533
 #, kde-format
 msgid "Found one note."
 msgid_plural "Found %1 notes."
@@ -367,51 +367,51 @@ msgstr[0] "Znaleziono jedną uwagę."
 msgstr[1] "Znaleziono %1 uwagi."
 msgstr[2] "Znaleziono %1 uwag."
 
-#: plugin_katebuild.cpp:1536
+#: plugin_katebuild.cpp:1537
 #, kde-format
 msgid "Build canceled."
 msgstr "Anulowano budowanie."
 
-#: plugin_katebuild.cpp:1540
+#: plugin_katebuild.cpp:1541
 #, kde-format
 msgid "Build failed."
 msgstr "Budowanie nieudane."
 
-#: plugin_katebuild.cpp:1542
+#: plugin_katebuild.cpp:1543
 #, kde-format
 msgid "Build completed without problems."
 msgstr "Budowanie zakończone bez problemów."
 
-#: plugin_katebuild.cpp:1546
+#: plugin_katebuild.cpp:1547
 #, kde-format
 msgid "Build <b>%1: %2 canceled</b>. %3 error(s), %4 warning(s), %5 note(s)"
 msgstr "Przerwano budowę <b>%1: %2</b></b>. %3 błędy, %4 ostrzeżenia, %5 uwagi"
 
-#: plugin_katebuild.cpp:1831
+#: plugin_katebuild.cpp:1832
 #, kde-format
 msgctxt "The same word as 'gcc' uses for an error."
 msgid "error"
 msgstr "błąd"
 
-#: plugin_katebuild.cpp:1834
+#: plugin_katebuild.cpp:1835
 #, kde-format
 msgctxt "The same word as 'gcc' uses for a warning."
 msgid "warning"
 msgstr "ostrzeżenie"
 
-#: plugin_katebuild.cpp:1837
+#: plugin_katebuild.cpp:1838
 #, kde-format
 msgctxt "The same words as 'gcc' uses for note or info."
 msgid "note|info"
 msgstr "uwaga|info"
 
-#: plugin_katebuild.cpp:1840
+#: plugin_katebuild.cpp:1841
 #, kde-format
 msgctxt "The same word as 'ld' uses to mark an ..."
 msgid "undefined reference"
 msgstr "nieokreślone odniesienie"
 
-#: plugin_katebuild.cpp:2144
+#: plugin_katebuild.cpp:2145
 #, kde-format
 msgid "Cannot save build targets in: %1"
 msgstr "Nie można zapisać celów do zbudowania w: %1"
@@ -465,7 +465,7 @@ msgstr ""
 "\"%B\" dla katalogu głównego bieżącego projektu\n"
 "\"%w\" dla katalogu pracy bieżącego celu"
 
-#: TargetModel.cpp:315 TargetModel.cpp:327 targets.cpp:254
+#: TargetModel.cpp:315 TargetModel.cpp:327 targets.cpp:262
 #, kde-format
 msgid "Target Set"
 msgstr "Zestaw celów"
@@ -495,75 +495,75 @@ msgstr "Polecenie budowania / katalog pracy"
 msgid "Run Command"
 msgstr "Wykonaj polecenie"
 
-#: targets.cpp:28
+#: targets.cpp:36
 #, kde-format
 msgid "Filter targets, use arrow keys to select, Enter to execute"
 msgstr ""
 "Odfiltruj cele, użyj klawiszy strzałek do zaznaczania i klawisza Enter do "
 "wykonywania"
 
-#: targets.cpp:32
+#: targets.cpp:40
 #, kde-format
 msgid "Create new set of targets"
 msgstr "Utwórz nowy zestaw celów"
 
-#: targets.cpp:36
+#: targets.cpp:44
 #, kde-format
 msgid "Clone command or target set"
 msgstr "Skopiuj polecenie lub zestaw celów"
 
-#: targets.cpp:40
+#: targets.cpp:48
 #, kde-format
 msgid "Delete current target or current set of targets"
 msgstr "Usuń bieżący cel lub zestaw celów"
 
-#: targets.cpp:45
+#: targets.cpp:53
 #, kde-format
 msgid "Add new target"
 msgstr "Dodaj nowy cel"
 
-#: targets.cpp:49
+#: targets.cpp:57
 #, kde-format
 msgid "Build selected target"
 msgstr "Zbuduj wybrany cel"
 
-#: targets.cpp:53
+#: targets.cpp:61
 #, kde-format
 msgid "Build and run selected target"
 msgstr "Zbuduj i uruchom wybrany cel"
 
-#: targets.cpp:57
+#: targets.cpp:65
 #, kde-format
 msgid "Move selected target up"
 msgstr "Przesuń zaznaczony cel w górę"
 
-#: targets.cpp:61
+#: targets.cpp:69
 #, kde-format
 msgid "Move selected target down"
 msgstr "Przesuń zaznaczony cel w dół"
 
-#: targets.cpp:203
+#: targets.cpp:211
 #, kde-format
 msgid "Copy"
 msgstr "Skopiuj"
 
-#: targets.cpp:207
+#: targets.cpp:215
 #, kde-format
 msgid "Cut"
 msgstr "Wytnij"
 
-#: targets.cpp:211
+#: targets.cpp:219
 #, kde-format
 msgid "Paste after"
 msgstr "Wklej za"
 
-#: targets.cpp:229 targets.cpp:256
+#: targets.cpp:237 targets.cpp:264
 #, kde-format
 msgctxt "Name/Label for a compilation or build command"
 msgid "Build Command"
 msgstr "Polecenie budowania"
 
-#: targets.cpp:255
+#: targets.cpp:263
 #, kde-format
 msgctxt "Name/Label for a command to configure a build"
 msgid "Configure"

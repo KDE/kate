@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 01:04+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -165,13 +165,13 @@ msgstr ""
 msgid "KWrite - Text Editor"
 msgstr "KWrite - تېكىست تەھرىرلىگۈچ"
 
-#: lib/autotests/basic_ui_tests.cpp:111 lib/katemainwindow.cpp:1399
+#: lib/autotests/basic_ui_tests.cpp:111 lib/katemainwindow.cpp:1401
 #, kde-format
 msgid " [read only]"
 msgstr " [ئوقۇشقىلا]"
 
 #: lib/commitfilesview.cpp:475 lib/diagnostics/diagnosticview.cpp:553
-#: lib/filehistorywidget.cpp:645 lib/kateconfigdialog.cpp:519
+#: lib/filehistorywidget.cpp:645 lib/kateconfigdialog.cpp:525
 #: lib/kateconfigplugindialogpage.cpp:109
 #, kde-format
 msgid "Filter…"
@@ -183,7 +183,7 @@ msgstr "سۈزگۈچ…"
 msgid "Open File"
 msgstr "ھۆججەت ئاچ"
 
-#: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:463
+#: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:465
 #: lib/kateviewspace.cpp:1363
 #, kde-format
 msgid "Copy Location"
@@ -361,7 +361,7 @@ msgstr "ئېنىقلاش سۈزگۈچىنى تازىلا"
 msgid "Show Hover Info"
 msgstr "لەيلىمە ئۇچۇرىنى كۆرسەت"
 
-#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:402
+#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:408
 #, kde-format
 msgid "Diagnostics"
 msgstr "ئېنىقلاش"
@@ -382,13 +382,13 @@ msgctxt "@info:tooltip"
 msgid "Clear diagnostics"
 msgstr "ئېنىقلاش ئۇچۇرىنى تازىلا"
 
-#: lib/diagnostics/diagnosticview.cpp:1238 lib/kateconfigdialog.cpp:175
+#: lib/diagnostics/diagnosticview.cpp:1238 lib/kateconfigdialog.cpp:181
 #, kde-format
 msgid "Error"
 msgstr "خاتالىق"
 
-#: lib/diagnostics/diagnosticview.cpp:1242 lib/kateconfigdialog.cpp:175
-#: lib/kateconfigdialog.cpp:952
+#: lib/diagnostics/diagnosticview.cpp:1242 lib/kateconfigdialog.cpp:181
+#: lib/kateconfigdialog.cpp:958
 #, kde-format
 msgid "Warning"
 msgstr "ئاگاھلاندۇرۇش"
@@ -454,75 +454,75 @@ msgstr "چەكلىمىنى قوزغات"
 msgid "Show fixes"
 msgstr "ئوڭشاشنى كۆرسەت"
 
-#: lib/diff/diffeditor.cpp:203
+#: lib/diff/diffeditor.cpp:204
 #, kde-format
 msgid "Change Style"
 msgstr "ئۇسلۇب ئۆزگەرت"
 
-#: lib/diff/diffeditor.cpp:205 lib/kateconfigdialog.cpp:382
+#: lib/diff/diffeditor.cpp:206 lib/kateconfigdialog.cpp:388
 #, kde-format
 msgid "Side By Side"
 msgstr "يانمۇيان"
 
-#: lib/diff/diffeditor.cpp:208 lib/kateconfigdialog.cpp:383
+#: lib/diff/diffeditor.cpp:209 lib/kateconfigdialog.cpp:389
 #, kde-format
 msgid "Unified"
 msgstr "بىر تۇتاش"
 
-#: lib/diff/diffeditor.cpp:211 lib/kateconfigdialog.cpp:384
+#: lib/diff/diffeditor.cpp:212 lib/kateconfigdialog.cpp:390
 #, kde-format
 msgid "Raw"
 msgstr "ئەسلى"
 
-#: lib/diff/diffeditor.cpp:222
+#: lib/diff/diffeditor.cpp:223
 #, kde-format
 msgid "Edit Line"
 msgstr "قۇر تەھرىر"
 
-#: lib/diff/diffeditor.cpp:287
+#: lib/diff/diffeditor.cpp:288
 #, kde-format
 msgid "Stage Line"
 msgid_plural "Stage Lines"
 msgstr[0] "ۋاقىتلىق ساقلىغان قۇر"
 
-#: lib/diff/diffeditor.cpp:292
+#: lib/diff/diffeditor.cpp:293
 #, kde-format
 msgid "Stage Hunk"
 msgstr "ۋاقىتلىق ساقلىغان بۆلەك"
 
-#: lib/diff/diffeditor.cpp:299
+#: lib/diff/diffeditor.cpp:300
 #, kde-format
 msgid "Discard Line"
 msgid_plural "Discard Lines"
 msgstr[0] "قۇرنى تاشلىۋەت"
 
-#: lib/diff/diffeditor.cpp:304
+#: lib/diff/diffeditor.cpp:305
 #, kde-format
 msgid "Discard Hunk"
 msgstr "بۆلەكنى تاشلىۋەت"
 
-#: lib/diff/diffeditor.cpp:311
+#: lib/diff/diffeditor.cpp:312
 #, kde-format
 msgid "Unstage Line"
 msgid_plural "Unstage Lines"
 msgstr[0] "ۋاقىتلىق ساقلىغان قۇرنى بىكار قىل"
 
-#: lib/diff/diffeditor.cpp:316
+#: lib/diff/diffeditor.cpp:317
 #, kde-format
 msgid "Unstage Hunk"
 msgstr "ۋاقىتلىق ساقلىغان بۆلەكنى بىكار قىل"
 
-#: lib/diff/diffwidget.cpp:52
+#: lib/diff/diffwidget.cpp:53
 #, kde-format
 msgid "Diff - %1"
 msgstr "پەرق - %1"
 
-#: lib/diff/diffwidget.cpp:55
+#: lib/diff/diffwidget.cpp:56
 #, kde-format
 msgid "Diff - %1..%2"
 msgstr "پەرق - %1..%2"
 
-#: lib/diff/diffwidget.cpp:61
+#: lib/diff/diffwidget.cpp:62
 #, kde-format
 msgid ""
 "<b>git</b> not found. Git is needed to diff the documents. If git is already "
@@ -530,66 +530,66 @@ msgid ""
 "downloads"
 msgstr ""
 
-#: lib/diff/diffwidget.cpp:64 lib/diff/diffwidget.cpp:1306
-#: lib/kateconfigdialog.cpp:376
+#: lib/diff/diffwidget.cpp:65 lib/diff/diffwidget.cpp:1307
+#: lib/kateconfigdialog.cpp:382
 #, kde-format
 msgid "Diff"
 msgstr "پەرق"
 
-#: lib/diff/diffwidget.cpp:131
+#: lib/diff/diffwidget.cpp:132
 #, kde-format
 msgid "Diff %1 .. %2"
 msgstr ""
 
-#: lib/diff/diffwidget.cpp:161
+#: lib/diff/diffwidget.cpp:162
 #, kde-format
 msgid "Show/Hide Commit Info"
 msgstr "تاپشۇرۇش ئۇچۇرىنى كۆرسەت/يوشۇر"
 
-#: lib/diff/diffwidget.cpp:166
+#: lib/diff/diffwidget.cpp:167
 #, kde-format
 msgid "Jump to Next File"
 msgstr "كېيىنكى ھۆججەتكە ئاتلا"
 
-#: lib/diff/diffwidget.cpp:170
+#: lib/diff/diffwidget.cpp:171
 #, kde-format
 msgid "Jump to Previous File"
 msgstr "ئالدىنقى ھۆججەتكە ئاتلا"
 
-#: lib/diff/diffwidget.cpp:174
+#: lib/diff/diffwidget.cpp:175
 #, kde-format
 msgid "Jump to Next Hunk"
 msgstr "كېيىنكى بۆلەككە ئاتلا"
 
-#: lib/diff/diffwidget.cpp:178
+#: lib/diff/diffwidget.cpp:179
 #, kde-format
 msgid "Jump to Previous Hunk"
 msgstr "ئالدىنقى بۆلەككە ئاتلا"
 
-#: lib/diff/diffwidget.cpp:182
+#: lib/diff/diffwidget.cpp:183
 #, kde-format
 msgctxt "Tooltip for a button, clicking the button reloads the diff"
 msgid "Reload Diff"
 msgstr "پەرقنى قايتا يۈكلە"
 
-#: lib/diff/diffwidget.cpp:186
+#: lib/diff/diffwidget.cpp:187
 #, kde-format
 msgctxt "Tooltip for a button"
 msgid "Show diff with full context, not just the changed lines"
 msgstr ""
 "پەقەت ئۆزگەرگەن قۇرنىلا كۆرسەتمەستىن بەلكى تولۇق مەزمۇننىڭ پەرقىنى كۆرسىتىدۇ"
 
-#: lib/diff/diffwidget.cpp:912 lib/diff/diffwidget.cpp:1118
+#: lib/diff/diffwidget.cpp:913 lib/diff/diffwidget.cpp:1119
 #, kde-format
 msgid "New file %1"
 msgstr "يېڭى ھۆججەت %1"
 
-#: lib/diff/diffwidget.cpp:914 lib/diff/diffwidget.cpp:1120
+#: lib/diff/diffwidget.cpp:915 lib/diff/diffwidget.cpp:1121
 #, kde-format
 msgid "Deleted file %1"
 msgstr "ئۆچۈرۈلگەن ھۆججەت %1"
 
-#: lib/diff/diffwidget.cpp:1289 lib/diff/diffwidget.cpp:1290
+#: lib/diff/diffwidget.cpp:1290 lib/diff/diffwidget.cpp:1291
 #, kde-format
 msgid "No differences found"
 msgstr "ھېچقانداق پەرق تېپىلمىدى"
@@ -682,368 +682,368 @@ msgstr "JSON سانلىق مەلۇماتى ئىناۋەتسىز: JSON جىسىم
 msgid "JSON data is invalid: %1"
 msgstr "JSON سانلىق مەلۇماتى ئىناۋەتسىز: %1"
 
-#: lib/kateapp.cpp:147
+#: lib/kateapp.cpp:148
 msgid ""
 "Running this editor with sudo can cause bugs and expose you to security "
 "vulnerabilities. Instead use this editor normally and you will be prompted "
 "for elevated privileges when saving documents if needed."
 msgstr ""
 
-#: lib/kateapp.cpp:154
+#: lib/kateapp.cpp:155
 msgid ""
 "Running this editor with kdesu can cause bugs and expose you to security "
 "vulnerabilities. Instead use this editor normally and you will be prompted "
 "for elevated privileges when saving documents if needed."
 msgstr ""
 
-#: lib/kateapp.cpp:392
+#: lib/kateapp.cpp:393
 #, kde-format
 msgid "Christoph Cullmann"
 msgstr ""
 
-#: lib/kateapp.cpp:392
+#: lib/kateapp.cpp:393
 #, kde-format
 msgid "Maintainer"
 msgstr "ئاسرىغۇچى"
 
-#: lib/kateapp.cpp:393
+#: lib/kateapp.cpp:394
 #, kde-format
 msgid "Dominik Haumann"
 msgstr ""
 
-#: lib/kateapp.cpp:393 lib/kateapp.cpp:396 lib/kateapp.cpp:397
-#: lib/kateapp.cpp:398 lib/kateapp.cpp:399 lib/kateapp.cpp:405
+#: lib/kateapp.cpp:394 lib/kateapp.cpp:397 lib/kateapp.cpp:398
+#: lib/kateapp.cpp:399 lib/kateapp.cpp:400 lib/kateapp.cpp:406
 #, kde-format
 msgid "Core Developer"
 msgstr "غوللۇق ئىجادىيەتچىلەر"
 
-#: lib/kateapp.cpp:394
+#: lib/kateapp.cpp:395
 #, kde-format
 msgid "Sven Brauch"
 msgstr ""
 
-#: lib/kateapp.cpp:394 lib/kateapp.cpp:395 lib/kateapp.cpp:400
+#: lib/kateapp.cpp:395 lib/kateapp.cpp:396 lib/kateapp.cpp:401
 #, kde-format
 msgid "Developer"
 msgstr "ئىجادكار"
 
-#: lib/kateapp.cpp:395
+#: lib/kateapp.cpp:396
 #, kde-format
 msgid "Kåre Särs"
 msgstr ""
 
-#: lib/kateapp.cpp:396
+#: lib/kateapp.cpp:397
 #, kde-format
 msgid "Waqar Ahmed"
 msgstr ""
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:398
 #, kde-format
 msgid "Anders Lund"
 msgstr ""
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:399
 #, kde-format
 msgid "Joseph Wenninger"
 msgstr ""
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:400
 #, kde-format
 msgid "Hamish Rodda"
 msgstr ""
 
-#: lib/kateapp.cpp:400
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "Alexander Neundorf"
 msgstr ""
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "Waldo Bastian"
 msgstr ""
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "The cool buffersystem"
 msgstr "ياخشى يىغلەك سىستېمىسى"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "Charles Samuels"
 msgstr ""
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "The Editing Commands"
 msgstr "تەھرىرلەش بۇيرۇقلىرى"
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Matt Newell"
 msgstr ""
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Testing, ..."
 msgstr "سىناش،…"
 
-#: lib/kateapp.cpp:404
+#: lib/kateapp.cpp:405
 #, kde-format
 msgid "Michael Bartl"
 msgstr ""
 
-#: lib/kateapp.cpp:404
+#: lib/kateapp.cpp:405
 #, kde-format
 msgid "Former Core Developer"
 msgstr "بۇرۇنقى غوللۇق ئىجادىيەتچىلەر"
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "Michael McCallum"
 msgstr ""
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "Jochen Wilhemly"
 msgstr ""
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "KWrite Author"
 msgstr "KWrite يازغۇچىسى"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "Michael Koch"
 msgstr ""
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "KWrite port to KParts"
 msgstr "KWrite نى KParts قا يۆتكەش"
 
-#: lib/kateapp.cpp:408
+#: lib/kateapp.cpp:409
 #, kde-format
 msgid "Christian Gebauer"
 msgstr ""
 
-#: lib/kateapp.cpp:409
+#: lib/kateapp.cpp:410
 #, kde-format
 msgid "Simon Hausmann"
 msgstr ""
 
-#: lib/kateapp.cpp:410
+#: lib/kateapp.cpp:411
 #, kde-format
 msgid "Glen Parker"
 msgstr ""
 
-#: lib/kateapp.cpp:410
+#: lib/kateapp.cpp:411
 #, kde-format
 msgid "KWrite Undo History, Kspell integration"
 msgstr "KWrite نىڭ يېنىۋېلىش ئىزى، Kspell يۈرۈشلەشتۈرمىسى"
 
-#: lib/kateapp.cpp:411
+#: lib/kateapp.cpp:412
 #, kde-format
 msgid "Scott Manson"
 msgstr ""
 
-#: lib/kateapp.cpp:411
+#: lib/kateapp.cpp:412
 #, kde-format
 msgid "KWrite XML Syntax highlighting support"
 msgstr "KWrite نىڭ XML گىرامماتىكىلىق يورۇتۇشنى قوللىشى"
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:413
 #, kde-format
 msgid "John Firebaugh"
 msgstr ""
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:413
 #, kde-format
 msgid "Patches and more"
 msgstr "ياماق ۋە باشقا"
 
-#: lib/kateapp.cpp:413
+#: lib/kateapp.cpp:414
 #, kde-format
 msgid "Pablo Martín"
 msgstr ""
 
-#: lib/kateapp.cpp:414
+#: lib/kateapp.cpp:415
 #, kde-format
 msgid "Python Plugin Developer"
 msgstr "Python قىستۇرما ئىجادكار"
 
-#: lib/kateapp.cpp:417
+#: lib/kateapp.cpp:418
 #, kde-format
 msgid "Gerald Senarclens de Grancy"
 msgstr ""
 
-#: lib/kateapp.cpp:417
+#: lib/kateapp.cpp:418
 #, kde-format
 msgid "QA and Scripting"
 msgstr "سوئال جاۋاب ۋە قوليازما"
 
-#: lib/kateapp.cpp:420
+#: lib/kateapp.cpp:421
 #, kde-format
 msgid "Tyson Tan"
 msgstr ""
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:422
 #, kde-format
 msgid "Designer of Kate's mascot 'Kate the Cyber Woodpecker'"
 msgstr "Kate نىڭ قۇت ھايۋىنى «تور تۆمۈر تۇمشۇقى Kate» نىڭ لايىھەلىگۈچىسى"
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Matteo Merli"
 msgstr ""
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Highlighting for RPM Spec-Files, Perl, Diff and more"
 msgstr "RPM Spec-Files، Perl، Diff ۋە باشقىلار ئۈچۈن يورۇتۇش"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Rocky Scaletta"
 msgstr ""
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Highlighting for VHDL"
 msgstr "VHDL ئۈچۈن يورۇتۇش"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Yury Lebedev"
 msgstr ""
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Highlighting for SQL"
 msgstr "SQL ئۈچۈن يورۇتۇش"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Chris Ross"
 msgstr ""
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Highlighting for Ferite"
 msgstr "Ferite ئۈچۈن يورۇتۇش"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Nick Roux"
 msgstr ""
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Highlighting for ILERPG"
 msgstr "ILERPG ئۈچۈن"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Carsten Niehaus"
 msgstr ""
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Highlighting for LaTeX"
 msgstr "LaTeX ئۈچۈن يورۇتۇش"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Per Wigren"
 msgstr ""
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Highlighting for Makefiles, Python"
 msgstr "Makefiles، Python ئۈچۈن يورۇتۇش"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:432
 #, kde-format
 msgid "Jan Fritz"
 msgstr ""
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:432
 #, kde-format
 msgid "Highlighting for Python"
 msgstr "Python ئۈچۈن يورۇتۇش"
 
-#: lib/kateapp.cpp:432
+#: lib/kateapp.cpp:433
 #, kde-format
 msgid "Daniel Naber"
 msgstr ""
 
-#: lib/kateapp.cpp:433
+#: lib/kateapp.cpp:434
 #, kde-format
 msgid "Roland Pabel"
 msgstr ""
 
-#: lib/kateapp.cpp:433
+#: lib/kateapp.cpp:434
 #, kde-format
 msgid "Highlighting for Scheme"
 msgstr "Scheme ئۈچۈن يورۇتۇش"
 
-#: lib/kateapp.cpp:434
+#: lib/kateapp.cpp:435
 #, kde-format
 msgid "Cristi Dumitrescu"
 msgstr ""
 
-#: lib/kateapp.cpp:434
+#: lib/kateapp.cpp:435
 #, kde-format
 msgid "PHP Keyword/Datatype list"
 msgstr "PHP ھالقىلىق سۆز/سانلىق مەلۇمات تۈرى تىزىمى"
 
-#: lib/kateapp.cpp:435
+#: lib/kateapp.cpp:436
 #, kde-format
 msgid "Carsten Pfeiffer"
 msgstr ""
 
-#: lib/kateapp.cpp:435
+#: lib/kateapp.cpp:436
 #, kde-format
 msgid "Very nice help"
 msgstr "بەك ياخشى ياردەم"
 
-#: lib/kateapp.cpp:436
+#: lib/kateapp.cpp:437
 #, kde-format
 msgid "All people who have contributed and I have forgotten to mention"
 msgstr "مەن ئاتىنى ئاتاشنى ئۇنتۇپ قالغان بارلىق تۆھپىكار كىشىلەر"
 
-#: lib/kateapp.cpp:607
+#: lib/kateapp.cpp:608
 #, kde-format
 msgid "Folders can only be opened when the projects plugin is enabled"
 msgstr "پەقەت قۇرۇلۇش قىستۇرمىسىنى قوزغاتقاندا ئاندىن قىسقۇچنى ئاچىدۇ"
 
-#: lib/kateapp.cpp:700
+#: lib/kateapp.cpp:701
 #, kde-format
 msgid ""
 "The file '%1' could not be opened: it is not a normal file, it is a folder."
 msgstr "ھۆججەت «%1» نى ئاچقىلى بولمىدى: ئۇ نورمال ھۆججەت ئەمەس، بەلكى قىسقۇچ."
 
-#: lib/kateconfigdialog.cpp:64
+#: lib/kateconfigdialog.cpp:70
 #, kde-format
 msgid "Configure"
 msgstr "سەپلە"
 
-#: lib/kateconfigdialog.cpp:121
+#: lib/kateconfigdialog.cpp:127
 #, kde-format
 msgid "Behavior"
 msgstr "قىلمىش"
 
-#: lib/kateconfigdialog.cpp:123
+#: lib/kateconfigdialog.cpp:129
 #, kde-format
 msgid "Behavior Options"
 msgstr "قىلمىش تاللانمىسى"
 
-#: lib/kateconfigdialog.cpp:130
+#: lib/kateconfigdialog.cpp:136
 #, kde-format
 msgid "PATH"
 msgstr "يول"
 
-#: lib/kateconfigdialog.cpp:136
+#: lib/kateconfigdialog.cpp:142
 #, kde-format
 msgid ""
 "List of %1 separated directories where Kate will look for programs to run. "
@@ -1051,60 +1051,60 @@ msgid ""
 "USER/myapps/bin/:/home/USER/.local/bin'"
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:152
+#: lib/kateconfigdialog.cpp:158
 #, kde-format
 msgid "&Behavior"
 msgstr "قىلمىش(&B)"
 
-#: lib/kateconfigdialog.cpp:157
+#: lib/kateconfigdialog.cpp:163
 #, kde-format
 msgid "Open each document in its own window"
 msgstr "ھەر بىر پۈتۈكنى ئۆزىنىڭ كۆزنىكىدە ئاچىدۇ"
 
-#: lib/kateconfigdialog.cpp:160
+#: lib/kateconfigdialog.cpp:166
 #, kde-format
 msgid ""
 "If enabled, each document will be opened in its own window. If not enabled, "
 "each document will be opened in a new tab in the current window."
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:170
+#: lib/kateconfigdialog.cpp:176
 #, kde-format
 msgid "&Switch to output view upon message type:"
 msgstr "ئۇچۇر تۈرىگە ئاساسەن چىقىرىش كۆرۈنۈشىنى ئالماشتۇرىدۇ(&S):"
 
-#: lib/kateconfigdialog.cpp:175
+#: lib/kateconfigdialog.cpp:181
 #, kde-format
 msgid "Never"
 msgstr "ھەرگىز"
 
-#: lib/kateconfigdialog.cpp:175
+#: lib/kateconfigdialog.cpp:181
 #, kde-format
 msgid "Info"
 msgstr "ئۇچۇر"
 
-#: lib/kateconfigdialog.cpp:175
+#: lib/kateconfigdialog.cpp:181
 #, kde-format
 msgid "Log"
 msgstr "خاتىرە"
 
-#: lib/kateconfigdialog.cpp:181
+#: lib/kateconfigdialog.cpp:187
 #, kde-format
 msgid "&Limit output view history:"
 msgstr "چىقىرىش كۆرۈنۈشىنى چەكلەش تارىخى(&L):"
 
-#: lib/kateconfigdialog.cpp:187 lib/kateconfigdialog.cpp:258
-#: lib/kateconfigdialog.cpp:410
+#: lib/kateconfigdialog.cpp:193 lib/kateconfigdialog.cpp:264
+#: lib/kateconfigdialog.cpp:416
 #, kde-format
 msgid "Unlimited"
 msgstr "چەكسىز"
 
-#: lib/kateconfigdialog.cpp:194
+#: lib/kateconfigdialog.cpp:200
 #, kde-format
 msgid "Use a separate &dialog for handling externally modified files"
 msgstr "ئايرىم سۆزلەشكۈدە سىرتتا ئۆزگەرتىلگەن ھۆججەتنى بىر تەرەپ قىلىدۇ(&D)"
 
-#: lib/kateconfigdialog.cpp:197
+#: lib/kateconfigdialog.cpp:203
 #, kde-format
 msgid ""
 "If enabled, a modal dialog will be used to show all of the modified files. "
@@ -1112,29 +1112,29 @@ msgid ""
 "file only when that file's view receives focus."
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:202
+#: lib/kateconfigdialog.cpp:208
 #, kde-format
 msgid "Output timestamps with date"
 msgstr "چىقىرىشنىڭ چېسلالىق ۋاقىت تامغىسى"
 
-#: lib/kateconfigdialog.cpp:204
+#: lib/kateconfigdialog.cpp:210
 #, kde-format
 msgid ""
 "When enabled, the output line timestamp headers will be prefixed with date."
 msgstr ""
 "قوزغىتىلغاندا، چىقىرىش قۇرى ۋاقىت تامغا بېشى چېسلانى ئالدى قوشۇلغۇچى قىلىدۇ."
 
-#: lib/kateconfigdialog.cpp:212
+#: lib/kateconfigdialog.cpp:218
 #, kde-format
 msgid "&Sidebars"
 msgstr "يان بالداق(&S)"
 
-#: lib/kateconfigdialog.cpp:215
+#: lib/kateconfigdialog.cpp:221
 #, kde-format
 msgid "Sync section size with tab positions"
 msgstr "بۆلەك چوڭلۇقى بىلەن بەتكۈچ ئورنىنى قەدەمداشلايدۇ"
 
-#: lib/kateconfigdialog.cpp:218
+#: lib/kateconfigdialog.cpp:224
 #, kde-format
 msgid ""
 "When enabled the section size will be determined by the position of the "
@@ -1142,89 +1142,89 @@ msgid ""
 "This option does not affect the bottom sidebar."
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:223
+#: lib/kateconfigdialog.cpp:229
 #, kde-format
 msgid "Show text for left and right sidebar buttons"
 msgstr "ئوڭ ۋە سول يان بالداق توپچىنىڭ تېكىستىنى كۆرسىتىدۇ"
 
-#: lib/kateconfigdialog.cpp:228
+#: lib/kateconfigdialog.cpp:234
 #, kde-format
 msgid "Icon size for left and right sidebar buttons:"
 msgstr "ئوڭ ۋە سول يان بالداق توپچىنىڭ سىنبەلگە چوڭلۇقى:"
 
-#: lib/kateconfigdialog.cpp:248
+#: lib/kateconfigdialog.cpp:254
 #, kde-format
 msgid "&Tabs"
 msgstr "بەتكۈچ(&T)"
 
-#: lib/kateconfigdialog.cpp:252
+#: lib/kateconfigdialog.cpp:258
 #, kde-format
 msgid "&Limit number of tabs:"
 msgstr "بەتكۈچ سانىنى چەكلەيدۇ(&L):"
 
-#: lib/kateconfigdialog.cpp:263
+#: lib/kateconfigdialog.cpp:269
 #, kde-format
 msgid ""
 "A high limit can increase the window size, please enable 'Allow tab "
 "scrolling' to prevent it. Unlimited tabs are always scrollable."
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:267
+#: lib/kateconfigdialog.cpp:273
 #, kde-format
 msgid "&Auto hide tabs"
 msgstr "بەتكۈچنى ئۆزلۈكىدىن يوشۇر(&A)"
 
-#: lib/kateconfigdialog.cpp:269
+#: lib/kateconfigdialog.cpp:275
 #, kde-format
 msgid "When checked tabs will be hidden if only one document is open."
 msgstr "ئەگەر بىرلا پۈتۈك ئوچۇق بولسا تاللانغان بەتكۈچ يوشۇرۇلىدۇ."
 
-#: lib/kateconfigdialog.cpp:273
+#: lib/kateconfigdialog.cpp:279
 #, kde-format
 msgid "&Show close button"
 msgstr "ياپ توپچىنى كۆرسەت(&S)"
 
-#: lib/kateconfigdialog.cpp:275
+#: lib/kateconfigdialog.cpp:281
 #, kde-format
 msgid "When checked each tab will display a close button."
 msgstr "تاللانغاندا ھەر بىر بەتكۈچتە ياپ توپچە كۆرۈنىدۇ."
 
-#: lib/kateconfigdialog.cpp:279
+#: lib/kateconfigdialog.cpp:285
 #, kde-format
 msgid "&Expand tabs"
 msgstr "بەتكۈچنى ياي(&E)"
 
-#: lib/kateconfigdialog.cpp:281
+#: lib/kateconfigdialog.cpp:287
 #, kde-format
 msgid "When checked tabs take as much size as possible."
 msgstr "تاللانغاندا بەتكۈچ مۇمكىنقەدەر چوڭىيىدۇ."
 
-#: lib/kateconfigdialog.cpp:285
+#: lib/kateconfigdialog.cpp:291
 #, kde-format
 msgid "&Double click opens a new document"
 msgstr "قوش چېكىلسە يېڭى پۈتۈك ئاچ(&D)"
 
-#: lib/kateconfigdialog.cpp:287
+#: lib/kateconfigdialog.cpp:293
 #, kde-format
 msgid "When checked double click opens a new document."
 msgstr "تاللانغاندا قوش چېكىلسە يېڭى پۈتۈك ئاچىدۇ."
 
-#: lib/kateconfigdialog.cpp:291
+#: lib/kateconfigdialog.cpp:297
 #, kde-format
 msgid "&Middle click closes a document"
 msgstr "ئوتتۇرا چېكىلسە پۈتۈك ياپ(&M)"
 
-#: lib/kateconfigdialog.cpp:293
+#: lib/kateconfigdialog.cpp:299
 #, kde-format
 msgid "When checked middle click closes a document."
 msgstr "تاللانغاندا ئوتتۇرا چېكىلسە پۈتۈك ياپىدۇ."
 
-#: lib/kateconfigdialog.cpp:297
+#: lib/kateconfigdialog.cpp:303
 #, kde-format
 msgid "Allow tab scrolling"
 msgstr "بەتكۈچ سىيرىشقا يول قوي"
 
-#: lib/kateconfigdialog.cpp:299
+#: lib/kateconfigdialog.cpp:305
 #, kde-format
 msgid ""
 "When checked this will allow scrolling in tab bar when number of tabs is "
@@ -1232,32 +1232,32 @@ msgid ""
 msgstr ""
 "تاللانغاندا بەتكۈچ سانى كۆپ بولغاندا بەتكۈچ بالداقنى سىيرىشقا يول قويىدۇ."
 
-#: lib/kateconfigdialog.cpp:303
+#: lib/kateconfigdialog.cpp:309
 #, kde-format
 msgid "Elide tab text"
 msgstr "بەتكۈچ تېكىستىنى قىسقارت"
 
-#: lib/kateconfigdialog.cpp:305
+#: lib/kateconfigdialog.cpp:311
 #, kde-format
 msgid "When checked tab text might be elided if it is too long."
 msgstr "تاللانغاندا تېكىست بەك ئۇزۇن بولسا بەتكۈچ تېكىستى قىسقارتىلىشى مۇمكىن."
 
-#: lib/kateconfigdialog.cpp:309
+#: lib/kateconfigdialog.cpp:315
 #, kde-format
 msgid "Open new tabs to the right of the current tab"
 msgstr "نۆۋەتتىكى بەتكۈچنىڭ ئوڭ تەرىپىدە يېڭى بەتكۈچ ئاچ"
 
-#: lib/kateconfigdialog.cpp:311
+#: lib/kateconfigdialog.cpp:317
 #, kde-format
 msgid "If unchecked the new tab will open at the end."
 msgstr "ئەگەر تاللانمىغاندا يېڭى بەتكۈچ ئەڭ ئاخىرىدا ئېچىلىدۇ."
 
-#: lib/kateconfigdialog.cpp:322
+#: lib/kateconfigdialog.cpp:328
 #, kde-format
 msgid "Allow cycling through tabs"
 msgstr "بەتكۈچنى دەۋرىيلەشكە يول قوي"
 
-#: lib/kateconfigdialog.cpp:324
+#: lib/kateconfigdialog.cpp:330
 #, kde-format
 msgctxt "If 'Allow cycling through tabs' is disabled."
 msgid ""
@@ -1267,88 +1267,88 @@ msgstr ""
 "ئەگەر تاللانمىغادا، «%1'/'%2» مەشغۇلات ئاخىرىغا يەتكەندىن كېيىن بىرىنچى/"
 "ئاخىرقى بەتكۈچكە يۆتكەلمەيدۇ."
 
-#: lib/kateconfigdialog.cpp:347
+#: lib/kateconfigdialog.cpp:353
 #, kde-format
 msgid "&Mouse"
 msgstr "چاشقىنەك(&M)"
 
-#: lib/kateconfigdialog.cpp:352
+#: lib/kateconfigdialog.cpp:358
 #, kde-format
 msgid "&Backward button pressed:"
 msgstr "كەينىگە توپچە بېسىلغاندا(&B):"
 
-#: lib/kateconfigdialog.cpp:357
+#: lib/kateconfigdialog.cpp:363
 #, kde-format
 msgid "Previous tab"
 msgstr "ئالدىنقى بەتكۈچ"
 
-#: lib/kateconfigdialog.cpp:357
+#: lib/kateconfigdialog.cpp:363
 #, kde-format
 msgid "History back"
 msgstr "تارىخ خاتىرىسى كەينىگە"
 
-#: lib/kateconfigdialog.cpp:363
+#: lib/kateconfigdialog.cpp:369
 #, kde-format
 msgid "&Forward button pressed:"
 msgstr "ئالدىغا توپچە بېسىلغاندا(&F):"
 
-#: lib/kateconfigdialog.cpp:368
+#: lib/kateconfigdialog.cpp:374
 #, kde-format
 msgid "Next tab"
 msgstr "كېيىنكى بەتكۈچ"
 
-#: lib/kateconfigdialog.cpp:368
+#: lib/kateconfigdialog.cpp:374
 #, kde-format
 msgid "History forward"
 msgstr "تارىخ خاتىرىسى ئالدىغا"
 
-#: lib/kateconfigdialog.cpp:385
+#: lib/kateconfigdialog.cpp:391
 #, kde-format
 msgid "Diff Style:"
 msgstr "پەرق ئۇسلۇبى:"
 
-#: lib/kateconfigdialog.cpp:392
+#: lib/kateconfigdialog.cpp:398
 #, kde-format
 msgid "Navigation Bar"
 msgstr "يولباشچى بالداق"
 
-#: lib/kateconfigdialog.cpp:397
+#: lib/kateconfigdialog.cpp:403
 #, kde-format
 msgid "Show current symbol in navigation bar"
 msgstr "نۆۋەتتىكى بەلگىنى يولباشقچى بالداقتا كۆرسىتىدۇ"
 
-#: lib/kateconfigdialog.cpp:407
+#: lib/kateconfigdialog.cpp:413
 #, kde-format
 msgid "Diagnostics limit:"
 msgstr "ئېنىقلاش چېكى:"
 
-#: lib/kateconfigdialog.cpp:412
+#: lib/kateconfigdialog.cpp:418
 #, kde-format
 msgid "Max number of diagnostics allowed in the Diagnostics toolview."
 msgstr "ئېنىقلاش قورال كۆرۈنۈشىدە يول قويىدىغان ئەڭ كۆپ ئېنىقلاش سانى."
 
-#: lib/kateconfigdialog.cpp:417
+#: lib/kateconfigdialog.cpp:423
 #, kde-format
 msgid "Show diagnostic messages at the end of the line"
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:419
+#: lib/kateconfigdialog.cpp:425
 #, kde-format
 msgid ""
 "Show the message of the most severe diagnostic of a line after its text."
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:423 lib/texthint/hintview.cpp:25
+#: lib/kateconfigdialog.cpp:429 lib/texthint/hintview.cpp:25
 #, kde-format
 msgid "Context"
 msgstr "مەزمۇن"
 
-#: lib/kateconfigdialog.cpp:428
+#: lib/kateconfigdialog.cpp:434
 #, kde-format
 msgid "Enable tool view"
 msgstr "قورال كۆرۈنۈشنى قوزغىتىدۇ"
 
-#: lib/kateconfigdialog.cpp:430
+#: lib/kateconfigdialog.cpp:436
 #, kde-format
 msgid ""
 "A tool view to display context associated with the current cursor position "
@@ -1357,52 +1357,52 @@ msgstr ""
 "نۆۋەتتىكى نۇر بەلگە ئورنى بىلەن مۇناسىۋەتلىك مەزمۇننىڭ قورال كۆرۈنۈشى (LSP "
 "ئەسكەرتىش، ئېنىقلاش) نى كۆرسىتىشكە ئىشلىتىلىدۇ"
 
-#: lib/kateconfigdialog.cpp:442 lib/kateconfigdialog.cpp:444
+#: lib/kateconfigdialog.cpp:448 lib/kateconfigdialog.cpp:450
 #, fuzzy, kde-format
 #| msgid "Context"
 msgid "Context Menus"
 msgstr "مەزمۇن"
 
-#: lib/kateconfigdialog.cpp:452
+#: lib/kateconfigdialog.cpp:458
 #, kde-format
 msgid "Select which entries should be shown in the context menus:"
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:485
+#: lib/kateconfigdialog.cpp:491
 #, fuzzy, kde-format
 #| msgid "&Edit"
 msgid "Editor"
 msgstr "تەھرىر(&E)"
 
-#: lib/kateconfigdialog.cpp:499
+#: lib/kateconfigdialog.cpp:505
 #, kde-format
 msgid "Open a document to configure the entries of this menu."
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:547
+#: lib/kateconfigdialog.cpp:553
 #, kde-format
 msgid "Session"
 msgstr "جەريانچاق"
 
-#: lib/kateconfigdialog.cpp:549
+#: lib/kateconfigdialog.cpp:555
 #, kde-format
 msgid "Session Management"
 msgstr "جەريانچاق باشقۇرۇش"
 
-#: lib/kateconfigdialog.cpp:561
+#: lib/kateconfigdialog.cpp:567
 #, kde-format
 msgctxt "The special case of 'Delete unused meta-information after'"
 msgid "(never)"
 msgstr "(ھەرگىز)"
 
-#: lib/kateconfigdialog.cpp:563
+#: lib/kateconfigdialog.cpp:569
 #, kde-format
 msgctxt "The suffix of 'Delete unused meta-information after'"
 msgid "%v day"
 msgid_plural "%v days"
 msgstr[0] "%v كۈن"
 
-#: lib/kateconfigdialog.cpp:593
+#: lib/kateconfigdialog.cpp:599
 #, kde-format
 msgid ""
 "When a window is closed the documents opened only in this window are closed "
@@ -1410,32 +1410,32 @@ msgid ""
 msgstr ""
 "بىر كۆزنەك يېپىلغاندا، پەقەت مەزكۇر كۆزنەكتە ئېچىلغان پۈتۈكمۇ بىللە تاقىلىدۇ."
 
-#: lib/kateconfigdialog.cpp:628
+#: lib/kateconfigdialog.cpp:634
 #, kde-format
 msgid "Plugins"
 msgstr "قىستۇرما"
 
-#: lib/kateconfigdialog.cpp:630
+#: lib/kateconfigdialog.cpp:636
 #, kde-format
 msgid "Plugin Manager"
 msgstr "قىستۇرما باشقۇرغۇچ"
 
-#: lib/kateconfigdialog.cpp:648 lib/kateconfigdialog.cpp:650
+#: lib/kateconfigdialog.cpp:654 lib/kateconfigdialog.cpp:656
 #, kde-format
 msgid "User Feedback"
 msgstr "ئىشلەتكۈچى قايتۇرما ئىنكاسى"
 
-#: lib/kateconfigdialog.cpp:875
+#: lib/kateconfigdialog.cpp:881
 #, kde-format
 msgid "Bad PATH value"
 msgstr "خاتا يول يەنى PATH قىممىتى"
 
-#: lib/kateconfigdialog.cpp:875
+#: lib/kateconfigdialog.cpp:881
 #, kde-format
 msgid "The path '%1' doesn't exist"
 msgstr "يول «%1» مەۋجۇت ئەمەس"
 
-#: lib/kateconfigdialog.cpp:951
+#: lib/kateconfigdialog.cpp:957
 #, kde-format
 msgid ""
 "You have unsaved changes. Do you want to apply the changes or discard them?"
@@ -1520,93 +1520,93 @@ msgstr "«%1» ھۆججەتنى ئۆچۈرەلمەيدۇ."
 msgid "&Other Application..."
 msgstr "باشقا پىروگرامما(&O)…"
 
-#: lib/katemainwindow.cpp:306
+#: lib/katemainwindow.cpp:308
 #, kde-format
 msgid "Use this command to show or hide the view's statusbar"
 msgstr "ھالەت بالدىقىنى كۆرسىتىش ياكى يوشۇرۇش ئۈچۈن بۇ بۇيرۇقنى ئىشلىتىڭ"
 
-#: lib/katemainwindow.cpp:312
+#: lib/katemainwindow.cpp:314
 #, kde-format
 msgid "Show &Tabs"
 msgstr "بەتكۈچ كۆرسەت(&T)"
 
-#: lib/katemainwindow.cpp:315
+#: lib/katemainwindow.cpp:317
 #, kde-format
 msgid "Use this command to show or hide the tabs for the views"
 msgstr "كۆرۈنۈشنىڭ بەتكۈچىنى كۆرسىتىش ياكى يوشۇرۈش ئۈچۈن بۇ بۇيرۇق ئىشلىتىلىدۇ"
 
-#: lib/katemainwindow.cpp:317
+#: lib/katemainwindow.cpp:319
 #, kde-format
 msgid "Sho&w Path in Titlebar"
 msgstr "ماۋزۇ بالداقتا يولنى كۆرسەت(&W)"
 
-#: lib/katemainwindow.cpp:322
+#: lib/katemainwindow.cpp:324
 #, kde-format
 msgid "Show the complete document path in the window caption"
 msgstr "كۆزنەك بېشىدا پۈتۈكنىڭ تولۇق يولىنى كۆرسىتىدۇ"
 
-#: lib/katemainwindow.cpp:324
+#: lib/katemainwindow.cpp:326
 #, kde-format
 msgid "Show Navigation Bar"
 msgstr "يولباشچى بالداقنى كۆرسەت"
 
-#: lib/katemainwindow.cpp:342
+#: lib/katemainwindow.cpp:344
 #, kde-format
 msgid "&Window Color Scheme"
 msgstr "كۆزنەك رەڭ لايىھەسى(&W)"
 
-#: lib/katemainwindow.cpp:346
+#: lib/katemainwindow.cpp:348
 #, kde-format
 msgid "&Previous Tab"
 msgstr "ئالدىنقى بەتكۈچ(&P)"
 
-#: lib/katemainwindow.cpp:347
+#: lib/katemainwindow.cpp:349
 #, kde-format
 msgid "Focus the previous tab."
 msgstr "ئالدىنقى بەتكۈچكە فوكۇسلايدۇ."
 
-#: lib/katemainwindow.cpp:354
+#: lib/katemainwindow.cpp:356
 #, kde-format
 msgid "&Next Tab"
 msgstr "كېيىنكى بەتكۈچ(&N)"
 
-#: lib/katemainwindow.cpp:355
+#: lib/katemainwindow.cpp:357
 #, kde-format
 msgid "Focus the next tab."
 msgstr "كېيىنكى بەتكۈچكە فوكۇسلايدۇ."
 
-#: lib/katemainwindow.cpp:364
+#: lib/katemainwindow.cpp:366
 #, kde-format
 msgctxt "@action Shortcut entry"
 msgid "Switch to Tab %1"
 msgstr "%1-بەتكۈچكە ئالماشتۇر"
 
-#: lib/katemainwindow.cpp:384
+#: lib/katemainwindow.cpp:386
 #, kde-format
 msgid "&Quick Open"
 msgstr "تېز ئاچ(&Q)"
 
-#: lib/katemainwindow.cpp:387
+#: lib/katemainwindow.cpp:389
 #, kde-format
 msgid "Open a form to quick open documents."
 msgstr "پۈتۈكنى تېز ئېچىش ئۈچۈن بىر كۆزنەكچە ئاچىدۇ."
 
-#: lib/katemainwindow.cpp:424
+#: lib/katemainwindow.cpp:426
 #, kde-format
 msgid "Output"
 msgstr "چىقار"
 
-#: lib/katemainwindow.cpp:435
+#: lib/katemainwindow.cpp:437
 #, kde-format
 msgid "Create a new document"
 msgstr "يېڭى پۈتۈك قۇر"
 
-#: lib/katemainwindow.cpp:437
+#: lib/katemainwindow.cpp:439
 #, kde-format
 msgid "Open an existing document for editing"
 msgstr "مەۋجۇت پۈتۈكنى تەھرىرلەش ئۈچۈن ئاچ"
 
-#: lib/katemainwindow.cpp:447
+#: lib/katemainwindow.cpp:449
 #, kde-format
 msgid ""
 "This lists files which you have opened recently, and allows you to easily "
@@ -1615,102 +1615,102 @@ msgstr ""
 "بۇ سىز يېقىندا ئاچقان ھۆججەتلەرنى تىزىپ كۆرسىتىپ، ئۇنى يەنە ئېچىشىڭىزنى "
 "ئاسانلاشتۇرىدۇ."
 
-#: lib/katemainwindow.cpp:451
+#: lib/katemainwindow.cpp:453
 #, kde-format
 msgid "Sa&ve All"
 msgstr "ھەممىنى ساقلا(&V)"
 
-#: lib/katemainwindow.cpp:454
+#: lib/katemainwindow.cpp:456
 #, kde-format
 msgid "Save all open, modified documents to disk."
 msgstr "ھەممە ئوچۇق، تۈزىتىلگەن پۈتۈكلەرنى دىسكىغا ساقلايدۇ."
 
-#: lib/katemainwindow.cpp:457
+#: lib/katemainwindow.cpp:459
 #, kde-format
 msgid "Reload A&ll"
 msgstr "ھەممىنى قايتا يۈكلە(&L)"
 
-#: lib/katemainwindow.cpp:459
+#: lib/katemainwindow.cpp:461
 #, kde-format
 msgid "Reload all open documents."
 msgstr "ھەممە ئوچۇق پۈتۈكلەرنى قايتا ئوقۇيدۇ."
 
-#: lib/katemainwindow.cpp:468
+#: lib/katemainwindow.cpp:470
 #, kde-format
 msgid "Copies the file path of the current file to clipboard."
 msgstr "نۆۋەتتىكى ھۆججەتنىڭ يولىنى چاپلاش تاختىسىغا كۆچۈرىدۇ."
 
-#: lib/katemainwindow.cpp:472
+#: lib/katemainwindow.cpp:474
 #, kde-format
 msgid "Copy Filename"
 msgstr "ھۆججەت ئاتىنى كۆچۈر"
 
-#: lib/katemainwindow.cpp:478
+#: lib/katemainwindow.cpp:480
 #, fuzzy, kde-format
 #| msgid "Copies the file path of the current file to clipboard."
 msgid "Copies the file name of the current file to clipboard."
 msgstr "نۆۋەتتىكى ھۆججەتنىڭ يولىنى چاپلاش تاختىسىغا كۆچۈرىدۇ."
 
-#: lib/katemainwindow.cpp:482 lib/welcomeview/welcomeview.cpp:275
+#: lib/katemainwindow.cpp:484 lib/welcomeview/welcomeview.cpp:275
 #, kde-format
 msgid "&Open Containing Folder"
 msgstr "ئىچىدىكى قىسقۇچنى ئاچ(&O)"
 
-#: lib/katemainwindow.cpp:487
+#: lib/katemainwindow.cpp:489
 #, fuzzy, kde-format
 #| msgid "Open new tabs to the right of the current tab"
 msgid "Opens containing folder of the current file."
 msgstr "نۆۋەتتىكى بەتكۈچنىڭ ئوڭ تەرىپىدە يېڭى بەتكۈچ ئاچ"
 
-#: lib/katemainwindow.cpp:491
+#: lib/katemainwindow.cpp:493
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Rename..."
 msgstr "ئات ئۆزگەرت…"
 
-#: lib/katemainwindow.cpp:496
+#: lib/katemainwindow.cpp:498
 #, kde-format
 msgid "Renames the file belonging to the current document."
 msgstr "نۆۋەتتىكى پۈتۈككە تەۋە ھۆججەتنىڭ ئاتىنى ئۆزگەرتىدۇ."
 
-#: lib/katemainwindow.cpp:500
+#: lib/katemainwindow.cpp:502
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete"
 msgstr "ئۆچۈر"
 
-#: lib/katemainwindow.cpp:505 lib/katemainwindow.cpp:514
+#: lib/katemainwindow.cpp:507 lib/katemainwindow.cpp:516
 #, kde-format
 msgid "Deletes the file belonging to the current document."
 msgstr "نۆۋەتتىكى پۈتۈككە تەۋە ھۆججەتنى ئۆچۈرىدۇ."
 
-#: lib/katemainwindow.cpp:509 lib/kateviewspace.cpp:1366
+#: lib/katemainwindow.cpp:511 lib/kateviewspace.cpp:1366
 #, kde-format
 msgid "Properties"
 msgstr "خاسلىق"
 
-#: lib/katemainwindow.cpp:517 lib/katemainwindow.cpp:519
+#: lib/katemainwindow.cpp:519 lib/katemainwindow.cpp:521
 #, kde-format
 msgid "Compare"
 msgstr "سېلىشتۇر"
 
-#: lib/katemainwindow.cpp:519
+#: lib/katemainwindow.cpp:521
 #, kde-format
 msgid "Use the Tabbar context menu to compare two documents"
 msgstr ""
 "ئىككى پۈتۈكنى سېلىشتۇرۇشتا بەتكۈچ بالداقنىڭ مەزمۇن تىزىملىكىنى ئىشلىتىدۇ"
 
-#: lib/katemainwindow.cpp:521
+#: lib/katemainwindow.cpp:523
 #, kde-format
 msgid "Shows a hint how to compare documents."
 msgstr "پۈتۈكنى قانداق سېلىشتۇرۇشنىڭ ئەسكەرتىشىنى كۆرسىتىدۇ."
 
-#: lib/katemainwindow.cpp:524
+#: lib/katemainwindow.cpp:526
 #, kde-format
 msgid "Close Orp&haned"
 msgstr "يېتىم قالغاننى ياپ(&H)"
 
-#: lib/katemainwindow.cpp:526
+#: lib/katemainwindow.cpp:528
 #, kde-format
 msgid ""
 "Close all documents in the file list that could not be reopened, because "
@@ -1719,72 +1719,72 @@ msgstr ""
 "تىزىمدىكى قايتا ئاچقىلى بولمىغان ھەممە پۈتۈكلەرنى ياپىدۇ. چۈنكى ئۇلارنى "
 "ئەمدى قايتا زىيارەت قىلىش مۇمكىن ئەمەس."
 
-#: lib/katemainwindow.cpp:530
+#: lib/katemainwindow.cpp:532
 #, kde-format
 msgid "Close the current document."
 msgstr "نۆۋەتتىكى پۈتۈكنى ياپ."
 
-#: lib/katemainwindow.cpp:533
+#: lib/katemainwindow.cpp:535
 #, kde-format
 msgid "Close O&ther"
 msgstr "باشقىنى باپ(&T)"
 
-#: lib/katemainwindow.cpp:537
+#: lib/katemainwindow.cpp:539
 #, kde-format
 msgid "Close other open documents."
 msgstr "باشقا ئوچۇق پۈتۈكنى ياپىدۇ."
 
-#: lib/katemainwindow.cpp:540
+#: lib/katemainwindow.cpp:542
 #, kde-format
 msgid "Clos&e All"
 msgstr "ھەممىنى ياپ(&E)"
 
-#: lib/katemainwindow.cpp:542
+#: lib/katemainwindow.cpp:544
 #, kde-format
 msgid "Close all open documents."
 msgstr "بارلىق ئوچۇق پۈتۈكنى ياپىدۇ."
 
-#: lib/katemainwindow.cpp:545
+#: lib/katemainwindow.cpp:547
 #, kde-format
 msgid "&Reopen Latest Closed Document(s)"
 msgstr "تاقالغان ئاخىرقى پۈتۈكنى قايتا ئاچ(&R)"
 
-#: lib/katemainwindow.cpp:547
+#: lib/katemainwindow.cpp:549
 #, kde-format
 msgid "Reopen the document or documents that were most recently closed"
 msgstr "تاقالغان ئاخىرقى پۈتۈك ۋە پۈتۈكلەرنى قايتا ئاچىدۇ"
 
-#: lib/katemainwindow.cpp:550
+#: lib/katemainwindow.cpp:552
 #, kde-format
 msgid "Close &Window"
 msgstr "كۆزنەك ياپ(&W)"
 
-#: lib/katemainwindow.cpp:554
+#: lib/katemainwindow.cpp:556
 #, kde-format
 msgid "Close this window"
 msgstr "بۇ كۆزنەكنى ياپىدۇ"
 
-#: lib/katemainwindow.cpp:559
+#: lib/katemainwindow.cpp:561
 #, kde-format
 msgid "Quit the application"
 msgstr "پىروگراممىنى ئاخىرلاشتۇر"
 
-#: lib/katemainwindow.cpp:563
+#: lib/katemainwindow.cpp:565
 #, kde-format
 msgid "New &Window"
 msgstr "يېڭى كۆزنەك(&W)"
 
-#: lib/katemainwindow.cpp:566
+#: lib/katemainwindow.cpp:568
 #, kde-format
 msgid "Create a new window."
 msgstr "يېڭى بىر كۆزنەك قۇرىدۇ."
 
-#: lib/katemainwindow.cpp:577
+#: lib/katemainwindow.cpp:579
 #, kde-format
 msgid "Open W&ith"
 msgstr "كۆرسىتىلگەندە ئاچ(&I)"
 
-#: lib/katemainwindow.cpp:579
+#: lib/katemainwindow.cpp:581
 #, kde-format
 msgid ""
 "Open the current document using another application registered for its file "
@@ -1793,277 +1793,277 @@ msgstr ""
 "نۆۋەتتىكى پۈتۈكنى، ئۇنىڭ تۈرىگە خەتلىتىلگەن باشقا پىروگرامما بىلەن ياكى سىز "
 "تاللىغان پىروگرامما بىلەن ئاچىدۇ."
 
-#: lib/katemainwindow.cpp:587
+#: lib/katemainwindow.cpp:589
 #, kde-format
 msgid "Configure the application's keyboard shortcut assignments."
 msgstr "پىروگراممىنىڭ تېزلەتمە تەقسىملىنىشىنى سەپلەيدۇ."
 
-#: lib/katemainwindow.cpp:590
+#: lib/katemainwindow.cpp:592
 #, kde-format
 msgid "Configure which items should appear in the toolbar(s)."
 msgstr "قورال بالداقتا قايسى تۈرلەرنىڭ كۆرسىتىلىدىغانلىقىنى سەپلەيدۇ."
 
-#: lib/katemainwindow.cpp:593
+#: lib/katemainwindow.cpp:595
 #, kde-format
 msgid ""
 "Configure various aspects of this application and the editing component."
 msgstr ""
 ". كۆپ تەرەپتىن بۇ قوللىنىش پىروگراممىسى ۋە تەھرىرلەش بۆلىكىنى سەپلەيدۇ."
 
-#: lib/katemainwindow.cpp:597
+#: lib/katemainwindow.cpp:599
 #, kde-format
 msgid "&Plugins Handbook"
 msgstr "قىستۇرما قوللانمىسى(&P)"
 
-#: lib/katemainwindow.cpp:599
+#: lib/katemainwindow.cpp:601
 #, kde-format
 msgid "This shows help files for various available plugins."
 msgstr "بار بولغان ھەر خىل قىستۇرمىلارنىڭ ياردەملىرىنى كۆرسىتىدۇ."
 
-#: lib/katemainwindow.cpp:620
+#: lib/katemainwindow.cpp:622
 #, kde-format
 msgid "Sess&ions"
 msgstr "جەريانچاق(&I)"
 
-#: lib/katemainwindow.cpp:626
+#: lib/katemainwindow.cpp:628
 #, kde-format
 msgctxt "Menu entry Session->New Session"
 msgid "&New Session"
 msgstr "يېڭى جەريانچاق(&N)"
 
-#: lib/katemainwindow.cpp:631
+#: lib/katemainwindow.cpp:633
 #, kde-format
 msgid "&Recent Sessions"
 msgstr "يېقىنقى جەريانچاق(&R)"
 
-#: lib/katemainwindow.cpp:636
+#: lib/katemainwindow.cpp:638
 #, kde-format
 msgid "&All Sessions"
 msgstr "ھەممە جەريانچاق(&A)"
 
-#: lib/katemainwindow.cpp:643
+#: lib/katemainwindow.cpp:645
 #, kde-format
 msgid "&Manage Sessions..."
 msgstr "جەريانچاقنى باشقۇر(&M)…"
 
-#: lib/katemainwindow.cpp:652
+#: lib/katemainwindow.cpp:654
 #, kde-format
 msgid "&Save Session"
 msgstr "جەريانچاقنى ساقلا(&S)"
 
-#: lib/katemainwindow.cpp:658
+#: lib/katemainwindow.cpp:660
 #, kde-format
 msgid "Save Session &As..."
 msgstr "جەريانچاقنى باشقا ئاتتا ساقلا(&A)…"
 
-#: lib/katemainwindow.cpp:666
+#: lib/katemainwindow.cpp:668
 #, kde-format
 msgid "Pin/Unpin Active Document"
 msgstr "ئاكتىپ پۈتۈكنى مىخلا/قومۇر"
 
-#: lib/katemainwindow.cpp:675
+#: lib/katemainwindow.cpp:677
 #, kde-format
 msgid "Open Next Pinned Document"
 msgstr "كېيىنكى مىخلانغان پۈتۈكنى ئاچ"
 
-#: lib/katemainwindow.cpp:682 lib/kateviewspace.cpp:73
+#: lib/katemainwindow.cpp:684 lib/kateviewspace.cpp:73
 #, kde-format
 msgid "Go to Previous Location"
 msgstr "ئالدىنقى ئورۇنغا يۆتكەل"
 
-#: lib/katemainwindow.cpp:691 lib/kateviewspace.cpp:85
+#: lib/katemainwindow.cpp:693 lib/kateviewspace.cpp:85
 #, kde-format
 msgid "Go to Next Location"
 msgstr "كېيىنكى ئورۇنغا يۆتكەل"
 
-#: lib/katemainwindow.cpp:699
+#: lib/katemainwindow.cpp:701
 #, kde-format
 msgid "Show File Git History"
 msgstr "ھۆججەتنىڭ Git تارىخ خاتىرىسىنى كۆرسەت"
 
-#: lib/katemainwindow.cpp:710
+#: lib/katemainwindow.cpp:712
 #, kde-format
 msgid "&Windows"
 msgstr "كۆزنەك(&W)"
 
-#: lib/katemainwindow.cpp:749
+#: lib/katemainwindow.cpp:751
 #, kde-format
 msgid "This will close all open documents. Are you sure you want to continue?"
 msgstr ""
 
-#: lib/katemainwindow.cpp:750
+#: lib/katemainwindow.cpp:752
 #, kde-format
 msgid "Close all documents?"
 msgstr "ھەممە پۈتۈكنى ياپامدۇ؟"
 
-#: lib/katemainwindow.cpp:751
+#: lib/katemainwindow.cpp:753
 #, kde-format
 msgid "Close All"
 msgstr "ھەممىنى ياپ"
 
-#: lib/katemainwindow.cpp:765
+#: lib/katemainwindow.cpp:767
 #, kde-format
 msgid ""
 "This will close all open documents beside the current one. Are you sure you "
 "want to continue?"
 msgstr ""
 
-#: lib/katemainwindow.cpp:766
+#: lib/katemainwindow.cpp:768
 #, kde-format
 msgid "Close all documents beside current one?"
 msgstr "نۆۋەتتىكى پۈتۈكتىن باشقا ھەممە ئېچىلغان پۈتۈكنى ياپامدۇ؟"
 
-#: lib/katemainwindow.cpp:767
+#: lib/katemainwindow.cpp:769
 #, kde-format
 msgid "Close Others"
 msgstr "باشقىنى ياپ"
 
-#: lib/katemainwindow.cpp:842
+#: lib/katemainwindow.cpp:844
 #, kde-format
 msgid "New file opened while trying to close Kate, closing aborted."
 msgstr "Kate نى يېپىۋاتقاندا يېڭى ھۆججەت ئېچىلدى. Kate نى يېپىش توختىتىلدى."
 
-#: lib/katemainwindow.cpp:842
+#: lib/katemainwindow.cpp:844
 #, kde-format
 msgid "Closing Aborted"
 msgstr "يېپىش توختىتىلدى"
 
-#: lib/katemainwindow.cpp:997
+#: lib/katemainwindow.cpp:999
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
 msgstr ""
 
-#: lib/katemainwindow.cpp:1000
+#: lib/katemainwindow.cpp:1002
 #, kde-format
 msgid "Hide menu bar"
 msgstr "تىزىملىك بالداقنى يوشۇر"
 
-#: lib/katemainwindow.cpp:1181
+#: lib/katemainwindow.cpp:1183
 #, kde-format
 msgid ""
 "You dropped the directory %1 into Kate. Do you want to open all files "
 "contained in it?"
 msgstr ""
 
-#: lib/katemainwindow.cpp:1184
+#: lib/katemainwindow.cpp:1186
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Files Recursively"
 msgstr "ھۆججەتنى قايتىلاپ ئاچ"
 
-#: lib/katemainwindow.cpp:1185
+#: lib/katemainwindow.cpp:1187
 #, kde-format
 msgctxt "@action:button"
 msgid "Open All Files"
 msgstr "ھەممە ھۆججەتنى ئاچ"
 
-#: lib/katemdi.cpp:83
+#: lib/katemdi.cpp:84
 #, kde-format
 msgid "Toolview Manager"
 msgstr "قورال كۆرۈنۈش باشقۇرغۇچ"
 
-#: lib/katemdi.cpp:101
+#: lib/katemdi.cpp:102
 #, kde-format
 msgid "Sidebar Buttons"
 msgstr "يان بالداق توپچە"
 
-#: lib/katemdi.cpp:104
+#: lib/katemdi.cpp:105
 #, kde-format
 msgid "Focus Toolview"
 msgstr "فوكۇس قورال كۆرۈنۈش"
 
-#: lib/katemdi.cpp:107
+#: lib/katemdi.cpp:108
 #, kde-format
 msgid "Tool &Views"
 msgstr "قورال كۆرۈنۈش(&V)"
 
-#: lib/katemdi.cpp:109
+#: lib/katemdi.cpp:110
 #, kde-format
 msgid "Show Side&bars"
 msgstr "يان بالداقنى كۆرسەت(&B)"
 
-#: lib/katemdi.cpp:117
+#: lib/katemdi.cpp:118
 #, kde-format
 msgid "Hide All Tool Views"
 msgstr "بارلىق قورال كۆرۈنۈشنى يوشۇر"
 
-#: lib/katemdi.cpp:165
+#: lib/katemdi.cpp:166
 #, kde-format
 msgid "Show %1"
 msgstr "%1 كۆرسەت"
 
-#: lib/katemdi.cpp:187
+#: lib/katemdi.cpp:188
 #, kde-format
 msgid "Show %1 Button"
 msgstr "%1 توپچە كۆرسەت"
 
-#: lib/katemdi.cpp:206
+#: lib/katemdi.cpp:207
 #, kde-format
 msgid "Focus %1"
 msgstr "%1 غا فوكۇسلا"
 
-#: lib/katemdi.cpp:1127
+#: lib/katemdi.cpp:1128
 #, kde-format
 msgid "Configure..."
 msgstr "سەپلە…"
 
-#: lib/katemdi.cpp:1131
+#: lib/katemdi.cpp:1132
 #, kde-format
 msgid "Hide Button"
 msgstr "توپچە يوشۇر"
 
-#: lib/katemdi.cpp:1133
+#: lib/katemdi.cpp:1134
 #, kde-format
 msgid "Move To"
 msgstr "يۆتكە"
 
-#: lib/katemdi.cpp:1138
+#: lib/katemdi.cpp:1139
 #, kde-format
 msgid "Own Section"
 msgstr "ئۆز جەريانچاق"
 
-#: lib/katemdi.cpp:1144 lib/katemdi.cpp:1152
+#: lib/katemdi.cpp:1145 lib/katemdi.cpp:1153
 #, kde-format
 msgid "One Down"
 msgstr "ئاستىغا بىر"
 
-#: lib/katemdi.cpp:1146 lib/katemdi.cpp:1157
+#: lib/katemdi.cpp:1147 lib/katemdi.cpp:1158
 #, kde-format
 msgid "One Right"
 msgstr "ئوڭغا بىر"
 
-#: lib/katemdi.cpp:1150
+#: lib/katemdi.cpp:1151
 #, kde-format
 msgid "One Up"
 msgstr "ئۈستىگە بىر"
 
-#: lib/katemdi.cpp:1155
+#: lib/katemdi.cpp:1156
 #, kde-format
 msgid "One Left"
 msgstr "سولغا بىر"
 
-#: lib/katemdi.cpp:1164
+#: lib/katemdi.cpp:1165
 #, kde-format
 msgid "Left Sidebar"
 msgstr "سول يان بالداق"
 
-#: lib/katemdi.cpp:1168
+#: lib/katemdi.cpp:1169
 #, kde-format
 msgid "Right Sidebar"
 msgstr "ئوڭ يان بالداق"
 
-#: lib/katemdi.cpp:1172
+#: lib/katemdi.cpp:1173
 #, kde-format
 msgid "Top Sidebar"
 msgstr "ئۇستى يان بالداق"
 
-#: lib/katemdi.cpp:1176
+#: lib/katemdi.cpp:1177
 #, kde-format
 msgid "Bottom Sidebar"
 msgstr "ئاستى يان بالداق"
 
-#: lib/katemdi.cpp:1793
+#: lib/katemdi.cpp:1794
 #, kde-format
 msgid ""
 "<qt>You are about to hide the sidebars. With hidden sidebars it is not "
@@ -2788,7 +2788,7 @@ msgstr "ئورتاق بەلگە سۈزگۈچ"
 msgid "Match Folder Names"
 msgstr ""
 
-#: lib/quickopen/katequickopenmodel.cpp:174
+#: lib/quickopen/katequickopenmodel.cpp:176
 #, kde-format
 msgid "Project: %1"
 msgstr "قۇرۇلۇش: %1"

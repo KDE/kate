@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:09+0000\n"
+"POT-Creation-Date: 2026-12-23 01:14+0000\n"
 "PO-Revision-Date: 2025-11-07 18:23+0200\n"
 "Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -29,75 +29,75 @@ msgstr ""
 "Notiek atkļūdošanas sesija. Palaidiet no sākuma vai apturiet pašreizējo "
 "sesiju."
 
-#: breakpointview.cpp:363
+#: breakpointview.cpp:364
 #, fuzzy, kde-format
 #| msgid "Breakpoint"
 msgid "Line Breakpoints"
 msgstr "Pārtraukumpunkts"
 
-#: breakpointview.cpp:365
+#: breakpointview.cpp:366
 #, fuzzy, kde-format
 #| msgid "function breakpoints"
 msgid "Function Breakpoints"
 msgstr "funkcionālie pārtraukumpunkti"
 
-#: breakpointview.cpp:367
+#: breakpointview.cpp:368
 #, fuzzy, kde-format
 #| msgid "function breakpoints"
 msgid "Exception Breakpoints"
 msgstr "funkcionālie pārtraukumpunkti"
 
-#: breakpointview.cpp:426
+#: breakpointview.cpp:427
 #, kde-format
 msgid "verified"
 msgstr ""
 
-#: breakpointview.cpp:426 breakpointview.cpp:431
+#: breakpointview.cpp:427 breakpointview.cpp:432
 #, kde-format
 msgid "pending"
 msgstr ""
 
-#: breakpointview.cpp:989
+#: breakpointview.cpp:990
 #, fuzzy, kde-format
 #| msgid "function breakpoints"
 msgid "Add Function Breakpoint…"
 msgstr "funkcionālie pārtraukumpunkti"
 
-#: breakpointview.cpp:993
+#: breakpointview.cpp:994
 #, fuzzy, kde-format
 #| msgid "Clear All Breakpoints"
 msgid "Clear All Function Breakpoints"
 msgstr "Notīrīt visus pārtraukumpunktus"
 
-#: breakpointview.cpp:1000
+#: breakpointview.cpp:1001
 #, fuzzy, kde-format
 #| msgid "Remove breakpoint"
 msgid "Remove Breakpoint"
 msgstr "Noņemt pārtraukumpunktu"
 
-#: breakpointview.cpp:1525
+#: breakpointview.cpp:1526
 #, kde-format
 msgid "Breakpoint"
 msgstr "Pārtraukumpunkts"
 
-#: breakpointview.cpp:1588
+#: breakpointview.cpp:1589
 #, kde-format
 msgid "line %1 already has a breakpoint"
 msgstr "%1. rindā jau ir pārtraukumpunkts"
 
-#: breakpointview.cpp:1596
+#: breakpointview.cpp:1597
 #, fuzzy, kde-format
 #| msgid "breakpoint set"
 msgid "No breakpoints set"
 msgstr "pārtraukumpunkts ir iestatīts"
 
-#: breakpointview.cpp:1655
+#: breakpointview.cpp:1656
 #, fuzzy, kde-format
 #| msgid "function breakpoints"
 msgid "Add Function Breakpoint"
 msgstr "funkcionālie pārtraukumpunkti"
 
-#: breakpointview.cpp:1656
+#: breakpointview.cpp:1657
 #, fuzzy, kde-format
 #| msgctxt "Column label"
 #| msgid "Function"
@@ -563,158 +563,158 @@ msgstr "Kopēt simbolu"
 msgid "Copy Value"
 msgstr "Kopēt vērtību"
 
-#: plugin_kategdb.cpp:112
+#: plugin_kategdb.cpp:121
 #, kde-format
 msgid "Kate Debug"
 msgstr "„Kate“ atkļūdošana"
 
-#: plugin_kategdb.cpp:116
+#: plugin_kategdb.cpp:125
 #, kde-format
 msgid "Debug View"
 msgstr "Atkļūdošanas skats"
 
-#: plugin_kategdb.cpp:116 plugin_kategdb.cpp:347
+#: plugin_kategdb.cpp:125 plugin_kategdb.cpp:356
 #, kde-format
 msgid "Debug"
 msgstr "Atkļūdot"
 
-#: plugin_kategdb.cpp:119 plugin_kategdb.cpp:122
+#: plugin_kategdb.cpp:128 plugin_kategdb.cpp:131
 #, kde-format
 msgid "Locals and Stack"
 msgstr "Lokālie un steks"
 
-#: plugin_kategdb.cpp:128
+#: plugin_kategdb.cpp:137
 #, fuzzy, kde-format
 #| msgid "Breakpoint"
 msgid "Breakpoints"
 msgstr "Pārtraukumpunkts"
 
-#: plugin_kategdb.cpp:215
+#: plugin_kategdb.cpp:224
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>Could not open file:</title><nl/>%1"
 msgstr "<title>Neizdevās atvērt datni:</title><nl/>%1"
 
-#: plugin_kategdb.cpp:229
+#: plugin_kategdb.cpp:238
 #, kde-format
 msgid "Targets"
 msgstr "Mērķi"
 
-#: plugin_kategdb.cpp:234
+#: plugin_kategdb.cpp:243
 #, kde-format
 msgid "Start Debugging"
 msgstr "Sākt atkļūdošanu"
 
-#: plugin_kategdb.cpp:244
+#: plugin_kategdb.cpp:253
 #, kde-format
 msgid "Kill / Stop Debugging"
 msgstr "Nobeigt/apturēt atkļūdošanu"
 
-#: plugin_kategdb.cpp:251
+#: plugin_kategdb.cpp:260
 #, kde-format
 msgid "Continue"
 msgstr "Turpināt"
 
-#: plugin_kategdb.cpp:257
+#: plugin_kategdb.cpp:266
 #, kde-format
 msgid "Toggle Breakpoint / Break"
 msgstr "Pārslēgt pārtraukumpunktu/pārtraukumu"
 
-#: plugin_kategdb.cpp:264
+#: plugin_kategdb.cpp:273
 #, kde-format
 msgid "Clear All Breakpoints"
 msgstr "Notīrīt visus pārtraukumpunktus"
 
-#: plugin_kategdb.cpp:269
+#: plugin_kategdb.cpp:278
 #, kde-format
 msgid "Step In"
 msgstr "Solis iekšā"
 
-#: plugin_kategdb.cpp:276
+#: plugin_kategdb.cpp:285
 #, kde-format
 msgid "Step Over"
 msgstr "Solis pāri"
 
-#: plugin_kategdb.cpp:283
+#: plugin_kategdb.cpp:292
 #, kde-format
 msgid "Step Out"
 msgstr "Solis ārā"
 
-#: plugin_kategdb.cpp:290 plugin_kategdb.cpp:354
+#: plugin_kategdb.cpp:299 plugin_kategdb.cpp:363
 #, kde-format
 msgid "Run To Cursor"
 msgstr "Darbināt līdz kursoram"
 
-#: plugin_kategdb.cpp:297
+#: plugin_kategdb.cpp:306
 #, kde-format
 msgid "Restart Debugging"
 msgstr "Pārstartēt atkļūdošanu"
 
-#: plugin_kategdb.cpp:304
+#: plugin_kategdb.cpp:313
 #, kde-format
 msgid "Clear Output"
 msgstr "Notīrīt izvadi"
 
-#: plugin_kategdb.cpp:312
+#: plugin_kategdb.cpp:321
 #, kde-format
 msgid "Hot Reload"
 msgstr "Karstā pārlādēšana"
 
-#: plugin_kategdb.cpp:319
+#: plugin_kategdb.cpp:328
 #, kde-format
 msgid "Hot Restart"
 msgstr "Karstā pārstartēšana"
 
-#: plugin_kategdb.cpp:328
+#: plugin_kategdb.cpp:337
 #, kde-format
 msgid "Enable Hot Reload on Save"
 msgstr "Saglabājot ieslēgt karsto pārlādēšanu"
 
-#: plugin_kategdb.cpp:337 plugin_kategdb.cpp:356
+#: plugin_kategdb.cpp:346 plugin_kategdb.cpp:365
 #, kde-format
 msgctxt "Move Program Counter (next execution)"
 msgid "Move PC"
 msgstr "Pārvietot PC"
 
-#: plugin_kategdb.cpp:342
+#: plugin_kategdb.cpp:351
 #, kde-format
 msgid "Print Value"
 msgstr "Drukāt vērtību"
 
-#: plugin_kategdb.cpp:407
+#: plugin_kategdb.cpp:416
 #, kde-format
 msgid "Error: %1"
 msgstr "Kļūda: %1"
 
-#: plugin_kategdb.cpp:438
+#: plugin_kategdb.cpp:447
 #, kde-format
 msgid "Insert breakpoint"
 msgstr "Ievietot pārtraukumpunktu"
 
-#: plugin_kategdb.cpp:444
+#: plugin_kategdb.cpp:453
 #, fuzzy, kde-format
 #| msgid "Remove breakpoint"
 msgid "Toggle breakpoint"
 msgstr "Noņemt pārtraukumpunktu"
 
-#: plugin_kategdb.cpp:559
+#: plugin_kategdb.cpp:568
 #, kde-format
 msgid "Execution point"
 msgstr "Izpildes punkts"
 
-#: plugin_kategdb.cpp:668
+#: plugin_kategdb.cpp:677
 #, kde-format
 msgctxt "Tab label"
 msgid "Debug Output"
 msgstr "Atkļūdošanas izvade"
 
-#: plugin_kategdb.cpp:669
+#: plugin_kategdb.cpp:678
 #, kde-format
 msgctxt "Tab label"
 msgid "Settings"
 msgstr "Iestatījumi"
 
-#: plugin_kategdb.cpp:704
+#: plugin_kategdb.cpp:713
 #, kde-format
 msgid "IO"
 msgstr "IO"

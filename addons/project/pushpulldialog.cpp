@@ -5,6 +5,7 @@
 */
 #include "pushpulldialog.h"
 
+#include <QDir>
 #include <QFile>
 #include <QProcess>
 #include <QSettings>
@@ -195,9 +196,10 @@ void PushPullDialog::slotReturnPressed(const QModelIndex &)
 
 void PushPullDialog::detectGerrit()
 {
-    if (QFile::exists(m_repo + QLatin1String(".gitreview"))) {
+    const QString gitReviewPath = QDir(m_repo).filePath(QStringLiteral(".gitreview"));
+    if (QFile::exists(gitReviewPath)) {
         m_isGerrit = true;
-        QSettings s(m_repo + QLatin1String("/.gitreview"), QSettings::IniFormat);
+        QSettings s(gitReviewPath, QSettings::IniFormat);
         m_gerritBranch = s.value(QStringLiteral("gerrit/defaultbranch")).toString();
     }
 }

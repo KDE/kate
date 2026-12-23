@@ -8,7 +8,7 @@ SPDX-License-Identifier: LGPL-2.0-only
 
 #include "../dataoutputmodelbase.h"
 
-#include <QSqlRelationalTableModel>
+class QSqlRelationalTableModel;
 
 /// Editable relational model with FK-aware header labels.
 /// All shared logic (data, clear, refresh, config, locale) is inherited

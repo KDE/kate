@@ -10,6 +10,7 @@
 
 #include <KTextEditor/Editor>
 
+#include <KConfigGroup>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>

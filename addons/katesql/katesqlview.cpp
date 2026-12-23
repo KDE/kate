@@ -19,13 +19,11 @@
 
 #include <KActionCollection>
 #include <KComboBox>
-#include <KConfig>
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
-#include <KTextEditor/Application>
 #include <KTextEditor/Document>
-#include <KTextEditor/Plugin>
+#include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
 #include <KXMLGUIFactory>
 
@@ -542,3 +540,8 @@ void KateSQLView::updateCachedConfig()
 // END KateSQLView
 
 #include "moc_katesqlview.cpp"
+
+namespace KTextEditor
+{
+class Plugin;
+}

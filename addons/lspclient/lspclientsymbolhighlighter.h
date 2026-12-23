@@ -6,9 +6,15 @@
 
 #pragma once
 
-#include "lspproxyserver.h"
+#include "lspclientserver.h"
 
 #include <KTextEditor/Attribute>
+#include <KTextEditor/Range>
+#include <QObject>
+#include <QPointer>
+#include <QTimer>
+
+class LSPProxyServer;
 
 namespace KTextEditor
 {

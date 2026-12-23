@@ -9,7 +9,6 @@
 
 #include "kateprivate_export.h"
 
-#include <QList>
 #include <memory>
 
 class QUrl;

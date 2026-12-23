@@ -2,19 +2,20 @@
 // SPDX-License-Identifier: LGPL-2.0-or-later
 
 #include "templateplugin.h"
+#include "template.h"
 
 #include <KActionCollection>
 #include <KPluginFactory>
 
 #include <QAction>
+#include <QDialog>
 #include <QDir>
 #include <QFileInfo>
 #include <QIcon>
-#include <QLayout>
 
 #include <KLocalizedString>
 #include <KTextEditor/Document>
-#include <KTextEditor/Editor>
+#include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
 #include <KXMLGUIFactory>
 

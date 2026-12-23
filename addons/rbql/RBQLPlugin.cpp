@@ -7,6 +7,7 @@
 
 #include <KLocalizedString>
 #include <KPluginFactory>
+#include <KTextEditor/MainWindow>
 #include <KXMLGUIFactory>
 
 K_PLUGIN_FACTORY_WITH_JSON(RBQLPluginFactory, "RBQLPlugin.json", registerPlugin<RBQLPlugin>();)

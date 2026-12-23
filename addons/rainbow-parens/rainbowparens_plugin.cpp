@@ -8,7 +8,6 @@
 #include <QGradient>
 #include <QGroupBox>
 #include <QIcon>
-#include <QLabel>
 #include <QPainter>
 #include <QScopeGuard>
 #include <QVBoxLayout>
@@ -18,6 +17,7 @@
 #include <KPluginFactory>
 #include <KSharedConfig>
 #include <KTextEditor/Document>
+#include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
 
 K_PLUGIN_FACTORY_WITH_JSON(RainbowParenPluginFactory, "rainbowparens_plugin.json", registerPlugin<RainbowParenPlugin>();)

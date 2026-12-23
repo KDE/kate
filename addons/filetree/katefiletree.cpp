@@ -9,6 +9,7 @@
 #include "katefiletree.h"
 
 #include "filehistorywidget.h"
+#include "katecontextmenu.h"
 #include "katefileactions.h"
 #include "katefiletreemodel.h"
 #include "katefiletreeproxymodel.h"
@@ -18,26 +19,16 @@
 #include <ktexteditor/application.h>
 #include <ktexteditor/editor.h>
 
-#include <KIO/CopyJob>
-#include <KIO/DeleteJob>
-#include <KIO/OpenFileManagerWindowJob>
 #include <KLocalizedString>
-#include <KMessageBox>
 #include <KStandardAction>
 #include <KTextEditor/MainWindow>
-#include <KXmlGuiWindow>
 
 #include <QActionGroup>
-#include <QApplication>
-#include <QClipboard>
 #include <QContextMenuEvent>
 #include <QDir>
 #include <QFileDialog>
 #include <QHeaderView>
-#include <QInputDialog>
-#include <QLineEdit>
 #include <QMenu>
-#include <QMimeDatabase>
 #include <QStyledItemDelegate>
 // END Includes
 

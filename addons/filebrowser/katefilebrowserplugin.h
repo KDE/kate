@@ -10,11 +10,16 @@
 
 #pragma once
 
-#include <KTextEditor/Document>
 #include <KTextEditor/SessionConfigInterface>
-#include <ktexteditor/configpage.h>
-#include <ktexteditor/mainwindow.h>
 #include <ktexteditor/plugin.h>
+
+class QEvent;
+class QWidget;
+namespace KTextEditor
+{
+class ConfigPage;
+class MainWindow;
+}
 
 class KateFileBrowser;
 class KateFileBrowserPluginView;

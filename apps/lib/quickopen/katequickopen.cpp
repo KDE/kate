@@ -14,10 +14,6 @@
 #include <KTextEditor/Document>
 #include <ktexteditor/view.h>
 
-#include <KLocalizedString>
-#include <KPluginFactory>
-#include <KSharedConfig>
-
 #include <QApplication>
 #include <QDir>
 #include <QEvent>
@@ -27,10 +23,8 @@
 #include <QPointer>
 #include <QSortFilterProxyModel>
 #include <QStyledItemDelegate>
-#include <QToolBar>
 #include <QTreeView>
 
-#include <QGraphicsEffect>
 #include <drawing_utils.h>
 #include <kfts_fuzzy_match.h>
 

@@ -10,17 +10,13 @@
 #include "kateprojectitem.h"
 
 #include "hostprocess.h"
-#include <bytearraysplitter.h>
 #include <gitprocess.h>
 
 #include <QDir>
 #include <QDirIterator>
-#include <QFile>
 #include <QFileInfo>
 #include <QProcess>
 #include <QRegularExpression>
-#include <QStandardPaths>
-#include <QThread>
 #include <QtConcurrentMap>
 
 #include <KLocalizedString>

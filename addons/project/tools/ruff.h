@@ -10,11 +10,7 @@
 #include <kateprojectcodeanalysistool.h>
 
 #include <KLocalizedString>
-#include <KTextEditor/Document>
-#include <KTextEditor/MainWindow>
-#include <KTextEditor/View>
 
-#include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
 

@@ -5,20 +5,24 @@
 
 #pragma once
 
-#include <QEvent>
 #include <QKeySequence>
 #include <QList>
 #include <QObject>
 #include <QPointer>
+#include <QSet>
 #include <QString>
 
-#include <KTextEditor/Application>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Message>
 #include <KTextEditor/Plugin>
-#include <KTextEditor/View>
 
 #include "macro.h"
+
+class QEvent;
+class QWidget;
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 class KeyboardMacrosPluginView;
 class KeyboardMacrosPluginCommands;

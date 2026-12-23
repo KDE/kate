@@ -12,6 +12,7 @@
 #include <KTextEditor/Application>
 #include <KTextEditor/Editor>
 #include <KTextEditor/MainWindow>
+#include <KTextEditor/View>
 
 #include <QFile>
 #include <QHBoxLayout>

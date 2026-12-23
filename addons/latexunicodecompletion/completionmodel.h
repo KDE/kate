@@ -6,14 +6,17 @@
 
 #pragma once
 
-#include <QModelIndex>
-
 #include <KTextEditor/CodeCompletionModel>
 #include <KTextEditor/CodeCompletionModelControllerInterface>
-#include <KTextEditor/Cursor>
-#include <KTextEditor/Range>
 
 #include <utility>
+
+class QModelIndex;
+namespace KTextEditor
+{
+class Cursor;
+class Range;
+}
 
 namespace KTextEditor
 {

@@ -26,15 +26,15 @@
 
 #include "diagnostics/diagnosticview.h"
 
-#include <KTextEditor/Document>
-#include <ktexteditor/application.h>
-#include <ktexteditor/mainwindow.h>
 #include <ktexteditor/plugin.h>
-#include <ktexteditor/view.h>
 
 #include <QProcess>
 #include <QString>
-#include <QVariantList>
+
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 class QTreeWidget;
 class QTreeWidgetItem;

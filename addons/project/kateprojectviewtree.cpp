@@ -20,9 +20,7 @@
 
 #include <QContextMenuEvent>
 #include <QDir>
-#include <QDirIterator>
 #include <QPainter>
-#include <QProcess>
 #include <QScopedValueRollback>
 #include <QScrollBar>
 #include <QStyledItemDelegate>

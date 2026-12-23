@@ -14,7 +14,6 @@
 #include <KLocalizedString>
 #include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
-#include <kateapp.h>
 
 KateTextHintView::KateTextHintView(KTextEditor::MainWindow *mainWindow, KateTextHintManager *parent)
     : QObject(parent)

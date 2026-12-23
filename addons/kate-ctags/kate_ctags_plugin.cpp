@@ -20,10 +20,10 @@
  */
 
 #include "kate_ctags_plugin.h"
+#include "kate_ctags_view.h"
 
 #include "hostprocess.h"
 
-#include <QCheckBox>
 #include <QFileDialog>
 
 #include <KConfigGroup>
@@ -31,7 +31,6 @@
 
 #include <KLocalizedString>
 #include <KMessageBox>
-#include <ktexteditor/editor.h>
 
 #include <KPluginFactory>
 

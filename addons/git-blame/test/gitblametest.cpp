@@ -1,8 +1,11 @@
 #include "gitblametest.h"
 #include "../gitblameparser.h"
 
+#include <QApplication>
+#include <QCoreApplication>
 #include <QDir>
 #include <QFile>
+#include <QTest>
 
 void GitBlameTest::testBlameFiles()
 {

@@ -23,31 +23,31 @@
 
 #include <KProcess>
 #include <QFileInfo>
-#include <QHash>
 #include <QPointer>
 #include <QRegularExpression>
 #include <QStack>
 #include <QString>
 #include <QTimer>
 
-#include <KTextEditor/ConfigPage>
-#include <KTextEditor/Document>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Message>
 #include <KTextEditor/Plugin>
 #include <KTextEditor/SessionConfigInterface>
-#include <KTextEditor/View>
 
-#include <KConfigGroup>
 #include <KXMLGUIClient>
-#include <QTextDocument>
 
-#include "StatusOverlay.h"
 #include "diagnostics/diagnosticview.h"
-#include "targets.h"
 #include "ui_build.h"
 
 #include <optional>
+
+class KConfigGroup;
+class StatusOverlay;
+class TargetsUi;
+namespace KTextEditor
+{
+class ConfigPage;
+class MainWindow;
+}
 
 class KateBuildPlugin;
 

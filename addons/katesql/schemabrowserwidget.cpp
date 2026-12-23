@@ -9,7 +9,6 @@
 
 #include <KLocalizedString>
 
-#include <QApplication>
 #include <QKeyEvent>
 #include <QKeySequence>
 #include <QLineEdit>

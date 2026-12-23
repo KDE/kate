@@ -9,10 +9,13 @@
  * @brief This class contains the details for a GPG key
  **/
 
-#include <gpgme++/key.h>
-
 #include <QString>
 #include <QVector>
+
+namespace GpgME
+{
+class Key;
+}
 
 class GPGKeyDetails
 {

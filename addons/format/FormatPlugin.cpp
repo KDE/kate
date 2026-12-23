@@ -15,7 +15,7 @@
 #include <KLocalizedString>
 #include <KPluginFactory>
 #include <KSharedConfig>
-#include <KTextEditor/DocumentCursor>
+#include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
 #include <KXMLGUIFactory>
 

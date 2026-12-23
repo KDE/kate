@@ -22,18 +22,20 @@
 
 #pragma once
 
-#include "pseudo_dtd.h"
-
 #include <KTextEditor/Document>
-#include <ktexteditor/application.h>
+#include <QDialog>
 #include <ktexteditor/codecompletionmodel.h>
 #include <ktexteditor/codecompletionmodelcontrollerinterface.h>
-#include <ktexteditor/mainwindow.h>
 #include <ktexteditor/plugin.h>
 #include <ktexteditor/view.h>
 
 #include <QString>
-#include <QVariantList>
+
+class PseudoDTD;
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 class QComboBox;
 class QPushButton;

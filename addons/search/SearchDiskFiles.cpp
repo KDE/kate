@@ -7,8 +7,8 @@
 
 #include "SearchDiskFiles.h"
 
-#include <QDir>
 #include <QElapsedTimer>
+#include <QFile>
 #include <QTextStream>
 #include <QUrl>
 

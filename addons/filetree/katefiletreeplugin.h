@@ -10,15 +10,20 @@
 
 #include <QTimer>
 
-#include <KTextEditor/Document>
 #include <KTextEditor/Plugin>
-#include <ktexteditor/editor.h>
-#include <ktexteditor/mainwindow.h>
 #include <ktexteditor/sessionconfiginterface.h>
 
 #include "katefiletreepluginsettings.h"
 
 #include <KXMLGUIClient>
+
+namespace KTextEditor
+{
+class ConfigPage;
+class Document;
+class MainWindow;
+class View;
+}
 
 class QToolBar;
 

@@ -15,6 +15,7 @@
 #include <KPluginFactory>
 #include <KSharedConfig>
 #include <KTextEditor/Document>
+#include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
 
 #include <QColor>

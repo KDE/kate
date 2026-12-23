@@ -24,6 +24,9 @@
 #include "kate_ctags_debug.h"
 #include "kate_ctags_plugin.h"
 #include <KActionMenu>
+#include <KTextEditor/Document>
+#include <KTextEditor/MainWindow>
+#include <KTextEditor/View>
 
 #include "hostprocess.h"
 

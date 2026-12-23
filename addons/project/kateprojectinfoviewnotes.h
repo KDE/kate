@@ -7,7 +7,10 @@
 
 #pragma once
 
-#include <QPlainTextEdit>
+#include <QWidget>
+
+class QPlainTextEdit;
+class QTextDocument;
 
 class KateProjectPluginView;
 class KateProject;

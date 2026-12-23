@@ -4,8 +4,13 @@
 */
 #pragma once
 
-#include <QTextBlock>
 #include <QWidget>
+
+class QMouseEvent;
+class QPaintEvent;
+class QPainter;
+class QTextBlock;
+class QWheelEvent;
 
 class LineNumArea final : public QWidget
 {

@@ -11,23 +11,17 @@
 #include "ktexteditor_utils.h"
 
 #include <KLocalizedString>
-#include <KSharedConfig>
-#include <KTextEditor/Editor>
 
 #include <QCommandLineParser>
 #include <QIcon>
 #include <QLineEdit>
 #include <QListWidget>
 #include <QObject>
-#include <QPointer>
 #include <QProcess>
-#include <QScopeGuard>
 #include <QSignalSpy>
 #include <QSortFilterProxyModel>
 #include <QTemporaryDir>
-#include <QTemporaryFile>
 #include <QTest>
-#include <QTextBrowser>
 #include <QToolButton>
 #include <memory>
 

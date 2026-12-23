@@ -7,7 +7,6 @@
 #include "katefiletreemodel.h"
 
 #include <QDir>
-#include <QGuiApplication>
 #include <QIcon>
 #include <QList>
 #include <QMimeData>

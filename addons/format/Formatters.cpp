@@ -6,18 +6,14 @@
 #include "FormattersEnum.h"
 #include <KTextEditor/Document>
 
-#include <QElapsedTimer>
-#include <QFile>
 #include <QFileInfo>
 #include <QIcon>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QLoggingCategory>
-#include <QTemporaryFile>
 #include <QtCore/qlogging.h>
 
 #include <KLocalizedString>
-#include <KTextEditor/Editor>
 
 #include <hostprocess.h>
 #include <json_utils.h>

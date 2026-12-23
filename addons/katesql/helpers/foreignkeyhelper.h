@@ -6,12 +6,12 @@
 
 #pragma once
 
-#include <QMap>
-#include <QSqlDatabase>
-#include <QSqlDriver>
-#include <QString>
-
 #include <utility>
+
+class QSqlDatabase;
+class QString;
+template<typename Key, typename T>
+class QMap;
 
 /**
  * Type alias for a foreign key reference: (referenced table, referenced column).

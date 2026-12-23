@@ -4,12 +4,15 @@
 */
 #pragma once
 
-#include <KTextEditor/MainWindow>
 #include <QFutureWatcher>
-#include <QJSEngine>
-#include <QJSValue>
-#include <QStandardItemModel>
 #include <QTabWidget>
+
+class QJSEngine;
+class QStandardItemModel;
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 class RBQLWidget : public QWidget
 {

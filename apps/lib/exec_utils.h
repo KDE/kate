@@ -7,13 +7,15 @@
 #pragma once
 
 #include <QJsonObject>
-#include <QJsonValue>
-#include <QSet>
-#include <QUrl>
 
 #include <memory>
 
 #include "kateprivate_export.h"
+
+class QJsonValue;
+class QUrl;
+template<typename T>
+class QSet;
 
 namespace KTextEditor
 {

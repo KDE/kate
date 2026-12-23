@@ -15,19 +15,20 @@
 #pragma once
 
 #include <KTextEditor/ConfigPage>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Plugin>
-#include <KTextEditor/View>
 
-#include <QCheckBox>
-#include <QMenu>
+#include <KXMLGUIClient>
 
-#include <QList>
 #include <QSet>
 #include <QTimer>
 #include <QTreeWidget>
 
-#include <KLocalizedString>
+class QCheckBox;
+class QMenu;
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 enum class Symbol {
     Function,

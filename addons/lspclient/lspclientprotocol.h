@@ -13,7 +13,6 @@
 #include <QString>
 #include <QUrl>
 
-#include "lspsemantichighlighting.h"
 #include "semantic_tokens_legend.h"
 #include <diagnostics/diagnostic_types.h>
 

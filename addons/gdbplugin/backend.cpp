@@ -7,7 +7,6 @@
  */
 
 #include "backend.h"
-#include "configview.h"
 #include "dapbackend.h"
 
 #include <QMetaMethod>
@@ -342,3 +341,5 @@ void Backend::requestVariables(int variablesReference)
 }
 
 #include "moc_backend.cpp"
+
+struct DAPTargetConf;

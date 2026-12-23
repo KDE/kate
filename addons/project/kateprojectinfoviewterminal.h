@@ -7,10 +7,13 @@
 
 #pragma once
 
-#include <kparts/readonlypart.h>
-
 #include <QPointer>
 #include <QWidget>
+
+namespace KParts
+{
+class ReadOnlyPart;
+}
 
 class QAction;
 class QEvent;

@@ -12,7 +12,6 @@
 #include <KTextEditor/Document>
 
 #include <KActionCollection>
-#include <KLocalizedString>
 #include <KParts/ReadOnlyPart>
 #include <KPluginFactory>
 

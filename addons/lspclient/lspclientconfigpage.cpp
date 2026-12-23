@@ -11,19 +11,7 @@
 
 #include <KLocalizedString>
 
-#include <KSyntaxHighlighting/Definition>
-#include <KSyntaxHighlighting/Repository>
-#include <KSyntaxHighlighting/SyntaxHighlighter>
-#include <KSyntaxHighlighting/Theme>
-
-#include <KTextEditor/Document>
-#include <KTextEditor/Editor>
-#include <KTextEditor/View>
-
-#include <QJsonDocument>
-#include <QJsonParseError>
 #include <QMenu>
-#include <QPalette>
 
 LSPClientConfigPage::LSPClientConfigPage(QWidget *parent, LSPClientPlugin *plugin)
     : KTextEditor::ConfigPage(parent)

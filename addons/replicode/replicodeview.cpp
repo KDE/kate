@@ -11,7 +11,6 @@
 #include "replicodesettings.h"
 
 #include <QPushButton>
-#include <QStandardPaths>
 
 #include <KLocalizedString>
 #include <KXMLGUIFactory>

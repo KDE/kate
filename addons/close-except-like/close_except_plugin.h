@@ -28,18 +28,23 @@
 // Project specific includes
 
 // Standard includes
-#include <KActionMenu>
-#include <KConfigGroup>
-#include <KTextEditor/Document>
-#include <KTextEditor/Editor>
 #include <KTextEditor/Message>
 #include <KTextEditor/Plugin>
-#include <KTextEditor/View>
-#include <KToggleAction>
+#include <KXMLGUIClient>
 #include <QPointer>
-#include <cassert>
 #include <ktexteditor/sessionconfiginterface.h>
 #include <set>
+
+class KActionMenu;
+class KConfigGroup;
+class KToggleAction;
+class QAction;
+class QUrl;
+namespace KTextEditor
+{
+class Document;
+class View;
+}
 
 namespace kate
 {

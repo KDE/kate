@@ -5,9 +5,11 @@
 */
 
 #include "lspclientcompletion.h"
-#include "lspclientplugin.h"
 #include "lspclientprotocol.h"
+#include "lspclientserver.h"
+#include "lspclientservermanager.h"
 #include "lspclientutils.h"
+#include "lspproxyserver.h"
 
 #include "lspclient_debug.h"
 
@@ -17,6 +19,7 @@
 #include <KTextEditor/View>
 
 #include <QIcon>
+#include <QPointer>
 
 #include <algorithm>
 #include <utility>

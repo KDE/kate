@@ -14,11 +14,12 @@
 #include <KXMLGUIClient>
 
 #include <QAbstractItemModel>
-#include <QAction>
 #include <QList>
 #include <QMap>
 #include <QWidget>
 #include <QtAssert>
+
+class QAction;
 
 class QAbstractItemModel;
 class QTextStream;

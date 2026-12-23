@@ -51,7 +51,6 @@
 #if HAVE_X11
 #include <KStartupInfo>
 #include <KWindowInfo>
-#include <KX11Extras>
 #endif
 
 #ifdef WITH_KUSERFEEDBACK
@@ -80,7 +79,6 @@
 #ifdef WITH_DBUS
 #include <QDBusConnection>
 #include <QDBusMessage>
-#include <QDBusReply>
 #endif
 
 #include <urlinfo.h>
@@ -100,9 +98,6 @@
 
 #ifdef HAVE_CTERMID
 #include <fcntl.h>
-#include <sys/stat.h>
-#include <sys/types.h>
-#include <termios.h>
 #include <unistd.h>
 #endif
 

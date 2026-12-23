@@ -7,12 +7,11 @@
 
 #pragma once
 
-#include <QComboBox>
-#include <QPointer>
 #include <QProcess>
-#include <QPushButton>
-#include <QTimer>
 #include <QWidget>
+
+class QComboBox;
+class QPushButton;
 
 class KateProjectPluginView;
 class KateProjectCodeAnalysisTool;

@@ -20,6 +20,9 @@
 #include <KAuthorized>
 #include <KLocalizedString>
 #include <KMessageBox>
+#include <KNSCore/Entry>
+#include <KNSWidgets/Action>
+#include <KTextEditor/MainWindow>
 
 #include <QContextMenuEvent>
 #include <QMenu>

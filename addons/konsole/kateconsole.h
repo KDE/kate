@@ -11,12 +11,17 @@
 
 #include <KTextEditor/Plugin>
 #include <ktexteditor/configpage.h>
-#include <ktexteditor/mainwindow.h>
 
 #include <QKeyEvent>
 #include <QList>
 
 #include <KXMLGUIClient>
+
+namespace KTextEditor
+{
+class MainWindow;
+class View;
+}
 
 class QShowEvent;
 

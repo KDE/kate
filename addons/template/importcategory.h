@@ -3,10 +3,11 @@
 #include "abstractdatamodel.h"
 
 #include <QDialog>
-#include <QFileInfo>
 #include <QString>
 
 #include <optional>
+
+class QFileInfo;
 
 namespace Ui
 {

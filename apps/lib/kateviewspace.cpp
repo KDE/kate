@@ -14,7 +14,6 @@
 #include "katefileactions.h"
 #include "katemainwindow.h"
 #include "katesessionmanager.h"
-#include "kateupdatedisabler.h"
 #include "kateurlbar.h"
 #include "kateviewmanager.h"
 #include "tabmimedata.h"
@@ -30,7 +29,6 @@
 #include <QGridLayout>
 #include <QHelpEvent>
 #include <QMenu>
-#include <QMessageBox>
 #include <QRubberBand>
 #include <QScopedValueRollback>
 #include <QStackedWidget>

@@ -10,7 +10,6 @@
 #include <QJsonArray>
 #include <QJsonValue>
 #include <QList>
-#include <QRegularExpression>
 
 #include "keycombination.h"
 

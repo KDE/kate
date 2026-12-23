@@ -25,6 +25,8 @@ public:
     typedef QExplicitlySharedDataPointer<KateSession> Ptr;
 
 public:
+    ~KateSession();
+
     /**
      * session name
      * @return name for this session

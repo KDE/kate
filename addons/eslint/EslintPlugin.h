@@ -4,8 +4,6 @@
 */
 #pragma once
 
-#include <KTextEditor/Cursor>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Plugin>
 #include <KXMLGUIClient>
 
@@ -13,6 +11,11 @@
 #include <diagnostics/diagnosticview.h>
 
 #include <QPointer>
+
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 class ESLintPlugin final : public KTextEditor::Plugin
 {

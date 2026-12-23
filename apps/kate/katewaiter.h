@@ -7,9 +7,6 @@
 
 #pragma once
 
-#include <QCoreApplication>
-#include <QDBusConnection>
-#include <QDBusConnectionInterface>
 #include <QDBusServiceWatcher>
 #include <QObject>
 

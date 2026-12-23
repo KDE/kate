@@ -7,7 +7,6 @@
 #include "previewwidget.h"
 
 #include "kpartview.h"
-#include "ktexteditorpreviewplugin.h"
 #include <ktexteditorpreview_debug.h>
 
 // KF

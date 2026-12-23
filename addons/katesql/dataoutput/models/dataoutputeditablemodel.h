@@ -8,7 +8,7 @@ SPDX-License-Identifier: LGPL-2.0-only
 
 #include "../dataoutputmodelbase.h"
 
-#include <QSqlTableModel>
+class QSqlTableModel;
 
 /// Editable model for a single database table with styling support.
 /// All shared logic (data, clear, refresh, config, locale) is inherited

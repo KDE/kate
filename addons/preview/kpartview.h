@@ -7,12 +7,14 @@
 #pragma once
 
 // KF
-#include <KPluginMetaData>
 
 // Qt
 #include <QHash>
 #include <QObject>
 #include <QTimer>
+
+class KPluginMetaData;
+class QUrl;
 
 namespace KTextEditor
 {

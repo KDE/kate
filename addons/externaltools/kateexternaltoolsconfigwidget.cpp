@@ -10,7 +10,6 @@
 
 #include <KLineEdit>
 #include <KTextEditor/Editor>
-#include <KTextEditor/View>
 
 #include <KConfig>
 #include <KConfigGroup>
@@ -23,7 +22,6 @@
 #include <QRegularExpression>
 #include <QRegularExpressionValidator>
 #include <QStandardItem>
-#include <QStandardPaths>
 #include <QTreeView>
 
 namespace

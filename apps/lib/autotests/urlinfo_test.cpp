@@ -6,13 +6,15 @@
 
 #include "urlinfo_test.h"
 
-#include <ktexteditor_utils.h>
-
+#include <KTextEditor/Cursor>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
 #include <QTemporaryDir>
 #include <QTest>
+#include <urlinfo.h>
+
+#include <ktexteditor_utils.h>
 
 QTEST_MAIN(UrlInfoTest)
 

@@ -6,12 +6,16 @@
 
 #pragma once
 
-#include <ktexteditor/application.h>
-#include <ktexteditor/mainwindow.h>
 #include <ktexteditor/plugin.h>
-#include <ktexteditor/view.h>
 
 #include <KPluginFactory>
+
+class QIcon;
+class QWidget;
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 class KateSQLPlugin : public KTextEditor::Plugin
 {

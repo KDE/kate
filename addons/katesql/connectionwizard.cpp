@@ -5,6 +5,7 @@
 */
 
 #include "connectionwizard.h"
+#include "connection.h"
 #include "katesqlconstants.h"
 #include "sqlmanager.h"
 
@@ -19,7 +20,6 @@
 #include <QSpinBox>
 #include <QSqlDatabase>
 #include <QSqlError>
-#include <ktexteditor/codecompletionmodel.h>
 #include <qlatin1stringview.h>
 
 ConnectionWizard::ConnectionWizard(SQLManager *manager, Connection *conn, QWidget *parent, Qt::WindowFlags flags)

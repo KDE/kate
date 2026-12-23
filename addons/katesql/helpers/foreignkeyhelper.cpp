@@ -7,6 +7,7 @@
 #include "foreignkeyhelper.h"
 
 #include <QDebug>
+#include <QMap>
 #include <QSqlDatabase>
 #include <QSqlDriver>
 #include <QSqlError>

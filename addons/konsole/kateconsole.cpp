@@ -12,6 +12,7 @@
 
 #include <KLocalizedString>
 #include <KTextEditor/Document>
+#include <KTextEditor/MainWindow>
 #include <ktexteditor/message.h>
 #include <ktexteditor/view.h>
 

@@ -8,7 +8,8 @@
 
 #pragma once
 
-#include <QString>
+class QString;
+class QStringView;
 
 class CTagsKinds
 {

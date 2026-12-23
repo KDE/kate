@@ -7,6 +7,9 @@
 
 #include "katewaiter.h"
 
+#include <QCoreApplication>
+#include <QDBusConnection>
+
 KateWaiter::KateWaiter(const QString &service, const QStringList &tokens)
     : QObject(QCoreApplication::instance())
     , m_tokens(tokens)

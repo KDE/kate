@@ -12,7 +12,6 @@
 #include "katesplitter.h"
 
 #include <QHash>
-#include <QList>
 #include <QPointer>
 #include <QString>
 #include <QUrl>
@@ -20,6 +19,9 @@
 
 #include <span>
 #include <unordered_map>
+
+template<typename T>
+class QList;
 
 namespace KTextEditor
 {

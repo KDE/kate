@@ -6,11 +6,11 @@
 
 #include <KTextEditor/Cursor>
 
-#include <QObject>
-#include <QSize>
 #include <QStringList>
 
 #include <memory>
+
+class QObject;
 
 class KateApp;
 class KateMainWindow;

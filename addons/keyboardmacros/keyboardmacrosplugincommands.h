@@ -5,12 +5,14 @@
 
 #pragma once
 
-#include <QString>
-
 #include <KTextEditor/Command>
-#include <KTextEditor/View>
 
-#include "keyboardmacrosplugin.h"
+class KeyboardMacrosPlugin;
+class QString;
+namespace KTextEditor
+{
+class View;
+}
 
 /**
  * Plugin commands to manage named keyboard macros

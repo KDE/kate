@@ -6,6 +6,7 @@
 
 #include "comparebranchesview.h"
 #include "diffparams.h"
+#include "git/gitstatus.h"
 #include "hostprocess.h"
 #include "kateprojectitem.h"
 #include "kateprojectpluginview.h"

@@ -12,6 +12,8 @@
 #include "katefiletreemodel.h"
 #include "katefiletreeproxymodel.h"
 #include "katefiletreeviewstateserializer.h"
+#include <KTextEditor/Editor>
+#include <KTextEditor/MainWindow>
 #include <kateapp.h>
 
 #include <ktexteditor/application.h>

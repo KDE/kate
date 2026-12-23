@@ -7,7 +7,6 @@
 
 #pragma once
 
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Plugin>
 
 #include <doc_or_widget.h>
@@ -17,6 +16,11 @@
 
 #include <KXMLGUIClient>
 #include <unordered_set>
+
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 class TabSwitcherPluginView;
 class TabSwitcherTreeView;

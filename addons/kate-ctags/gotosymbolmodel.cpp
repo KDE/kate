@@ -9,7 +9,6 @@
 
 #include <KLocalizedString>
 #include <QProcess>
-#include <QStandardPaths>
 
 GotoSymbolModel::GotoSymbolModel(QObject *parent)
     : QAbstractTableModel(parent)

@@ -15,6 +15,8 @@
 #include "lspclientsymbolhighlighter.h"
 #include "lspclientsymbolview.h"
 #include "lspclientutils.h"
+#include "lspproxyserver.h"
+#include "lspsemantichighlighting.h"
 #include "texthint/KateTextHintManager.h"
 
 #include "lspclient_debug.h"
@@ -22,30 +24,24 @@
 #include <KAcceleratorManager>
 #include <KActionCollection>
 #include <KActionMenu>
-#include <KConfigGroup>
 #include <KLocalizedString>
-#include <KStandardAction>
 #include <KStandardShortcut>
 #include <KXMLGUIFactory>
 
 #include <KTextEditor/Document>
 #include <KTextEditor/MainWindow>
 #include <KTextEditor/Message>
-#include <KTextEditor/SessionConfigInterface>
 #include <KTextEditor/View>
 #include <KXMLGUIClient>
 
+#include <QLayout>
 #include <ktexteditor/application.h>
 #include <ktexteditor/editor.h>
 #include <ktexteditor/movingrange.h>
 
 #include <QAction>
-#include <QApplication>
-#include <QClipboard>
 #include <QDateTime>
 #include <QFileInfo>
-#include <QHBoxLayout>
-#include <QHeaderView>
 #include <QInputDialog>
 #include <QJsonObject>
 #include <QKeyEvent>
@@ -53,10 +49,8 @@
 #include <QMenu>
 #include <QMessageBox>
 #include <QPainter>
-#include <QPlainTextEdit>
 #include <QPointer>
 #include <QPushButton>
-#include <QScopeGuard>
 #include <QSet>
 #include <QStandardItem>
 #include <QStringDecoder>

@@ -30,7 +30,6 @@
 #include "kateviewmanager.h"
 #include "kateviewspace.h"
 #include "ktexteditor_utils.h"
-#include "texthint/KateTextHintManager.h"
 
 #include <KActionCollection>
 #include <KActionMenu>
@@ -38,7 +37,6 @@
 #include <KColorSchemeMenu>
 #include <KConfigGroup>
 #include <KEditToolBar>
-#include <KFileItem>
 #include <KHelpClient>
 #include <KIO/ListJob>
 #include <KIO/StatJob>
@@ -48,8 +46,6 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <KMultiTabBar>
-#include <KOpenWithDialog>
-#include <KParts/Part>
 #include <KRecentFilesAction>
 #include <KSandbox>
 #include <KSharedConfig>
@@ -71,8 +67,6 @@
 #define HAVE_X11 __has_include(<KStartupInfo>)
 #if HAVE_X11
 #include <KStartupInfo>
-#include <KWindowInfo>
-#include <KX11Extras>
 #endif
 
 #include <QAction>
@@ -89,7 +83,6 @@
 #include <QMenu>
 #include <QMenuBar>
 #include <QMimeData>
-#include <QMimeDatabase>
 #include <QPointer>
 #include <QScreen>
 #include <QStackedWidget>

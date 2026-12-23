@@ -12,9 +12,10 @@
 
 #include <QDialog>
 #include <QMap>
-#include <QModelIndex>
-#include <QPushButton>
 #include <QString>
+
+class QModelIndex;
+class QPushButton;
 
 QT_BEGIN_NAMESPACE
 namespace Ui

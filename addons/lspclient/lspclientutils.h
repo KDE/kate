@@ -6,7 +6,16 @@
 
 #pragma once
 
-#include "lspclientservermanager.h"
+#include "lspclientprotocol.h"
+
+class LSPClientRevisionSnapshot;
+class QUrl;
+namespace KTextEditor
+{
+class Document;
+}
+template<typename T>
+class QList;
 
 LSPRange transformRange(const QUrl &url, const LSPClientRevisionSnapshot &snapshot, const LSPRange &range);
 

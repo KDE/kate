@@ -1,7 +1,6 @@
 #pragma once
 
 #include <QObject>
-#include <QTest>
 
 class GitBlameTest : public QObject
 {

@@ -9,8 +9,8 @@
 #include <gpgme++/encryptionresult.h>
 #include <gpgme++/gpgmepp_version.h>
 #include <gpgme++/key.h>
-#include <gpgme++/keylistresult.h>
 
+#include "gpgkeydetails.hpp"
 #include "gpgmeppwrapper.hpp"
 
 #include <KLocalizedString>

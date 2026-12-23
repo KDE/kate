@@ -15,11 +15,9 @@
 #include "ktexteditor_utils.h"
 
 #include <ktexteditor/editor.h>
-#include <ktexteditor/view.h>
 
 #include <KConfigGroup>
 #include <KLocalizedString>
-#include <KMessageBox>
 #include <KSharedConfig>
 #include <QScopedValueRollback>
 

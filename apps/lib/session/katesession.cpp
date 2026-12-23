@@ -35,6 +35,8 @@ KateSession::KateSession(const QString &file, const QString &name, const bool an
     m_timestamp = QFileInfo(m_file).lastModified();
 }
 
+KateSession::~KateSession() = default;
+
 const QString &KateSession::file() const
 {
     return m_file;

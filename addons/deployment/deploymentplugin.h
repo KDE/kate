@@ -13,6 +13,7 @@
 
 #include <QPointer>
 #include <QQueue>
+#include <QUrl>
 
 class QAction;
 class KDirOperator;

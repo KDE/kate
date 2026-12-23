@@ -5,7 +5,6 @@
 */
 
 #include "katefiletreeproxymodel.h"
-#include "katefiletreedebug.h"
 #include "katefiletreemodel.h"
 
 #include <KTextEditor/Document>

@@ -14,7 +14,6 @@
 #include <KMultiTabBar>
 #include <KSharedConfig>
 #include <KStandardActions>
-#include <KTextEditor/Editor>
 
 #include <QApplication>
 #include <QCommandLineParser>
@@ -26,7 +25,6 @@
 #include <QPointer>
 #include <QPushButton>
 #include <QScopeGuard>
-#include <QSignalSpy>
 #include <QTemporaryDir>
 #include <QTemporaryFile>
 #include <QTest>

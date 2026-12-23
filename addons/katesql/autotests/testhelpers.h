@@ -8,9 +8,7 @@ SPDX-License-Identifier: LGPL-2.0-only
 #include <QAbstractItemModel>
 #include <QList>
 #include <QModelIndex>
-#include <QObject>
 #include <QSqlDatabase>
-#include <QSqlDriver>
 #include <QSqlError>
 #include <QSqlQuery>
 #include <QSqlTableModel>
@@ -22,7 +20,7 @@ SPDX-License-Identifier: LGPL-2.0-only
 #include <string>
 #include <utility>
 
-#include "../helpers/dataoutputimportexporthelpers.h"
+#include "katesqlconstants.h"
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Constants

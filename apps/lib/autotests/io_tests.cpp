@@ -13,7 +13,6 @@
 
 #include <KIO/FileCopyJob>
 #include <KIO/ListJob>
-#include <KIO/StatJob>
 
 #include "../exec_io_utils.h"
 

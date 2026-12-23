@@ -5,6 +5,7 @@
  */
 
 #include "lspclientutils.h"
+#include "lspclientservermanager.h"
 
 #include <KTextEditor/Document>
 

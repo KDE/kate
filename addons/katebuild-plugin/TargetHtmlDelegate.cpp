@@ -9,13 +9,11 @@
 #include "TargetModel.h"
 
 #include <KLocalizedString>
-#include <QAbstractTextDocumentLayout>
 #include <QCompleter>
 #include <QFileSystemModel>
 #include <QLineEdit>
 #include <QModelIndex>
 #include <QPainter>
-#include <QTextCharFormat>
 #include <QTextDocument>
 #include <QToolButton>
 #include <qnamespace.h>

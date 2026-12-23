@@ -19,10 +19,9 @@
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QProcess>
+#include <QSet>
 
 #include <utility>
-
-#include <qcompilerdetection.h>
 
 #include <rapidjson/document.h>
 #include <rapidjson/prettywriter.h>

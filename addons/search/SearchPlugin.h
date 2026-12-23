@@ -6,29 +6,30 @@
 
 #pragma once
 
-#include <KTextEditor/Command>
-#include <KTextEditor/Message>
 #include <KTextEditor/Plugin>
-#include <ktexteditor/application.h>
-#include <ktexteditor/mainwindow.h>
 #include <ktexteditor/sessionconfiginterface.h>
 
-#include <QAction>
 #include <QPointer>
 #include <QThreadPool>
 #include <QTimer>
-#include <QTreeView>
 
 #include <KXMLGUIClient>
 
-#include "ui_results.h"
 #include "ui_search.h"
 
 #include "FolderFilesList.h"
 #include "MatchModel.h"
-#include "Results.h"
 #include "SearchDiskFiles.h"
 #include "SearchOpenFiles.h"
+
+class QAction;
+class QLineEdit;
+namespace KTextEditor
+{
+class Application;
+class MainWindow;
+class Message;
+}
 
 class KateSearchCommand;
 class Results;

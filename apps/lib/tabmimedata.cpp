@@ -6,8 +6,6 @@
 
 #include "tabmimedata.h"
 
-#include "kateviewspace.h"
-
 #include <QDataStream>
 
 TabMimeData::TabMimeData(KateViewSpace *vs, DocOrWidget d)
@@ -56,3 +54,5 @@ std::optional<TabMimeData::DroppedData> TabMimeData::data(const QMimeData *md)
 }
 
 #include "moc_tabmimedata.cpp"
+
+class KateViewSpace;

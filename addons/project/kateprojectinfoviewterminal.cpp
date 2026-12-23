@@ -8,15 +8,11 @@
 #include "kateprojectinfoviewterminal.h"
 #include "kateprojectpluginview.h"
 
-#include <KActionCollection>
 #include <KConfigGroup>
-#include <KLocalizedString>
+#include <KParts/ReadOnlyPart>
 #include <KPluginFactory>
 #include <KSharedConfig>
 #include <KShell>
-#include <KTextEditor/MainWindow>
-#include <KXMLGUIClient>
-#include <KXMLGUIFactory>
 #include <kde_terminal_interface.h>
 #include <ktexteditor_utils.h>
 

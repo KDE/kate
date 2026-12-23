@@ -20,7 +20,6 @@
 
 #include <KActionCollection>
 #include <KLocalizedString>
-#include <KMultiTabBar>
 #include <KNetworkMounts>
 #include <KTextEditor/Application>
 #include <KTextEditor/Editor>

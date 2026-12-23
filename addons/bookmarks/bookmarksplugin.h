@@ -9,11 +9,16 @@
 
 #include <KTextEditor/Document>
 #include <KTextEditor/Plugin>
-#include <KTextEditor/View>
 
 #include <QItemSelectionModel>
 #include <QSortFilterProxyModel>
-#include <QUrl>
+
+class QUrl;
+class QWidget;
+namespace KTextEditor
+{
+class View;
+}
 
 class BookmarksPlugin : public KTextEditor::Plugin
 {

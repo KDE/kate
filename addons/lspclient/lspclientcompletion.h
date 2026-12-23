@@ -6,10 +6,11 @@
 
 #pragma once
 
-#include "lspclientservermanager.h"
-
 #include <KTextEditor/CodeCompletionModel>
 #include <KTextEditor/CodeCompletionModelControllerInterface>
+
+class LSPClientServerManager;
+class LSPProxyServer;
 
 class LSPClientCompletion : public KTextEditor::CodeCompletionModel, public KTextEditor::CodeCompletionModelControllerInterface
 {

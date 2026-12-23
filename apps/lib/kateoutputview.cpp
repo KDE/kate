@@ -17,7 +17,6 @@
 #include <QApplication>
 #include <QClipboard>
 #include <QDateTime>
-#include <QMenu>
 #include <QPainter>
 #include <QScrollBar>
 #include <QStyle>

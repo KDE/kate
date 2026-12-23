@@ -35,7 +35,6 @@
 #include <QMenu>
 #include <QMimeData>
 #include <QRubberBand>
-#include <QScreen>
 #include <QSizePolicy>
 #include <QStackedWidget>
 #include <QStyle>

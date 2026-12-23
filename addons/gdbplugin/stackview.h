@@ -6,8 +6,13 @@
 #pragma once
 
 #include "backend.h"
-#include "dap/entities.h"
 #include <QWidget>
+
+namespace dap
+{
+struct StackFrame;
+struct Thread;
+}
 
 class QComboBox;
 class QTreeView;

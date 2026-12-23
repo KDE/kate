@@ -6,7 +6,6 @@
 
 #include "replicodeconfigpage.h"
 #include "replicodeconfig.h"
-#include <KConfig>
 #include <KConfigGroup>
 #include <KSharedConfig>
 #include <KUrlRequester>

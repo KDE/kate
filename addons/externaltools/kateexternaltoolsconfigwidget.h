@@ -10,7 +10,6 @@
 #include "ui_tooldialog.h"
 
 #include <KTextEditor/ConfigPage>
-#include <KTextEditor/Plugin>
 
 #include <QDialog>
 #include <QStandardItemModel>

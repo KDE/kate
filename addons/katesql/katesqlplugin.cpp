@@ -8,10 +8,6 @@
 #include "katesqlconfigpage.h"
 #include "katesqlview.h"
 
-#include <KTextEditor/Document>
-
-#include <KLocalizedString>
-
 K_PLUGIN_FACTORY_WITH_JSON(KateSQLFactory, "katesql.json", registerPlugin<KateSQLPlugin>();)
 
 // BEGIN KateSQLPLugin

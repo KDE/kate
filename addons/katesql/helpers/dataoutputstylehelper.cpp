@@ -10,12 +10,8 @@ SPDX-License-Identifier: LGPL-2.0-only
 
 #include <KConfigGroup>
 #include <KSharedConfig>
-#include <QApplication>
-#include <QFontDatabase>
 #include <QLatin1String>
 #include <QLocale>
-#include <QPalette>
-#include <QtContainerFwd>
 
 DataOutputStyleHelper::DataOutputStyleHelper()
     : m_styles({

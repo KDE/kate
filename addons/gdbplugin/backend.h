@@ -9,12 +9,14 @@
 
 #include "backendinterface.h"
 
-#include <QList>
 #include <QString>
-#include <QUrl>
 
 #include <map>
 #include <optional>
+
+class QUrl;
+template<typename T>
+class QList;
 
 struct DAPTargetConf;
 

@@ -10,12 +10,13 @@
  * We want returned datatypes in C++/Qt types+containers.
  */
 
-#include <gpgme++/key.h>
-
-#include "gpgkeydetails.hpp"
-
 #include <QVector>
-#include <QVersionNumber>
+
+class GPGKeyDetails;
+namespace GpgME
+{
+class Key;
+}
 
 struct GPGOperationResult {
     QString resultString; // de- or encrypted string depending on operation

@@ -8,16 +8,20 @@
 #include <QFileSystemWatcher>
 #include <QHash>
 #include <QPointer>
-#include <QProcess>
 #include <QSharedPointer>
 #include <QString>
 #include <QTimer>
 
-#include <KTextEditor/Document>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Plugin>
-#include <KTextEditor/View>
 #include <KXMLGUIClient>
+
+class QProcess;
+namespace KTextEditor
+{
+class Document;
+class MainWindow;
+class View;
+}
 
 class GitDecorationsPlugin : public KTextEditor::Plugin
 {

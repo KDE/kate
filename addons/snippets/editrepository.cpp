@@ -12,7 +12,6 @@
 #include "editrepository.h"
 #include "editsnippet.h"
 #include "snippetrepository.h"
-#include "snippetstore.h"
 
 #include <KTextEditor/Document>
 #include <ktexteditor/editor.h>

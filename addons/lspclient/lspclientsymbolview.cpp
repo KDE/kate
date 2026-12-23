@@ -6,10 +6,16 @@
 */
 
 #include "lspclientsymbolview.h"
+#include "lspclientplugin.h"
+#include "lspclientprotocol.h"
+#include "lspclientserver.h"
+#include "lspclientservermanager.h"
+#include "lspproxyserver.h"
 
 #include <KFuzzyMatcher>
 #include <KLineEdit>
 #include <KLocalizedString>
+#include <QLayout>
 #include <QSortFilterProxyModel>
 
 #include <KTextEditor/Document>
@@ -17,15 +23,12 @@
 #include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
 
-#include <QFrame>
-#include <QHBoxLayout>
 #include <QHeaderView>
 #include <QIdentityProxyModel>
 #include <QMenu>
 #include <QPointer>
 #include <QStandardItemModel>
 #include <QTimer>
-#include <QToolButton>
 #include <QTreeView>
 
 #include <drawing_utils.h>

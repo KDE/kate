@@ -10,22 +10,16 @@
 
 #include "editsnippet.h"
 #include "snippet.h"
-#include "snippetcompletionitem.h"
 #include "snippetrepository.h"
 #include "snippetstore.h"
 
-#include <KAboutData>
 #include <KLocalizedString>
-#include <KPluginFactory>
 
 #include <KTextEditor/Document>
 #include <ktexteditor/application.h>
 #include <ktexteditor/editor.h>
 #include <ktexteditor/mainwindow.h>
 #include <ktexteditor/view.h>
-
-#include <QDialogButtonBox>
-#include <QMenu>
 
 KateSnippetGlobal *KateSnippetGlobal::s_self = nullptr;
 

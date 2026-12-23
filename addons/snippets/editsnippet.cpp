@@ -14,7 +14,6 @@
 
 #include "snippet.h"
 #include "snippetrepository.h"
-#include "snippetstore.h"
 
 #include <KConfigGroup>
 #include <KLocalizedString>
@@ -23,7 +22,6 @@
 
 #include <QAction>
 #include <QPushButton>
-#include <QWhatsThis>
 
 #include <KTextEditor/Document>
 #include <KTextEditor/Editor>

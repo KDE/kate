@@ -7,7 +7,9 @@
 
 #include "ce_endpoints.h"
 #include <QObject>
-#include <QtNetwork/QNetworkAccessManager>
+
+class QNetworkAccessManager;
+class QNetworkReply;
 
 class CompilerExplorerSvc : public QObject
 {

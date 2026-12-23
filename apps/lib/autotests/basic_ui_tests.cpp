@@ -3,7 +3,6 @@
 #include "katemainwindow.h"
 #include "katequickopen.h"
 #include "ktexteditor_utils.h"
-#include "welcomeview/welcomeview.h"
 
 #include <KActionCollection>
 #include <KFontRequester>

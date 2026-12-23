@@ -7,11 +7,17 @@
 
 #pragma once
 
-#include <KTextEditor/Editor>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Plugin>
+#include <KXMLGUIClient>
+#include <QPointer>
 
-#include "katesnippetglobal.h"
+class KateSnippetGlobal;
+class QWidget;
+namespace KTextEditor
+{
+class MainWindow;
+class View;
+}
 
 class SnippetView;
 class KateSnippetsPluginView;

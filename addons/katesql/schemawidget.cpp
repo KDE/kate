@@ -12,7 +12,6 @@
 #include <KConfigGroup>
 #include <KFuzzyMatcher>
 #include <KLocalizedString>
-#include <KMessageBox>
 #include <KSharedConfig>
 #include <KTextEditor/Application>
 #include <KTextEditor/Editor>
@@ -21,8 +20,6 @@
 
 #include <QApplication>
 #include <QDrag>
-#include <QJsonDocument>
-#include <QJsonObject>
 #include <QKeyEvent>
 #include <QMenu>
 #include <QMimeData>

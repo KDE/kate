@@ -4,6 +4,7 @@
  */
 #include "filetree_model_test.h"
 
+#include "katecontextmenu.h"
 #include "katefiletree.h"
 #include "katefiletreemodel.h"
 #include "katefiletreeproxymodel.h"

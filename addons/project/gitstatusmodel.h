@@ -6,8 +6,13 @@
 #pragma once
 
 #include <QAbstractItemModel>
+#include <QSet>
 
-#include "git/gitstatus.h"
+namespace GitUtils
+{
+struct GitParsedStatus;
+struct StatusItem;
+}
 
 class GitStatusModel : public QAbstractItemModel
 {

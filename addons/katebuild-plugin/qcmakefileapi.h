@@ -9,10 +9,10 @@
 #include <QProcess>
 #include <QString>
 
-#include <QJsonObject>
-
 #include <set>
 #include <vector>
+
+class QJsonObject;
 
 /** QCMakeFileApi can be used to query a cmake build tree via the CMake file API
  * to extract information like build targets, their sources etc. from it.

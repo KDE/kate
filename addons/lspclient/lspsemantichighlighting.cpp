@@ -6,6 +6,7 @@
 #include "lspsemantichighlighting.h"
 #include "lspclientprotocol.h"
 #include "lspclientservermanager.h"
+#include "lspproxyserver.h"
 #include "semantic_tokens_legend.h"
 
 #include <KTextEditor/Document>

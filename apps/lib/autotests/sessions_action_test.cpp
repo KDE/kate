@@ -10,10 +10,11 @@
 #include "katesessionsaction.h"
 
 #include <QActionGroup>
+#include <QApplication>
 #include <QCommandLineParser>
 #include <QSignalSpy>
 #include <QTemporaryDir>
-#include <QtTestWidgets>
+#include <QTest>
 
 #include <KLocalizedString>
 

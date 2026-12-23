@@ -3,13 +3,21 @@
  * SPDX-License-Identifier: LGPL-2.0-or-later
  */
 
+#include <KTextEditor/View>
+#include <QRegularExpression>
 #include <QStringList>
+#include <QWidget>
 
 #include <KLocalizedString>
 
-#include <KTextEditor/Range>
-
+#include "keyboardmacrosplugin.h"
 #include "keyboardmacrosplugincommands.h"
+#include "macro.h"
+
+namespace KTextEditor
+{
+class Range;
+}
 
 KeyboardMacrosPluginCommands::KeyboardMacrosPluginCommands(KeyboardMacrosPlugin *plugin)
     : KTextEditor::Command(QStringList{QStringLiteral("kmsave"), QStringLiteral("kmload"), QStringLiteral("kmplay"), QStringLiteral("kmwipe")}, plugin)

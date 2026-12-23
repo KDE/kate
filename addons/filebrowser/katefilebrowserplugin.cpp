@@ -15,6 +15,7 @@
 
 #include <KLocalizedString>
 #include <KPluginFactory>
+#include <KTextEditor/MainWindow>
 
 #include <QIcon>
 #include <QKeyEvent>

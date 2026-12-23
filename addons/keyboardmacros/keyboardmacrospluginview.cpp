@@ -3,23 +3,23 @@
  * SPDX-License-Identifier: LGPL-2.0-or-later
  */
 
+#include <KTextEditor/MainWindow>
 #include <QAction>
 #include <QInputDialog>
 #include <QKeySequence>
 #include <QLineEdit>
 #include <QMessageBox>
-#include <QRegularExpression>
 
 #include <KActionCollection>
+#include <KActionMenu>
 #include <KLocalizedString>
 #include <KStringHandler>
 #include <KXMLGUIFactory>
 
-#include <KTextEditor/Editor>
-#include <KTextEditor/Message>
-#include <KTextEditor/Plugin>
-
+#include "keyboardmacrosplugin.h"
 #include "keyboardmacrospluginview.h"
+#include "keycombination.h"
+#include "macro.h"
 
 KeyboardMacrosPluginView::KeyboardMacrosPluginView(KeyboardMacrosPlugin *plugin, KTextEditor::MainWindow *mainwindow)
     : QObject(mainwindow)

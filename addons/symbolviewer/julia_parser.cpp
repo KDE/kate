@@ -14,7 +14,10 @@
  ***************************************************************************/
 #include "plugin_katesymbolviewer.h"
 
+#include <KLocalizedString>
 #include <KTextEditor/Document>
+#include <KTextEditor/MainWindow>
+#include <KTextEditor/View>
 
 enum class Type {
     Function,

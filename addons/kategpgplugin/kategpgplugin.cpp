@@ -7,21 +7,26 @@
 #include <KTextEditor/Application>
 #include <KTextEditor/Editor>
 #include <KTextEditor/MainWindow>
+#include <KTextEditor/View>
+#include <QCheckBox>
 #include <QColor>
+#include <QComboBox>
 #include <QDir>
 #include <QFileDialog>
 #include <QFileInfo>
+#include <QLabel>
 #include <QLayout>
+#include <QLineEdit>
 #include <QMainWindow>
-#include <QMessageBox>
 #include <QPalette>
+#include <QPushButton>
 #include <QScrollArea>
-#include <QScrollBar>
 #include <QStatusBar>
 #include <QTableWidgetItem>
 #include <QUrl>
 
 #include "gpgkeydetails.hpp"
+#include "gpgmeppwrapper.hpp"
 #include "kategpgplugin.hpp"
 
 K_PLUGIN_FACTORY_WITH_JSON(KateGPGPluginFactory, "kategpgplugin.json", registerPlugin<KateGPGPlugin>();)

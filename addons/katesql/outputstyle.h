@@ -12,7 +12,6 @@
 #include <QFont>
 #include <QFontDatabase>
 #include <QGuiApplication>
-#include <QMetaType>
 #include <QPalette>
 
 struct OutputStyle {

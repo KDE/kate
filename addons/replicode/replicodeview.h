@@ -6,10 +6,15 @@
 
 #pragma once
 
-#include <KTextEditor/Plugin>
 #include <KTextEditor/SessionConfigInterface>
 #include <KXMLGUIClient>
 #include <QProcess>
+
+namespace KTextEditor
+{
+class MainWindow;
+class Plugin;
+}
 
 class QListWidgetItem;
 class QListWidget;

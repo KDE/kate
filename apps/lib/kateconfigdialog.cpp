@@ -33,7 +33,6 @@
 #include <KTextEditor/ConfigPage>
 #include <KTextEditor/Editor>
 #include <KTextEditor/Plugin>
-#include <KTextEditor/View>
 #ifdef WITH_KUSERFEEDBACK
 #include <KUserFeedback/FeedbackConfigWidget>
 #endif
@@ -53,13 +52,9 @@
 #include <QLineEdit>
 #include <QListView>
 #include <QMenu>
-#include <QPainter>
-#include <QScreen>
 #include <QScrollArea>
-#include <QScrollBar>
 #include <QSet>
 #include <QSpinBox>
-#include <QTimer>
 #include <QTreeWidget>
 #include <QVBoxLayout>
 
@@ -996,3 +991,8 @@ KPageWidgetItem *KateConfigDialog::addScrollablePage(QWidget *page, const QStrin
 }
 
 #include "moc_kateconfigdialog.cpp"
+
+namespace KTextEditor
+{
+class View;
+}

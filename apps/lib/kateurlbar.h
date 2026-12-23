@@ -4,9 +4,20 @@
 */
 #pragma once
 
-#include "kateviewspace.h"
-
 #include <QPointer>
+#include <QWidget>
+
+class KateViewManager;
+class KateViewSpace;
+class QIcon;
+class QObject;
+class QStackedWidget;
+class QUrl;
+namespace KTextEditor
+{
+class Document;
+class View;
+}
 
 class KateUrlBar : public QWidget
 {

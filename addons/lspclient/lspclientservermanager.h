@@ -6,13 +6,13 @@
 
 #pragma once
 
-#include "lspclientplugin.h"
 #include "lspclientprotocol.h"
-#include "lspproxyserver.h"
-
-#include <KTextEditor/Message>
+#include "lspclientserver.h"
 
 #include <memory>
+
+class LSPClientPlugin;
+class LSPProxyServer;
 
 namespace KTextEditor
 {

@@ -17,7 +17,6 @@
 #include <KConfigGroup>
 #include <KIO/OpenFileManagerWindowJob>
 #include <KIconLoader>
-#include <KMessageBox>
 #include <KRecentFilesAction>
 #include <KSharedConfig>
 #include <QTimer>

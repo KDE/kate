@@ -7,6 +7,7 @@ SPDX-License-Identifier: LGPL-2.0-only
 #include <QTest>
 #include <QTextStream>
 
+#include "helpers/dataoutputimportexporthelpers.h"
 #include "testhelpers.h"
 
 // Resolve <keep> markers in `expectedGrid` against the default R_C values.

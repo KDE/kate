@@ -22,9 +22,11 @@
 
 #pragma once
 
-#include <QProgressDialog>
+#include <QList>
 #include <map>
-#include <qdom.h>
+
+class QDomDocument;
+class QProgressDialog;
 
 /**
  * This class contains the attributes for one element.

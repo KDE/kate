@@ -5,7 +5,8 @@
 #pragma once
 
 #include "KateTextHintManager.h"
-#include <QPoint>
+
+class QPoint;
 
 class QWidget;
 class QString;

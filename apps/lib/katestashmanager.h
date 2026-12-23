@@ -7,13 +7,15 @@
 #pragma once
 
 #include "katesession.h"
-#include <KConfigGroup>
 
 #include <QPointer>
 #include <QString>
 
 #include <span>
 #include <unordered_map>
+
+class KConfig;
+class KConfigGroup;
 
 namespace KTextEditor
 {

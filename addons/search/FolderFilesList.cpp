@@ -9,6 +9,7 @@
 #include <QDir>
 #include <QElapsedTimer>
 #include <QFileInfoList>
+#include <QRegularExpression>
 #include <QtConcurrentMap>
 
 #include <unordered_set>

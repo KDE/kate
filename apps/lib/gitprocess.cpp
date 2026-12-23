@@ -8,7 +8,6 @@
 #include "hostprocess.h"
 
 #include <QRegularExpression>
-#include <QStandardPaths>
 
 #include <QIcon>
 

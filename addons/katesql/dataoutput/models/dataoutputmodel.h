@@ -6,8 +6,9 @@
 
 #pragma once
 
-#include "../cachedsqlquerymodel.h"
 #include "../dataoutputmodelbase.h"
+
+class CachedSqlQueryModel;
 
 /// Read-only model for SQL query results with styling support.
 class DataOutputModel : public DataOutputModelBase<CachedSqlQueryModel>

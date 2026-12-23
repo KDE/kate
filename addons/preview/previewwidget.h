@@ -7,7 +7,6 @@
 #pragma once
 
 // KF
-#include <KPluginMetaData>
 #include <KXMLGUIBuilder>
 // Qt
 #include <QPointer>
@@ -15,6 +14,8 @@
 #include <QTimer>
 
 #include <optional>
+
+class KPluginMetaData;
 
 class KTextEditorPreviewPlugin;
 

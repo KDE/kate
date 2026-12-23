@@ -7,6 +7,8 @@
 
 #include "gpgkeydetails.hpp"
 
+#include <gpgme++/key.h>
+
 GPGKeyDetails::GPGKeyDetails() = default;
 
 GPGKeyDetails::~GPGKeyDetails()

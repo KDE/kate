@@ -8,6 +8,7 @@
 #include "tooltip.h"
 #include <kateapp.h>
 
+#include <KConfigGroup>
 #include <KSharedConfig>
 #include <KTextEditor/MainWindow>
 #include <KTextEditor/TextHintInterface>

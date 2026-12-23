@@ -11,6 +11,7 @@
 
 #pragma once
 
+#include <QHash>
 #include <QJsonObject>
 #include <QWidget>
 

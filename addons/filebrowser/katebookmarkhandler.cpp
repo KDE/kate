@@ -12,6 +12,7 @@
 
 #include <KActionCollection>
 #include <KBookmarkManager>
+#include <KBookmarkMenu>
 #include <KDirOperator>
 
 #include <QMenu>

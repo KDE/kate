@@ -7,7 +7,8 @@
 
 #pragma once
 
-#include <QStandardItemModel>
+class QObject;
+class QStandardItemModel;
 
 class KateProjectCodeAnalysisSelector
 {

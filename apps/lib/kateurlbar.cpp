@@ -7,6 +7,7 @@
 #include "kateapp.h"
 #include "katemainwindow.h"
 #include "kateviewmanager.h"
+#include "kateviewspace.h"
 #include "ktexteditor_utils.h"
 
 #include <KTextEditor/Document>

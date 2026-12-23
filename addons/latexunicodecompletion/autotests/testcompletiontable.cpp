@@ -8,9 +8,6 @@
 
 #include "completiontable.h"
 
-#include <algorithm>
-#include <string>
-
 #include <QObject>
 #include <QStringView>
 #include <QTest>

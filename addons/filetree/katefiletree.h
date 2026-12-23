@@ -6,9 +6,12 @@
 
 #pragma once
 
-#include <katecontextmenu.h>
-
 #include <QTreeView>
+
+namespace KateContextMenu
+{
+struct MenuDescription;
+}
 
 namespace KTextEditor
 {

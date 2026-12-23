@@ -32,13 +32,11 @@
 #include <QTimer>
 #include <QVariant>
 
-#include <qglobal.h>
 #include <urlinfo.h>
 
 // X11 startup handling
 #define HAVE_X11 __has_include(<KX11Extras>)
 #if HAVE_X11
-#include <KX11Extras>
 #include <private/qtx11extras_p.h>
 #endif
 
@@ -46,6 +44,7 @@
 #include "katerunninginstanceinfo.h"
 #include "katewaiter.h"
 #include <KDBusService>
+#include <QDBusConnectionInterface>
 #include <QDBusMessage>
 #include <QDBusReply>
 #endif

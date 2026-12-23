@@ -9,7 +9,6 @@
 #include "dataoutput/models/dataoutputeditablemodel.h"
 #include "dataoutput/models/dataoutputeditablerelationalmodel.h"
 
-#include <KConfig>
 #include <KConfigGroup>
 #include <KLocalizedString>
 
@@ -21,7 +20,9 @@
 #include <QSqlDatabase>
 #include <QSqlDriver>
 #include <QSqlError>
+#include <QSqlQuery>
 #include <QSqlRecord>
+#include <QSqlRelationalTableModel>
 #include <QtCore/qlogging.h>
 
 #include "katesqlconstants.h"

@@ -10,13 +10,11 @@
 #include "hostprocess.h"
 #include "kateexternaltool.h"
 
-#include <KLocalizedString>
 #include <KShell>
 #include <KTextEditor/Document>
 #include <KTextEditor/View>
 #include <QFileInfo>
 #include <QRegularExpression>
-#include <QStandardPaths>
 
 KateToolRunner::KateToolRunner(std::unique_ptr<KateExternalTool> tool, KTextEditor::View *view, QObject *parent)
     : QObject(parent)

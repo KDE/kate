@@ -66,9 +66,12 @@ TODO:
 */
 
 #include "plugin_katexmltools.h"
+#include "pseudo_dtd.h"
 
+#include <KJobUiDelegate>
+#include <KTextEditor/Application>
+#include <KTextEditor/MainWindow>
 #include <QAction>
-#include <QFile>
 #include <QFileDialog>
 #include <QGuiApplication>
 #include <QLabel>
@@ -83,7 +86,6 @@ TODO:
 
 #include <KActionCollection>
 #include <KHistoryComboBox>
-#include <KIO/JobUiDelegate>
 #include <KIO/TransferJob>
 #include <KLocalizedString>
 #include <KMessageBox>

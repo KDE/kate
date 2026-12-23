@@ -9,6 +9,7 @@
 #include <QFont>
 #include <QFontDatabase>
 #include <QFontMetrics>
+#include <QIcon>
 #include <QSize>
 #include <QtCore/qlogging.h>
 

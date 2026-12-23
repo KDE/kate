@@ -4,6 +4,7 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 #include "gitstatusmodel.h"
+#include "git/gitstatus.h"
 
 #include <KColorScheme>
 #include <QFileInfo>

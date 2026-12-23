@@ -28,12 +28,16 @@
 #include "close_confirm_dialog.h"
 
 // Standard includes
-#include <KAboutData>
 #include <KActionCollection>
+#include <KActionMenu>
+#include <KConfigGroup>
 #include <KLocalizedString>
 #include <KPluginFactory>
 #include <KTextEditor/Application>
+#include <KTextEditor/Document>
+#include <KTextEditor/Editor>
 #include <KTextEditor/MainWindow>
+#include <KTextEditor/View>
 #include <KXMLGUIFactory>
 #include <QFileInfo>
 #include <QUrl>

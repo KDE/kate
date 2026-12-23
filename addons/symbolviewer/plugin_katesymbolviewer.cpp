@@ -42,13 +42,18 @@
 #include <KConfigGroup>
 #include <KFuzzyMatcher>
 #include <KLineEdit>
+#include <KLocalizedString>
 #include <KPluginFactory>
 #include <KSharedConfig>
 #include <KXMLGUIFactory>
 #include <QAction>
+#include <QCheckBox>
 #include <QKeyEvent>
+#include <QMenu>
 
 #include <KTextEditor/Document>
+#include <KTextEditor/MainWindow>
+#include <KTextEditor/View>
 #include <ktexteditor/cursor.h>
 
 #include <QGroupBox>

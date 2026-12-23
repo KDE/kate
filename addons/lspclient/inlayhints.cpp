@@ -3,15 +3,14 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 #include "inlayhints.h"
+#include "lspproxyserver.h"
 
 #include "lspclientservermanager.h"
-#include <ktexteditor_utils.h>
 
 #include <KSyntaxHighlighting/Theme>
 #include <KTextEditor/Document>
 #include <KTextEditor/InlineNote>
 
-#include <QApplication>
 #include <QPainter>
 #include <QSet>
 

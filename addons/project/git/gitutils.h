@@ -6,8 +6,6 @@
 #pragma once
 
 #include <QString>
-#include <functional>
-#include <optional>
 
 namespace GitUtils
 {

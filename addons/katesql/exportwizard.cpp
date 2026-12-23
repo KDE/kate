@@ -5,7 +5,6 @@
 */
 
 #include "exportwizard.h"
-#include "dataoutputwidget.h"
 #include "katesqlconstants.h"
 
 #include <KLineEdit>
@@ -13,7 +12,6 @@
 #include <KUrlRequester>
 
 #include <QCheckBox>
-#include <QDir>
 #include <QFormLayout>
 #include <QGridLayout>
 #include <QGroupBox>

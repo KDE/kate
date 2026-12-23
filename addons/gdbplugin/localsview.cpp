@@ -11,7 +11,6 @@
 #include <KLocalizedString>
 #include <QApplication>
 #include <QClipboard>
-#include <QComboBox>
 #include <QLabel>
 #include <QMenu>
 #include <QTreeWidget>

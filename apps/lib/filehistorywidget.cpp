@@ -9,7 +9,6 @@
 #include "diffparams.h"
 #include "hostprocess.h"
 #include "ktexteditor_utils.h"
-#include <bytearraysplitter.h>
 #include <gitprocess.h>
 
 #include <QAction>

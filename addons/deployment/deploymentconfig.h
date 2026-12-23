@@ -8,10 +8,11 @@
 
 #include <QString>
 #include <QStringList>
-#include <QUrl>
 #include <QVariantMap>
 
 #include <optional>
+
+class QUrl;
 
 namespace Deployment
 {

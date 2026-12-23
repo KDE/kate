@@ -11,10 +11,16 @@
 
 #pragma once
 
-#include <KNSWidgets/Action>
-#include <KTextEditor/MainWindow>
-
 #include "ui_snippetview.h"
+
+namespace KNSWidgets
+{
+class Action;
+}
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 class QStandardItem;
 class KateSnippetGlobal;

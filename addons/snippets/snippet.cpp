@@ -11,12 +11,14 @@
 #include "snippet.h"
 #include "katesnippetglobal.h"
 #include "ktexteditor/document.h"
-#include "ktexteditor/mainwindow.h"
 
 #include <KLocalizedString>
 
+#include <KTextEditor/View>
 #include <QAction>
 #include <QApplication>
+#include <QPalette>
+#include <QWidget>
 
 Snippet::Snippet()
     : QStandardItem(i18n("<empty snippet>"))

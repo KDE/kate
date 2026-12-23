@@ -15,7 +15,6 @@
 #include <KTextEditor/View>
 #include <KXMLGUIClient>
 
-#include <QAction>
 #include <QCommandLineParser>
 #include <QDir>
 #include <QFile>
@@ -23,6 +22,8 @@
 #include <QStandardPaths>
 #include <QTemporaryDir>
 #include <QUrl>
+
+class QAction;
 
 static void checkPluginsLoadedCorrectly(KateApp *app, const QStringList &plugins)
 {

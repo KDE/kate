@@ -29,7 +29,6 @@
 #include <QSplitter>
 #include <QTabWidget>
 #include <QTextEdit>
-#include <QTreeWidget>
 
 #include <KActionCollection>
 #include <KConfigGroup>

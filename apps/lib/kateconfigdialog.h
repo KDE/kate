@@ -13,8 +13,6 @@
 #include <QSet>
 #include <QString>
 
-#include <KTextEditor/Document>
-
 #include <KPageDialog>
 
 namespace KTextEditor

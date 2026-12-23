@@ -5,22 +5,27 @@
 
 #pragma once
 
-#include "gpgmeppwrapper.hpp"
-
 #include <KTextEditor/Document>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Plugin>
-#include <KTextEditor/View>
-#include <QCheckBox>
-#include <QComboBox>
-#include <QLabel>
-#include <QLineEdit>
 #include <QMap>
 #include <QObject>
-#include <QPushButton>
-#include <QTableWidget>
-#include <QVBoxLayout>
 #include <memory>
+
+class GPGMeWrapper;
+class QCheckBox;
+class QComboBox;
+class QLabel;
+class QLineEdit;
+class QPushButton;
+class QTableWidget;
+class QTableWidgetItem;
+class QVBoxLayout;
+class QWidget;
+namespace KTextEditor
+{
+class MainWindow;
+class View;
+}
 
 /**
  * Holds the per-document UI state that is saved and restored when switching

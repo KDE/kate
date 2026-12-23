@@ -9,6 +9,7 @@
 #include "filehistorywidget.h"
 #include "git/gitforgelink.h"
 #include "git/gitutils.h"
+#include "katecontextmenu.h"
 #include "katefileactions.h"
 #include "kateproject.h"
 #include "kateprojectinfoviewterminal.h"
@@ -16,7 +17,6 @@
 #include "kateprojectplugin.h"
 #include "kateprojectpluginview.h"
 #include "kateprojectviewtree.h"
-#include <kateapp.h>
 
 #include <KAuthorized>
 #include <KIO/OpenFileManagerWindowJob>
@@ -33,16 +33,11 @@
 #include <QApplication>
 #include <QClipboard>
 #include <QDesktopServices>
-#include <QDir>
 #include <QFileInfo>
 #include <QFutureWatcher>
 #include <QIcon>
 #include <QInputDialog>
 #include <QMenu>
-#include <QMessageBox>
-#include <QMimeDatabase>
-#include <QMimeType>
-#include <QStandardPaths>
 #include <QtConcurrentRun>
 
 #include <ktexteditor/application.h>

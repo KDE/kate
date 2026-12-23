@@ -14,7 +14,7 @@
 #include <KColorScheme>
 #include <QBrush>
 #include <QColor>
-#include <QHelpEvent>
+#include <QEvent>
 #include <QPainter>
 
 namespace
@@ -128,3 +128,5 @@ GitAnnotationDelegate::~GitAnnotationDelegate()
 }
 
 #include "moc_gitannotationdelegate.cpp"
+
+class QHelpEvent;

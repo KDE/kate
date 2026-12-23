@@ -10,8 +10,9 @@
 
 #include <QAbstractListModel>
 #include <QHash>
-#include <QIcon>
-#include <QString>
+
+class QIcon;
+class QString;
 
 class ConnectionModel : public QAbstractListModel
 {

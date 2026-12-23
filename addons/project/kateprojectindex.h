@@ -7,10 +7,11 @@
 
 #pragma once
 
-#include <QStandardItemModel>
-#include <QTemporaryFile>
-
 #include <QString>
+
+class QFile;
+class QObject;
+class QStandardItemModel;
 
 class QThreadPool;
 namespace Utils

@@ -4,15 +4,18 @@
 */
 #pragma once
 
-#include <KTextEditor/Cursor>
-#include <KTextEditor/Editor>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Plugin>
 #include <KXMLGUIClient>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QPointer>
-#include <QVariant>
+
+namespace KTextEditor
+{
+class Document;
+class MainWindow;
+class View;
+}
 
 struct PatchLine;
 

@@ -6,9 +6,9 @@
 
 #include <KLocalizedString>
 #include <KPluginFactory>
-#include <KSharedConfig>
 #include <KTextEditor/Application>
 #include <KTextEditor/Editor>
+#include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
 #include <KXMLGUIFactory>
 

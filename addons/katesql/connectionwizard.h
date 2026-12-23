@@ -13,9 +13,9 @@ class KPasswordLineEdit;
 class QSpinBox;
 class KUrlRequester;
 
-#include "connection.h"
-
 #include <QWizard>
+
+struct Connection;
 
 class ConnectionWizard : public QWizard
 {

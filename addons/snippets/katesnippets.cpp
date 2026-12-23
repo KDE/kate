@@ -6,6 +6,7 @@
  */
 
 #include "katesnippets.h"
+#include "katesnippetglobal.h"
 #include "snippetcompletionmodel.h"
 #include "snippetview.h"
 
@@ -14,6 +15,8 @@
 #include <KActionCollection>
 #include <KLocalizedString>
 #include <KPluginFactory>
+#include <KTextEditor/MainWindow>
+#include <KTextEditor/View>
 #include <KXMLGUIFactory>
 
 K_PLUGIN_FACTORY_WITH_JSON(KateSnippetsPluginFactory, "katesnippetsplugin.json", registerPlugin<KateSnippetsPlugin>();)

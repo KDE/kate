@@ -7,7 +7,8 @@
 
 #include "gitannotationmodel.h"
 
-#include <QList>
+template<typename T>
+class QList;
 
 namespace KTextEditor
 {

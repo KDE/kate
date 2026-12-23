@@ -21,17 +21,13 @@
 #include <QLabel>
 #include <QLayout>
 #include <QLineEdit>
-#include <QPushButton>
 #include <QSpinBox>
-#include <QStandardPaths>
 
 #include <KTextEditor/Document>
 #include <KTextEditor/Editor>
 #include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
 
-#include <KActionCollection>
-#include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSelectAction>
 

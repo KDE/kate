@@ -7,11 +7,13 @@
 */
 
 #include "colorpickerconfigpage.h"
+#include "katecolorpickerplugin.h"
 
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
 
+#include <QCheckBox>
 #include <QGroupBox>
 #include <QVBoxLayout>
 

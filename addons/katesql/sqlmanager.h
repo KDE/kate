@@ -11,12 +11,14 @@ class KConfigGroup;
 class DataOutputEditableModel;
 class DataOutputModelInterface;
 
-#include "connection.h"
 #include "helpers/foreignkeyhelper.h"
 
 #include <QMap>
-#include <QSqlQuery>
-#include <QUrl>
+#include <QObject>
+
+class QSqlError;
+class QSqlQuery;
+struct Connection;
 
 class SQLManager : public QObject
 {

@@ -6,10 +6,12 @@ SPDX-License-Identifier: LGPL-2.0-only
 
 #pragma once
 
+#include "cachedsqlquerymodel.h"
 #include "dataoutputmodelinterface.h"
 
 #include <QSqlTableModel>
 
+#include <QSqlRelationalTableModel>
 #include <QVariant>
 #include <type_traits>
 

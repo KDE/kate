@@ -9,13 +9,10 @@
 #include "ktexteditor_utils.h"
 
 #include <QPainter>
-#include <QTreeView>
 #include <QWidget>
 
 #include <KFuzzyMatcher>
 #include <KLocalizedString>
-#include <KTextEditor/Message>
-#include <KTextEditor/View>
 #include <utility>
 
 #include <drawing_utils.h>

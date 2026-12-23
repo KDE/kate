@@ -29,7 +29,12 @@
 #include <KAuthorized>
 #include <KConfigGroup>
 #include <KPluginFactory>
+#include <KProcess>
 #include <KSharedConfig>
+#include <KTextEditor/Application>
+#include <KTextEditor/Document>
+#include <KTextEditor/MainWindow>
+#include <KTextEditor/View>
 #include <KXMLGUIFactory>
 
 #include <QApplication>

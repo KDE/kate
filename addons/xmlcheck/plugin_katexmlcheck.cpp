@@ -47,7 +47,6 @@
 
 #include <KActionCollection>
 #include <QApplication>
-#include <QFile>
 #include <QTextStream>
 
 #include "hostprocess.h"
@@ -55,14 +54,13 @@
 
 #include <KLocalizedString>
 #include <KPluginFactory>
+#include <KTextEditor/MainWindow>
+#include <KTextEditor/View>
 #include <QAction>
 #include <QTemporaryFile>
 
-#include <QPushButton>
 #include <QStandardPaths>
 #include <QUrl>
-
-#include <ktexteditor/editor.h>
 
 #include <QRegularExpression>
 #include <kxmlguifactory.h>

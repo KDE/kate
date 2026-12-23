@@ -9,10 +9,16 @@
 #include "KateSearchCommand.h"
 #include "MatchExportDialog.h"
 #include "MatchProxyModel.h"
+#include "Results.h"
+#include "ResultsTreeView.h"
+#include "ui_results.h"
 
 #include <algorithm>
 
+#include <KTextEditor/Application>
 #include <KTextEditor/Document>
+#include <KTextEditor/MainWindow>
+#include <KTextEditor/Message>
 #include <ktexteditor/editor.h>
 #include <ktexteditor/movingrange.h>
 #include <ktexteditor/view.h>
@@ -34,6 +40,7 @@
 #include <QKeyEvent>
 #include <QMenu>
 #include <QPoint>
+#include <QTreeView>
 
 #include <ktexteditor_utils.h>
 

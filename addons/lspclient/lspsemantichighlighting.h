@@ -5,16 +5,20 @@
 */
 #pragma once
 
+#include <KTextEditor/Range>
 #include <QObject>
 #include <QPointer>
 #include <QString>
 #include <QTimer>
 
-#include <KTextEditor/MovingRange>
-
 #include <memory>
 #include <unordered_map>
 #include <vector>
+
+namespace KTextEditor
+{
+class MovingRange;
+}
 
 namespace KTextEditor
 {

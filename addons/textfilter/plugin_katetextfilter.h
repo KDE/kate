@@ -14,15 +14,18 @@
 
 #pragma once
 
-#include <KTextEditor/Application>
 #include <KTextEditor/Command>
-#include <KTextEditor/Document>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Plugin>
-#include <KTextEditor/View>
 
-#include <KProcess>
-#include <QVariantList>
+#include <KXMLGUIClient>
+#include <QProcess>
+
+class KProcess;
+namespace KTextEditor
+{
+class MainWindow;
+class View;
+}
 
 class PluginKateTextFilter : public KTextEditor::Plugin
 {

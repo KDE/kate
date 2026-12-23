@@ -11,7 +11,6 @@
 #include "kateprojectinfoviewindex.h"
 #include "kateprojectinfoviewnotes.h"
 #include "kateprojectinfoviewterminal.h"
-#include "kateprojectpluginview.h"
 
 #include <KAuthorized>
 #include <KLocalizedString>
@@ -137,3 +136,5 @@ void KateProjectInfoView::runCmdInTerminal(const QString &cmd)
 }
 
 #include "moc_kateprojectinfoview.cpp"
+
+class KateProjectPluginView;

@@ -13,7 +13,10 @@
 
 #include <QPointer>
 
-#include <KTextEditor/View>
+namespace KTextEditor
+{
+class View;
+}
 
 class Snippet;
 

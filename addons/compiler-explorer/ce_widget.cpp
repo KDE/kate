@@ -6,7 +6,6 @@
 #include "ce_widget.h"
 #include "AsmView.h"
 #include "AsmViewModel.h"
-#include "ce_plugin.h"
 #include "ce_service.h"
 #include "compiledbreader.h"
 #include "ktexteditor_utils.h"
@@ -30,7 +29,9 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <KSharedConfig>
+#include <KTextEditor/Document>
 #include <KTextEditor/MainWindow>
+#include <KTextEditor/View>
 #include <KXMLGUIFactory>
 
 enum CE_Options {
@@ -599,3 +600,5 @@ void CEWidget::warnIfBadArgs(const QStringList &args)
 }
 
 #include "moc_ce_widget.cpp"
+
+class CEPluginView;

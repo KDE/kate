@@ -8,7 +8,6 @@
 #include <KConfig>
 #include <KConfigGroup>
 #include <KTextEditor/SessionConfigInterface>
-#include <KTextEditor/View>
 
 #include <QAbstractItemModel>
 #include <QLineEdit>

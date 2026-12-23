@@ -19,7 +19,6 @@
 #include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
 #include <QAction>
-#include <kparts/part.h>
 
 #include <KAuthorized>
 #include <KConfig>

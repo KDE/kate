@@ -10,7 +10,6 @@
 
 #include <KConfigGroup>
 #include <KLocalizedString>
-#include <QStandardPaths>
 
 namespace
 {

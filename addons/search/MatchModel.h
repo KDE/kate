@@ -14,9 +14,14 @@
 #include <QUrl>
 
 #include <KTextEditor/Cursor>
-#include <KTextEditor/MovingRange>
 #include <KTextEditor/Range>
-#include <ktexteditor/application.h>
+
+namespace KTextEditor
+{
+class Application;
+class Document;
+class MovingRange;
+}
 
 /**
  * data holder for one match in one file

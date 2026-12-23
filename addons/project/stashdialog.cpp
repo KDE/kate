@@ -10,14 +10,9 @@
 #include "ktexteditor_utils.h"
 
 #include <QProcess>
-#include <QTreeView>
 #include <QWidget>
 
-#include <KTextEditor/View>
-
 #include <KLocalizedString>
-
-#include <drawing_utils.h>
 
 #include <commitfilesview.h>
 #include <gitprocess.h>

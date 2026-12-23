@@ -7,9 +7,10 @@
 #pragma once
 
 #include <QList>
-#include <QRegularExpression>
 #include <QStringList>
 #include <QThread>
+
+class QRegularExpression;
 
 class FolderFilesList : public QThread
 {

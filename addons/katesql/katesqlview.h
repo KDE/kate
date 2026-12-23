@@ -30,13 +30,20 @@ class DataOutputEditableModel;
 class DataOutputModelInterface;
 class QActionGroup;
 
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/SessionConfigInterface>
 #include <KXMLGUIClient>
 
-#include <QList>
-#include <QMap>
 #include <QPointer>
+
+class QEvent;
+namespace KTextEditor
+{
+class MainWindow;
+class Plugin;
+class View;
+}
+template<typename Key, typename T>
+class QMap;
 
 class KateSQLView : public QObject, public KXMLGUIClient, public KTextEditor::SessionConfigInterface
 {

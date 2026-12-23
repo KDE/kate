@@ -4,7 +4,6 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 
-#include "bus.h"
 #include "processbus.h"
 #include "socketbus.h"
 #include "socketprocessbus.h"
@@ -12,6 +11,11 @@
 #include "settings.h"
 
 #include "bus_selector.h"
+
+namespace dap
+{
+class Bus;
+}
 
 namespace dap
 {

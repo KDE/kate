@@ -5,11 +5,17 @@
 #pragma once
 
 #include "backendinterface.h"
-#include "dap/entities.h"
 
-#include <QString>
 #include <QUrl>
 #include <QWidget>
+
+class QString;
+namespace dap
+{
+struct Breakpoint;
+struct FunctionBreakpoint;
+struct SourceBreakpoint;
+}
 
 class KConfigGroup;
 class QPoint;

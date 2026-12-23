@@ -11,24 +11,9 @@
 
 #include <KLocalizedString>
 
-#include <KSyntaxHighlighting/Definition>
-#include <KSyntaxHighlighting/Repository>
-#include <KSyntaxHighlighting/SyntaxHighlighter>
-#include <KSyntaxHighlighting/Theme>
-
-#include <KTextEditor/Document>
-#include <KTextEditor/Editor>
-#include <KTextEditor/View>
-
 #include <QHBoxLayout>
-#include <QJsonDocument>
-#include <QJsonParseError>
-#include <QMenu>
-#include <QPalette>
 #include <QTabBar>
 #include <QTabWidget>
-
-#include <ktexteditor_utils.h>
 
 DebugConfigPage::DebugConfigPage(QWidget *parent, KatePluginGDB *plugin)
     : KTextEditor::ConfigPage(parent)

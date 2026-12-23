@@ -10,7 +10,10 @@
 #include <QTreeView>
 #include <QWidget>
 
-#include "git/gitstatus.h"
+namespace GitUtils
+{
+struct StatusItem;
+}
 
 class KateProjectPluginView;
 class CompareBranchesView : public QWidget

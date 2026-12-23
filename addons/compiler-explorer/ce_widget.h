@@ -5,9 +5,20 @@
 */
 #pragma once
 
-#include <KTextEditor/Document>
-#include <KTextEditor/View>
+#include <QJsonObject>
 #include <QPointer>
+#include <QWidget>
+#include <QtCore/QVariant>
+
+class QEvent;
+class QJsonObject;
+class QObject;
+namespace KTextEditor
+{
+class Document;
+class MainWindow;
+class View;
+}
 
 class CEPluginView;
 class AsmView;

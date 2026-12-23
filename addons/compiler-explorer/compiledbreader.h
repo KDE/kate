@@ -5,8 +5,7 @@
 */
 #pragma once
 
-#include <QHash>
-#include <QString>
+class QString;
 
 namespace KTextEditor
 {

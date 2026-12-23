@@ -9,7 +9,6 @@
 
 #include "snippetcompletionitem.h"
 
-#include <KLocalizedString>
 #include <KTextEditor/Document>
 #include <QModelIndex>
 #include <QTextEdit>

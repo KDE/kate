@@ -8,8 +8,6 @@
 
 #include <QObject>
 
-#include <urlinfo.h>
-
 class UrlInfoTest : public QObject
 {
     Q_OBJECT

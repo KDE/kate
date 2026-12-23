@@ -5,15 +5,19 @@
 
 #pragma once
 
+#include <KXMLGUIClient>
 #include <QObject>
 #include <QPointer>
 #include <QString>
 
-#include <KActionMenu>
-#include <KTextEditor/MainWindow>
-#include <KTextEditor/View>
-
-#include "keyboardmacrosplugin.h"
+class KActionMenu;
+class KeyboardMacrosPlugin;
+class QAction;
+class QKeySequence;
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 /**
  * Plugin view to add keyboard macros actions to the GUI

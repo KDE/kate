@@ -6,9 +6,12 @@
 
 #pragma once
 
-#include <KTextEditor/Document>
-
 #include <QDialog>
+
+namespace KTextEditor
+{
+class Document;
+}
 
 class QLabel;
 class QTreeWidget;

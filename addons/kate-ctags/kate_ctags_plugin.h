@@ -20,16 +20,18 @@
  * License along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-#include <KTextEditor/Document>
-#include <ktexteditor/view.h>
+#include <QProcess>
 
 #include <KTextEditor/ConfigPage>
 #include <KTextEditor/Plugin>
-#include <ktexteditor/application.h>
-#include <ktexteditor/mainwindow.h>
 
-#include "kate_ctags_view.h"
 #include "ui_CTagsGlobalConfig.h"
+
+class KateCTagsView;
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 //******************************************************************/
 class KateCTagsPlugin : public KTextEditor::Plugin

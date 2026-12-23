@@ -26,6 +26,8 @@
 
 #include <KLocalizedString>
 #include <KMessageBox>
+#include <QDomDocument>
+#include <QProgressDialog>
 
 PseudoDTD::PseudoDTD()
 {

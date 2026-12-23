@@ -6,7 +6,6 @@
 */
 
 #include "tabswitchertreeview.h"
-#include "tabswitcher.h"
 
 #include <QKeyEvent>
 

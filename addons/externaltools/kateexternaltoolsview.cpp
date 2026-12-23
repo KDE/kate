@@ -7,7 +7,6 @@
 #include "kateexternaltoolsview.h"
 #include "externaltoolsplugin.h"
 #include "kateexternaltool.h"
-#include "ktexteditor_utils.h"
 #include "ui_toolview.h"
 
 #include <KTextEditor/Application>
@@ -18,13 +17,11 @@
 
 #include <KActionCollection>
 #include <KAuthorized>
-#include <KConfig>
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
 #include <KXMLGUIFactory>
 #include <QMenu>
-#include <QStandardPaths>
 
 #include <QFontDatabase>
 #include <QKeyEvent>

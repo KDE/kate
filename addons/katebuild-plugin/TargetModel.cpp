@@ -13,7 +13,6 @@
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QJsonParseError>
-#include <QTimer>
 
 using namespace Qt::Literals::StringLiterals;
 

@@ -14,18 +14,17 @@
 #include <KActionCollection>
 #include <KLocalizedString>
 #include <KPluginFactory>
-#include <KSharedConfig>
 #include <KXMLGUIFactory>
 
 #include <KTextEditor/Document>
 #include <KTextEditor/Editor>
+#include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
 
 #include <QDir>
 #include <QFileInfo>
 #include <QFontMetrics>
 #include <QKeySequence>
-#include <QLayout>
 #include <QPainter>
 #include <QtMath>
 

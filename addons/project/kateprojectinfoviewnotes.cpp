@@ -6,8 +6,8 @@
  */
 
 #include "kateprojectinfoviewnotes.h"
-#include "kateprojectpluginview.h"
 
+#include <QPlainTextEdit>
 #include <QVBoxLayout>
 
 KateProjectInfoViewNotes::KateProjectInfoViewNotes(QTextDocument *projectNotesDocument)

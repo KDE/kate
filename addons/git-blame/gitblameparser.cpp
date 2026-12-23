@@ -5,8 +5,6 @@
 
 #include "gitblameparser.h"
 
-#include <KLocalizedString>
-
 #include <QDateTime>
 
 KateGitBlameParser::KateGitBlameParser() = default;

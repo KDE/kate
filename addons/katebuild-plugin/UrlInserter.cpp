@@ -13,6 +13,8 @@
 #include <QFileSystemModel>
 #include <QHBoxLayout>
 #include <QIcon>
+#include <QLineEdit>
+#include <QToolButton>
 
 UrlInserter::UrlInserter(const QUrl &startUrl, QWidget *parent)
     : QWidget(parent)

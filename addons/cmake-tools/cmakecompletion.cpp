@@ -11,7 +11,6 @@
 #include <KTextEditor/View>
 
 #include <QProcess>
-#include <QStandardPaths>
 
 struct CMakeComplData {
     std::vector<QByteArray> m_commands;

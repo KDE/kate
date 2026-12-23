@@ -17,8 +17,7 @@
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QJsonParseError>
-#include <QKeyEvent>
-#include <QStandardPaths>
+#include <QPushButton>
 #include <QTemporaryDir>
 #include <QtCore/qlogging.h>
 

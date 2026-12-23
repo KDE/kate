@@ -15,8 +15,6 @@
 #include <QCoreApplication>
 #include <QFile>
 
-#include <cstdlib>
-
 #ifdef _MSC_VER
 #include <stdlib.h>
 #endif

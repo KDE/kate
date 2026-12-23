@@ -6,7 +6,6 @@
 
 #include "gitforgelink.h"
 
-#include "fileutil.h"
 #include "gitprocess.h"
 #include "hostprocess.h"
 

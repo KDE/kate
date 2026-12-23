@@ -7,11 +7,9 @@
 #include "ktexteditorpreviewplugin.h"
 
 #include "ktexteditorpreviewview.h"
-#include <ktexteditorpreview_debug.h>
 
 // KF
 #include <KPluginFactory>
-#include <KTextEditor/MainWindow>
 
 K_PLUGIN_FACTORY_WITH_JSON(KTextEditorPreviewPluginFactory, "ktexteditorpreview.json", registerPlugin<KTextEditorPreviewPlugin>();)
 
@@ -29,3 +27,8 @@ QObject *KTextEditorPreviewPlugin::createView(KTextEditor::MainWindow *mainwindo
 
 // needed for K_PLUGIN_FACTORY_WITH_JSON
 #include <ktexteditorpreviewplugin.moc>
+
+namespace KTextEditor
+{
+class MainWindow;
+}

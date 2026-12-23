@@ -6,11 +6,13 @@
 
 #include "kateprivate_export.h"
 
-#include <QString>
-#include <QUrl>
 #include <QWidgetList>
 
 #include <optional>
+
+class QByteArray;
+class QString;
+class QUrl;
 
 QT_BEGIN_NAMESPACE
 class QScrollBar;

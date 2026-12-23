@@ -19,9 +19,7 @@
 #include <QString>
 #include <QTimer>
 #include <QUrl>
-#include <QVariant>
 #include <memory>
-#include <optional>
 
 #include "dap/client.h"
 #include "dap/entities.h"

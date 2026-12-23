@@ -5,18 +5,18 @@
 */
 #pragma once
 
-#include "lspclientprotocol.h"
 #include <QObject>
 #include <QPointer>
-#include <QString>
 #include <QTimer>
 #include <QVarLengthArray>
 
 #include <KTextEditor/InlineNoteProvider>
-#include <KTextEditor/MovingRange>
 
 #include <memory>
 #include <vector>
+
+class QString;
+struct LSPInlayHint;
 
 namespace KTextEditor
 {

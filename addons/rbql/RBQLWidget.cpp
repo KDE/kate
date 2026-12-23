@@ -4,18 +4,20 @@
 */
 #include "RBQLWidget.h"
 
-#include <QApplication>
 #include <QCheckBox>
 #include <QFile>
+#include <QJSEngine>
 #include <QLabel>
 #include <QLineEdit>
 #include <QPushButton>
+#include <QStandardItemModel>
 #include <QTableView>
 #include <QVBoxLayout>
 #include <QtConcurrentRun>
 
 #include <KLocalizedString>
 #include <KTextEditor/Document>
+#include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
 
 RBQLWidget::RBQLWidget(KTextEditor::MainWindow *mainWindow, QWidget *parent)

@@ -9,7 +9,6 @@
 
 #include <KTextEditor/Document>
 #include <QIcon>
-#include <QPixmap>
 
 class DummyDocument : public KTextEditor::Document
 {

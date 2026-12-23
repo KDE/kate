@@ -10,14 +10,18 @@
 
 #include <unordered_map>
 
-#include <KTextEditor/ConfigPage>
 #include <KTextEditor/InlineNoteProvider>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Plugin>
 
 #include <QHash>
 #include <QList>
 #include <QRegularExpression>
+
+namespace KTextEditor
+{
+class ConfigPage;
+class MainWindow;
+}
 
 class ColorPickerInlineNoteProvider : public KTextEditor::InlineNoteProvider
 {

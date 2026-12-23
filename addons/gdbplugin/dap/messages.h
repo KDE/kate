@@ -5,7 +5,8 @@
 */
 #pragma once
 
-#include <QString>
+#include <QByteArrayView>
+#include <qlatin1stringview.h>
 
 #define DAP_CONTENT_LENGTH "Content-Length"
 #define DAP_SEP "\r\n"

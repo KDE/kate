@@ -5,9 +5,13 @@
 */
 #pragma once
 
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Plugin>
-#include <KTextEditor/View>
+#include <KXMLGUIClient>
+
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 class CEPlugin : public KTextEditor::Plugin
 {

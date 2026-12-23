@@ -12,8 +12,10 @@
 #include <KTextEditor/View>
 
 #include "lspclientserver.h"
-#include "lspclientservermanager.h"
+#include "lspproxyserver.h"
 #include "texthint/KateTextHintManager.h"
+
+class LSPClientServerManager;
 
 static TextHintMarkupKind toKateMarkupKind(LSPMarkupKind kind)
 {

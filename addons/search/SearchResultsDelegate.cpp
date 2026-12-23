@@ -7,7 +7,6 @@
 #include "SearchResultsDelegate.h"
 #include "MatchModel.h"
 
-#include <KLocalizedString>
 #include <KSyntaxHighlighting/Theme>
 #include <KTextEditor/Editor>
 #include <QAbstractTextDocumentLayout>

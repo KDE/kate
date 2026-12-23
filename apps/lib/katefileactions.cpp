@@ -24,7 +24,6 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <KPropertiesDialog>
-#include <KSandbox>
 #include <KService>
 
 #include <QAction>
@@ -37,7 +36,6 @@
 #include <QMimeType>
 #include <QPointer>
 #include <QProcess>
-#include <QStandardPaths>
 #include <QUrl>
 
 void KateFileActions::copyFilePathToClipboard(KTextEditor::Document *doc)

@@ -10,8 +10,6 @@
 
 #include <QString>
 
-#include <memory>
-
 namespace Utils
 {
 class KATE_PRIVATE_EXPORT ExecPrefixManager

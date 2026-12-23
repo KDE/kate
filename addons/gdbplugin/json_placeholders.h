@@ -5,9 +5,11 @@
 */
 #pragma once
 
-#include <QHash>
-#include <QSet>
-#include <QString>
+class QString;
+template<typename Key, typename T>
+class QHash;
+template<typename T>
+class QSet;
 
 class QJsonObject;
 class QJsonArray;

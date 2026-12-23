@@ -9,12 +9,9 @@
 #include "hostprocess.h"
 #include "ktexteditor_utils.h"
 
-#include <QApplication>
 #include <QDir>
 #include <QFileInfo>
 #include <QHBoxLayout>
-#include <QPainter>
-#include <QPainterPath>
 #include <QPointer>
 #include <QRegularExpression>
 #include <QScopedValueRollback>
@@ -25,19 +22,16 @@
 #include <QTemporaryFile>
 #include <QTimer>
 #include <QToolBar>
-#include <QToolButton>
 
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
 #include <KSyntaxHighlighting/Definition>
-#include <KSyntaxHighlighting/Format>
 #include <KSyntaxHighlighting/Repository>
 #include <KTextEditor/Cursor>
 #include <KTextEditor/Document>
 #include <KTextEditor/Editor>
 #include <KTextEditor/MainWindow>
-#include <KTextEditor/Range>
 #include <KTextEditor/View>
 #include <ktexteditor/cursor.h>
 

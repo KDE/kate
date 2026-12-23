@@ -10,14 +10,19 @@
 #include <unordered_map>
 
 #include <KTextEditor/InlineNoteProvider>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Plugin>
 #include <KXMLGUIClient>
 
 #include <QHash>
-#include <QList>
 #include <QObject>
 #include <QPointer>
+
+namespace KTextEditor
+{
+class MainWindow;
+}
+template<typename T>
+class QList;
 
 class ShowNonPrintableInlineNoteProvider : public KTextEditor::InlineNoteProvider
 {

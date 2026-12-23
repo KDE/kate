@@ -12,6 +12,8 @@
 #include <KMessageDialog>
 #include <KStandardGuiItem>
 
+#include <KParts/ReadWritePart>
+#include <KTextEditor/Document>
 #include <QApplication>
 #include <QFileDialog>
 #include <QGridLayout>

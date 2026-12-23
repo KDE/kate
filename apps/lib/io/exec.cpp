@@ -10,10 +10,7 @@
 #include <QFileInfo>
 #include <QLoggingCategory>
 #include <QProcess>
-#include <QTimer>
 #include <QUrl>
-
-#include <KLocalizedString>
 
 #include "../exec_io_utils.h"
 

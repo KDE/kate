@@ -8,10 +8,10 @@
 
 #pragma once
 
-#include "katecolorpickerplugin.h"
 #include <KTextEditor/ConfigPage>
 
-#include <QCheckBox>
+class KateColorPickerPlugin;
+class QCheckBox;
 
 class KateColorPickerConfigPage : public KTextEditor::ConfigPage
 {

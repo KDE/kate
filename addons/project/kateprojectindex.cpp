@@ -12,12 +12,14 @@
 #include <QDir>
 #include <QProcess>
 #include <QSet>
-#include <QStandardPaths>
-#include <QThreadPool>
+#include <QStandardItemModel>
+#include <QTemporaryFile>
 #include <QVariantMap>
 
 #include "asyncjob.h"
 #include "hostprocess.h"
+
+class QThreadPool;
 
 using tagFilePtr = std::shared_ptr<tagFile>;
 

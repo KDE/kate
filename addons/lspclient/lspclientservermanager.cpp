@@ -13,12 +13,16 @@
 #include "hostprocess.h"
 #include "ktexteditor_utils.h"
 #include "lspclient_debug.h"
+#include "lspclientplugin.h"
+#include "lspproxyserver.h"
 
 #include <KLocalizedString>
 #include <KTextEditor/Application>
 #include <KTextEditor/Document>
 #include <KTextEditor/Editor>
 #include <KTextEditor/MainWindow>
+#include <KTextEditor/Message>
+#include <KTextEditor/Plugin>
 #include <KTextEditor/View>
 
 #include <QDir>
@@ -28,7 +32,6 @@
 #include <QJsonObject>
 #include <QJsonParseError>
 #include <QRegularExpression>
-#include <QStandardPaths>
 #include <QThread>
 #include <QTime>
 #include <QTimer>

@@ -6,7 +6,7 @@
 
 #include "enumhelper.h"
 
-#include <QDebug>
+#include <QMap>
 #include <QRegularExpression>
 #include <QSqlDatabase>
 #include <QSqlDriver>

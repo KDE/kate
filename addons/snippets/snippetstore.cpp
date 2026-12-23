@@ -18,8 +18,6 @@
 
 #include <KSharedConfig>
 
-#include <ktexteditor/editor.h>
-
 Q_DECLARE_METATYPE(KSharedConfig::Ptr)
 
 SnippetStore *SnippetStore::m_self = nullptr;

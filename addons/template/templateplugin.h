@@ -3,13 +3,14 @@
 
 #pragma once
 
-#include "template.h"
-
-#include <KTextEditor/Document>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Plugin>
-#include <KTextEditor/View>
 #include <KXMLGUIClient>
+
+class Template;
+namespace KTextEditor
+{
+class MainWindow;
+}
 
 class TemplatePlugin : public KTextEditor::Plugin
 {

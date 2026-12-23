@@ -6,10 +6,11 @@
 
 #pragma once
 
-#include <QMap>
-#include <QSqlDatabase>
-#include <QSqlDriver>
 #include <QString>
+
+class QSqlDatabase;
+template<typename Key, typename T>
+class QMap;
 
 /**
  * Type alias for enum values of a single column.

@@ -13,12 +13,13 @@
 #include <QObject>
 #include <QPointer>
 #include <QString>
-#include <QUrl>
 
 #include <functional>
 #include <optional>
 
 #include <exec_utils.h>
+
+class QUrl;
 
 namespace utils
 {

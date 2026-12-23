@@ -27,10 +27,11 @@
 #include "close_confirm_dialog.h"
 
 // Standard includes
-#include <KConfig>
 #include <KConfigGroup>
 #include <KLocalizedString> /// \todo Where is \c i18n() defined?
 #include <KSharedConfig>
+#include <KTextEditor/Document>
+#include <KToggleAction>
 #include <KWindowConfig>
 #include <QHeaderView>
 #include <QPushButton>

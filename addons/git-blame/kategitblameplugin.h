@@ -10,18 +10,21 @@
 #include "gitblametooltip.h"
 
 #include <KTextEditor/InlineNoteProvider>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/Plugin>
 
 #include <QProcess>
 
-#include <QDateTime>
-#include <QHash>
-#include <QList>
 #include <QLocale>
 #include <QPointer>
 #include <QTimer>
-#include <QUrl>
+
+class QUrl;
+namespace KTextEditor
+{
+class MainWindow;
+}
+template<typename T>
+class QList;
 
 enum class KateGitBlameMode {
     None,

@@ -6,6 +6,8 @@ SPDX-License-Identifier: LGPL-2.0-only
 
 #include "dataoutputeditablerelationalmodel.h"
 
+#include <QSqlRelationalTableModel>
+
 DataOutputEditableRelationalModel::DataOutputEditableRelationalModel(QObject *parent, QSqlDatabase db)
     : DataOutputModelBase<QSqlRelationalTableModel>(parent, db)
 {

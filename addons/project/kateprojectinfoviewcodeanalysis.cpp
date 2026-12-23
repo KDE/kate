@@ -16,17 +16,13 @@
 #include "diagnostics/diagnosticview.h"
 #include "ktexteditor_utils.h"
 
-#include <QFileInfo>
+#include <QComboBox>
 #include <QHBoxLayout>
 #include <QLabel>
-#include <QSortFilterProxyModel>
-#include <QStandardPaths>
-#include <QToolTip>
+#include <QPushButton>
 #include <QVBoxLayout>
 
 #include <KLocalizedString>
-
-#include <KTextEditor/MainWindow>
 
 KateProjectInfoViewCodeAnalysis::KateProjectInfoViewCodeAnalysis(KateProjectPluginView *pluginView, KateProject *project)
     : m_pluginView(pluginView)

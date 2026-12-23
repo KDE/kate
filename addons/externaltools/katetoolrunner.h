@@ -10,10 +10,11 @@
 #include <QByteArray>
 #include <QObject>
 #include <QPointer>
-#include <QProcess>
 #include <QString>
 
 #include <memory>
+
+class QProcess;
 
 class KateExternalTool;
 namespace KTextEditor

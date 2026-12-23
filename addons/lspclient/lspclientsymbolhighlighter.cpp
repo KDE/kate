@@ -5,6 +5,7 @@
  */
 
 #include "lspclientsymbolhighlighter.h"
+#include "lspproxyserver.h"
 
 #include "lspclientservermanager.h"
 
@@ -12,7 +13,6 @@
 #include <KLocalizedString>
 #include <KTextEditor/Document>
 #include <KTextEditor/Editor>
-#include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
 
 #include <utility>

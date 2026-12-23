@@ -22,8 +22,8 @@
 #include <KTextEditor/Application>
 #include <KTextEditor/Document>
 #include <KTextEditor/Editor>
+#include <KTextEditor/MainWindow>
 #include <KTextEditor/View>
-#include <KXMLGUIFactory>
 
 namespace
 {

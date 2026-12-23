@@ -5,14 +5,12 @@
 */
 #include "compiledbreader.h"
 
-#include <QDir>
 #include <QFile>
 #include <QFileInfo>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QJsonValue>
-#include <QProcess>
 
 #include <KTextEditor/MainWindow>
 

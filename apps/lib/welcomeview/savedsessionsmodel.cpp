@@ -6,8 +6,6 @@
 
 #include "savedsessionsmodel.h"
 
-#include <KConfig>
-
 #include <QIcon>
 
 SavedSessionsModel::SavedSessionsModel(QObject *parent)

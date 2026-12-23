@@ -8,8 +8,10 @@
 
 #include <QDialog>
 
-#include "MatchModel.h"
 #include "ui_MatchExportDialog.h"
+
+class QAbstractItemModel;
+class QRegularExpression;
 
 class MatchExportDialog : public QDialog, public Ui::MatchExportDialog
 {

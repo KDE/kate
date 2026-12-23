@@ -12,12 +12,17 @@
 #include <ktexteditor/view.h>
 
 #include "doc_or_widget.h"
-#include "katecontextmenu.h"
 #include "kateprivate_export.h"
 #include "katetabbar.h"
 
 #include <QPointer>
 #include <QWidget>
+
+class QMenu;
+namespace KateContextMenu
+{
+struct MenuDescription;
+}
 
 class KConfig;
 class KateViewManager;

@@ -6,16 +6,12 @@
 #include "kate_view_mgmt_tests.h"
 #include "diffwidget.h"
 #include "katedocmanager.h"
-#include "ktexteditor_utils.h"
 
 #include <KLocalizedString>
-#include <KMessageBox>
 #include <KSharedConfig>
-#include <KTextEditor/Editor>
 
 #include <QClipboard>
 #include <QCommandLineParser>
-#include <QDialog>
 #include <QPlainTextEdit>
 #include <QPointer>
 #include <QSignalSpy>

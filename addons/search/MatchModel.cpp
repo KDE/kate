@@ -13,6 +13,7 @@
 #include <QtCore/qlogging.h>
 #include <algorithm> // std::count_if
 
+#include <KTextEditor/Application>
 #include <KTextEditor/Document>
 #include <ktexteditor/movingrange.h>
 

@@ -13,6 +13,9 @@
  ***************************************************************************/
 
 #include "plugin_katesymbolviewer.h"
+#include <KLocalizedString>
+#include <KTextEditor/MainWindow>
+#include <KTextEditor/View>
 #include <QRegularExpression>
 
 void KatePluginSymbolViewerView::parsePhpSymbols(void)

@@ -29,12 +29,15 @@
 
 // Standard includes
 #include "ui_close_confirm_dialog.h"
-#include <KTextEditor/Document>
-#include <KToggleAction>
-#include <QCheckBox>
 #include <QDialog>
-#include <QList>
-#include <QTreeWidget>
+
+class KToggleAction;
+namespace KTextEditor
+{
+class Document;
+}
+template<typename T>
+class QList;
 
 namespace kate
 {

@@ -7,25 +7,16 @@
 
 #include "kateprojectview.h"
 #include "gitprocess.h"
-#include "gitwidget.h"
 #include "kateproject.h"
 #include "kateprojectfiltermodel.h"
 #include "kateprojectplugin.h"
 #include "kateprojectpluginview.h"
 #include "kateprojectviewtree.h"
 
-#include <KTextEditor/Document>
-#include <KTextEditor/Editor>
-#include <KTextEditor/MainWindow>
-#include <KTextEditor/View>
-
-#include <KAcceleratorManager>
-#include <KActionCollection>
 #include <KLineEdit>
 #include <KLocalizedString>
 
 #include <QFileInfo>
-#include <QPushButton>
 #include <QVBoxLayout>
 
 KateProjectView::KateProjectView(KateProjectPluginView *pluginView, KateProject *project)

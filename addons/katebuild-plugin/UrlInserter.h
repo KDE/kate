@@ -7,10 +7,11 @@
 
 #pragma once
 
-#include <QLineEdit>
-#include <QToolButton>
 #include <QUrl>
 #include <QWidget>
+
+class QLineEdit;
+class QToolButton;
 
 class UrlInserter : public QWidget
 {

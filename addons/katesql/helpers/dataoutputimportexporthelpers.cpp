@@ -8,7 +8,6 @@ SPDX-License-Identifier: LGPL-2.0-only
 #include "katesqlconstants.h"
 
 #include <QAbstractItemModel>
-#include <QDir>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>

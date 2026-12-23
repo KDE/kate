@@ -9,7 +9,6 @@ SPDX-License-Identifier: LGPL-2.0-only
 #include <QChar>
 #include <QLatin1String>
 #include <QLatin1StringView>
-#include <QString>
 
 // edge-cases, which are more convinient too keep here outside of the KateSQLConstants namespace
 inline constexpr QChar FieldIsRequired(u'*');

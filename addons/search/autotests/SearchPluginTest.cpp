@@ -18,7 +18,6 @@
 #include <QComboBox>
 #include <QDir>
 #include <QFile>
-#include <QFileInfo>
 #include <QPushButton>
 #include <QStackedWidget>
 #include <QTest>

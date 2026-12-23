@@ -8,8 +8,6 @@
 
 #include <ktexteditor_utils.h>
 
-#include <QIcon>
-
 int StackFrameModel::columnCount(const QModelIndex &parent) const
 {
     if (parent.isValid()) {

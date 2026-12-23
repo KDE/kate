@@ -7,9 +7,11 @@
 
 #include <ktexteditor/codecompletionmodel.h>
 #include <ktexteditor/codecompletionmodelcontrollerinterface.h>
-#include <ktexteditor/view.h>
 
-#include <QStandardItemModel>
+namespace KTextEditor
+{
+class View;
+}
 
 /**
  * Project wide completion support.

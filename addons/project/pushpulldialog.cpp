@@ -13,7 +13,6 @@
 #include <KConfigGroup>
 #include <KSharedConfig>
 #include <KTextEditor/MainWindow>
-#include <KTextEditor/View>
 
 #include <gitprocess.h>
 #include <hostprocess.h>

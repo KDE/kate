@@ -22,10 +22,8 @@
 #include <QHeaderView>
 #include <QLabel>
 #include <QPushButton>
-#include <QStandardPaths>
 #include <QStyle>
 #include <QTemporaryFile>
-#include <QTextStream>
 #include <QTreeWidget>
 #include <QTreeWidgetItem>
 

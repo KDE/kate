@@ -4,15 +4,22 @@
 */
 #pragma once
 
-#include <KTextEditor/Cursor>
-#include <KTextEditor/MainWindow>
-#include <KTextEditor/MovingRange>
 #include <KTextEditor/Plugin>
 #include <KXMLGUIClient>
 
 #include <QPointer>
 
 #include <unordered_map>
+
+class QEvent;
+namespace KTextEditor
+{
+class Cursor;
+class Document;
+class MainWindow;
+class Range;
+class View;
+}
 
 namespace KTextEditor
 {

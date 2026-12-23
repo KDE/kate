@@ -26,19 +26,21 @@
 #include <QTreeView>
 
 #include "AppOutput.h"
+#include "StatusOverlay.h"
+#include "TargetFilterProxyModel.h"
+#include "TargetModel.h"
 #include "buildconfig.h"
 #include "hostprocess.h"
 #include "kate_buildplugin_debug.h"
 #include "qcmakefileapi.h"
+#include "targets.h"
 
 #include <QAction>
 #include <QApplication>
-#include <QCompleter>
 #include <QDir>
 #include <QFileDialog>
 #include <QFileInfo>
 #include <QFontDatabase>
-#include <QHeaderView>
 #include <QIcon>
 #include <QJsonArray>
 #include <QJsonDocument>
@@ -47,29 +49,28 @@
 #include <QMessageBox>
 #include <QRegularExpressionMatch>
 #include <QScrollBar>
+#include <QSortFilterProxyModel>
 #include <QString>
-#include <QTextBlock>
 #include <QThread>
 #include <QTimer>
 
 #include <KActionCollection>
-#include <KTextEditor/Application>
 #include <KTextEditor/Editor>
+#include <KTextEditor/MainWindow>
+#include <KTextEditor/View>
 
-#include <KAboutData>
 #include <KColorScheme>
+#include <KConfigGroup>
 #include <KLocalizedString>
 #include <KPluginFactory>
 #include <KXMLGUIFactory>
 
-#include <KTerminalLauncherJob>
 #include <ktexteditor_utils.h>
 
 #include <QPalette>
 #include <QTextBrowser>
 #include <QTextCursor>
 #include <QTextEdit>
-#include <kparts/part.h>
 
 using namespace Qt::Literals::StringLiterals;
 

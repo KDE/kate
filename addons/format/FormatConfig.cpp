@@ -7,22 +7,9 @@
 #include "FormatPlugin.h"
 #include "jsonsettings.h"
 
-#include <QCheckBox>
-#include <QComboBox>
-#include <QFile>
-#include <QGroupBox>
-#include <QLabel>
-#include <QPlainTextEdit>
+#include <QTabBar>
 #include <QTabWidget>
-#include <QTimer>
 #include <QVBoxLayout>
-
-#include <KConfigGroup>
-#include <KSharedConfig>
-#include <KSyntaxHighlighting/Definition>
-#include <KSyntaxHighlighting/Repository>
-#include <KSyntaxHighlighting/SyntaxHighlighter>
-#include <KTextEditor/Editor>
 
 FormatConfigPage::FormatConfigPage(class FormatPlugin *plugin, QWidget *parent)
     : KTextEditor::ConfigPage(parent)

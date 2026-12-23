@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include <QString>
+class QString;
 
 class FileUtil
 {

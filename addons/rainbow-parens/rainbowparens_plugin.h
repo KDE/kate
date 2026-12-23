@@ -6,10 +6,8 @@
 #pragma once
 
 #include <KColorButton>
+#include <KTextEditor/Attribute>
 #include <KTextEditor/ConfigPage>
-#include <KTextEditor/Editor>
-#include <KTextEditor/MainWindow>
-#include <KTextEditor/MovingRange>
 #include <KTextEditor/Plugin>
 #include <KXMLGUIClient>
 
@@ -17,6 +15,16 @@
 #include <QTimer>
 
 #include <array>
+
+namespace KTextEditor
+{
+class Cursor;
+class Document;
+class MainWindow;
+class MovingRange;
+class Range;
+class View;
+}
 
 constexpr int numberOfColors = 5;
 

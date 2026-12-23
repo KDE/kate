@@ -18,8 +18,6 @@
 #include <QRegularExpression>
 #include <QTextStream>
 
-#include <algorithm>
-
 QCMakeFileApi::QCMakeFileApi(const QString &cmakeCacheFile, bool withSourceFiles)
     : QObject()
     , m_cmakeExecutable()

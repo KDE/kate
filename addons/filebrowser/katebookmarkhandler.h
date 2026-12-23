@@ -9,8 +9,10 @@
 
 #pragma once
 
-#include <KBookmarkMenu>
 #include <KBookmarkOwner>
+#include <QObject>
+
+class KBookmarkMenu;
 
 class KateFileBrowser;
 class QMenu;

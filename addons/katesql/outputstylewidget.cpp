@@ -8,16 +8,13 @@
 #include "katesqlconstants.h"
 
 #include <KSharedConfig>
-#include <QApplication>
 #include <QCheckBox>
 #include <QFont>
-#include <QFontDatabase>
 #include <QGuiApplication>
 #include <QIcon>
 #include <QStyleHints>
 
 #include <KColorButton>
-#include <KConfig>
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <QMetaEnum>

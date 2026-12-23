@@ -9,8 +9,9 @@ SPDX-License-Identifier: LGPL-2.0-only
 
 #include <QAbstractItemModel>
 #include <QList>
-#include <QSqlTableModel>
 #include <qcontainerfwd.h>
+
+class QSqlTableModel;
 
 class DataOutputImportExportHelpers
 {

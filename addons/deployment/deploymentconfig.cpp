@@ -12,6 +12,7 @@
 #include <QFileInfo>
 #include <QMetaType>
 #include <QRegularExpression>
+#include <QUrl>
 
 namespace
 {

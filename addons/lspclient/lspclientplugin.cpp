@@ -9,8 +9,6 @@
 #include "lspclientpluginview.h"
 #include "lspclientservermanager.h"
 
-#include "lspclient_debug.h"
-
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KPluginFactory>
@@ -18,6 +16,7 @@
 
 #include <QApplication>
 #include <QDir>
+#include <QLoggingCategory>
 #include <QMessageBox>
 #include <QStandardPaths>
 #include <QTimer>

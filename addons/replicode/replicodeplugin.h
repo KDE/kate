@@ -6,8 +6,13 @@
 #pragma once
 
 #include "replicodeview.h"
-#include <KTextEditor/ConfigPage>
 #include <KTextEditor/Plugin>
+
+class QWidget;
+namespace KTextEditor
+{
+class ConfigPage;
+}
 
 class ReplicodePlugin : public KTextEditor::Plugin
 {

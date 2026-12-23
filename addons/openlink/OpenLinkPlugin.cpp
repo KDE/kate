@@ -7,8 +7,8 @@
 
 #include <KLocalizedString>
 #include <KPluginFactory>
-#include <KSharedConfig>
 #include <KTextEditor/Document>
+#include <KTextEditor/MainWindow>
 #include <KTextEditor/TextHintInterface>
 #include <KTextEditor/View>
 #include <KXMLGUIFactory>
@@ -18,7 +18,6 @@
 #include <QEvent>
 #include <QFileInfo>
 #include <QMouseEvent>
-#include <QToolTip>
 #include <QUrl>
 
 class OpenLinkTextHint : public KTextEditor::TextHintProvider

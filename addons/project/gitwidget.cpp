@@ -12,6 +12,7 @@
 #include "comparebranchesview.h"
 #include "diffparams.h"
 #include "filehistorywidget.h"
+#include "git/gitstatus.h"
 #include "gitcommitdialog.h"
 #include "gitstatusmodel.h"
 #include "hostprocess.h"
@@ -32,7 +33,6 @@
 #include <QFutureWatcher>
 #include <QGuiApplication>
 #include <QHeaderView>
-#include <QInputDialog>
 #include <QInputMethodEvent>
 #include <QKeySequence>
 #include <QLineEdit>
@@ -50,14 +50,12 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 
-#include <KColorUtils>
 #include <KFuzzyMatcher>
 #include <KSyntaxHighlighting/Definition>
 #include <KSyntaxHighlighting/Repository>
 #include <KTextEditor/Document>
 #include <KTextEditor/Editor>
 #include <KTextEditor/MainWindow>
-#include <KTextEditor/Message>
 #include <KTextEditor/View>
 
 static QString ksshaskpass()

@@ -7,10 +7,15 @@
 
 #pragma once
 
-#include "lspclientplugin.h"
-#include "lspclientservermanager.h"
-
 #include <QObject>
+
+class LSPClientPlugin;
+class LSPClientServerManager;
+namespace KTextEditor
+{
+class MainWindow;
+class View;
+}
 
 class LSPClientSymbolView
 {

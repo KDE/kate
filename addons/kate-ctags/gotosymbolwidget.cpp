@@ -18,8 +18,9 @@
 #include <QPropertyAnimation>
 #include <QSortFilterProxyModel>
 #include <QStyledItemDelegate>
-#include <QTextDocument>
 #include <QVBoxLayout>
+
+#include <drawing_utils.h>
 
 #include <KTextEditor/Document>
 #include <KTextEditor/MainWindow>
@@ -81,48 +82,44 @@ public:
         QStyleOptionViewItem options = option;
         initStyleOption(&options, index);
 
-        QTextDocument doc;
-
-        QString str = index.data().toString();
-        for (const auto &string : m_filterStrings) {
-            // FIXME: This will skip the letter 'b' if the string
-            // has only one letter so that we don't match inside
-            // <b> tags.
-            if (string == QLatin1String("b")) {
-                continue;
-            }
-            const QRegularExpression re(QStringLiteral("(") + QRegularExpression::escape(string) + QStringLiteral(")"),
-                                        QRegularExpression::CaseInsensitiveOption);
-            str.replace(re, QStringLiteral("<b>\\1</b>")); // clazy:exclude=use-static-qregularexpression
-        }
-
-        auto file = index.data(GotoGlobalSymbolModel::FileUrl).toString();
-        // this will be empty for local symbol mode
-        if (!file.isEmpty()) {
-            str += QStringLiteral(" &nbsp;<span style=\"color: gray;\">") + QFileInfo(file).fileName() + QStringLiteral("</span>");
-        }
-
-        doc.setHtml(str);
-        doc.setDocumentMargin(2);
-
         painter->save();
 
-        // paint background
-        if (option.state & QStyle::State_Selected) {
-            painter->fillRect(option.rect, option.palette.highlight());
-        } else {
-            painter->fillRect(option.rect, option.palette.base());
-        }
-
-        options.text = QString(); // clear old text
+        QString text = options.text;
+        options.text = QString();
         options.widget->style()->drawControl(QStyle::CE_ItemViewItem, &options, painter, options.widget);
 
-        // draw text
-        painter->translate(option.rect.x(), option.rect.y());
-        if (index.column() == 0) {
-            painter->translate(25, 0);
+        if (option.state & QStyle::State_Selected) {
+            painter->setPen(option.palette.highlightedText().color());
+        } else {
+            painter->setPen(option.palette.text().color());
         }
-        doc.drawContents(painter);
+
+        QList<QTextLayout::FormatRange> formats;
+        QTextCharFormat boldFmt;
+        boldFmt.setFontWeight(QFont::Bold);
+        for (const auto &string : m_filterStrings) {
+            if (string.isEmpty()) {
+                continue;
+            }
+            qsizetype pos = 0;
+            while ((pos = text.indexOf(string, pos, Qt::CaseInsensitive)) != -1) {
+                formats.append({.start = static_cast<int>(pos), .length = static_cast<int>(string.size()), .format = boldFmt});
+                pos += string.size();
+            }
+        }
+
+        const QString file = index.data(GotoGlobalSymbolModel::FileUrl).toString();
+        // this will be empty for local symbol mode
+        if (!file.isEmpty()) {
+            const int textLength = text.length();
+            text += QStringLiteral(" ") + QFileInfo(file).fileName();
+            QTextCharFormat grayFmt;
+            grayFmt.setForeground(Qt::gray);
+            formats.append({.start = textLength, .length = static_cast<int>(text.length() - textLength), .format = grayFmt});
+        }
+
+        options.rect = options.widget->style()->subElementRect(QStyle::SE_ItemViewItemText, &options, options.widget);
+        Utils::paintItemViewText(painter, text, options, formats);
 
         painter->restore();
     }

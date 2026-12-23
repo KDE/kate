@@ -262,7 +262,7 @@ GitUtils::Result GitUtils::deleteBranches(const QStringList &branches, const QSt
 
     startHostProcess(git, QProcess::ReadOnly);
     if (git.waitForStarted() && git.waitForFinished(-1)) {
-        QString out = QString::fromLatin1(git.readAllStandardError()) + QString::fromLatin1(git.readAllStandardOutput());
+        QString out = QString::fromUtf8(git.readAllStandardError()) + QString::fromUtf8(git.readAllStandardOutput());
         return {.error = out, .returnCode = git.exitCode()};
     }
 

@@ -305,7 +305,7 @@ bool PluginKateXMLCheckView::slotValidate()
         if (!match.captured(2).isEmpty()) {
             dtdname = match.captured(2);
         } else {
-            dtdname = match.captured(2);
+            dtdname = match.captured(3);
         }
         if (!dtdname.startsWith(QLatin1String("http:"))) { // todo: u_dtd.isLocalFile() doesn't work :-(
             // a local DTD is used

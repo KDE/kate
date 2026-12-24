@@ -122,6 +122,9 @@ void PluginKateXMLCheckView::slotProcExited(int exitCode, QProcess::ExitStatus e
     //	}
 
     if (exitStatus != QProcess::NormalExit) {
+        QApplication::restoreOverrideCursor();
+        delete m_tmp_file;
+        m_tmp_file = nullptr;
         Utils::showMessage(i18n("Validate process crashed"), {}, i18n("XMLCheck"), MessageType::Error);
         return;
     }

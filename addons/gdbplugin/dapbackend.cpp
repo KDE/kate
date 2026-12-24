@@ -162,7 +162,7 @@ dap::settings::ClientSettings &DapBackend::target2dap(const DAPTargetConf &targe
 
     const auto out = json::resolve(*settings, varMap);
 
-    Q_EMIT outputText(QString::fromLocal8Bit(QJsonDocument(out).toJson()) + QStringLiteral("\n"));
+    Q_EMIT outputText(QString::fromUtf8(QJsonDocument(out).toJson()) + QStringLiteral("\n"));
 
     m_settings = dap::settings::ClientSettings(out);
     m_pathMap = target.dapSettings->pathMap;

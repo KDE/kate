@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE 4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:14+0000\n"
+"POT-Creation-Date: 2026-12-25 01:07+0000\n"
 "PO-Revision-Date: 2026-02-23 17:30+0100\n"
 "Last-Translator: Kjetil Sorlund <translate@sorlund.no>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -265,7 +265,7 @@ msgstr "Klarte ikke kjøre programfil for CTags."
 msgid "CTags was unable to parse this file."
 msgstr "CTags klarte ikke tolke denne fila."
 
-#: gotosymbolwidget.cpp:252
+#: gotosymbolwidget.cpp:249
 #, kde-format
 msgid ""
 "Tags file not found. Please generate one manually or using the CTags plugin"
@@ -273,7 +273,7 @@ msgstr ""
 "Fant ikke CTags-fil. Du kan enten generere en manuelt eller ved å bruke "
 "CTags-tillegget"
 
-#: gotosymbolwidget.cpp:321
+#: gotosymbolwidget.cpp:318
 #, kde-format
 msgid "File for '%1' not found."
 msgstr "Fant ikke fil for «%1» ."

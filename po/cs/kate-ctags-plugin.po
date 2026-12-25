@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate-ctags-plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:14+0000\n"
+"POT-Creation-Date: 2026-12-25 01:07+0000\n"
 "PO-Revision-Date: 2026-06-12 12:28+0200\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -264,7 +264,7 @@ msgstr "Spustitelný soubor QTags nelze spustit."
 msgid "CTags was unable to parse this file."
 msgstr "CTags nedokázal tento soubor analyzovat."
 
-#: gotosymbolwidget.cpp:252
+#: gotosymbolwidget.cpp:249
 #, kde-format
 msgid ""
 "Tags file not found. Please generate one manually or using the CTags plugin"
@@ -272,7 +272,7 @@ msgstr ""
 "Soubor značek nebyl nalezen. Vytvořte jej prosím ručně nebo pomocí modulu "
 "CTags"
 
-#: gotosymbolwidget.cpp:321
+#: gotosymbolwidget.cpp:318
 #, kde-format
 msgid "File for '%1' not found."
 msgstr "Soubor '%1' nebyl nalezen."

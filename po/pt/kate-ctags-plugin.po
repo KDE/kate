@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate-ctags-plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:14+0000\n"
+"POT-Creation-Date: 2026-12-25 01:07+0000\n"
 "PO-Revision-Date: 2026-01-30 00:32+0000\n"
 "Last-Translator: César A. P. Cláudio <cesarapclaudio@gmail.com>\n"
 "Language-Team: pt\n"
@@ -262,7 +262,7 @@ msgstr "Não foi possível iniciar o executável CTags."
 msgid "CTags was unable to parse this file."
 msgstr "Não foi possível ao CTags analisar este ficheiro."
 
-#: gotosymbolwidget.cpp:252
+#: gotosymbolwidget.cpp:249
 #, kde-format
 msgid ""
 "Tags file not found. Please generate one manually or using the CTags plugin"
@@ -270,7 +270,7 @@ msgstr ""
 "Ficheiro de etiquetas não encontrado. Gere um manualmente ou utilize o "
 "'plugin' CTags."
 
-#: gotosymbolwidget.cpp:321
+#: gotosymbolwidget.cpp:318
 #, kde-format
 msgid "File for '%1' not found."
 msgstr "Ficheiro de '%1' não encontrado."

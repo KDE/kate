@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 01:06+0000\n"
-"PO-Revision-Date: 2026-12-22 09:57+0200\n"
+"PO-Revision-Date: 2026-12-24 08:51+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -250,10 +250,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QToolButton, commandsButton)
 #: acpclientchat.ui:230
-#, fuzzy, kde-format
-#| msgid "Command"
+#, kde-format
 msgid "/ Commands"
-msgstr "פקודה"
+msgstr "פקודות /"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, commandsButton)
 #: acpclientchat.ui:233
@@ -391,8 +390,7 @@ msgid "%1:"
 msgstr "%1:"
 
 #: acpclientchatwidget.cpp:2228
-#, fuzzy, kde-format
-#| msgid "Agent"
+#, kde-format
 msgctxt "@label:listbox the mode the agent operates in"
 msgid "Agent"
 msgstr "סוכן"
@@ -444,8 +442,7 @@ msgid "Queue message, it is sent when the agent is done (Ctrl+Enter)"
 msgstr ""
 
 #: acpclientchatwidget.cpp:2503
-#, fuzzy, kde-format
-#| msgid "Send message (Ctrl+Enter)"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Send message (Ctrl+Enter)"
 msgstr "שליחת הודעה (Ctrl+Enter)"
@@ -518,8 +515,7 @@ msgid "ACP: %1"
 msgstr ""
 
 #: acpclientpluginview.cpp:84
-#, fuzzy, kde-format
-#| msgid "ACP Client"
+#, kde-format
 msgctxt "@info"
 msgid "ACP Client"
 msgstr "לקוח ACP"
@@ -571,10 +567,9 @@ msgid "Failed to send initialize request"
 msgstr ""
 
 #: acpclientserver.cpp:272
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to start agent: %1"
-msgstr "קריאת הגדרות השרת נכשלה: %1"
+msgstr "הפעלת הסוכן נכשלה: %1"
 
 #: acpclientserver.cpp:274
 #, kde-format
@@ -612,10 +607,9 @@ msgstr "קריאת הגדרות השרת נכשלה: %1"
 #: acpclientservermanager.cpp:451 acpclientservermanager.cpp:468
 #: acpclientservermanager.cpp:485 acpclientservermanager.cpp:528
 #: acpclientservermanager.cpp:553 acpclientservermanager.cpp:570
-#, fuzzy, kde-format
-#| msgid "No servers available"
+#, kde-format
 msgid "No active ACP server available"
-msgstr "אין שרתים זמינים"
+msgstr "אין שרת ACP פעיל זמינים"
 
 #: acpclientservermanager.cpp:428
 #, kde-format
@@ -623,28 +617,24 @@ msgid "Failed to send prompt to agent"
 msgstr ""
 
 #: acpclientservermanager.cpp:695
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to create session: %1"
-msgstr "קריאת הגדרות השרת נכשלה: %1"
+msgstr "יצירת ההפעלה נכשלה: %1"
 
 #: acpclientservermanager.cpp:710
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to load session: %1"
-msgstr "קריאת הגדרות השרת נכשלה: %1"
+msgstr "טעינת ההפעלה נכשלה: %1"
 
 #: acpclientservermanager.cpp:729
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to close session: %1"
-msgstr "קריאת הגדרות השרת נכשלה: %1"
+msgstr "סגירת ההפעלה נכשלה: %1"
 
 #: acpclientservermanager.cpp:737
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to delete session: %1"
-msgstr "קריאת הגדרות השרת נכשלה: %1"
+msgstr "מחיקת ההפעלה נכשלה: %1"
 
 #: acpcollapsibletextwidget.cpp:236
 #, kde-format

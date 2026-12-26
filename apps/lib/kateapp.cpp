@@ -7,11 +7,11 @@
 
 #include "kateapp.h"
 
+#include "diffwidget.h"
 #include "doc_or_widget.h"
 #include "kate_timings_debug.h"
 #include "katemainwindow.h"
 #include "kateviewmanager.h"
-#include "diffwidget.h"
 
 #ifdef WITH_DBUS
 #include "kateappadaptor.h"
@@ -630,31 +630,42 @@ bool KateApp::startupKate()
 
 bool KateApp::openDiff(const QUrl &url, bool isTempFile)
 {
-    const bool hasTempFile = isTempFile && !url.isEmpty() && url.isLocalFile() && QFile::exists(url.toLocalFile());
+    if (!isKate()) {
+        return false;
+    }
+    const QString localPath = url.toLocalFile();
+    const QFileInfo fi(localPath);
+    const bool hasTempFile = isTempFile && !url.isEmpty() && url.isLocalFile() && fi.exists() && !fi.isDir();
     KateMainWindow *mainWindow = activeKateMainWindow();
     if (!mainWindow || url.isEmpty() || !url.isLocalFile()) {
         if (hasTempFile) {
-            QFile::remove(url.toLocalFile());
+            QFile::remove(localPath);
         }
         return false;
     }
 
-    QFile file(url.toLocalFile());
+    if (fi.isDir()) {
+        KMessageBox::error(mainWindow, i18n("Cannot open directory '%1' as a diff.", localPath));
+        return false;
+    }
+
+    QFile file(localPath);
     if (!file.open(QIODevice::ReadOnly)) {
+        KMessageBox::error(mainWindow, i18n("The diff file '%1' could not be opened: %2", localPath, file.errorString()));
         if (hasTempFile) {
-            QFile::remove(url.toLocalFile());
+            QFile::remove(localPath);
         }
         return false;
     }
 
     DiffParams params;
-    params.tabTitle = QFileInfo(url.toLocalFile()).fileName();
+    params.tabTitle = fi.fileName();
     params.flags.setFlag(DiffParams::ShowFileName);
     if (hasTempFile) {
         static quint64 tempDiffId = 0;
-        params.arguments = QStringList{url.toLocalFile(), QString::number(++tempDiffId)};
+        params.arguments = QStringList{localPath, QString::number(++tempDiffId)};
     } else {
-        params.arguments = QStringList{url.toLocalFile()};
+        params.arguments = QStringList{localPath};
     }
 
     DiffWidgetManager::openDiff(file.readAll(), params, mainWindow->wrapper());

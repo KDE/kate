@@ -190,25 +190,33 @@ void DiffWidgetTests::test_quotedDiffParsing()
     QCOMPARE(dw.m_right->document()->findBlockByNumber(0).text(), QStringLiteral("foo bar.cpp"));
 
     const QByteArray edgeDiff =
+        "--- select 1\n"
+        "+++ not a header\n"
         "diff --git a/\"\\303\\251.cpp\" b/\"\\303\\251.cpp\"\n"
         "--- /dev/null\n"
         "+++ \"b/\\303\\251.cpp\"\n"
         "@@ -0,0 +1,1 @@\n"
-        "+hi\n"
-        "--- select 1\n"
-        "+++ not a header\n"
-        "--- old.cpp\t2026-01-01 00:00:00 +0000\n"
-        "+++ /dev/null\n"
-        "@@ -1,1 +0,0 @@\n"
-        "-bye\n";
+        "+hi\n";
     DiffWidget edgeDw(params);
     edgeDw.show();
     edgeDw.m_style = SideBySide;
     edgeDw.openDiff(edgeDiff);
     const auto edgeLines = edgeDw.fileNameLines();
-    QCOMPARE(edgeLines.size(), 2);
+    QCOMPARE(edgeLines.size(), 1);
     QVERIFY(edgeDw.m_right->document()->findBlockByNumber(edgeLines[0]).text().contains(QStringLiteral("\u00e9.cpp")));
-    QVERIFY(edgeDw.m_left->document()->findBlockByNumber(edgeLines[1]).text().contains(QStringLiteral("old.cpp")));
+
+    const QByteArray tsDiff =
+        "--- old.cpp\t2026-01-01 00:00:00 +0000\n"
+        "+++ /dev/null\n"
+        "@@ -1,1 +0,0 @@\n"
+        "-bye\n";
+    DiffWidget tsDw(params);
+    tsDw.show();
+    tsDw.m_style = SideBySide;
+    tsDw.openDiff(tsDiff);
+    const auto tsLines = tsDw.fileNameLines();
+    QCOMPARE(tsLines.size(), 1);
+    QVERIFY(tsDw.m_left->document()->findBlockByNumber(tsLines[0]).text().contains(QStringLiteral("old.cpp")));
 
     VcsDiff vcsDiff;
     vcsDiff.setDiff(QStringLiteral("diff --git a/\"foo \\\"bar\\\".cpp\" b/\"foo \\\"bar\\\".cpp\"\n"

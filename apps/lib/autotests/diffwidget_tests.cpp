@@ -179,7 +179,7 @@ void DiffWidgetTests::test_quotedDiffParsing()
     dw.m_style = SideBySide;
     dw.openDiff(diff);
 
-    QTRY_COMPARE(dw.m_style, SideBySide);
+    QCOMPARE(dw.m_style, SideBySide);
     QVERIFY(!dw.m_left->document()->isEmpty());
     QVERIFY(!dw.m_right->document()->isEmpty());
 
@@ -189,18 +189,41 @@ void DiffWidgetTests::test_quotedDiffParsing()
     QCOMPARE(dw.m_left->document()->findBlockByNumber(0).text(), QStringLiteral("foo bar.cpp"));
     QCOMPARE(dw.m_right->document()->findBlockByNumber(0).text(), QStringLiteral("foo bar.cpp"));
 
+    const QByteArray edgeDiff =
+        "diff --git a/\"\\303\\251.cpp\" b/\"\\303\\251.cpp\"\n"
+        "--- /dev/null\n"
+        "+++ \"b/\\303\\251.cpp\"\n"
+        "@@ -0,0 +1,1 @@\n"
+        "+hi\n"
+        "--- select 1\n"
+        "+++ not a header\n"
+        "--- old.cpp\t2026-01-01 00:00:00 +0000\n"
+        "+++ /dev/null\n"
+        "@@ -1,1 +0,0 @@\n"
+        "-bye\n";
+    dw.openDiff(edgeDiff);
+    const auto edgeLines = dw.fileNameLines();
+    QCOMPARE(edgeLines.size(), 2);
+    QVERIFY(dw.m_right->document()->findBlockByNumber(edgeLines[0]).text().contains(QStringLiteral("\u00e9.cpp")));
+    QVERIFY(dw.m_left->document()->findBlockByNumber(edgeLines[1]).text().contains(QStringLiteral("old.cpp")));
+
     VcsDiff vcsDiff;
     vcsDiff.setDiff(QStringLiteral("diff --git a/\"foo \\\"bar\\\".cpp\" b/\"foo \\\"bar\\\".cpp\"\n"
                                    "new file mode 100644\n"
                                    "index 0000000..1234567\n"
                                    "--- /dev/null\n"
                                    "+++ \"b/foo \\\"bar\\\".cpp\"\n"
-                                   "@@ -0,0 +1,1 @@\n"
-                                   "+hello\n"));
+                                   "@@ -0,0 +1,2 @@\n"
+                                   "+hello\n"
+                                   "--- select 1\n"));
     const QString sub = vcsDiff.subDiff(6, 6).diff();
     QVERIFY(sub.contains(QStringLiteral("--- /dev/null\n")));
     QVERIFY(!sub.contains(QStringLiteral("--- a//dev/null")));
-    QVERIFY(sub.contains(QStringLiteral("+++ b/foo \\\"bar\\\".cpp\n")));
+    QVERIFY(sub.contains(QStringLiteral("+++ \"b/foo \\\"bar\\\".cpp\"\n")));
+
+    VcsDiff utf8Diff;
+    utf8Diff.setDiff(QStringLiteral("--- /dev/null\n+++ \"b/\\303\\251.cpp\"\n@@ -0,0 +1,1 @@\n+hi\n"));
+    QVERIFY(utf8Diff.subDiff(3, 3).diff().contains(QStringLiteral("+++ \"b/\\303\\251.cpp\"\n")));
 }
 
 #include "moc_diffwidget_tests.cpp"

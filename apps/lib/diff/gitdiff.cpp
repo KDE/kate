@@ -6,6 +6,7 @@
 */
 #include "gitdiff.h"
 
+#include <QByteArray>
 #include <QRegularExpression>
 #include <QString>
 #include <QUrl>
@@ -122,11 +123,6 @@ public:
 Q_GLOBAL_STATIC_WITH_ARGS(const QRegularExpression, HUNK_HEADER_RE, (QLatin1String("^@@ -([0-9,]+) \\+([0-9,]+) @@(.*)")))
 // static const auto HUNK_HEADER_RE = QRegularExpression(QStringLiteral("^@@ -([0-9,]+) \\+([0-9,]+) @@(.*)"));
 
-/* RegExp matching a meta line containing a source of target filename */
-Q_GLOBAL_STATIC_WITH_ARGS(const QRegularExpression,
-                           DIFF_FILENAME_RE,
-                           (QLatin1String(R"re(^[-+]{3} (?:"(?:[ab]/)?((?:\\.|[^"\t\r\n])+)"|(?:[ab]/)?([^\t\r\n]+?))(?:\t[^\t\r\n]+)?$)re")))
-
 /* RegExp matching a meta line (hunk header, filename, other info) */
 Q_GLOBAL_STATIC_WITH_ARGS(const QRegularExpression, META_LINE_RE, (QLatin1String("(^[-+]{3} )|^[^-+ ]")))
 
@@ -141,6 +137,169 @@ static QString formatRange(uint start, uint count)
     if (count == 1)
         return QString().setNum(start);
     return QString().setNum(start) + u',' + QString().setNum(count);
+}
+
+static bool isOctalDigit(QChar c)
+{
+    return c >= u'0' && c <= u'7';
+}
+
+static QString unescapeGitPath(QStringView raw)
+{
+    if (!raw.contains(u'\\')) {
+        return raw.toString();
+    }
+    QString out;
+    out.reserve(raw.size());
+    QByteArray octalBytes;
+    const auto flushOctal = [&]() {
+        if (!octalBytes.isEmpty()) {
+            out += QString::fromUtf8(octalBytes);
+            octalBytes.clear();
+        }
+    };
+    const qsizetype len = raw.size();
+    for (qsizetype i = 0; i < len; ++i) {
+        const QChar c = raw.at(i);
+        if (c != u'\\' || i + 1 >= len) {
+            flushOctal();
+            out += c;
+            continue;
+        }
+        const QChar next = raw.at(++i);
+        if (i + 2 < len && isOctalDigit(next) && isOctalDigit(raw.at(i + 1)) && isOctalDigit(raw.at(i + 2))) {
+            const unsigned int val = (static_cast<unsigned int>(next.unicode() - u'0') << 6)
+                | (static_cast<unsigned int>(raw.at(i + 1).unicode() - u'0') << 3)
+                | static_cast<unsigned int>(raw.at(i + 2).unicode() - u'0');
+            octalBytes.append(static_cast<char>(val));
+            i += 2;
+            continue;
+        }
+        flushOctal();
+        switch (next.unicode()) {
+        case u'a':
+            out += u'\a';
+            break;
+        case u'b':
+            out += u'\b';
+            break;
+        case u'f':
+            out += u'\f';
+            break;
+        case u'n':
+            out += u'\n';
+            break;
+        case u'r':
+            out += u'\r';
+            break;
+        case u't':
+            out += u'\t';
+            break;
+        case u'v':
+            out += u'\v';
+            break;
+        case u'\\':
+        case u'"':
+            out += next;
+            break;
+        default:
+            out += next;
+            break;
+        }
+    }
+    flushOctal();
+    return out;
+}
+
+bool parseDiffFileHeader(const QString &line, bool isSrc, QString &outFile)
+{
+    const QLatin1String marker = isSrc ? QLatin1String("--- ") : QLatin1String("+++ ");
+    if (!line.startsWith(marker)) {
+        return false;
+    }
+    static const QRegularExpression PATH_RE(QStringLiteral(R"re(^(?:"((?:\\.|[^"\t\r\n])+)"|([^\t\r\n]+?))(?:\t[^\t\r\n]*)?$)re"));
+    const QRegularExpressionMatch m = PATH_RE.match(QStringView(line).sliced(marker.size()));
+    if (!m.hasMatch()) {
+        return false;
+    }
+    const bool quoted = !m.capturedView(1).isEmpty();
+    QString path = quoted ? unescapeGitPath(m.capturedView(1)) : m.captured(2);
+    if (path == QLatin1String("/dev/null")) {
+        outFile.clear();
+        return true;
+    }
+    const QLatin1String ab = isSrc ? QLatin1String("a/") : QLatin1String("b/");
+    if (path.startsWith(ab)) {
+        path.remove(0, ab.size());
+    }
+    outFile = std::move(path);
+    return true;
+}
+
+QString formatGitDiffPath(bool isSrc, const QString &path)
+{
+    if (path.isEmpty()) {
+        return isSrc ? QStringLiteral("--- /dev/null") : QStringLiteral("+++ /dev/null");
+    }
+    const QLatin1String marker = isSrc ? QLatin1String("--- ") : QLatin1String("+++ ");
+    const QByteArray utf8 = path.toUtf8();
+    bool needsQuote = false;
+    for (const char ch : utf8) {
+        const auto b = static_cast<unsigned char>(ch);
+        if (b <= 0x1f || b >= 0x7f || b == '"' || b == '\\') {
+            needsQuote = true;
+            break;
+        }
+    }
+    const QLatin1String ab = isSrc ? QLatin1String("a/") : QLatin1String("b/");
+    if (!needsQuote) {
+        return marker + ab + path;
+    }
+    QByteArray escaped;
+    escaped.reserve(utf8.size() * 2);
+    for (const char ch : utf8) {
+        const auto b = static_cast<unsigned char>(ch);
+        switch (b) {
+        case '\\':
+            escaped += "\\\\";
+            break;
+        case '"':
+            escaped += "\\\"";
+            break;
+        case '\a':
+            escaped += "\\a";
+            break;
+        case '\b':
+            escaped += "\\b";
+            break;
+        case '\f':
+            escaped += "\\f";
+            break;
+        case '\n':
+            escaped += "\\n";
+            break;
+        case '\r':
+            escaped += "\\r";
+            break;
+        case '\t':
+            escaped += "\\t";
+            break;
+        case '\v':
+            escaped += "\\v";
+            break;
+        default:
+            if (b <= 0x1f || b >= 0x7f) {
+                escaped += '\\';
+                escaped += static_cast<char>('0' + ((b >> 6) & 7));
+                escaped += static_cast<char>('0' + ((b >> 3) & 7));
+                escaped += static_cast<char>('0' + (b & 7));
+            } else {
+                escaped += ch;
+            }
+            break;
+        }
+    }
+    return marker + QLatin1Char('"') + ab + QString::fromLatin1(escaped) + QLatin1Char('"');
 }
 
 DiffRange parseRange(const QString &range)
@@ -240,26 +399,38 @@ QString DiffHunk::formatHeader(uint oldStart, uint oldCount, uint newStart, uint
  * Strictly speaking, these should not appear in diffs, but git diff
  * generates them anyway for files with unresolved conflicts.
  */
+static bool isStrongDiffHeader(const QString &line, bool isSrc)
+{
+    const QLatin1String ab = isSrc ? QLatin1String("a/") : QLatin1String("b/");
+    const QStringView rest = QStringView(line).sliced(4);
+    return rest.startsWith(ab) || (rest.startsWith(u'"') && rest.sliced(1).startsWith(ab)) || rest == QLatin1String("/dev/null")
+        || rest.contains(u'\t');
+}
+
 static std::vector<DiffHunk> parseHunks(VcsDiff &diff)
 {
     std::vector<DiffHunk> ret;
     int lineNo = -1;
     QString curSrcFileName, curTgtFileName;
-    QStringListIterator lines(diff.diff().split(u'\n'));
+    const QStringList allLines = diff.diff().split(u'\n');
+    QStringListIterator lines(allLines);
     while (lines.hasNext()) {
         lineNo++;
         auto curln = lines.next();
-        auto m = DIFF_FILENAME_RE->match(curln);
-        if (m.hasMatch()) {
-            const QString matched = !m.capturedView(1).isEmpty() ? m.captured(1) : m.captured(2);
-            const QString file = (matched == QLatin1String("/dev/null")) ? QString() : matched;
-            if (curln.startsWith(u'-'))
-                curSrcFileName = file;
-            else if (curln.startsWith(u'+'))
-                curTgtFileName = file;
-            continue;
+        QString parsedSrc;
+        QString parsedTgt;
+        if (lines.hasNext() && parseDiffFileHeader(curln, true, parsedSrc) && parseDiffFileHeader(lines.peekNext(), false, parsedTgt)) {
+            const QString &nextln = lines.peekNext();
+            const bool nextIsHunk = lineNo + 2 < allLines.size() && allLines.at(lineNo + 2).startsWith(QLatin1String("@@ "));
+            if (nextIsHunk || isStrongDiffHeader(curln, true) || isStrongDiffHeader(nextln, false)) {
+                lineNo++;
+                lines.next();
+                curSrcFileName = std::move(parsedSrc);
+                curTgtFileName = std::move(parsedTgt);
+                continue;
+            }
         }
-        m = HUNK_HEADER_RE->match(curln);
+        auto m = HUNK_HEADER_RE->match(curln);
         if (!m.hasMatch())
             continue;
         const auto oldRange = parseRange(m.captured(1));
@@ -546,8 +717,8 @@ VcsDiff VcsDiff::subDiff(const uint startLine, const uint endLine, DiffDirection
         // Prepend lines identifying the source files
         const QString &src = (dir == Reverse) ? hunk.tgtFile : hunk.srcFile;
         const QString &tgt = (dir == Reverse) ? hunk.srcFile : hunk.tgtFile;
-        lines << (src.isEmpty() ? QStringLiteral("--- /dev/null") : QStringLiteral("--- a/") + src);
-        lines << (tgt.isEmpty() ? QStringLiteral("+++ /dev/null") : QStringLiteral("+++ b/") + tgt);
+        lines << formatGitDiffPath(true, src);
+        lines << formatGitDiffPath(false, tgt);
 
         lines << DiffHunk::formatHeader(subSrcStart, subSrcCount, subTgtStart, subTgtCount, hunk.heading);
         lines += filteredLines;

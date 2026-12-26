@@ -164,3 +164,5 @@ struct DiffRange {
 };
 // Helper, parses "123, 12" into ints
 DiffRange parseRange(const QString &range);
+bool parseDiffFileHeader(const QString &line, bool isSrc, QString &outFile);
+QString formatGitDiffPath(bool isSrc, const QString &path);

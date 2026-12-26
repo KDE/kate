@@ -37,6 +37,14 @@
 
 namespace
 {
+static bool isStrongDiffHeader(const QString &line, bool isSrc)
+{
+    const QLatin1String ab = isSrc ? QLatin1String("a/") : QLatin1String("b/");
+    const QStringView rest = QStringView(line).sliced(4);
+    return rest.startsWith(ab) || (rest.startsWith(u'"') && rest.sliced(1).startsWith(ab)) || rest == QLatin1String("/dev/null")
+        || rest.contains(u'\t');
+}
+
 QString getDiffWidgetWindowTitle(DiffParams p)
 {
     if (!p.tabTitle.isEmpty()) {
@@ -52,22 +60,6 @@ QString getDiffWidgetWindowTitle(DiffParams p)
     }
 
     return i18n("Diff - %1..%2", Utils::fileNameFromPath(p.srcFile), Utils::fileNameFromPath(p.destFile));
-}
-
-bool matchDiffFileHeader(const QString &line, QString &outFile, QSet<QString> &fileExtensions)
-{
-    static const QRegularExpression DIFF_FILENAME_RE(
-        QStringLiteral(R"re(^[-+]{3} (?:"(?:[ab]/)?((?:\\.|[^"\t\r\n])+)"|(?:[ab]/)?([^\t\r\n]+?))(?:\t[^\t\r\n]+)?$)re"));
-    const auto m = DIFF_FILENAME_RE.match(line);
-    if (!m.hasMatch()) {
-        return false;
-    }
-    const QString matched = !m.capturedView(1).isEmpty() ? m.captured(1) : m.captured(2);
-    outFile = (matched == QLatin1String("/dev/null")) ? QString() : matched;
-    if (const QString ext = QFileInfo(outFile).suffix(); !ext.isEmpty()) {
-        fileExtensions.insert(ext);
-    }
-    return true;
 }
 }
 
@@ -902,8 +894,18 @@ void DiffWidget::parseAndShowDiff(const QByteArray &raw)
     int lineB = 0;
     for (int i = 0; i < text.size(); ++i) {
         const QString &line = text.at(i);
-        if (i + 1 < text.size() && matchDiffFileHeader(line, srcFile, fileExtensions)) {
-            matchDiffFileHeader(text.at(i + 1), tgtFile, fileExtensions);
+        QString nextSrc;
+        QString nextTgt;
+        if (i + 1 < text.size() && parseDiffFileHeader(line, true, nextSrc) && parseDiffFileHeader(text.at(i + 1), false, nextTgt)
+            && ((i + 2 < text.size() && text.at(i + 2).startsWith(QLatin1String("@@ "))) || isStrongDiffHeader(line, true)
+                || isStrongDiffHeader(text.at(i + 1), false))) {
+            srcFile = std::move(nextSrc);
+            tgtFile = std::move(nextTgt);
+            for (const QString &f : {srcFile, tgtFile}) {
+                if (const QString ext = QFileInfo(f).suffix(); !ext.isEmpty()) {
+                    fileExtensions.insert(ext);
+                }
+            }
             i++;
 
             m_fileStartLines.emplace_back(lineA, !tgtFile.isEmpty() ? tgtFile : srcFile);
@@ -1096,8 +1098,18 @@ void DiffWidget::parseAndShowDiffUnified(const QByteArray &raw)
 
     for (int i = 0; i < text.size(); ++i) {
         const QString &line = text.at(i);
-        if (i + 1 < text.size() && matchDiffFileHeader(line, srcFile, fileExtensions)) {
-            matchDiffFileHeader(text.at(i + 1), tgtFile, fileExtensions);
+        QString nextSrc;
+        QString nextTgt;
+        if (i + 1 < text.size() && parseDiffFileHeader(line, true, nextSrc) && parseDiffFileHeader(text.at(i + 1), false, nextTgt)
+            && ((i + 2 < text.size() && text.at(i + 2).startsWith(QLatin1String("@@ "))) || isStrongDiffHeader(line, true)
+                || isStrongDiffHeader(text.at(i + 1), false))) {
+            srcFile = std::move(nextSrc);
+            tgtFile = std::move(nextTgt);
+            for (const QString &f : {srcFile, tgtFile}) {
+                if (const QString ext = QFileInfo(f).suffix(); !ext.isEmpty()) {
+                    fileExtensions.insert(ext);
+                }
+            }
             i++;
 
             m_fileStartLines.emplace_back(lineNo, !tgtFile.isEmpty() ? tgtFile : srcFile);

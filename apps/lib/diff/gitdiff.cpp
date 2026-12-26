@@ -218,7 +218,7 @@ bool parseDiffFileHeader(const QString &line, bool isSrc, QString &outFile)
         return false;
     }
     static const QRegularExpression PATH_RE(QStringLiteral(R"re(^(?:"((?:\\.|[^"\t\r\n])+)"|([^\t\r\n]+?))(?:\t[^\t\r\n]*)?$)re"));
-    const QRegularExpressionMatch m = PATH_RE.match(QStringView(line).sliced(marker.size()));
+    const QRegularExpressionMatch m = PATH_RE.matchView(QStringView(line).sliced(marker.size()));
     if (!m.hasMatch()) {
         return false;
     }

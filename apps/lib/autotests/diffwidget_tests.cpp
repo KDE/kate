@@ -201,11 +201,14 @@ void DiffWidgetTests::test_quotedDiffParsing()
         "+++ /dev/null\n"
         "@@ -1,1 +0,0 @@\n"
         "-bye\n";
-    dw.openDiff(edgeDiff);
-    const auto edgeLines = dw.fileNameLines();
+    DiffWidget edgeDw(params);
+    edgeDw.show();
+    edgeDw.m_style = SideBySide;
+    edgeDw.openDiff(edgeDiff);
+    const auto edgeLines = edgeDw.fileNameLines();
     QCOMPARE(edgeLines.size(), 2);
-    QVERIFY(dw.m_right->document()->findBlockByNumber(edgeLines[0]).text().contains(QStringLiteral("\u00e9.cpp")));
-    QVERIFY(dw.m_left->document()->findBlockByNumber(edgeLines[1]).text().contains(QStringLiteral("old.cpp")));
+    QVERIFY(edgeDw.m_right->document()->findBlockByNumber(edgeLines[0]).text().contains(QStringLiteral("\u00e9.cpp")));
+    QVERIFY(edgeDw.m_left->document()->findBlockByNumber(edgeLines[1]).text().contains(QStringLiteral("old.cpp")));
 
     VcsDiff vcsDiff;
     vcsDiff.setDiff(QStringLiteral("diff --git a/\"foo \\\"bar\\\".cpp\" b/\"foo \\\"bar\\\".cpp\"\n"

@@ -476,7 +476,9 @@ static std::vector<DiffHunk> parseHunks(VcsDiff &diff)
     // we will always get an empty string at the end, which we now remove
     if (diff.diff().endsWith(u'\n')) {
         if (ret.size() > 0 && ret.back().lines.size() > 0) {
-            ret.back().lines.pop_back();
+            if (ret.back().lines.back().isEmpty()) {
+                ret.back().lines.pop_back();
+            }
         } else {
             qWarning("Failed to parse a diff, produced no hunks");
         }

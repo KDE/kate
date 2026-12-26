@@ -630,32 +630,31 @@ bool KateApp::startupKate()
 
 bool KateApp::openDiff(const QUrl &url, bool isTempFile)
 {
-    if (!isKate()) {
-        return false;
-    }
-    const QString localPath = url.toLocalFile();
-    const QFileInfo fi(localPath);
-    const bool hasTempFile = isTempFile && !url.isEmpty() && url.isLocalFile() && fi.exists() && !fi.isDir();
-    KateMainWindow *mainWindow = activeKateMainWindow();
-    if (!mainWindow || url.isEmpty() || !url.isLocalFile()) {
-        if (hasTempFile) {
-            QFile::remove(localPath);
-        }
+    if (!isKate() || url.isEmpty() || !url.isLocalFile()) {
         return false;
     }
 
+    const QString localPath = url.toLocalFile();
+    const QFileInfo fi(localPath);
+    const bool hasTempFile = isTempFile && fi.exists() && !fi.isDir();
+
     if (fi.isDir()) {
-        KMessageBox::error(mainWindow, i18n("Cannot open directory '%1' as a diff.", localPath));
+        KMessageBox::error(activeKateMainWindow(), i18n("Cannot open directory '%1' as a diff.", localPath));
         return false;
     }
 
     QFile file(localPath);
     if (!file.open(QIODevice::ReadOnly)) {
-        KMessageBox::error(mainWindow, i18n("The diff file '%1' could not be opened: %2", localPath, file.errorString()));
+        KMessageBox::error(activeKateMainWindow(), i18n("The diff file '%1' could not be opened: %2", localPath, file.errorString()));
         if (hasTempFile) {
             QFile::remove(localPath);
         }
         return false;
+    }
+
+    KateMainWindow *mainWindow = activeKateMainWindow();
+    if (!mainWindow) {
+        mainWindow = newMainWindow();
     }
 
     DiffParams params;

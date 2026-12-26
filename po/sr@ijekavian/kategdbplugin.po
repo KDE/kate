@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kategdbplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-22 00:53+0000\n"
-"PO-Revision-Date: 2026-11-16 09:41+0100\n"
+"PO-Revision-Date: 2026-12-25 12:00+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -503,7 +503,7 @@ msgstr "Исправљач"
 #, kde-format
 msgctxt "%1 refers to filepath"
 msgid "Failed to parse .vscode/launch.json at %1. "
-msgstr "Не могу да рашчланим .vscodelaunch.json/ у %1. "
+msgstr "Не могу да рашчланим .vscode/launch.json у %1. "
 
 #: launch_json_reader.cpp:52
 #, kde-format

@@ -586,6 +586,10 @@ bool KateApp::startupKate()
 
     for (const QString &arg : std::as_const(args)) {
         UrlInfo info(arg);
+        if (diffSet) {
+            openDiff(info.url, tempfileSet);
+            continue;
+        }
         // this file is no local dir, open it, else warn
         if (!info.url.isLocalFile() || KNetworkMounts::self()->isOptionEnabledForPath(info.url.toLocalFile(), KNetworkMounts::LowSideEffectsOptimizations)
             || !QFileInfo(info.url.toLocalFile()).isDir()) {
@@ -599,10 +603,6 @@ bool KateApp::startupKate()
                     info.cursor = firstLineNumberArgument;
                     firstLineNumberArgument = KTextEditor::Cursor::invalid();
                 }
-            }
-            if (diffSet) {
-                openDiff(info.url, tempfileSet);
-                continue;
             }
             doc = openDocUrl(info.url, codec_name, tempfileSet, /*activateView=*/false, info.cursor);
         } else if (isKate() && !KateApp::self()->pluginManager()->plugin(QStringLiteral("kateprojectplugin"))) {

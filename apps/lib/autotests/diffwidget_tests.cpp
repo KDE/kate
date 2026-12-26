@@ -184,7 +184,7 @@ void DiffWidgetTests::test_quotedDiffParsing()
     QVERIFY(!dw.m_right->document()->isEmpty());
 
     const auto fileNameLines = dw.fileNameLines();
-    QCOMPARE(fileNameLines.size(), 1);
+    QCOMPARE(fileNameLines.size(), std::size_t(1));
     QCOMPARE(fileNameLines[0], 0);
     QCOMPARE(dw.m_left->document()->findBlockByNumber(0).text(), QStringLiteral("foo bar.cpp"));
     QCOMPARE(dw.m_right->document()->findBlockByNumber(0).text(), QStringLiteral("foo bar.cpp"));
@@ -202,7 +202,7 @@ void DiffWidgetTests::test_quotedDiffParsing()
     edgeDw.m_style = SideBySide;
     edgeDw.openDiff(edgeDiff);
     const auto edgeLines = edgeDw.fileNameLines();
-    QCOMPARE(edgeLines.size(), 1);
+    QCOMPARE(edgeLines.size(), std::size_t(1));
     QVERIFY(edgeDw.m_right->document()->findBlockByNumber(edgeLines[0]).text().contains(QStringLiteral("\u00e9.cpp")));
 
     const QByteArray tsDiff =
@@ -215,7 +215,7 @@ void DiffWidgetTests::test_quotedDiffParsing()
     tsDw.m_style = SideBySide;
     tsDw.openDiff(tsDiff);
     const auto tsLines = tsDw.fileNameLines();
-    QCOMPARE(tsLines.size(), 1);
+    QCOMPARE(tsLines.size(), std::size_t(1));
     QVERIFY(tsDw.m_left->document()->findBlockByNumber(tsLines[0]).text().contains(QStringLiteral("old.cpp")));
 
     VcsDiff vcsDiff;

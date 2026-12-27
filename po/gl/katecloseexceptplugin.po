@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katecloseexceptplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:08+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2019-02-14 18:54+0100\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.io>\n"
 "Language-Team: Galician <kde-i18n-doc@kde.org>\n"
@@ -18,41 +18,31 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "Marce Villarino, Adrián Chaves"
-
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "mvillarino@users.sourceforge.net, adrian@chaves.gal"
-
-#: close_confirm_dialog.cpp:67
+#: close_confirm_dialog.cpp:68
 #, kde-format
 msgctxt "@title:window"
 msgid "Close files confirmation"
 msgstr "Confirmación do peche de ficheiros"
 
-#: close_confirm_dialog.cpp:73
+#: close_confirm_dialog.cpp:74
 #, kde-format
 msgctxt "@label:listbox"
 msgid "You are about to close the following documents:"
 msgstr "Está a piques de pechar os seguintes documentos:"
 
-#: close_confirm_dialog.cpp:76
+#: close_confirm_dialog.cpp:77
 #, kde-format
 msgctxt "@title:column"
 msgid "Document"
 msgstr "Documento"
 
-#: close_confirm_dialog.cpp:76
+#: close_confirm_dialog.cpp:77
 #, kde-format
 msgctxt "@title:column"
 msgid "Location"
 msgstr "Lugar"
 
-#: close_confirm_dialog.cpp:88
+#: close_confirm_dialog.cpp:89
 #, kde-format
 msgctxt "option:check"
 msgid "Do not ask again"
@@ -77,56 +67,64 @@ msgstr ""
 msgid "CheckBox"
 msgstr ""
 
-#: close_except_plugin.cpp:74
+#: close_except_plugin.cpp:78
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Confirmation"
 msgstr "Amosar un diálogo de confirmación"
 
-#: close_except_plugin.cpp:75
+#: close_except_plugin.cpp:79
 #, kde-format
 msgctxt "@action:inmenu close docs except the following..."
 msgid "Close Except"
 msgstr "Pechar agás"
 
-#: close_except_plugin.cpp:76
+#: close_except_plugin.cpp:80
 #, kde-format
 msgctxt "@action:inmenu close docs like the following..."
 msgid "Close Like"
 msgstr "Pechar como"
 
-#: close_except_plugin.cpp:79
+#: close_except_plugin.cpp:83
 #, kde-format
 msgid "Close Except/Like Plugin"
 msgstr "Complemento de pechar agás/como"
 
-#: close_except_plugin.cpp:248 close_except_plugin.cpp:256
+#: close_except_plugin.cpp:252 close_except_plugin.cpp:260
 #, kde-format
 msgctxt "@title:window"
 msgid "Error"
 msgstr "Erro"
 
-#: close_except_plugin.cpp:248 close_except_plugin.cpp:256
+#: close_except_plugin.cpp:252 close_except_plugin.cpp:260
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "No files to close ..."
 msgstr "Non hai ficheiros para pechar…"
 
-#: close_except_plugin.cpp:261
+#: close_except_plugin.cpp:265
 #, kde-format
 msgctxt "@title:window"
 msgid "Done"
 msgstr "Feito"
 
-#: close_except_plugin.cpp:261
+#: close_except_plugin.cpp:265
 #, kde-format
 msgid "%1 file closed"
 msgid_plural "%1 files closed"
 msgstr[0] "Pechouse %1 ficheiro."
 msgstr[1] "Pecáronse %1 ficheiros."
 
-#: close_except_plugin.cpp:274
+#: close_except_plugin.cpp:278
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>%1</title><nl/>%2"
 msgstr "<title>%1</title><nl/>%2"
+
+#~ msgctxt "NAME OF TRANSLATORS"
+#~ msgid "Your names"
+#~ msgstr "Marce Villarino, Adrián Chaves"
+
+#~ msgctxt "EMAIL OF TRANSLATORS"
+#~ msgid "Your emails"
+#~ msgstr "mvillarino@users.sourceforge.net, adrian@chaves.gal"

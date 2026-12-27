@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:14+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-01-04 15:30+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -34,41 +34,41 @@ msgid "Your emails"
 msgstr ""
 "rajan_agnel@yahoo.co.in,shafi6_loyola@yahoo.co.in,sweetsaran_r@yahoo.com"
 
-#: kate/main.cpp:120
+#: kate/main.cpp:119
 #, kde-format
 msgid "Kate"
 msgstr "கேட்"
 
-#: kate/main.cpp:122
+#: kate/main.cpp:121
 #, kde-format
 msgid "Kate - Advanced Text Editor"
 msgstr "கேட் - மேம்பட்ட உரைத்திருத்தி"
 
-#: kate/main.cpp:124 kwrite/main.cpp:51
+#: kate/main.cpp:123 kwrite/main.cpp:51
 #, kde-format
 msgid "(c) 2000-2024 The Kate Authors"
 msgstr "(c) 2000-2024 கேட் நிரலாளர்கள்"
 
-#: kate/main.cpp:170 lib/autotests/kate_view_mgmt_test2.cpp:300
-#: lib/autotests/kate_view_mgmt_test2.cpp:602
-#: lib/autotests/kate_view_mgmt_test2.cpp:638
+#: kate/main.cpp:169 lib/autotests/kate_view_mgmt_test2.cpp:298
+#: lib/autotests/kate_view_mgmt_test2.cpp:600
+#: lib/autotests/kate_view_mgmt_test2.cpp:636
 #, kde-format
 msgid "Start Kate with a given session."
 msgstr "குறிப்பிட்ட அமர்வுடன் கேட்டை துவக்கு."
 
-#: kate/main.cpp:171 lib/autotests/kate_view_mgmt_test2.cpp:301
-#: lib/autotests/kate_view_mgmt_test2.cpp:603
-#: lib/autotests/kate_view_mgmt_test2.cpp:639
+#: kate/main.cpp:170 lib/autotests/kate_view_mgmt_test2.cpp:299
+#: lib/autotests/kate_view_mgmt_test2.cpp:601
+#: lib/autotests/kate_view_mgmt_test2.cpp:637
 #, kde-format
 msgid "session"
 msgstr "அமர்வு"
 
-#: kate/main.cpp:176
+#: kate/main.cpp:175
 #, kde-format
 msgid "Start Kate with a new anonymous session, implies '-n'."
 msgstr "பெயரில்லா புதிய அமர்வுடன் கேட்டை துவக்கும். '-n' என்பதும் இதனுள் அடங்கும்."
 
-#: kate/main.cpp:181
+#: kate/main.cpp:180
 #, kde-format
 msgid ""
 "Force start of a new kate instance (is ignored if start is used and another "
@@ -79,7 +79,7 @@ msgstr ""
 "இன்னொரு சாளரத்தில் திறக்கப்பட்டிருந்தால் அந்த சாளரமே முன்னுக்கு கொண்டுவரப்படும்), எந்த "
 "தருமதிப்புகளோ முகவரிகளோ தரப்படாதபோதும்."
 
-#: kate/main.cpp:187
+#: kate/main.cpp:186
 #, kde-format
 msgid ""
 "If using an already running kate instance, block until it exits, if URLs "
@@ -88,7 +88,7 @@ msgstr ""
 "ஏற்கனவே ஓடிக்கொண்டிருக்கும் கேட் சாளரத்தில் முகவரிகளை திறக்கும் பட்சத்தில், அச்சாளரம் "
 "மூடப்படும் வரை வெளியேறாதே."
 
-#: kate/main.cpp:193
+#: kate/main.cpp:192
 #, kde-format
 msgid ""
 "Only try to reuse kate instance with this pid (is ignored if start is used "
@@ -98,64 +98,64 @@ msgstr ""
 "பயன்படுத்தப்பட்டு அந்த அமர்வு ஏற்கனவே இன்னொரு சாளரத்தில் திறக்கப்பட்டிருந்தால் இத்தேர்வு "
 "பொருட்படுத்தப்படாது)."
 
-#: kate/main.cpp:194
+#: kate/main.cpp:193
 #, kde-format
 msgid "pid"
 msgstr "பணியெண்"
 
-#: kate/main.cpp:199 kwrite/main.cpp:102
+#: kate/main.cpp:198 kwrite/main.cpp:102
 #, kde-format
 msgid "Set encoding for the file to open."
 msgstr "திறக்க வேண்டிய கோப்பின் குறியாக்கத்தை அமைக்கும்."
 
-#: kate/main.cpp:200 kwrite/main.cpp:103
+#: kate/main.cpp:199 kwrite/main.cpp:103
 #, kde-format
 msgid "encoding"
 msgstr "குறியாக்கம்"
 
-#: kate/main.cpp:204 kwrite/main.cpp:107
+#: kate/main.cpp:203 kwrite/main.cpp:107
 #, kde-format
 msgid "Navigate to this line."
 msgstr "இந்த வரிக்கு செல்"
 
-#: kate/main.cpp:204 kwrite/main.cpp:107
+#: kate/main.cpp:203 kwrite/main.cpp:107
 #, kde-format
 msgid "line"
 msgstr "வரி"
 
-#: kate/main.cpp:208 kwrite/main.cpp:111
+#: kate/main.cpp:207 kwrite/main.cpp:111
 #, kde-format
 msgid "Navigate to this column."
 msgstr "இந்த நெடுவரிசைக்கு செல்"
 
-#: kate/main.cpp:208 kwrite/main.cpp:111
+#: kate/main.cpp:207 kwrite/main.cpp:111
 #, kde-format
 msgid "column"
 msgstr "நெடுவரிசை"
 
-#: kate/main.cpp:212 kwrite/main.cpp:115
+#: kate/main.cpp:211 kwrite/main.cpp:115
 #, kde-format
 msgid "Read the contents of stdin."
 msgstr "stdin-இன் உள்ளடக்கத்தை படிக்கும்"
 
-#: kate/main.cpp:217 kwrite/main.cpp:119
+#: kate/main.cpp:216 kwrite/main.cpp:119
 #, kde-format
 msgid "The files/URLs opened by the application will be deleted after use"
 msgstr "செயலியால் திறக்கப்படும் கோப்புகள்/முகவரிகள், பயன்படுத்தப்படும்பின் நீக்கப்படும்"
 
-#: kate/main.cpp:221 kwrite/main.cpp:123
+#: kate/main.cpp:220 kwrite/main.cpp:123
 #, kde-format
 msgid ""
 "Starts the application in self-test mode for some basic functions checks and "
 "quits afterwards"
 msgstr ""
 
-#: kate/main.cpp:225 kwrite/main.cpp:127
+#: kate/main.cpp:224 kwrite/main.cpp:127
 #, kde-format
 msgid "Documents to open."
 msgstr "திறக்க வேண்டிய ஆவணங்கள்"
 
-#: kate/main.cpp:225 kwrite/main.cpp:127
+#: kate/main.cpp:224 kwrite/main.cpp:127
 #, kde-format
 msgid "[urls...]"
 msgstr "[முகவரிகள்...]"
@@ -170,13 +170,13 @@ msgstr "கேரைட்"
 msgid "KWrite - Text Editor"
 msgstr "கேரைட் -  உரைதொகுப்பாளர் உறுப்பு"
 
-#: lib/autotests/basic_ui_tests.cpp:111 lib/katemainwindow.cpp:1401
+#: lib/autotests/basic_ui_tests.cpp:110 lib/katemainwindow.cpp:1394
 #, kde-format
 msgid " [read only]"
 msgstr " [படித்தல் மட்டும்]"
 
 #: lib/commitfilesview.cpp:475 lib/diagnostics/diagnosticview.cpp:553
-#: lib/filehistorywidget.cpp:645 lib/kateconfigdialog.cpp:525
+#: lib/filehistorywidget.cpp:644 lib/kateconfigdialog.cpp:520
 #: lib/kateconfigplugindialogpage.cpp:109
 #, kde-format
 msgid "Filter…"
@@ -188,14 +188,14 @@ msgstr "வடிகட்டு…"
 msgid "Open File"
 msgstr "கோப்பை திறத்தல்"
 
-#: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:465
-#: lib/kateviewspace.cpp:1363
+#: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:458
+#: lib/kateviewspace.cpp:1361
 #, kde-format
 msgid "Copy Location"
 msgstr "இருப்பிடத்தை நகலெடு"
 
 #: lib/commitfilesview.cpp:529 lib/commitfilesview.cpp:646
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:907
 #, kde-format
 msgid "Git"
 msgstr "கிட்"
@@ -210,7 +210,7 @@ msgstr "பெயர் மாற்றம்: %1 ⇒ %2"
 msgid "Invalid hash"
 msgstr "செல்லுபடியாகாத சரிகாண்தொகை"
 
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:907
 #, kde-format
 msgid "%1 doesn't exist in a git repo."
 msgstr "%1 ஓர் கிட் கிடங்கில் இல்லை."
@@ -264,7 +264,7 @@ msgid "&View"
 msgstr "&பார்வை"
 
 #. i18n: ectx: Menu (view-split)
-#: lib/data/kateui.rc:77 lib/kateviewspace.cpp:155
+#: lib/data/kateui.rc:77 lib/kateviewspace.cpp:153
 #, kde-format
 msgid "Split View"
 msgstr "பிரிந்த காட்சிமுறை"
@@ -313,7 +313,7 @@ msgstr "ஹாம்பர்கர் பட்டி கருவிப்ப�
 msgid "&Status Bar Items"
 msgstr "&நிலைப்பட்டை உருப்படிகள்"
 
-#: lib/diagnostics/diagnostic_suppression.h:38
+#: lib/diagnostics/diagnostic_suppression.h:37
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -368,7 +368,7 @@ msgstr "பிழைநீக்க விவர வடிகட்டியை 
 msgid "Show Hover Info"
 msgstr "சுட்டியை மேல்வைக்கும்போது விவரங்களைக் காட்டு"
 
-#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:408
+#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:403
 #, kde-format
 msgid "Diagnostics"
 msgstr "பிழைநீக்க விவரங்கள்"
@@ -389,13 +389,13 @@ msgctxt "@info:tooltip"
 msgid "Clear diagnostics"
 msgstr "பிழைநீக்க விவரங்களை காலியாக்கு"
 
-#: lib/diagnostics/diagnosticview.cpp:1238 lib/kateconfigdialog.cpp:181
+#: lib/diagnostics/diagnosticview.cpp:1238 lib/kateconfigdialog.cpp:176
 #, kde-format
 msgid "Error"
 msgstr "பிழை"
 
-#: lib/diagnostics/diagnosticview.cpp:1242 lib/kateconfigdialog.cpp:181
-#: lib/kateconfigdialog.cpp:958
+#: lib/diagnostics/diagnosticview.cpp:1242 lib/kateconfigdialog.cpp:176
+#: lib/kateconfigdialog.cpp:953
 #, kde-format
 msgid "Warning"
 msgstr "எச்சரிக்கை"
@@ -467,17 +467,17 @@ msgstr "&ஓரப்பட்டைகளை காட்டு"
 msgid "Change Style"
 msgstr "தோற்றமுறையை மாற்று"
 
-#: lib/diff/diffeditor.cpp:206 lib/kateconfigdialog.cpp:388
+#: lib/diff/diffeditor.cpp:206 lib/kateconfigdialog.cpp:383
 #, kde-format
 msgid "Side By Side"
 msgstr "பக்கத்துப்பக்கத்தில்"
 
-#: lib/diff/diffeditor.cpp:209 lib/kateconfigdialog.cpp:389
+#: lib/diff/diffeditor.cpp:209 lib/kateconfigdialog.cpp:384
 #, kde-format
 msgid "Unified"
 msgstr "ஒருங்கே"
 
-#: lib/diff/diffeditor.cpp:212 lib/kateconfigdialog.cpp:390
+#: lib/diff/diffeditor.cpp:212 lib/kateconfigdialog.cpp:385
 #, kde-format
 msgid "Raw"
 msgstr "வடிவூட்டாமல்"
@@ -523,19 +523,19 @@ msgstr[1] "வரிகளை ஏற்றரங்கிலிருந்த�
 msgid "Unstage Hunk"
 msgstr "பகுதியை ஏற்றரங்கிலிருந்து நீக்கு"
 
-#: lib/diff/diffwidget.cpp:53
+#: lib/diff/diffwidget.cpp:47
 #, fuzzy, kde-format
 #| msgid "Diff %1"
 msgid "Diff - %1"
 msgstr "%1-இல் வித்தியாசங்காண்"
 
-#: lib/diff/diffwidget.cpp:56
+#: lib/diff/diffwidget.cpp:50
 #, fuzzy, kde-format
 #| msgid "Diff %1..%2"
 msgid "Diff - %1..%2"
 msgstr "%1..%2 இடையே வித்தியாசங்காண்"
 
-#: lib/diff/diffwidget.cpp:62
+#: lib/diff/diffwidget.cpp:56
 #, kde-format
 msgid ""
 "<b>git</b> not found. Git is needed to diff the documents. If git is already "
@@ -546,76 +546,76 @@ msgstr ""
 "தேவை. கிட் ஏற்கனவே நிறுவப்பட்டிருந்தால், அதற்கான பாதை உங்கள் PATH சூழ்மாறியில் உள்ளதா என "
 "சரிபாருங்கள். விவரங்களுக்கு https://git-scm.com/downloads என்பதைப் பாருங்கள்."
 
-#: lib/diff/diffwidget.cpp:65 lib/diff/diffwidget.cpp:1307
-#: lib/kateconfigdialog.cpp:382
+#: lib/diff/diffwidget.cpp:59 lib/diff/diffwidget.cpp:1301
+#: lib/kateconfigdialog.cpp:377
 #, kde-format
 msgid "Diff"
 msgstr "வித்தியாசம்"
 
-#: lib/diff/diffwidget.cpp:132
+#: lib/diff/diffwidget.cpp:126
 #, kde-format
 msgid "Diff %1 .. %2"
 msgstr "%1 .. %2 இடையே வித்தியாசங்காண்"
 
-#: lib/diff/diffwidget.cpp:162
+#: lib/diff/diffwidget.cpp:156
 #, kde-format
 msgid "Show/Hide Commit Info"
 msgstr "பதிவின் விவரங்களை காட்டு/மறை"
 
-#: lib/diff/diffwidget.cpp:167
+#: lib/diff/diffwidget.cpp:161
 #, kde-format
 msgid "Jump to Next File"
 msgstr "அடுத்த கோப்புக்கு தாவு"
 
-#: lib/diff/diffwidget.cpp:171
+#: lib/diff/diffwidget.cpp:165
 #, kde-format
 msgid "Jump to Previous File"
 msgstr "முந்தைய கோப்புக்கு தாவு"
 
-#: lib/diff/diffwidget.cpp:175
+#: lib/diff/diffwidget.cpp:169
 #, kde-format
 msgid "Jump to Next Hunk"
 msgstr "அடுத்த பாளத்திற்கு தாவு"
 
-#: lib/diff/diffwidget.cpp:179
+#: lib/diff/diffwidget.cpp:173
 #, kde-format
 msgid "Jump to Previous Hunk"
 msgstr "முந்தைய பாளத்திற்கு தாவு"
 
-#: lib/diff/diffwidget.cpp:183
+#: lib/diff/diffwidget.cpp:177
 #, kde-format
 msgctxt "Tooltip for a button, clicking the button reloads the diff"
 msgid "Reload Diff"
 msgstr "மாற்றக்காட்சியை மீளேற்று"
 
-#: lib/diff/diffwidget.cpp:187
+#: lib/diff/diffwidget.cpp:181
 #, kde-format
 msgctxt "Tooltip for a button"
 msgid "Show diff with full context, not just the changed lines"
 msgstr "மாற்றப்பட்ட வரிகளை சுற்றியுள்ளவற்றையும் காட்டும்"
 
-#: lib/diff/diffwidget.cpp:913 lib/diff/diffwidget.cpp:1119
+#: lib/diff/diffwidget.cpp:907 lib/diff/diffwidget.cpp:1113
 #, kde-format
 msgid "New file %1"
 msgstr "புதிய கோப்பு %1"
 
-#: lib/diff/diffwidget.cpp:915 lib/diff/diffwidget.cpp:1121
+#: lib/diff/diffwidget.cpp:909 lib/diff/diffwidget.cpp:1115
 #, kde-format
 msgid "Deleted file %1"
 msgstr "நீக்கப்பட்ட கோப்பு %1"
 
-#: lib/diff/diffwidget.cpp:1290 lib/diff/diffwidget.cpp:1291
+#: lib/diff/diffwidget.cpp:1284 lib/diff/diffwidget.cpp:1285
 #, kde-format
 msgid "No differences found"
 msgstr "வித்தியாசங்கள் இல்லை"
 
-#: lib/filehistorywidget.cpp:318
+#: lib/filehistorywidget.cpp:317
 #, kde-format
 msgctxt "error message"
 msgid "Invalid date: %1"
 msgstr "செல்லுபடியாகாத தேதி: %1"
 
-#: lib/filehistorywidget.cpp:653
+#: lib/filehistorywidget.cpp:652
 #, kde-format
 msgctxt "Help text"
 msgid ""
@@ -645,29 +645,29 @@ msgstr ""
 "அனைத்தையும் கொண்ட பதிவுகள் காட்டப்படும்.</li></ul>வடிகட்டுவதைத் தூண்ட, <b>Enter</b> "
 "விசையை அழுத்தவும்."
 
-#: lib/filehistorywidget.cpp:727
+#: lib/filehistorywidget.cpp:726
 #, kde-format
 msgid "Failed to get file history: %1"
 msgstr "கோப்பின் வரலாற்றைக் கண்டறிய முடியவில்லை: %1"
 
-#: lib/filehistorywidget.cpp:770
+#: lib/filehistorywidget.cpp:769
 #, kde-format
 msgid "Failed to get file history: git executable not found in PATH"
 msgstr "கோப்பின் வரலாற்றைக் கண்டறிய முடியவில்லை: PATH-இல் git நிரல் இல்லை"
 
-#: lib/filehistorywidget.cpp:783
+#: lib/filehistorywidget.cpp:782
 #, kde-format
 msgctxt "@menu:action"
 msgid "Copy Commit Hash"
 msgstr "பதிவின் சரிகாண்தொகையை காட்டு"
 
-#: lib/filehistorywidget.cpp:791
+#: lib/filehistorywidget.cpp:790
 #, kde-format
 msgctxt "@menu:action"
 msgid "Show Full Commit"
 msgstr "முழு பதிவை காட்டு"
 
-#: lib/filehistorywidget.cpp:927
+#: lib/filehistorywidget.cpp:926
 #, fuzzy, kde-format
 #| msgctxt "@title:tab"
 #| msgid "File History - %1"
@@ -713,7 +713,7 @@ msgstr ""
 msgid "JSON data is invalid: %1"
 msgstr ""
 
-#: lib/kateapp.cpp:148
+#: lib/kateapp.cpp:143
 msgid ""
 "Running this editor with sudo can cause bugs and expose you to security "
 "vulnerabilities. Instead use this editor normally and you will be prompted "
@@ -723,7 +723,7 @@ msgstr ""
 "காரணிக்கலாம். பதிலாக, இத்திருத்தியை சாதாரணமாகவே இயக்குங்கள். ஆவணங்களை சேமிக்க ரூட் "
 "உரிமை தேவைப்பட்டால், அப்போது மட்டும் அதற்கான கோரிக்கை எழுப்பப்படும்."
 
-#: lib/kateapp.cpp:155
+#: lib/kateapp.cpp:150
 msgid ""
 "Running this editor with kdesu can cause bugs and expose you to security "
 "vulnerabilities. Instead use this editor normally and you will be prompted "
@@ -733,355 +733,355 @@ msgstr ""
 "காரணிக்கலாம். பதிலாக, இத்திருத்தியை சாதாரணமாகவே இயக்குங்கள். ஆவணங்களை சேமிக்க ரூட் "
 "உரிமை தேவைப்பட்டால், அப்போது மட்டும் அதற்கான கோரிக்கை எழுப்பப்படும்."
 
-#: lib/kateapp.cpp:393
+#: lib/kateapp.cpp:388
 #, kde-format
 msgid "Christoph Cullmann"
 msgstr "கிரிஸ்டோப் கல்மன்"
 
-#: lib/kateapp.cpp:393
+#: lib/kateapp.cpp:388
 #, kde-format
 msgid "Maintainer"
 msgstr "பராமரிப்பாளர்"
 
-#: lib/kateapp.cpp:394
+#: lib/kateapp.cpp:389
 #, kde-format
 msgid "Dominik Haumann"
 msgstr "டொமினிக் ஹவுமேன்"
 
-#: lib/kateapp.cpp:394 lib/kateapp.cpp:397 lib/kateapp.cpp:398
-#: lib/kateapp.cpp:399 lib/kateapp.cpp:400 lib/kateapp.cpp:406
+#: lib/kateapp.cpp:389 lib/kateapp.cpp:392 lib/kateapp.cpp:393
+#: lib/kateapp.cpp:394 lib/kateapp.cpp:395 lib/kateapp.cpp:401
 #, kde-format
 msgid "Core Developer"
 msgstr "முக்கிய நிரலாளர்"
 
-#: lib/kateapp.cpp:395
+#: lib/kateapp.cpp:390
 #, kde-format
 msgid "Sven Brauch"
 msgstr "சுவென் புராவுச்"
 
-#: lib/kateapp.cpp:395 lib/kateapp.cpp:396 lib/kateapp.cpp:401
+#: lib/kateapp.cpp:390 lib/kateapp.cpp:391 lib/kateapp.cpp:396
 #, kde-format
 msgid "Developer"
 msgstr "நிரலாளர்"
 
-#: lib/kateapp.cpp:396
+#: lib/kateapp.cpp:391
 #, kde-format
 msgid "Kåre Särs"
 msgstr "காரே ஸார்சு"
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:392
 #, kde-format
 msgid "Waqar Ahmed"
 msgstr "வக்கார் அஹ்மது"
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:393
 #, kde-format
 msgid "Anders Lund"
 msgstr "ஆன்டர்ஸ் லன்ட்"
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:394
 #, kde-format
 msgid "Joseph Wenninger"
 msgstr "ஜோசப் வென்னிங்னர்"
 
-#: lib/kateapp.cpp:400
+#: lib/kateapp.cpp:395
 #, kde-format
 msgid "Hamish Rodda"
 msgstr "ஹமீஷ் ரொட்டா"
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:396
 #, kde-format
 msgid "Alexander Neundorf"
 msgstr "அலெக்ஸாண்டர் நியுன்டார்ப்"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:397
 #, kde-format
 msgid "Waldo Bastian"
 msgstr "வாலடோ பாஸ்டியான்"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:397
 #, kde-format
 msgid "The cool buffersystem"
 msgstr ""
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:398
 #, kde-format
 msgid "Charles Samuels"
 msgstr "சார்லஸ் சாமுவல்ஸ்"
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:398
 #, kde-format
 msgid "The Editing Commands"
 msgstr "திருத்தியின் கட்டளைகள்"
 
-#: lib/kateapp.cpp:404
+#: lib/kateapp.cpp:399
 #, kde-format
 msgid "Matt Newell"
 msgstr "மாட் நேவெல்"
 
-#: lib/kateapp.cpp:404
+#: lib/kateapp.cpp:399
 #, kde-format
 msgid "Testing, ..."
 msgstr "சோதித்தல், ..."
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:400
 #, kde-format
 msgid "Michael Bartl"
 msgstr "மைக்கேல் பார்டுல்"
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:400
 #, kde-format
 msgid "Former Core Developer"
 msgstr "முன்னால் முக்கிய நிரலாளர்"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "Michael McCallum"
 msgstr "மைக்கேல் மெக்கல்லம்"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "Jochen Wilhemly"
 msgstr "ஜோசென் வில்ஹெம்லி"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "KWrite Author"
 msgstr "கேரைட்டை இயற்றியவர்"
 
-#: lib/kateapp.cpp:408
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "Michael Koch"
 msgstr "மைக்கேல் கொச்"
 
-#: lib/kateapp.cpp:408
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "KWrite port to KParts"
 msgstr ""
 
-#: lib/kateapp.cpp:409
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Christian Gebauer"
 msgstr "கிரிஸ்டியன் கெபாயுர்"
 
-#: lib/kateapp.cpp:410
+#: lib/kateapp.cpp:405
 #, kde-format
 msgid "Simon Hausmann"
 msgstr "சைமன் ஹவுஸ்மான்"
 
-#: lib/kateapp.cpp:411
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "Glen Parker"
 msgstr "கலென் பார்க்கர்"
 
-#: lib/kateapp.cpp:411
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "KWrite Undo History, Kspell integration"
 msgstr "கேரைட் செயல்நீக்க வரலாறு, Kspell ஒருங்கிணைப்பு"
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "Scott Manson"
 msgstr "ஸ்காட் மேன்ஸன்"
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "KWrite XML Syntax highlighting support"
 msgstr "KWrite இல் XML தொடர்களை முன்னிலைப்படுத்தி காட்டுவதற்கான ஆதரவு"
 
-#: lib/kateapp.cpp:413
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "John Firebaugh"
 msgstr "ஜான் ஃபயர்பாக்"
 
-#: lib/kateapp.cpp:413
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "Patches and more"
 msgstr ""
 
-#: lib/kateapp.cpp:414
+#: lib/kateapp.cpp:409
 #, kde-format
 msgid "Pablo Martín"
 msgstr "பாபுலோ மார்டின்"
 
-#: lib/kateapp.cpp:415
+#: lib/kateapp.cpp:410
 #, kde-format
 msgid "Python Plugin Developer"
 msgstr "பைத்தன் செருகுநிரலின் நிரலாளர்"
 
-#: lib/kateapp.cpp:418
+#: lib/kateapp.cpp:413
 #, kde-format
 msgid "Gerald Senarclens de Grancy"
 msgstr ""
 
-#: lib/kateapp.cpp:418
+#: lib/kateapp.cpp:413
 #, kde-format
 msgid "QA and Scripting"
 msgstr "சோதனையும் சிறுநிரலாக்கமும்"
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:416
 #, kde-format
 msgid "Tyson Tan"
 msgstr "டைசன் டான்"
 
-#: lib/kateapp.cpp:422
+#: lib/kateapp.cpp:417
 #, kde-format
 msgid "Designer of Kate's mascot 'Kate the Cyber Woodpecker'"
 msgstr ""
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:420
 #, kde-format
 msgid "Matteo Merli"
 msgstr "மெட்டியோ மெர்லி"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:420
 #, kde-format
 msgid "Highlighting for RPM Spec-Files, Perl, Diff and more"
 msgstr ""
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:421
 #, kde-format
 msgid "Rocky Scaletta"
 msgstr "ராக்கி ஸ்கெலட்டா"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:421
 #, kde-format
 msgid "Highlighting for VHDL"
 msgstr "VHDL-இற்குரிய உயர்த்திகாட்டல்"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:422
 #, kde-format
 msgid "Yury Lebedev"
 msgstr "யூரி லெபதேவ்"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:422
 #, kde-format
 msgid "Highlighting for SQL"
 msgstr "SQL இற்குரிய உயர்த்திகாட்டல்"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:423
 #, kde-format
 msgid "Chris Ross"
 msgstr "கிரிஸ் ராஸ்"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:423
 #, kde-format
 msgid "Highlighting for Ferite"
 msgstr "Ferite மொழிக்கேற்ற வகையில் உயர்த்திகாட்டு"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Nick Roux"
 msgstr "நிக் ரவுக்ஸ்"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Highlighting for ILERPG"
 msgstr "ILERPG மொழிக்கேற்ற வகையில் உயர்த்திகாட்டு"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Carsten Niehaus"
 msgstr "கார்ஸன் நியேஹாஸ்"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Highlighting for LaTeX"
 msgstr "லேடக்ஸ் மொழிக்கேற்ற வகையில் உயர்த்திகாட்டு"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Per Wigren"
 msgstr "பெர் விக்ரென்"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Highlighting for Makefiles, Python"
 msgstr "Makefiles, பைதான் மொழிக்கேற்ற வகையில் உயர்த்திகாட்டு "
 
-#: lib/kateapp.cpp:432
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Jan Fritz"
 msgstr "ஜான் பிரிட்ஸ்"
 
-#: lib/kateapp.cpp:432
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Highlighting for Python"
 msgstr " பைதான் மொழிக்கேற்ற வகையில் உயர்த்திகாட்டு"
 
-#: lib/kateapp.cpp:433
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Daniel Naber"
 msgstr "டேனியல் நேபர்"
 
-#: lib/kateapp.cpp:434
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Roland Pabel"
 msgstr "ரோலன்டு பேபல்"
 
-#: lib/kateapp.cpp:434
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Highlighting for Scheme"
 msgstr "Scheme-க்கான முன்னிலைப்படுத்தல்"
 
-#: lib/kateapp.cpp:435
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Cristi Dumitrescu"
 msgstr "கிரிஸ்டி டுமிட்ரெட்ஸு"
 
-#: lib/kateapp.cpp:435
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "PHP Keyword/Datatype list"
 msgstr "PHP முதன்மைச்சொல்/தரவுவகை பட்டியல்"
 
-#: lib/kateapp.cpp:436
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Carsten Pfeiffer"
 msgstr "கார்சுடன் ஃபைஃபர்"
 
-#: lib/kateapp.cpp:436
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Very nice help"
 msgstr "நல்ல உதவி"
 
-#: lib/kateapp.cpp:437
+#: lib/kateapp.cpp:432
 #, kde-format
 msgid "All people who have contributed and I have forgotten to mention"
 msgstr "உதவியவர்களுள் நாம் குறிப்பிட மறந்துள்ள மற்றவர்கள்"
 
-#: lib/kateapp.cpp:608
+#: lib/kateapp.cpp:603
 #, kde-format
 msgid "Folders can only be opened when the projects plugin is enabled"
 msgstr "திட்டப்பணிகளுக்கான செருகுநிரல் இயக்கப்பட்டிருக்கும்போதே அடைவுகளைத் திறக்க முடியும்"
 
-#: lib/kateapp.cpp:701
+#: lib/kateapp.cpp:696
 #, kde-format
 msgid ""
 "The file '%1' could not be opened: it is not a normal file, it is a folder."
 msgstr ""
 "'%1' என்கிற கோப்பை திறக்க முடியவில்லை: இது ஒரு சாதாரண கோப்பு அல்ல, இது ஒரு அடைவு."
 
-#: lib/kateconfigdialog.cpp:70
+#: lib/kateconfigdialog.cpp:65
 #, kde-format
 msgid "Configure"
 msgstr "அமை"
 
-#: lib/kateconfigdialog.cpp:127
+#: lib/kateconfigdialog.cpp:122
 #, kde-format
 msgid "Behavior"
 msgstr "நடத்தை"
 
-#: lib/kateconfigdialog.cpp:129
+#: lib/kateconfigdialog.cpp:124
 #, kde-format
 msgid "Behavior Options"
 msgstr "நடத்தை விருப்பத்தேர்வுகள்"
 
-#: lib/kateconfigdialog.cpp:136
+#: lib/kateconfigdialog.cpp:131
 #, kde-format
 msgid "PATH"
 msgstr "PATH"
 
-#: lib/kateconfigdialog.cpp:142
+#: lib/kateconfigdialog.cpp:137
 #, kde-format
 msgid ""
 "List of %1 separated directories where Kate will look for programs to run. "
@@ -1092,17 +1092,17 @@ msgstr ""
 "உங்கள் PATH சூழ்மாறிக்கு முன்னொட்டாக இது சேர்க்கப்படும். எ.கா. '/home/USER/myapps/"
 "bin/:/home/USER/.local/bin'"
 
-#: lib/kateconfigdialog.cpp:158
+#: lib/kateconfigdialog.cpp:153
 #, kde-format
 msgid "&Behavior"
 msgstr "&நடத்தை"
 
-#: lib/kateconfigdialog.cpp:163
+#: lib/kateconfigdialog.cpp:158
 #, kde-format
 msgid "Open each document in its own window"
 msgstr "ஒவ்வொரு ஆவணத்தையும் தனி சாளரத்தில் திற"
 
-#: lib/kateconfigdialog.cpp:166
+#: lib/kateconfigdialog.cpp:161
 #, kde-format
 msgid ""
 "If enabled, each document will be opened in its own window. If not enabled, "
@@ -1111,43 +1111,43 @@ msgstr ""
 "இது இயக்கப்பட்டிருந்தால், ஒவ்வொரு ஆவணமும் ஓர் புதிய சாளரத்தில் திறக்கப்படும். இல்லையேல், "
 "தற்போதைய சாளரத்தில் புதிய கீற்றாகவே திறக்கப்படும்."
 
-#: lib/kateconfigdialog.cpp:176
+#: lib/kateconfigdialog.cpp:171
 #, kde-format
 msgid "&Switch to output view upon message type:"
 msgstr "&இவ்வகையான செய்தி வரும்போது வெளியீட்டு பலகைக்கு தாவு:"
 
-#: lib/kateconfigdialog.cpp:181
+#: lib/kateconfigdialog.cpp:176
 #, kde-format
 msgid "Never"
 msgstr "ஒருபோதும் வேண்டாம்"
 
-#: lib/kateconfigdialog.cpp:181
+#: lib/kateconfigdialog.cpp:176
 #, kde-format
 msgid "Info"
 msgstr "தகவல்"
 
-#: lib/kateconfigdialog.cpp:181
+#: lib/kateconfigdialog.cpp:176
 #, kde-format
 msgid "Log"
 msgstr "பதிவு"
 
-#: lib/kateconfigdialog.cpp:187
+#: lib/kateconfigdialog.cpp:182
 #, kde-format
 msgid "&Limit output view history:"
 msgstr "&வெளியீட்டுப்பலகையின் வரலாற்றை வரம்புப்படுத்து:"
 
-#: lib/kateconfigdialog.cpp:193 lib/kateconfigdialog.cpp:264
-#: lib/kateconfigdialog.cpp:416
+#: lib/kateconfigdialog.cpp:188 lib/kateconfigdialog.cpp:259
+#: lib/kateconfigdialog.cpp:411
 #, kde-format
 msgid "Unlimited"
 msgstr "வரம்பற்றது"
 
-#: lib/kateconfigdialog.cpp:200
+#: lib/kateconfigdialog.cpp:195
 #, kde-format
 msgid "Use a separate &dialog for handling externally modified files"
 msgstr "வேறு செயலியால் மாற்றப்பட்ட கோப்புகளை நிர்வகிக்க தனி &சாளரத்தை பயன்படுத்து"
 
-#: lib/kateconfigdialog.cpp:203
+#: lib/kateconfigdialog.cpp:198
 #, kde-format
 msgid ""
 "If enabled, a modal dialog will be used to show all of the modified files. "
@@ -1158,12 +1158,12 @@ msgstr ""
 "மாறாக இயக்கப்படவில்லையெனில், மாற்றப்பட்டுள்ள கோப்பைக் காட்டும் காட்சிப்பகுதி குவியத்தைப் "
 "பெறும்போது அந்த கோப்பை என்ன செய்யவேண்டுமென்பது உங்களிடம் கேட்கப்படும்."
 
-#: lib/kateconfigdialog.cpp:208
+#: lib/kateconfigdialog.cpp:203
 #, kde-format
 msgid "Output timestamps with date"
 msgstr "நேரமுத்திரைகளில் தேதியையும் காட்டு"
 
-#: lib/kateconfigdialog.cpp:210
+#: lib/kateconfigdialog.cpp:205
 #, kde-format
 msgid ""
 "When enabled, the output line timestamp headers will be prefixed with date."
@@ -1171,17 +1171,17 @@ msgstr ""
 "இது இயக்கப்பட்டிருந்தால், வெளியீட்டு வரிகளின் தலைப்புப்புலங்களிலுள்ள நேரமுத்திரைகளில் "
 "தேதியும் சேர்க்கப்படும்."
 
-#: lib/kateconfigdialog.cpp:218
+#: lib/kateconfigdialog.cpp:213
 #, kde-format
 msgid "&Sidebars"
 msgstr "&ஓரப்பட்டைகள்"
 
-#: lib/kateconfigdialog.cpp:221
+#: lib/kateconfigdialog.cpp:216
 #, kde-format
 msgid "Sync section size with tab positions"
 msgstr "பகுதியின் அளவை கீற்றுகளைப் பொறுத்து அமை"
 
-#: lib/kateconfigdialog.cpp:224
+#: lib/kateconfigdialog.cpp:219
 #, kde-format
 msgid ""
 "When enabled the section size will be determined by the position of the "
@@ -1192,27 +1192,27 @@ msgstr ""
 "அமையும்.\n"
 "கீழ் ஓரப்பட்டையை இத்தேர்வு பாதிக்காது."
 
-#: lib/kateconfigdialog.cpp:229
+#: lib/kateconfigdialog.cpp:224
 #, kde-format
 msgid "Show text for left and right sidebar buttons"
 msgstr "வலது மற்றும் இடது ஓரப்பட்டைகளிலுள்ள பட்டன்களுக்கான உரையை காட்டு"
 
-#: lib/kateconfigdialog.cpp:234
+#: lib/kateconfigdialog.cpp:229
 #, kde-format
 msgid "Icon size for left and right sidebar buttons:"
 msgstr "வலது மற்றும் இடது ஓரப்பட்டைகளிலுள்ள சின்னங்களின் அளவு:"
 
-#: lib/kateconfigdialog.cpp:254
+#: lib/kateconfigdialog.cpp:249
 #, kde-format
 msgid "&Tabs"
 msgstr "&கீற்றுகள்"
 
-#: lib/kateconfigdialog.cpp:258
+#: lib/kateconfigdialog.cpp:253
 #, kde-format
 msgid "&Limit number of tabs:"
 msgstr "கீற்றுகளின் எண்ணிக்கையை &வரம்புப்படுத்து:"
 
-#: lib/kateconfigdialog.cpp:269
+#: lib/kateconfigdialog.cpp:264
 #, kde-format
 msgid ""
 "A high limit can increase the window size, please enable 'Allow tab "
@@ -1222,97 +1222,97 @@ msgstr ""
 "உருளலை இயக்குங்கள். கீற்றுகளின் எண்ணிக்கைக்கு வரம்பில்லாத பட்சத்தில், கீற்று உலாவல் தானாக "
 "இயக்கப்படும்."
 
-#: lib/kateconfigdialog.cpp:273
+#: lib/kateconfigdialog.cpp:268
 #, kde-format
 msgid "&Auto hide tabs"
 msgstr "கீற்றுகளை தானாக மறை"
 
-#: lib/kateconfigdialog.cpp:275
+#: lib/kateconfigdialog.cpp:270
 #, kde-format
 msgid "When checked tabs will be hidden if only one document is open."
 msgstr ""
 "இது குறிக்கப்படிருந்தால், ஒரே ஆவணம் திறக்கப்பட்டிருக்கும் பட்சத்தில் கீற்றுப்பட்டை மறைக்கப்படும்."
 
-#: lib/kateconfigdialog.cpp:279
+#: lib/kateconfigdialog.cpp:274
 #, kde-format
 msgid "&Show close button"
 msgstr "&மூடுவதற்கான பட்டனை காட்டு"
 
-#: lib/kateconfigdialog.cpp:281
+#: lib/kateconfigdialog.cpp:276
 #, kde-format
 msgid "When checked each tab will display a close button."
 msgstr "இது குறிக்கப்பட்டிருந்தால், ஒவ்வொரு கீற்றிலும் மூடுவதற்கான பட்டன் காட்டப்படும்."
 
-#: lib/kateconfigdialog.cpp:285
+#: lib/kateconfigdialog.cpp:280
 #, kde-format
 msgid "&Expand tabs"
 msgstr "கீற்றுகளை வி&ரிவுபடுத்து"
 
-#: lib/kateconfigdialog.cpp:287
+#: lib/kateconfigdialog.cpp:282
 #, kde-format
 msgid "When checked tabs take as much size as possible."
 msgstr "இது குறிக்கப்பட்டிருந்தால், கீற்றுகள் முடிந்த அளவு நீளமாக்கப்படும்."
 
-#: lib/kateconfigdialog.cpp:291
+#: lib/kateconfigdialog.cpp:286
 #, kde-format
 msgid "&Double click opens a new document"
 msgstr "&இரட்டை க்ளிக் புதிய ஆவணத்தை திறக்கும்"
 
-#: lib/kateconfigdialog.cpp:293
+#: lib/kateconfigdialog.cpp:288
 #, kde-format
 msgid "When checked double click opens a new document."
 msgstr "இது குறிக்கப்பட்டிருந்தால், இரட்டை க்ளிக் புதிய ஆவணத்தை திறக்கும்."
 
-#: lib/kateconfigdialog.cpp:297
+#: lib/kateconfigdialog.cpp:292
 #, kde-format
 msgid "&Middle click closes a document"
 msgstr "&நடு க்ளிக் ஆவணத்தை மூடும்"
 
-#: lib/kateconfigdialog.cpp:299
+#: lib/kateconfigdialog.cpp:294
 #, kde-format
 msgid "When checked middle click closes a document."
 msgstr "இது குறிக்கப்பட்டிருந்தால், நடு க்ளிக் ஆவணத்தை மூடும்."
 
-#: lib/kateconfigdialog.cpp:303
+#: lib/kateconfigdialog.cpp:298
 #, kde-format
 msgid "Allow tab scrolling"
 msgstr "கீற்றுப்பட்டையில் உருளவிடு"
 
-#: lib/kateconfigdialog.cpp:305
+#: lib/kateconfigdialog.cpp:300
 #, kde-format
 msgid ""
 "When checked this will allow scrolling in tab bar when number of tabs is "
 "large."
 msgstr "கீற்றுகளின் எண்ணிக்கை அதிகமாகும் பட்சத்தில், உருளலை இத்தேர்வு அனுமதிக்கும்."
 
-#: lib/kateconfigdialog.cpp:309
+#: lib/kateconfigdialog.cpp:304
 #, kde-format
 msgid "Elide tab text"
 msgstr "கீற்றிலுள்ள உரையை சுருக்கு"
 
-#: lib/kateconfigdialog.cpp:311
+#: lib/kateconfigdialog.cpp:306
 #, kde-format
 msgid "When checked tab text might be elided if it is too long."
 msgstr ""
 "இது குறிக்கப்பட்டிருந்தால், கீற்றின் தலைப்பு மிகநீளமாக இருக்கும் பட்சத்தில் வெட்டப்படும்."
 
-#: lib/kateconfigdialog.cpp:315
+#: lib/kateconfigdialog.cpp:310
 #, kde-format
 msgid "Open new tabs to the right of the current tab"
 msgstr "புதிய கீற்றுகளை தற்போதையதன் வலதில் திற"
 
-#: lib/kateconfigdialog.cpp:317
+#: lib/kateconfigdialog.cpp:312
 #, kde-format
 msgid "If unchecked the new tab will open at the end."
 msgstr ""
 "இது குறிக்கப்படவில்லையெனில், புதிய கீற்றுகள் கீற்றுப்பட்டையின் கடைசியில் திறக்கப்படும்."
 
-#: lib/kateconfigdialog.cpp:328
+#: lib/kateconfigdialog.cpp:323
 #, kde-format
 msgid "Allow cycling through tabs"
 msgstr "கீற்று உலாவலை சுழலவிடு"
 
-#: lib/kateconfigdialog.cpp:330
+#: lib/kateconfigdialog.cpp:325
 #, kde-format
 msgctxt "If 'Allow cycling through tabs' is disabled."
 msgid ""
@@ -1322,88 +1322,88 @@ msgstr ""
 "இது முடக்கப்பட்டிருந்தால், '%1'/'%2' எனும் செயல்கள், கீற்றுப்பட்டியலின் முடிவை அடைந்தபின் "
 "முதல்/கடைசி கீற்றுக்கு செல்லாது."
 
-#: lib/kateconfigdialog.cpp:353
+#: lib/kateconfigdialog.cpp:348
 #, kde-format
 msgid "&Mouse"
 msgstr "&சுட்டி"
 
-#: lib/kateconfigdialog.cpp:358
+#: lib/kateconfigdialog.cpp:353
 #, kde-format
 msgid "&Backward button pressed:"
 msgstr "&பின்செல்வதற்கான பட்டன் அழுத்தப்படும்போது:"
 
-#: lib/kateconfigdialog.cpp:363
+#: lib/kateconfigdialog.cpp:358
 #, kde-format
 msgid "Previous tab"
 msgstr "முந்தைய கீற்று"
 
-#: lib/kateconfigdialog.cpp:363
+#: lib/kateconfigdialog.cpp:358
 #, kde-format
 msgid "History back"
 msgstr "வரலாற்றில் முந்தையதற்கு செல்"
 
-#: lib/kateconfigdialog.cpp:369
+#: lib/kateconfigdialog.cpp:364
 #, kde-format
 msgid "&Forward button pressed:"
 msgstr "&முன்செல்வதற்கான பட்டன் அழுத்தப்படும்போது:"
 
-#: lib/kateconfigdialog.cpp:374
+#: lib/kateconfigdialog.cpp:369
 #, kde-format
 msgid "Next tab"
 msgstr "அடுத்த கீற்று"
 
-#: lib/kateconfigdialog.cpp:374
+#: lib/kateconfigdialog.cpp:369
 #, kde-format
 msgid "History forward"
 msgstr "வரலாற்றில் பின்தையதற்கு செல்"
 
-#: lib/kateconfigdialog.cpp:391
+#: lib/kateconfigdialog.cpp:386
 #, kde-format
 msgid "Diff Style:"
 msgstr "வித்தியாசக்காட்சியின் பாங்கு:"
 
-#: lib/kateconfigdialog.cpp:398
+#: lib/kateconfigdialog.cpp:393
 #, kde-format
 msgid "Navigation Bar"
 msgstr "உலாவல் பட்டை"
 
-#: lib/kateconfigdialog.cpp:403
+#: lib/kateconfigdialog.cpp:398
 #, kde-format
 msgid "Show current symbol in navigation bar"
 msgstr "தற்போதைய கூறை உலாவல் பட்டையை காட்டு"
 
-#: lib/kateconfigdialog.cpp:413
+#: lib/kateconfigdialog.cpp:408
 #, kde-format
 msgid "Diagnostics limit:"
 msgstr "பிழைநீக்க வரம்பு:"
 
-#: lib/kateconfigdialog.cpp:418
+#: lib/kateconfigdialog.cpp:413
 #, kde-format
 msgid "Max number of diagnostics allowed in the Diagnostics toolview."
 msgstr "பிழைநீக்கக் காட்சிப்பகுதியில் அனுமதிக்கப்படும் அதிகபட்ச செய்திகள்"
 
-#: lib/kateconfigdialog.cpp:423
+#: lib/kateconfigdialog.cpp:418
 #, kde-format
 msgid "Show diagnostic messages at the end of the line"
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:425
+#: lib/kateconfigdialog.cpp:420
 #, kde-format
 msgid ""
 "Show the message of the most severe diagnostic of a line after its text."
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:429 lib/texthint/hintview.cpp:25
+#: lib/kateconfigdialog.cpp:424 lib/texthint/hintview.cpp:24
 #, kde-format
 msgid "Context"
 msgstr "சூழல்"
 
-#: lib/kateconfigdialog.cpp:434
+#: lib/kateconfigdialog.cpp:429
 #, kde-format
 msgid "Enable tool view"
 msgstr "கருவி காட்சிப்பகுதியை இயக்கு"
 
-#: lib/kateconfigdialog.cpp:436
+#: lib/kateconfigdialog.cpp:431
 #, kde-format
 msgid ""
 "A tool view to display context associated with the current cursor position "
@@ -1412,44 +1412,44 @@ msgstr ""
 "இடஞ்சுட்டியின் தற்போதைய இருப்பிடத்தைச் சார்ந்த கூடுதல் விவரங்களைக் காட்டும் கருவி "
 "காட்சிப்பகுதி (LSP துப்புகள், பிழைநீக்க விவரங்கள்)"
 
-#: lib/kateconfigdialog.cpp:448 lib/kateconfigdialog.cpp:450
+#: lib/kateconfigdialog.cpp:443 lib/kateconfigdialog.cpp:445
 #, fuzzy, kde-format
 #| msgid "Context"
 msgid "Context Menus"
 msgstr "சூழல்"
 
-#: lib/kateconfigdialog.cpp:458
+#: lib/kateconfigdialog.cpp:453
 #, kde-format
 msgid "Select which entries should be shown in the context menus:"
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:491
+#: lib/kateconfigdialog.cpp:486
 #, kde-format
 msgid "Editor"
 msgstr "தொகுப்பாளர்"
 
-#: lib/kateconfigdialog.cpp:505
+#: lib/kateconfigdialog.cpp:500
 #, kde-format
 msgid "Open a document to configure the entries of this menu."
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:553
+#: lib/kateconfigdialog.cpp:548
 #, kde-format
 msgid "Session"
 msgstr "அமர்வு"
 
-#: lib/kateconfigdialog.cpp:555
+#: lib/kateconfigdialog.cpp:550
 #, kde-format
 msgid "Session Management"
 msgstr "அமர்வு மேலாண்மை"
 
-#: lib/kateconfigdialog.cpp:567
+#: lib/kateconfigdialog.cpp:562
 #, kde-format
 msgctxt "The special case of 'Delete unused meta-information after'"
 msgid "(never)"
 msgstr "(ஒருபோதும் வேண்டாம்)"
 
-#: lib/kateconfigdialog.cpp:569
+#: lib/kateconfigdialog.cpp:564
 #, kde-format
 msgctxt "The suffix of 'Delete unused meta-information after'"
 msgid "%v day"
@@ -1457,39 +1457,39 @@ msgid_plural "%v days"
 msgstr[0] "%v நாள்"
 msgstr[1] "%v நாட்கள்"
 
-#: lib/kateconfigdialog.cpp:599
+#: lib/kateconfigdialog.cpp:594
 #, kde-format
 msgid ""
 "When a window is closed the documents opened only in this window are closed "
 "as well."
 msgstr "ஓர் சாளரம் மூடப்படும்போது அச்சாளரத்திலுள்ள ஆவணங்களும் மூடப்படும்."
 
-#: lib/kateconfigdialog.cpp:634
+#: lib/kateconfigdialog.cpp:629
 #, kde-format
 msgid "Plugins"
 msgstr "செருகுநிரல்கள்"
 
-#: lib/kateconfigdialog.cpp:636
+#: lib/kateconfigdialog.cpp:631
 #, kde-format
 msgid "Plugin Manager"
 msgstr "செருகுநிரல் மேலாளர்"
 
-#: lib/kateconfigdialog.cpp:654 lib/kateconfigdialog.cpp:656
+#: lib/kateconfigdialog.cpp:649 lib/kateconfigdialog.cpp:651
 #, kde-format
 msgid "User Feedback"
 msgstr "பயனர் பின்னூட்டம்"
 
-#: lib/kateconfigdialog.cpp:881
+#: lib/kateconfigdialog.cpp:876
 #, kde-format
 msgid "Bad PATH value"
 msgstr "செல்லுபடியாகா PATH மதிப்பு"
 
-#: lib/kateconfigdialog.cpp:881
+#: lib/kateconfigdialog.cpp:876
 #, kde-format
 msgid "The path '%1' doesn't exist"
 msgstr "'%1' எனும் பாதை இல்லை."
 
-#: lib/kateconfigdialog.cpp:957
+#: lib/kateconfigdialog.cpp:952
 #, kde-format
 msgid ""
 "You have unsaved changes. Do you want to apply the changes or discard them?"
@@ -1516,155 +1516,155 @@ msgstr "பெயர்"
 msgid "Description"
 msgstr "விவரணம்"
 
-#: lib/katedocmanager.cpp:362
+#: lib/katedocmanager.cpp:360
 #, kde-format
 msgid "Starting Up"
 msgstr "துவங்குகிறது"
 
-#: lib/katedocmanager.cpp:363
+#: lib/katedocmanager.cpp:361
 #, kde-format
 msgid "Reopening files from the last session..."
 msgstr "சென்ற அமர்விலிருந்த கோப்புகள் திறக்கப்படுகின்றன..."
 
-#: lib/katedocmanager.cpp:538
+#: lib/katedocmanager.cpp:536
 #, kde-format
 msgid "Cannot pin untitled documents."
 msgstr "தலைப்பற்ற ஆவணத்தை தக்கவைக்க முடியாது"
 
-#: lib/katedocmanager.cpp:543
+#: lib/katedocmanager.cpp:541
 #, kde-format
 msgid "Cannot pin non local documents."
 msgstr "தொலை ஆவணத்தை தக்கவைக்க முடியாது"
 
-#: lib/katefileactions.cpp:81
+#: lib/katefileactions.cpp:79
 #, kde-format
 msgid "Rename file"
 msgstr "கோப்பின் பெயரை மாற்று"
 
-#: lib/katefileactions.cpp:81
+#: lib/katefileactions.cpp:79
 #, kde-format
 msgid "New file name"
 msgstr "கோப்பின் புதிய பெயர்"
 
-#: lib/katefileactions.cpp:97
+#: lib/katefileactions.cpp:95
 #, kde-format
 msgid ""
 "File \"%1\" is already open in another document. Please close that document "
 "first if you want to overwrite it or choose a different name."
 msgstr ""
 
-#: lib/katefileactions.cpp:130
+#: lib/katefileactions.cpp:128
 #, kde-format
 msgid "File \"%1\" could not be moved to \"%2\""
 msgstr "\"%1\" என்ற கோப்பை \"%2\" என்ற இடத்திற்கு நகர்த்த முடியவில்லை"
 
-#: lib/katefileactions.cpp:151
+#: lib/katefileactions.cpp:149
 #, kde-format
 msgid "Do you really want to delete file \"%1\"?"
 msgstr "\"%1\" என்ற கோப்பை உறுதியாக நீக்க வேண்டுமா?"
 
-#: lib/katefileactions.cpp:152
+#: lib/katefileactions.cpp:150
 #, kde-format
 msgid "Delete file"
 msgstr "கோப்பை நீக்குதல்"
 
-#: lib/katefileactions.cpp:175
+#: lib/katefileactions.cpp:173
 #, kde-format
 msgid "File \"%1\" could not be deleted."
 msgstr "\"%1\" என்ற கோப்பை நீக்க முடியவில்லை."
 
-#: lib/katefileactions.cpp:234
+#: lib/katefileactions.cpp:232
 #, kde-format
 msgid "&Other Application..."
 msgstr "&வேறு செயலி..."
 
-#: lib/katemainwindow.cpp:308
+#: lib/katemainwindow.cpp:301
 #, kde-format
 msgid "Use this command to show or hide the view's statusbar"
 msgstr "நிலைப்பட்டையை காட்டவோ மறைக்கவோ இந்த கட்டளையை பயன்படுத்துங்கள்"
 
-#: lib/katemainwindow.cpp:314
+#: lib/katemainwindow.cpp:307
 #, kde-format
 msgid "Show &Tabs"
 msgstr "&கீற்றுகளை காட்டு"
 
-#: lib/katemainwindow.cpp:317
+#: lib/katemainwindow.cpp:310
 #, kde-format
 msgid "Use this command to show or hide the tabs for the views"
 msgstr "காட்சிப்பகுதிகளில் கீற்றுகளை காட்டவோ மறைக்கவோ இக்கட்டளையை பயன்படுத்துங்கள்"
 
-#: lib/katemainwindow.cpp:319
+#: lib/katemainwindow.cpp:312
 #, kde-format
 msgid "Sho&w Path in Titlebar"
 msgstr "&தலைப்புப்பட்டையில் பாதையை காட்டு"
 
-#: lib/katemainwindow.cpp:324
+#: lib/katemainwindow.cpp:317
 #, kde-format
 msgid "Show the complete document path in the window caption"
 msgstr "சாளரத் தலைப்பில் முழு ஆவணப்பாதையை காட்டவும்"
 
-#: lib/katemainwindow.cpp:326
+#: lib/katemainwindow.cpp:319
 #, kde-format
 msgid "Show Navigation Bar"
 msgstr "உலாவல் பட்டையை காட்டு"
 
-#: lib/katemainwindow.cpp:344
+#: lib/katemainwindow.cpp:337
 #, kde-format
 msgid "&Window Color Scheme"
 msgstr "&சாளரத்தின் நிறத்திட்டம்"
 
-#: lib/katemainwindow.cpp:348
+#: lib/katemainwindow.cpp:341
 #, kde-format
 msgid "&Previous Tab"
 msgstr "&முந்தைய கீற்று"
 
-#: lib/katemainwindow.cpp:349
+#: lib/katemainwindow.cpp:342
 #, kde-format
 msgid "Focus the previous tab."
 msgstr "முந்தைய கீற்றில் குவியத்தை வைக்கும்."
 
-#: lib/katemainwindow.cpp:356
+#: lib/katemainwindow.cpp:349
 #, kde-format
 msgid "&Next Tab"
 msgstr "&அடுத்த கீற்று"
 
-#: lib/katemainwindow.cpp:357
+#: lib/katemainwindow.cpp:350
 #, kde-format
 msgid "Focus the next tab."
 msgstr "அடுத்த கீற்றில் குவியத்தை வைக்கும்."
 
-#: lib/katemainwindow.cpp:366
+#: lib/katemainwindow.cpp:359
 #, kde-format
 msgctxt "@action Shortcut entry"
 msgid "Switch to Tab %1"
 msgstr "%1-ஆம் கீற்றுக்கு தாவு"
 
-#: lib/katemainwindow.cpp:386
+#: lib/katemainwindow.cpp:379
 #, kde-format
 msgid "&Quick Open"
 msgstr "&விரைவாக திறத்தல்"
 
-#: lib/katemainwindow.cpp:389
+#: lib/katemainwindow.cpp:382
 #, kde-format
 msgid "Open a form to quick open documents."
 msgstr "ஆவணங்களை விரைவாக திறக்க உதவும் படிவத்தை திறக்கும்."
 
-#: lib/katemainwindow.cpp:426
+#: lib/katemainwindow.cpp:419
 #, kde-format
 msgid "Output"
 msgstr "வெளியீடு"
 
-#: lib/katemainwindow.cpp:437
+#: lib/katemainwindow.cpp:430
 #, kde-format
 msgid "Create a new document"
 msgstr "புதிய ஆவணத்தை உருவாக்கு"
 
-#: lib/katemainwindow.cpp:439
+#: lib/katemainwindow.cpp:432
 #, kde-format
 msgid "Open an existing document for editing"
 msgstr "ஏற்கனவே உள்ள ஒரு ஆவணத்தை திருத்துவதற்கு திற"
 
-#: lib/katemainwindow.cpp:449
+#: lib/katemainwindow.cpp:442
 #, kde-format
 msgid ""
 "This lists files which you have opened recently, and allows you to easily "
@@ -1672,173 +1672,173 @@ msgid ""
 msgstr ""
 "நீங்கள் அண்மையில் திறந்த கோப்புகளை எளிதில் மறுபடியும் திறக்கும்படி இது பட்டியலிடும்."
 
-#: lib/katemainwindow.cpp:453
+#: lib/katemainwindow.cpp:446
 #, kde-format
 msgid "Sa&ve All"
 msgstr "&அனைத்தையும் சேமி"
 
-#: lib/katemainwindow.cpp:456
+#: lib/katemainwindow.cpp:449
 #, kde-format
 msgid "Save all open, modified documents to disk."
 msgstr "மாற்றப்பட்ட அனைத்து திறந்த ஆவணங்களையும் வட்டுக்கு சேமி"
 
-#: lib/katemainwindow.cpp:459
+#: lib/katemainwindow.cpp:452
 #, kde-format
 msgid "Reload A&ll"
 msgstr "அ&னைத்தையும் மீளேற்று"
 
-#: lib/katemainwindow.cpp:461
+#: lib/katemainwindow.cpp:454
 #, kde-format
 msgid "Reload all open documents."
 msgstr "திறந்துள்ள அனைத்து ஆவணங்களையும் மீளேற்றும்."
 
-#: lib/katemainwindow.cpp:470
+#: lib/katemainwindow.cpp:463
 #, kde-format
 msgid "Copies the file path of the current file to clipboard."
 msgstr "தற்போதைய கோப்பின் பாதையை பிடிப்புப்பலகைக்கு நகலெடுக்கும்."
 
-#: lib/katemainwindow.cpp:474
+#: lib/katemainwindow.cpp:467
 #, kde-format
 msgid "Copy Filename"
 msgstr "கோப்புப்பெயரை நகலெடு"
 
-#: lib/katemainwindow.cpp:480
+#: lib/katemainwindow.cpp:473
 #, fuzzy, kde-format
 #| msgid "Copies the file path of the current file to clipboard."
 msgid "Copies the file name of the current file to clipboard."
 msgstr "தற்போதைய கோப்பின் பாதையை பிடிப்புப்பலகைக்கு நகலெடுக்கும்."
 
-#: lib/katemainwindow.cpp:484 lib/welcomeview/welcomeview.cpp:275
+#: lib/katemainwindow.cpp:477 lib/welcomeview/welcomeview.cpp:274
 #, kde-format
 msgid "&Open Containing Folder"
 msgstr "&கொண்டுள்ள அடைவை திற"
 
-#: lib/katemainwindow.cpp:489
+#: lib/katemainwindow.cpp:482
 #, fuzzy, kde-format
 #| msgid "Open new tabs to the right of the current tab"
 msgid "Opens containing folder of the current file."
 msgstr "புதிய கீற்றுகளை தற்போதையதன் வலதில் திற"
 
-#: lib/katemainwindow.cpp:493
+#: lib/katemainwindow.cpp:486
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Rename..."
 msgstr "மறுபெயரிடு..."
 
-#: lib/katemainwindow.cpp:498
+#: lib/katemainwindow.cpp:491
 #, kde-format
 msgid "Renames the file belonging to the current document."
 msgstr "தற்போதைய ஆவணத்திற்கான கோப்பின் பெயரை மாற்றும்."
 
-#: lib/katemainwindow.cpp:502
+#: lib/katemainwindow.cpp:495
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete"
 msgstr "அகற்று"
 
-#: lib/katemainwindow.cpp:507 lib/katemainwindow.cpp:516
+#: lib/katemainwindow.cpp:500 lib/katemainwindow.cpp:509
 #, kde-format
 msgid "Deletes the file belonging to the current document."
 msgstr "தற்போதைய ஆவணத்திற்கான கோப்பை நீக்கும்."
 
-#: lib/katemainwindow.cpp:511 lib/kateviewspace.cpp:1366
+#: lib/katemainwindow.cpp:504 lib/kateviewspace.cpp:1364
 #, kde-format
 msgid "Properties"
 msgstr "பண்புகள்"
 
-#: lib/katemainwindow.cpp:519 lib/katemainwindow.cpp:521
+#: lib/katemainwindow.cpp:512 lib/katemainwindow.cpp:514
 #, kde-format
 msgid "Compare"
 msgstr "ஒப்பிடு "
 
-#: lib/katemainwindow.cpp:521
+#: lib/katemainwindow.cpp:514
 #, kde-format
 msgid "Use the Tabbar context menu to compare two documents"
 msgstr "இரண்டு ஆவணங்களை ஒப்பிட, கீற்றுப்பட்டையின் வலது-க்ளிக் பட்டியை பயன்படுத்துங்கள்"
 
-#: lib/katemainwindow.cpp:523
+#: lib/katemainwindow.cpp:516
 #, kde-format
 msgid "Shows a hint how to compare documents."
 msgstr "ஆவணங்களை ஒப்பிடுவது எப்படியென கூறும்."
 
-#: lib/katemainwindow.cpp:526
+#: lib/katemainwindow.cpp:519
 #, kde-format
 msgid "Close Orp&haned"
 msgstr "அனா&தைகளை மூடு"
 
-#: lib/katemainwindow.cpp:528
+#: lib/katemainwindow.cpp:521
 #, kde-format
 msgid ""
 "Close all documents in the file list that could not be reopened, because "
 "they are not accessible anymore."
 msgstr "அணுக முடியாத‍தால் திறக்க முடியாத ஆவணங்கள் பட்டியலில் இருந்தால், அவற்றை மூடு."
 
-#: lib/katemainwindow.cpp:532
+#: lib/katemainwindow.cpp:525
 #, kde-format
 msgid "Close the current document."
 msgstr "தற்போதைய கோப்பை மூடு."
 
-#: lib/katemainwindow.cpp:535
+#: lib/katemainwindow.cpp:528
 #, kde-format
 msgid "Close O&ther"
 msgstr "&மற்றவற்றை மூடு"
 
-#: lib/katemainwindow.cpp:539
+#: lib/katemainwindow.cpp:532
 #, kde-format
 msgid "Close other open documents."
 msgstr "திறந்துள்ள மற்ற கோப்புகளை மூடும்."
 
-#: lib/katemainwindow.cpp:542
+#: lib/katemainwindow.cpp:535
 #, kde-format
 msgid "Clos&e All"
 msgstr "&அனைத்தையும் மூடு"
 
-#: lib/katemainwindow.cpp:544
+#: lib/katemainwindow.cpp:537
 #, kde-format
 msgid "Close all open documents."
 msgstr "திறந்துள்ள அனைத்து ஆவணங்களையும் மூடும்."
 
-#: lib/katemainwindow.cpp:547
+#: lib/katemainwindow.cpp:540
 #, kde-format
 msgid "&Reopen Latest Closed Document(s)"
 msgstr "&கடைசியாக முடிய ஆவணத்தைத் திற"
 
-#: lib/katemainwindow.cpp:549
+#: lib/katemainwindow.cpp:542
 #, kde-format
 msgid "Reopen the document or documents that were most recently closed"
 msgstr "கடைசியாக மூடிய ஆவணத்தை அல்லது ஆவணங்களை மீண்டும் திறக்கும்"
 
-#: lib/katemainwindow.cpp:552
+#: lib/katemainwindow.cpp:545
 #, kde-format
 msgid "Close &Window"
 msgstr "சாளரத்தை மூடு"
 
-#: lib/katemainwindow.cpp:556
+#: lib/katemainwindow.cpp:549
 #, kde-format
 msgid "Close this window"
 msgstr "இந்த சாளரத்தை மூடு"
 
-#: lib/katemainwindow.cpp:561
+#: lib/katemainwindow.cpp:554
 #, kde-format
 msgid "Quit the application"
 msgstr "செயலியிலிருந்து வெளியேறு"
 
-#: lib/katemainwindow.cpp:565
+#: lib/katemainwindow.cpp:558
 #, kde-format
 msgid "New &Window"
 msgstr "&புதிய சாளரம்"
 
-#: lib/katemainwindow.cpp:568
+#: lib/katemainwindow.cpp:561
 #, kde-format
 msgid "Create a new window."
 msgstr "புதிய சாளரத்தை உருவாக்கும்."
 
-#: lib/katemainwindow.cpp:579
+#: lib/katemainwindow.cpp:572
 #, kde-format
 msgid "Open W&ith"
 msgstr "இதனால் திற"
 
-#: lib/katemainwindow.cpp:581
+#: lib/katemainwindow.cpp:574
 #, kde-format
 msgid ""
 "Open the current document using another application registered for its file "
@@ -1847,114 +1847,114 @@ msgstr ""
 "நடப்பிலுள்ள ஆவணத்தை அதன் வகைக்கேற்ற மற்ற பயன்பாட்டில், அல்லது உங்கள் விருப்பத்திற்கேற்றதில் "
 "திறக்கவும்."
 
-#: lib/katemainwindow.cpp:589
+#: lib/katemainwindow.cpp:582
 #, kde-format
 msgid "Configure the application's keyboard shortcut assignments."
 msgstr " பயன்பாடு விசைப்பலகையின் குறுவழி  இருத்துதலை உள்ளமை "
 
-#: lib/katemainwindow.cpp:592
+#: lib/katemainwindow.cpp:585
 #, kde-format
 msgid "Configure which items should appear in the toolbar(s)."
 msgstr "எந்த உருப்படிகள்  கருவிப்பட்டையில் தெரிய வெனண்டும் என்று உள்ளமை "
 
-#: lib/katemainwindow.cpp:595
+#: lib/katemainwindow.cpp:588
 #, kde-format
 msgid ""
 "Configure various aspects of this application and the editing component."
 msgstr " திருத்தும் பகுதிகளையும் பயன்பாடுகளையும் திறுத்தி உள்ளமை"
 
-#: lib/katemainwindow.cpp:599
+#: lib/katemainwindow.cpp:592
 #, kde-format
 msgid "&Plugins Handbook"
 msgstr "&செருகுநிரல்களுக்கான கையேடு"
 
-#: lib/katemainwindow.cpp:601
+#: lib/katemainwindow.cpp:594
 #, kde-format
 msgid "This shows help files for various available plugins."
 msgstr "அனைத்து செருகல்களுக்கும் உதவியைக் காட்டு"
 
-#: lib/katemainwindow.cpp:622
+#: lib/katemainwindow.cpp:615
 #, kde-format
 msgid "Sess&ions"
 msgstr "அ&மர்வுகள்"
 
-#: lib/katemainwindow.cpp:628
+#: lib/katemainwindow.cpp:621
 #, kde-format
 msgctxt "Menu entry Session->New Session"
 msgid "&New Session"
 msgstr "&புதிய அமர்வு"
 
-#: lib/katemainwindow.cpp:633
+#: lib/katemainwindow.cpp:626
 #, kde-format
 msgid "&Recent Sessions"
 msgstr "&சமீபத்திய அமர்வுகள்"
 
-#: lib/katemainwindow.cpp:638
+#: lib/katemainwindow.cpp:631
 #, kde-format
 msgid "&All Sessions"
 msgstr "அ&னைத்து அமர்வுகள்"
 
-#: lib/katemainwindow.cpp:645
+#: lib/katemainwindow.cpp:638
 #, kde-format
 msgid "&Manage Sessions..."
 msgstr "அமர்வுகளை &நிர்வகி..."
 
-#: lib/katemainwindow.cpp:654
+#: lib/katemainwindow.cpp:647
 #, kde-format
 msgid "&Save Session"
 msgstr "&அமர்வை சேமி"
 
-#: lib/katemainwindow.cpp:660
+#: lib/katemainwindow.cpp:653
 #, kde-format
 msgid "Save Session &As..."
 msgstr "அமர்வை &இவ்வாறு சேமி..."
 
-#: lib/katemainwindow.cpp:668
+#: lib/katemainwindow.cpp:661
 #, kde-format
 msgid "Pin/Unpin Active Document"
 msgstr "செயலிலுள்ள ஆவணத்தை தக்கவை / தக்கவைத்ததை நீக்கு"
 
-#: lib/katemainwindow.cpp:677
+#: lib/katemainwindow.cpp:670
 #, kde-format
 msgid "Open Next Pinned Document"
 msgstr "அடுத்த தக்கவைத்த ஆவணத்தைத் திற"
 
-#: lib/katemainwindow.cpp:684 lib/kateviewspace.cpp:73
+#: lib/katemainwindow.cpp:677 lib/kateviewspace.cpp:71
 #, kde-format
 msgid "Go to Previous Location"
 msgstr "முந்தைய இடத்திற்கு செல்"
 
-#: lib/katemainwindow.cpp:693 lib/kateviewspace.cpp:85
+#: lib/katemainwindow.cpp:686 lib/kateviewspace.cpp:83
 #, kde-format
 msgid "Go to Next Location"
 msgstr "அடுத்த இடத்திற்கு செல்"
 
-#: lib/katemainwindow.cpp:701
+#: lib/katemainwindow.cpp:694
 #, kde-format
 msgid "Show File Git History"
 msgstr "கோப்பின் கிட் வரலாற்றைக் காட்டு"
 
-#: lib/katemainwindow.cpp:712
+#: lib/katemainwindow.cpp:705
 #, kde-format
 msgid "&Windows"
 msgstr "சாளரங்கள்"
 
-#: lib/katemainwindow.cpp:751
+#: lib/katemainwindow.cpp:744
 #, kde-format
 msgid "This will close all open documents. Are you sure you want to continue?"
 msgstr "திறந்துள்ள அனைத்து ஆவணங்களையும் இது மூடும். உறுதியாக தொடர வேண்டுமா?"
 
-#: lib/katemainwindow.cpp:752
+#: lib/katemainwindow.cpp:745
 #, kde-format
 msgid "Close all documents?"
 msgstr "அனைத்து ஆவணங்களையும் மூடலாமா?"
 
-#: lib/katemainwindow.cpp:753
+#: lib/katemainwindow.cpp:746
 #, kde-format
 msgid "Close All"
 msgstr "அனைத்தையும் மூடு"
 
-#: lib/katemainwindow.cpp:767
+#: lib/katemainwindow.cpp:760
 #, kde-format
 msgid ""
 "This will close all open documents beside the current one. Are you sure you "
@@ -1963,27 +1963,27 @@ msgstr ""
 "தற்போதைய ஆவணத்தை தவிர திறந்துள்ள அனைத்து ஆவணங்களையும் இது மூடும். உறுதியாக தொடர "
 "வேண்டுமா?"
 
-#: lib/katemainwindow.cpp:768
+#: lib/katemainwindow.cpp:761
 #, kde-format
 msgid "Close all documents beside current one?"
 msgstr "நடப்பு ஆவணத்தை தவிர மற்ற எல்லா ஆவணங்களையும் மூடலாமா?"
 
-#: lib/katemainwindow.cpp:769
+#: lib/katemainwindow.cpp:762
 #, kde-format
 msgid "Close Others"
 msgstr "மற்றவற்றை மூடு"
 
-#: lib/katemainwindow.cpp:844
+#: lib/katemainwindow.cpp:837
 #, kde-format
 msgid "New file opened while trying to close Kate, closing aborted."
 msgstr "கேட்டை மூட முயற்சிக்கும்போது புது கோப்பு திறக்கப்பட்டதால் மூடுதல் கைவிடப்பட்டது."
 
-#: lib/katemainwindow.cpp:844
+#: lib/katemainwindow.cpp:837
 #, kde-format
 msgid "Closing Aborted"
 msgstr "மூடுதல் கைவிடப்பட்டது"
 
-#: lib/katemainwindow.cpp:999
+#: lib/katemainwindow.cpp:992
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
@@ -1991,12 +1991,12 @@ msgstr ""
 "இது பட்டிப் பட்டையை முழுதாக மறைத்துவிடும். %1 என்பதை தட்டி நீங்கள் மறுபடியும் அதை "
 "காட்டலாம்."
 
-#: lib/katemainwindow.cpp:1002
+#: lib/katemainwindow.cpp:995
 #, kde-format
 msgid "Hide menu bar"
 msgstr "பட்டிப் பட்டையை மறை"
 
-#: lib/katemainwindow.cpp:1183
+#: lib/katemainwindow.cpp:1176
 #, kde-format
 msgid ""
 "You dropped the directory %1 into Kate. Do you want to open all files "
@@ -2005,124 +2005,124 @@ msgstr ""
 "%1 என்ற அடைவை நீங்கள் கேட்டிற்குள் இழுத்து போட்டுள்ளீர்கள். அதிலுள்ள அனைத்து கோப்புகளையும் "
 "திறக்க வேண்டுமா?"
 
-#: lib/katemainwindow.cpp:1186
+#: lib/katemainwindow.cpp:1179
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Files Recursively"
 msgstr "அடைவுகளுக்குள் உள்ள கோப்புகளை திறக்கலாமா?"
 
-#: lib/katemainwindow.cpp:1187
+#: lib/katemainwindow.cpp:1180
 #, kde-format
 msgctxt "@action:button"
 msgid "Open All Files"
 msgstr "அனைத்து கோப்புகளையும் திற"
 
-#: lib/katemdi.cpp:84
+#: lib/katemdi.cpp:83
 #, kde-format
 msgid "Toolview Manager"
 msgstr "கருவிப்பகுதி மேலாளி"
 
-#: lib/katemdi.cpp:102
+#: lib/katemdi.cpp:101
 #, kde-format
 msgid "Sidebar Buttons"
 msgstr "ஓரப்பட்டையிலுள்ள பட்டன்கள்"
 
-#: lib/katemdi.cpp:105
+#: lib/katemdi.cpp:104
 #, kde-format
 msgid "Focus Toolview"
 msgstr "கருவிப்பகுதியை குவியப்படுத்து"
 
-#: lib/katemdi.cpp:108
+#: lib/katemdi.cpp:107
 #, kde-format
 msgid "Tool &Views"
 msgstr "கருவி &காட்சிப்பகுதிகள்"
 
-#: lib/katemdi.cpp:110
+#: lib/katemdi.cpp:109
 #, kde-format
 msgid "Show Side&bars"
 msgstr "&ஓரப்பட்டைகளை காட்டு"
 
-#: lib/katemdi.cpp:118
+#: lib/katemdi.cpp:117
 #, kde-format
 msgid "Hide All Tool Views"
 msgstr "அனைத்து கருவிக்காட்சிகளையும் மறை"
 
-#: lib/katemdi.cpp:166
+#: lib/katemdi.cpp:165
 #, kde-format
 msgid "Show %1"
 msgstr "%1 தனை காட்டு"
 
-#: lib/katemdi.cpp:188
+#: lib/katemdi.cpp:187
 #, kde-format
 msgid "Show %1 Button"
 msgstr "%1 பட்டனை காட்டு"
 
-#: lib/katemdi.cpp:207
+#: lib/katemdi.cpp:206
 #, kde-format
 msgid "Focus %1"
 msgstr "%1 தனை குவியப்படுத்து"
 
-#: lib/katemdi.cpp:1128
+#: lib/katemdi.cpp:1127
 #, kde-format
 msgid "Configure..."
 msgstr "அமை..."
 
-#: lib/katemdi.cpp:1132
+#: lib/katemdi.cpp:1131
 #, kde-format
 msgid "Hide Button"
 msgstr "பட்டனை மறை"
 
-#: lib/katemdi.cpp:1134
+#: lib/katemdi.cpp:1133
 #, kde-format
 msgid "Move To"
 msgstr "இங்கு நகர்த்து"
 
-#: lib/katemdi.cpp:1139
+#: lib/katemdi.cpp:1138
 #, kde-format
 msgid "Own Section"
 msgstr "தனிப்பட்ட பிரிவு"
 
-#: lib/katemdi.cpp:1145 lib/katemdi.cpp:1153
+#: lib/katemdi.cpp:1144 lib/katemdi.cpp:1152
 #, kde-format
 msgid "One Down"
 msgstr "ஒருபடி கீழே"
 
-#: lib/katemdi.cpp:1147 lib/katemdi.cpp:1158
+#: lib/katemdi.cpp:1146 lib/katemdi.cpp:1157
 #, kde-format
 msgid "One Right"
 msgstr "ஒருபடி வலதாக"
 
-#: lib/katemdi.cpp:1151
+#: lib/katemdi.cpp:1150
 #, kde-format
 msgid "One Up"
 msgstr "ஒருபடி மேலே"
 
-#: lib/katemdi.cpp:1156
+#: lib/katemdi.cpp:1155
 #, kde-format
 msgid "One Left"
 msgstr "ஒருபடி இடதாக"
 
-#: lib/katemdi.cpp:1165
+#: lib/katemdi.cpp:1164
 #, kde-format
 msgid "Left Sidebar"
 msgstr "இடது ஓரப்பட்டை"
 
-#: lib/katemdi.cpp:1169
+#: lib/katemdi.cpp:1168
 #, kde-format
 msgid "Right Sidebar"
 msgstr "வலது ஓரப்பட்டை"
 
-#: lib/katemdi.cpp:1173
+#: lib/katemdi.cpp:1172
 #, kde-format
 msgid "Top Sidebar"
 msgstr "மேல் ஓரப்பட்டை"
 
-#: lib/katemdi.cpp:1177
+#: lib/katemdi.cpp:1176
 #, kde-format
 msgid "Bottom Sidebar"
 msgstr "கீழ் ஓரப்பட்டை"
 
-#: lib/katemdi.cpp:1794
+#: lib/katemdi.cpp:1793
 #, kde-format
 msgid ""
 "<qt>You are about to hide the sidebars. With hidden sidebars it is not "
@@ -2137,12 +2137,12 @@ msgstr ""
 "செய்யுங்கள். விசை சுருக்குவழிகள் மூலமும் நீங்கள் கருவி காட்சிப்பகுதிகளை காட்டலாம்/"
 "மறைக்கலாம்.</qt>"
 
-#: lib/katemwmodonhddialog.cpp:54
+#: lib/katemwmodonhddialog.cpp:52
 #, kde-format
 msgid "Documents Modified on Disk"
 msgstr "வட்டில் ஆவணங்கள் மாற்றப்பட்டுள்ளன"
 
-#: lib/katemwmodonhddialog.cpp:69
+#: lib/katemwmodonhddialog.cpp:67
 #, kde-format
 msgid ""
 "<qt>The documents listed below have changed on disk.<p>Select one or more at "
@@ -2152,37 +2152,37 @@ msgstr ""
 "தேர்ந்தெடுத்து, ஏதாவதொரு செயல் பட்டனை அழுத்தவும். பட்டியல் காலியாகும்வரை இவ்வாறு நீங்கள் "
 "செய்ய வேண்டும்.</p></qt>"
 
-#: lib/katemwmodonhddialog.cpp:79
+#: lib/katemwmodonhddialog.cpp:77
 #, kde-format
 msgid "Filename"
 msgstr "கோப்புப் பெயர்"
 
-#: lib/katemwmodonhddialog.cpp:79
+#: lib/katemwmodonhddialog.cpp:77
 #, kde-format
 msgid "Status on Disk"
 msgstr "வட்டில் நிலை"
 
-#: lib/katemwmodonhddialog.cpp:84
+#: lib/katemwmodonhddialog.cpp:82
 #, kde-format
 msgid "Modified"
 msgstr "மாற்றப்பட்டது"
 
-#: lib/katemwmodonhddialog.cpp:84
+#: lib/katemwmodonhddialog.cpp:82
 #, kde-format
 msgid "Created"
 msgstr "உருவாக்கப்பட்டது"
 
-#: lib/katemwmodonhddialog.cpp:84
+#: lib/katemwmodonhddialog.cpp:82
 #, kde-format
 msgid "Deleted"
 msgstr "நீக்கப்பட்டது"
 
-#: lib/katemwmodonhddialog.cpp:107
+#: lib/katemwmodonhddialog.cpp:105
 #, kde-format
 msgid "&View Difference"
 msgstr "&வித்தியாசங்களை காட்டு"
 
-#: lib/katemwmodonhddialog.cpp:108
+#: lib/katemwmodonhddialog.cpp:106
 #, kde-format
 msgid ""
 "Calculates the difference between the editor contents and the disk file for "
@@ -2191,32 +2191,32 @@ msgstr ""
 "திருத்தியிலுள்ள தேர்ந்தெடுக்கப்பட்ட ஆவணத்தின் பதிவிற்கும், வட்டிலுள்ள அதன் பதிவிற்கும் "
 "இடையேயான வித்தியாசங்களை கண்டுபிடித்து காட்டும்."
 
-#: lib/katemwmodonhddialog.cpp:116
+#: lib/katemwmodonhddialog.cpp:114
 #, kde-format
 msgid "&Ignore Changes"
 msgstr "மா&ற்றங்களை பொருட்படுத்தாதே"
 
-#: lib/katemwmodonhddialog.cpp:117
+#: lib/katemwmodonhddialog.cpp:115
 #, kde-format
 msgid "Remove modified flag from selected documents"
 msgstr "தேர்ந்தெடுக்கப்பட்ட ஆவணங்கள் மாற்றப்பட்டன என்ற குறிப்பை நீக்கு"
 
-#: lib/katemwmodonhddialog.cpp:123
+#: lib/katemwmodonhddialog.cpp:121
 #, kde-format
 msgid "Overwrite selected documents, discarding disk changes"
 msgstr "வட்டிலுள்ள மாற்றங்களை கைவிட்டு தேர்ந்தெடுக்கப்பட்ட ஆவணங்களை மேலெழுதும்"
 
-#: lib/katemwmodonhddialog.cpp:127
+#: lib/katemwmodonhddialog.cpp:125
 #, kde-format
 msgid "&Reload"
 msgstr "&மீளேற்று"
 
-#: lib/katemwmodonhddialog.cpp:129
+#: lib/katemwmodonhddialog.cpp:127
 #, kde-format
 msgid "Reload selected documents from disk"
 msgstr "வட்டிலிருந்து தேர்ந்தெடுக்கப்பட்ட ஆவணங்களை மீளேற்று"
 
-#: lib/katemwmodonhddialog.cpp:191
+#: lib/katemwmodonhddialog.cpp:189
 #, kde-format
 msgid ""
 "Could not save the document \n"
@@ -2225,17 +2225,17 @@ msgstr ""
 "'%1'\n"
 "என்ற ஆவணத்தை சேமிக்க முடியவில்லை"
 
-#: lib/katemwmodonhddialog.cpp:281
+#: lib/katemwmodonhddialog.cpp:279
 #, kde-format
 msgid "Failed to create a temporary file"
 msgstr "தற்காலிக கோப்பை உருவாக்க முடியவில்லை"
 
-#: lib/katemwmodonhddialog.cpp:292
+#: lib/katemwmodonhddialog.cpp:290
 #, kde-format
 msgid "Please install git to view diffs"
 msgstr "மாற்றங்களைக் காண git தனை நிறுவவும்"
 
-#: lib/katemwmodonhddialog.cpp:316
+#: lib/katemwmodonhddialog.cpp:314
 #, kde-format
 msgid ""
 "The diff command failed. Please make sure that git is installed and in your "
@@ -2244,76 +2244,76 @@ msgstr ""
 "diff கட்டளை தோல்வியடைந்தது. git நிறுவப்பட்டுள்ளதென்றும், உங்கள் PATH-இல் உள்ளதென்றும் "
 "உறுதி செய்யுங்கள்."
 
-#: lib/katemwmodonhddialog.cpp:318
+#: lib/katemwmodonhddialog.cpp:316
 #, kde-format
 msgid "Error Creating Diff"
 msgstr "வித்தியாசங்களை கண்டுபிடிப்பதில் சிக்கல்"
 
-#: lib/katemwmodonhddialog.cpp:325
+#: lib/katemwmodonhddialog.cpp:323
 #, kde-format
 msgid "[OLD]"
 msgstr "[பழையது]"
 
-#: lib/katemwmodonhddialog.cpp:326
+#: lib/katemwmodonhddialog.cpp:324
 #, kde-format
 msgid "[NEW]"
 msgstr "[புதியது]"
 
-#: lib/kateoutputview.cpp:176
+#: lib/kateoutputview.cpp:175
 #, kde-format
 msgid "Search..."
 msgstr "தேடு..."
 
-#: lib/kateoutputview.cpp:192
+#: lib/kateoutputview.cpp:191
 #, kde-format
 msgid "Copy all text to clipboard"
 msgstr "எல்லா உரையையையும் பிடிப்புப்பலகைக்கு நகலெடு"
 
-#: lib/kateoutputview.cpp:197
+#: lib/kateoutputview.cpp:196
 #, kde-format
 msgid "Clear all messages"
 msgstr "அனைத்து செய்திகளையும் நீக்கு"
 
-#: lib/kateoutputview.cpp:411
+#: lib/kateoutputview.cpp:410
 #, kde-format
 msgctxt "@info"
 msgid "Error"
 msgstr "சிக்கல்"
 
-#: lib/kateoutputview.cpp:415
+#: lib/kateoutputview.cpp:414
 #, kde-format
 msgctxt "@info"
 msgid "Warning"
 msgstr "எச்சரிக்கை"
 
-#: lib/kateoutputview.cpp:419
+#: lib/kateoutputview.cpp:418
 #, kde-format
 msgctxt "@info"
 msgid "Info"
 msgstr "தகவல்"
 
-#: lib/kateoutputview.cpp:424
+#: lib/kateoutputview.cpp:423
 #, kde-format
 msgctxt "@info"
 msgid "Log"
 msgstr "பதிவு"
 
-#: lib/katesavemodifieddialog.cpp:80
+#: lib/katesavemodifieddialog.cpp:82
 #, kde-format
 msgid "Save As (%1)"
 msgstr "இவ்வாறு சேமி (%1)"
 
-#: lib/katesavemodifieddialog.cpp:132
+#: lib/katesavemodifieddialog.cpp:134
 #, kde-format
 msgid "Save Documents"
 msgstr "ஆவணங்களை சேமி"
 
-#: lib/katesavemodifieddialog.cpp:132
+#: lib/katesavemodifieddialog.cpp:134
 #, kde-format
 msgid "Close Document"
 msgstr "ஆவணத்தை மூடு"
 
-#: lib/katesavemodifieddialog.cpp:156
+#: lib/katesavemodifieddialog.cpp:158
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified. Do you want to save your changes or "
@@ -2321,29 +2321,29 @@ msgid ""
 msgstr ""
 "'%1' என்ற ஆவணம் மாற்றப்பட்டுள்ளது. மாற்றங்களை சேமிக்க வேண்டுமா அல்லது கைவிட வேண்டுமா?"
 
-#: lib/katesavemodifieddialog.cpp:160
+#: lib/katesavemodifieddialog.cpp:162
 #, kde-format
 msgid ""
 "<qt>The following documents have been modified. Do you want to save them "
 "before closing?</qt>"
 msgstr "<qt>பின்வரும் ஆவணங்கள் மாற்றப்பட்டன. அவற்றை மூடுவதற்கு முன் சேமிக்கவேண்டுமா?</qt>"
 
-#: lib/katesavemodifieddialog.cpp:169
+#: lib/katesavemodifieddialog.cpp:171
 #, kde-format
 msgid "Documents"
 msgstr "ஆவணங்கள்"
 
-#: lib/katesavemodifieddialog.cpp:169
+#: lib/katesavemodifieddialog.cpp:171
 #, kde-format
 msgid "Location"
 msgstr "இடம்"
 
-#: lib/katesavemodifieddialog.cpp:179
+#: lib/katesavemodifieddialog.cpp:181
 #, kde-format
 msgid "Se&lect All"
 msgstr "&அனைத்தையும் தேர்ந்தெடு"
 
-#: lib/katesavemodifieddialog.cpp:257
+#: lib/katesavemodifieddialog.cpp:259
 #, kde-format
 msgid ""
 "Data you requested to be saved could not be written. Please choose how you "
@@ -2352,19 +2352,19 @@ msgstr ""
 "நீங்கள் சேமிக்க விரும்பியவற்றை எழுத முடியவில்லை. எப்படி தொடர வேண்டும் என்பதை "
 "தேர்ந்தெடுக்கவும்."
 
-#: lib/kateurlbar.cpp:915
+#: lib/kateurlbar.cpp:916
 #, kde-format
 msgctxt "@menu:action"
 msgid "Copy Location"
 msgstr "இருப்பிடத்தை நகலெடு"
 
-#: lib/kateurlbar.cpp:920
+#: lib/kateurlbar.cpp:921
 #, kde-format
 msgctxt "@menu:action"
 msgid "Copy Filename"
 msgstr "கோப்புப்பெயரை நகலெடு"
 
-#: lib/kateurlbar.cpp:926
+#: lib/kateurlbar.cpp:927
 #, fuzzy, kde-format
 #| msgid "Copy Filename"
 msgctxt "@menu:action"
@@ -2654,34 +2654,34 @@ msgstr "<b>%1</b> செருகுநிரலை இயக்க முடி
 msgid "The file '%1' does not exist"
 msgstr "'%1' எனும் கோப்பு இல்லை."
 
-#: lib/kateviewspace.cpp:110
+#: lib/kateviewspace.cpp:108
 #, kde-format
 msgid "Synchronize Scrolling"
 msgstr "உருளலை ஒத்திசையசெய்"
 
-#: lib/kateviewspace.cpp:112
+#: lib/kateviewspace.cpp:110
 #, kde-format
 msgid ""
 "Synchronize scrolling of this split-view with other synchronized split-views"
 msgstr "இந்த காட்சிப்பகுதியில் உருள்வதை மற்ற ஒத்திசைந்த காட்சிப்பகுதிகளுடன் ஒத்திசைசெய்"
 
-#: lib/kateviewspace.cpp:134
+#: lib/kateviewspace.cpp:132
 #, kde-format
 msgctxt "indicator for more documents"
 msgid "+%1"
 msgstr "+%1"
 
-#: lib/kateviewspace.cpp:139 lib/kateviewspace.cpp:272
+#: lib/kateviewspace.cpp:137 lib/kateviewspace.cpp:270
 #, kde-format
 msgid "Click here to switch to the Quick Open view."
 msgstr "விரைவு திறத்தல் பயன்முறைக்கு மாற இங்கு க்ளிக் செய்யவும்."
 
-#: lib/kateviewspace.cpp:156
+#: lib/kateviewspace.cpp:154
 #, kde-format
 msgid "Control view space splitting"
 msgstr "காட்சிப்பகுதி பிரிக்கப்படுவதை கட்டுப்படுத்து"
 
-#: lib/kateviewspace.cpp:273
+#: lib/kateviewspace.cpp:271
 #, kde-format
 msgid ""
 "Currently, there is one more document open. To see all open documents, "
@@ -2696,100 +2696,100 @@ msgstr[1] ""
 "இன்னும் %1 ஆவணங்கள் தற்போது திறக்கப்பட்டுள்ளன. திறக்கப்பட்டுள்ள அனைத்து ஆவணங்களை பார்க்க, "
 "இங்கே அழுத்தி விரைவாக திறக்கும் படிவத்திற்கு தாவுங்கள்."
 
-#: lib/kateviewspace.cpp:1240
+#: lib/kateviewspace.cpp:1238
 #, kde-format
 msgid "Opens the document in a new window and closes it in the current window"
 msgstr "ஆவணத்தைப் இச்சாளரத்தில் மூடி, புதிய சாளரத்தில் திறக்கும்"
 
-#: lib/kateviewspace.cpp:1294
+#: lib/kateviewspace.cpp:1292
 #, kde-format
 msgid "Unpin Document"
 msgstr "ஆவணத்தை தக்கவைத்ததை நீக்கு"
 
-#: lib/kateviewspace.cpp:1296
+#: lib/kateviewspace.cpp:1294
 #, kde-format
 msgid "Pin Document"
 msgstr "ஆவணத்தை தக்கவை"
 
-#: lib/kateviewspace.cpp:1351
+#: lib/kateviewspace.cpp:1349
 #, fuzzy, kde-format
 #| msgid "&Tabs"
 msgid "Tab"
 msgstr "&கீற்றுகள்"
 
-#: lib/kateviewspace.cpp:1357
+#: lib/kateviewspace.cpp:1355
 #, kde-format
 msgid "&Close Tab"
 msgstr "கீற்றை மூடு"
 
-#: lib/kateviewspace.cpp:1358
+#: lib/kateviewspace.cpp:1356
 #, kde-format
 msgid "Close &Other Tabs"
 msgstr "மற்ற கீற்றுகளை மூடு"
 
-#: lib/kateviewspace.cpp:1359
+#: lib/kateviewspace.cpp:1357
 #, kde-format
 msgid "Close All &Tabs"
 msgstr "அனைத்து கீற்றுகளையும் மூடு"
 
-#: lib/kateviewspace.cpp:1360
+#: lib/kateviewspace.cpp:1358
 #, fuzzy, kde-format
 #| msgid "&Reopen Latest Closed Document(s)"
 msgid "Reopen Latest Closed Document"
 msgstr "&கடைசியாக முடிய ஆவணத்தைத் திற"
 
-#: lib/kateviewspace.cpp:1361
+#: lib/kateviewspace.cpp:1359
 #, fuzzy, kde-format
 #| msgid "&Open"
 msgid "Open…"
 msgstr "&திற"
 
-#: lib/kateviewspace.cpp:1362
+#: lib/kateviewspace.cpp:1360
 #, kde-format
 msgid "D&etach Document"
 msgstr "ஆவணத்தை &பிரித்தெடு"
 
-#: lib/kateviewspace.cpp:1364
+#: lib/kateviewspace.cpp:1362
 #, fuzzy, kde-format
 #| msgid "Copy Filename"
 msgid "Copy File Name"
 msgstr "கோப்புப்பெயரை நகலெடு"
 
-#: lib/kateviewspace.cpp:1365
+#: lib/kateviewspace.cpp:1363
 #, fuzzy, kde-format
 #| msgid "&Open Containing Folder"
 msgid "Open Containing Folder"
 msgstr "&கொண்டுள்ள அடைவை திற"
 
-#: lib/kateviewspace.cpp:1367
+#: lib/kateviewspace.cpp:1365
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Rename..."
 msgid "Rename…"
 msgstr "மறுபெயரிடு..."
 
-#: lib/kateviewspace.cpp:1368
+#: lib/kateviewspace.cpp:1366
 #, kde-format
 msgid "Delete"
 msgstr "நீக்கு"
 
-#: lib/kateviewspace.cpp:1369
+#: lib/kateviewspace.cpp:1367
 #, kde-format
 msgid "Compare with Active Document"
 msgstr "செயலிலுள்ள ஆவணத்துடன் ஒப்பிடு"
 
-#: lib/kateviewspace.cpp:1370
+#: lib/kateviewspace.cpp:1368
 #, kde-format
 msgid "Compare with Active Document Using"
 msgstr "செயலிலுள்ள ஆவணத்துடன் வேறு நிரலால் ஒப்பிடு"
 
-#: lib/kateviewspace.cpp:1372
+#: lib/kateviewspace.cpp:1370
 #, fuzzy, kde-format
 #| msgid "Unpin Document"
 msgid "Pin/Unpin Document"
 msgstr "ஆவணத்தை தக்கவைத்ததை நீக்கு"
 
-#: lib/ktexteditor_utils.cpp:254
+#: lib/ktexteditor_utils.cpp:253
 #, kde-format
 msgid "Can not open %1"
 msgstr "%1 தனை திறக்க முடியவில்லை"
@@ -3181,47 +3181,47 @@ msgstr "அமர்வுகளை தாண்டி மெ&டா தகவ�
 msgid "Delete unused meta-information after:"
 msgstr "பயன்படுத்தாத மெடா தகவலை இவ்வளவு நேரம் கழித்து அழி:"
 
-#: lib/welcomeview/welcomeview.cpp:57
+#: lib/welcomeview/welcomeview.cpp:56
 #, kde-format
 msgid "Welcome to %1"
 msgstr "%1-க்கு நல்வரவு"
 
-#: lib/welcomeview/welcomeview.cpp:61
+#: lib/welcomeview/welcomeview.cpp:60
 #, kde-format
 msgid "Recent Documents and Projects"
 msgstr "சமீப ஆவணங்களும் திட்டப்பணிகளும்"
 
-#: lib/welcomeview/welcomeview.cpp:61
+#: lib/welcomeview/welcomeview.cpp:60
 #, kde-format
 msgid "Recent Documents"
 msgstr "சமீப ஆவணங்கள்"
 
-#: lib/welcomeview/welcomeview.cpp:64
+#: lib/welcomeview/welcomeview.cpp:63
 #, kde-format
 msgid "No recent documents or projects"
 msgstr "சமீப ஆவணங்களோ திட்டப்பணிகளோ இல்லை"
 
-#: lib/welcomeview/welcomeview.cpp:64
+#: lib/welcomeview/welcomeview.cpp:63
 #, kde-format
 msgid "No recent documents"
 msgstr "சமீப ஆவணங்கள் இல்லை"
 
-#: lib/welcomeview/welcomeview.cpp:118
+#: lib/welcomeview/welcomeview.cpp:117
 #, kde-format
 msgid "No saved sessions"
 msgstr "எந்த அமர்வும் சேமிக்கப்படவில்லை"
 
-#: lib/welcomeview/welcomeview.cpp:255
+#: lib/welcomeview/welcomeview.cpp:254
 #, kde-format
 msgid "Open Selected Files..."
 msgstr "தேர்ந்தெடுத்த கோப்புகளை திற..."
 
-#: lib/welcomeview/welcomeview.cpp:268
+#: lib/welcomeview/welcomeview.cpp:267
 #, kde-format
 msgid "Copy &Location"
 msgstr "&இருப்பிடத்தை நகலெடு"
 
-#: lib/welcomeview/welcomeview.cpp:283
+#: lib/welcomeview/welcomeview.cpp:282
 #, kde-format
 msgid "&Remove"
 msgstr "&நீக்கு"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:08+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2013-04-15 10:51+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -17,44 +17,34 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
 "X-Generator: Lokalize 1.5\n"
 
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "चेतन खोना"
-
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "chetan@kompkin.com"
-
-#: close_confirm_dialog.cpp:67
+#: close_confirm_dialog.cpp:68
 #, fuzzy, kde-format
 #| msgid "Close files confirmation"
 msgctxt "@title:window"
 msgid "Close files confirmation"
 msgstr "फाईल्स बंद करण्याची खात्री"
 
-#: close_confirm_dialog.cpp:73
+#: close_confirm_dialog.cpp:74
 #, kde-format
 msgctxt "@label:listbox"
 msgid "You are about to close the following documents:"
 msgstr ""
 
-#: close_confirm_dialog.cpp:76
+#: close_confirm_dialog.cpp:77
 #, fuzzy, kde-format
 #| msgid "Document"
 msgctxt "@title:column"
 msgid "Document"
 msgstr "दस्तऐवज"
 
-#: close_confirm_dialog.cpp:76
+#: close_confirm_dialog.cpp:77
 #, fuzzy, kde-format
 #| msgid "Location"
 msgctxt "@title:column"
 msgid "Location"
 msgstr "स्थान"
 
-#: close_confirm_dialog.cpp:88
+#: close_confirm_dialog.cpp:89
 #, fuzzy, kde-format
 #| msgid "Do not ask again"
 msgctxt "option:check"
@@ -80,64 +70,72 @@ msgstr ""
 msgid "CheckBox"
 msgstr ""
 
-#: close_except_plugin.cpp:74
+#: close_except_plugin.cpp:78
 #, fuzzy, kde-format
 #| msgid "Show Confirmation"
 msgctxt "@action:inmenu"
 msgid "Show Confirmation"
 msgstr "खात्री संवाद दर्शवा"
 
-#: close_except_plugin.cpp:75
+#: close_except_plugin.cpp:79
 #, fuzzy, kde-format
 #| msgid "Close Except"
 msgctxt "@action:inmenu close docs except the following..."
 msgid "Close Except"
 msgstr "याशिवाय बंद करा"
 
-#: close_except_plugin.cpp:76
+#: close_except_plugin.cpp:80
 #, fuzzy, kde-format
 #| msgid "Close Like"
 msgctxt "@action:inmenu close docs like the following..."
 msgid "Close Like"
 msgstr "यासारखे बंद करा"
 
-#: close_except_plugin.cpp:79
+#: close_except_plugin.cpp:83
 #, kde-format
 msgid "Close Except/Like Plugin"
 msgstr "याशिवाय/यासारखे प्लगइन बंद करा"
 
-#: close_except_plugin.cpp:248 close_except_plugin.cpp:256
+#: close_except_plugin.cpp:252 close_except_plugin.cpp:260
 #, kde-format
 msgctxt "@title:window"
 msgid "Error"
 msgstr ""
 
-#: close_except_plugin.cpp:248 close_except_plugin.cpp:256
+#: close_except_plugin.cpp:252 close_except_plugin.cpp:260
 #, fuzzy, kde-format
 #| msgid "No files to close ..."
 msgctxt "@info:tooltip"
 msgid "No files to close ..."
 msgstr "बंद करण्याकरिता फाईल्स नाहीत ..."
 
-#: close_except_plugin.cpp:261
+#: close_except_plugin.cpp:265
 #, fuzzy, kde-format
 #| msgid "Done"
 msgctxt "@title:window"
 msgid "Done"
 msgstr "झाले"
 
-#: close_except_plugin.cpp:261
+#: close_except_plugin.cpp:265
 #, kde-format
 msgid "%1 file closed"
 msgid_plural "%1 files closed"
 msgstr[0] "%1 फाईल बंद केली"
 msgstr[1] "%1 फाईल्स बंद केल्या"
 
-#: close_except_plugin.cpp:274
+#: close_except_plugin.cpp:278
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>%1</title><nl/>%2"
 msgstr ""
+
+#~ msgctxt "NAME OF TRANSLATORS"
+#~ msgid "Your names"
+#~ msgstr "चेतन खोना"
+
+#~ msgctxt "EMAIL OF TRANSLATORS"
+#~ msgid "Your emails"
+#~ msgstr "chetan@kompkin.com"
 
 #~ msgid "Close all documents started from specified path"
 #~ msgstr "निर्देशीत मार्गावरील सर्व दस्तऐवज बंद करा"

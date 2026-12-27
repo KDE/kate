@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -28,22 +28,22 @@ msgstr "قۇر نومۇرى"
 msgid "File Path"
 msgstr "ھۆججەت يولى"
 
-#: bookmarksplugin.cpp:146
+#: bookmarksplugin.cpp:147
 #, kde-format
 msgid "Bookmarks"
 msgstr "خەتكۈش"
 
-#: bookmarksplugin.cpp:168
+#: bookmarksplugin.cpp:169
 #, kde-format
 msgid "Go to Previous Bookmark"
 msgstr ""
 
-#: bookmarksplugin.cpp:174
+#: bookmarksplugin.cpp:175
 #, kde-format
 msgid "Go to Next Bookmark"
 msgstr ""
 
-#: bookmarksplugin.cpp:180
+#: bookmarksplugin.cpp:181
 #, kde-format
 msgid "Remove Bookmark"
 msgstr "خەتكۈش چىقىرىۋەت"

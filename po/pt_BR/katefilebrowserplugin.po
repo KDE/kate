@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katefilebrowserplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 12:31+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2022-07-14 09:57-0300\n"
 "Last-Translator: Luiz Fernando Ranghetti <elchevive@opensuse.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -105,7 +105,7 @@ msgstr "Navegador do sistema de arquivos"
 msgid "Filesystem Browser Settings"
 msgstr "Configurações do navegador do sistema de arquivos"
 
-#: katefilebrowserplugin.cpp:66
+#: katefilebrowserplugin.cpp:67
 #, kde-format
 msgid "Filesystem"
 msgstr "Sistema de arquivos"

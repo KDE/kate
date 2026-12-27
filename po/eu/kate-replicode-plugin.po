@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate-replicode-plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-25 00:47+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2018-08-14 01:49+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@euskalnet.net>\n"
 "Language-Team: Basque <kde-i18n-doc@kde.org>\n"
@@ -284,88 +284,88 @@ msgstr "Irauli ereduak fitxategira:"
 msgid "Test models:"
 msgstr "Proba ereduak:"
 
-#: replicodeconfigpage.cpp:35
+#: replicodeconfigpage.cpp:34
 #, kde-format
 msgid "Path to replicode executor:"
 msgstr "«Replicode»ren exekutatzailerako bide-izena:"
 
-#: replicodeconfigpage.cpp:50 replicodeview.cpp:51
+#: replicodeconfigpage.cpp:49 replicodeview.cpp:50
 #, kde-format
 msgid "Replicode"
 msgstr "«Replicode»"
 
-#: replicodeconfigpage.cpp:55
+#: replicodeconfigpage.cpp:54
 #, kde-format
 msgid "Replicode configuration"
 msgstr "«Replicode»ren  konfigurazioa"
 
-#: replicodeview.cpp:38
+#: replicodeview.cpp:37
 #, kde-format
 msgid "Run replicode"
 msgstr "Exekutatu «replicode»"
 
-#: replicodeview.cpp:42
+#: replicodeview.cpp:41
 #, kde-format
 msgid "Stop replicode"
 msgstr "Gelditu «replicode»"
 
-#: replicodeview.cpp:61
+#: replicodeview.cpp:60
 #, kde-format
 msgid "Replicode Config"
 msgstr "«Replicode»ren konfigurazioa"
 
-#: replicodeview.cpp:64
+#: replicodeview.cpp:63
 #, kde-format
 msgctxt "shortcut for action"
 msgid "Run (%1)"
 msgstr "Exekutatu (%1)"
 
-#: replicodeview.cpp:65
+#: replicodeview.cpp:64
 #, kde-format
 msgctxt "shortcut for action"
 msgid "Stop (%1)"
 msgstr "Gelditu (%1)"
 
-#: replicodeview.cpp:100
+#: replicodeview.cpp:99
 #, kde-format
 msgctxt "@title:window"
 msgid "Active Document Not Found"
 msgstr "Dokumentu aktiboa ez da aurkitu"
 
-#: replicodeview.cpp:100
+#: replicodeview.cpp:99
 #, kde-format
 msgid "Could not find an active document to run."
 msgstr "Ezin izan da aurkitu exekutatzeko dokumentu aktiborik."
 
-#: replicodeview.cpp:105
+#: replicodeview.cpp:104
 #, kde-format
 msgctxt "@title:window"
 msgid "Empty Document"
 msgstr "Dokumentu hutsa"
 
-#: replicodeview.cpp:105
+#: replicodeview.cpp:104
 #, kde-format
 msgid "Cannot execute an empty document."
 msgstr "Ezin da exekutatu hutsik dagoen dokumentu bat."
 
-#: replicodeview.cpp:112
+#: replicodeview.cpp:111
 #, kde-format
 msgctxt "@title:window"
 msgid "File Not Found"
 msgstr "Fitxategia ez da aurkitu"
 
-#: replicodeview.cpp:112
+#: replicodeview.cpp:111
 #, kde-format
 msgid "Unable to open source file for reading."
 msgstr "Ezin da sorburu fitxategia irakurtzeko ireki."
 
-#: replicodeview.cpp:127
+#: replicodeview.cpp:126
 #, kde-format
 msgctxt "@title:window"
 msgid "Replicode Executable Not Found"
 msgstr "«Replicode»ren exekutagarria ez da aurkitu"
 
-#: replicodeview.cpp:128
+#: replicodeview.cpp:127
 #, kde-format
 msgid ""
 "Unable to find replicode executor.\n"
@@ -374,13 +374,13 @@ msgstr ""
 "Ezin aurkitu «replicode»ren exekutatzailea.\n"
 "Joan ezarpenetara eta ezarri «replicode»ren exekutagarrirako bide-izena."
 
-#: replicodeview.cpp:135
+#: replicodeview.cpp:134
 #, kde-format
 msgctxt "@title:window"
 msgid "User Operator Library Not Found"
 msgstr "Erabiltzaile operatzaile liburutegia ez da aurkitu"
 
-#: replicodeview.cpp:136
+#: replicodeview.cpp:135
 #, kde-format
 msgid ""
 "Unable to find user operator library.\n"
@@ -389,12 +389,12 @@ msgstr ""
 "Ezin aurkitu erabiltzaile operatzaile liburutegia.\n"
 "Joan ezarpenetara eta ezarri liburutegirako bide-izena."
 
-#: replicodeview.cpp:201
+#: replicodeview.cpp:200
 #, kde-format
 msgid "Replicode execution failed: %1"
 msgstr "«Replicode»ren exekuzioak huts egin du: %1"
 
-#: replicodeview.cpp:211
+#: replicodeview.cpp:210
 #, kde-format
 msgid "Replicode execution finished."
 msgstr "«Replicode»ren exekuzioa amaitu da."

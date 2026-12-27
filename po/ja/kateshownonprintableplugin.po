@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-03-08 00:49+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-08-01 23:02+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -15,12 +15,12 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 
-#: kateshownonprintableplugin.cpp:353
+#: kateshownonprintableplugin.cpp:354
 #, kde-format
 msgid "Show Non-Printable Characters"
 msgstr "非印刷文字を表示"
 
-#: kateshownonprintableplugin.cpp:356
+#: kateshownonprintableplugin.cpp:357
 #, kde-format
 msgid "Toggle Show Non-Printable Characters"
 msgstr "非印刷文字の表示を切り替え"

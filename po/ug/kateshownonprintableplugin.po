@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-03-08 00:49+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: kateshownonprintableplugin.cpp:353
+#: kateshownonprintableplugin.cpp:354
 #, kde-format
 msgid "Show Non-Printable Characters"
 msgstr "بېسىلمايدىغان ھەرپنى كۆرسەت"
 
-#: kateshownonprintableplugin.cpp:356
+#: kateshownonprintableplugin.cpp:357
 #, kde-format
 msgid "Toggle Show Non-Printable Characters"
 msgstr "بېسىلمايدىغان ھەرپنى كۆرسەت/يوشۇر"

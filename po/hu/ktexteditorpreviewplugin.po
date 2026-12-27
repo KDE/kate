@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-03 00:48+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2021-12-07 12:52+0100\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -22,70 +22,70 @@ msgstr ""
 msgid "Preview"
 msgstr "Előnézet"
 
-#: previewwidget.cpp:44
+#: previewwidget.cpp:43
 #, kde-format
 msgid "Lock Current Document"
 msgstr "Jelenlegi dokumentum rögzítése"
 
-#: previewwidget.cpp:45
+#: previewwidget.cpp:44
 #, kde-format
 msgid "Lock preview to current document"
 msgstr "Előnézet rögzítése a jelenlegi dokumentumhoz"
 
-#: previewwidget.cpp:46
+#: previewwidget.cpp:45
 #, kde-format
 msgid "Unlock Current View"
 msgstr "Jelenlegi nézet feloldása"
 
-#: previewwidget.cpp:46
+#: previewwidget.cpp:45
 #, kde-format
 msgid "Unlock current view"
 msgstr "Jelenlegi nézet feloldása"
 
-#: previewwidget.cpp:53
+#: previewwidget.cpp:52
 #, kde-format
 msgid "Automatically Update Preview"
 msgstr "Előnézet automatikus frissítése"
 
-#: previewwidget.cpp:54
+#: previewwidget.cpp:53
 #, kde-format
 msgid "Enable automatic updates of the preview to the current document content"
 msgstr ""
 "A jelenlegi dokumentum előnézete automatikus frissítésének bekapcsolása"
 
-#: previewwidget.cpp:55
+#: previewwidget.cpp:54
 #, kde-format
 msgid "Manually Update Preview"
 msgstr "Előnézet frissítése kézzel"
 
-#: previewwidget.cpp:57
+#: previewwidget.cpp:56
 #, kde-format
 msgid ""
 "Disable automatic updates of the preview to the current document content"
 msgstr ""
 "A jelenlegi dokumentum előnézete automatikus frissítésének kikapcsolása"
 
-#: previewwidget.cpp:62
+#: previewwidget.cpp:61
 #, kde-format
 msgid "Update Preview"
 msgstr "Előnézet frissítése"
 
-#: previewwidget.cpp:63
+#: previewwidget.cpp:62
 #, kde-format
 msgid "Update the preview to the current document content"
 msgstr "A jelenlegi dokumentum tartalma előnézetének frissítése"
 
-#: previewwidget.cpp:71
+#: previewwidget.cpp:70
 #, kde-format
 msgid "View"
 msgstr "Nézet"
 
-#: previewwidget.cpp:96
+#: previewwidget.cpp:95
 #, kde-format
 msgid "No preview available."
 msgstr "Nem érhető el előnézet."
 
-#: previewwidget.cpp:241
+#: previewwidget.cpp:240
 #, kde-format
 msgid "About %1"
 msgstr "Névjegy: %1"

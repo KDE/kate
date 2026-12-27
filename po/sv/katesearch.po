@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:11+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-07-07 19:56+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -74,61 +74,61 @@ msgstr "Generera"
 msgid "Result"
 msgstr "Resultat"
 
-#: MatchModel.cpp:562 MatchModel.cpp:564
+#: MatchModel.cpp:563 MatchModel.cpp:565
 #, kde-format
 msgid "<b><i>Generating file list: ...%1</i></b>"
 msgstr "<b><i>Skapar fillista: ... %1</i></b>"
 
-#: MatchModel.cpp:572
+#: MatchModel.cpp:573
 #, kde-format
 msgid "<b><i>One match found, searching: ...%2</i></b>"
 msgid_plural "<b><i>%1 matches found, searching: ...%2</i></b>"
 msgstr[0] "<b><i>En träff hittades, söker: ... %2</i></b>"
 msgstr[1] "<b><i>%1 träffar hittades, söker: ... %2</i></b>"
 
-#: MatchModel.cpp:577
+#: MatchModel.cpp:578
 #, kde-format
 msgid "<b><i>One match found, searching: %2</i></b>"
 msgid_plural "<b><i>%1 matches found, searching: %2</i></b>"
 msgstr[0] "<b><i>En träff hittades, söker: %2</i></b>"
 msgstr[1] "<b><i>%1 träffar hittades, söker: %2</i></b>"
 
-#: MatchModel.cpp:584 MatchModel.cpp:739
+#: MatchModel.cpp:585 MatchModel.cpp:740
 #, kde-format
 msgid "One checked"
 msgid_plural "%1 checked"
 msgstr[0] "En markerad"
 msgstr[1] "%1 markerade"
 
-#: MatchModel.cpp:588
+#: MatchModel.cpp:589
 #, kde-format
 msgid "<b><i>One match (%2) found in file</i></b>"
 msgid_plural "<b><i>%1 matches (%2) found in current file</i></b>"
 msgstr[0] "<b><i>En träff (%2) hittades i filen</i></b>"
 msgstr[1] "<b><i>%1 träffar (%2) hittades i aktuell fil</i></b>"
 
-#: MatchModel.cpp:590
+#: MatchModel.cpp:591
 #, kde-format
 msgid "<b><i>One match (%2) found in open files</i></b>"
 msgid_plural "<b><i>%1 matches (%2) found in open files</i></b>"
 msgstr[0] "<b><i>En träff (%2) hittades i öppna filer</i></b>"
 msgstr[1] "<b><i>%1 träffar (%2) hittades i öppna filer</i></b>"
 
-#: MatchModel.cpp:593
+#: MatchModel.cpp:594
 #, kde-format
 msgid "<b><i>One match (%3) found in folder %2</i></b>"
 msgid_plural "<b><i>%1 matches (%3) found in folder %2</i></b>"
 msgstr[0] "<b><i>En träff (%3) hittades i katalogen %2</i></b>"
 msgstr[1] "<b><i>%1 träffar (%3) hittades i katalogen %2</i></b>"
 
-#: MatchModel.cpp:600
+#: MatchModel.cpp:601
 #, kde-format
 msgid "<b><i>One match (%4) found in project %2 (%3)</i></b>"
 msgid_plural "<b><i>%1 matches (%4) found in project %2 (%3)</i></b>"
 msgstr[0] "<b><i>En träff (%4) hittades i projektet %2 (%3)</i></b>"
 msgstr[1] "<b><i>%1 träffar (%4) hittades i projektet %2 (%3)</i></b>"
 
-#: MatchModel.cpp:609
+#: MatchModel.cpp:610
 #, kde-format
 msgid ""
 "<b><i>One match (%3) found in all open projects (common parent: %2)</i></b>"
@@ -141,54 +141,54 @@ msgstr[1] ""
 "<b><i>%1 träffar (%3) hittades i alla öppna projekt (gemensamt överliggande "
 "projekt: %2)</i></b>"
 
-#: MatchModel.cpp:723 MatchModel.cpp:725
+#: MatchModel.cpp:724 MatchModel.cpp:726
 #, kde-format
 msgid "Generating file list: ...%1"
 msgstr "Skapar fillista: ... %1"
 
-#: MatchModel.cpp:733
+#: MatchModel.cpp:734
 #, kde-format
 msgid "One match found, searching: ...%2"
 msgid_plural "%1 matches found, searching: ...%2"
 msgstr[0] "En träff hittades, söker: ... %2"
 msgstr[1] "%1 träffar hittades, söker: ... %2"
 
-#: MatchModel.cpp:735
+#: MatchModel.cpp:736
 #, kde-format
 msgid "One match found, searching: %2"
 msgid_plural "%1 matches found, searching: %2"
 msgstr[0] "En träff hittades, söker: %2"
 msgstr[1] "%1 träffar hittades, söker: %2"
 
-#: MatchModel.cpp:743
+#: MatchModel.cpp:744
 #, kde-format
 msgid "One match (%2) found in file"
 msgid_plural "%1 matches (%2) found in current file"
 msgstr[0] "En träff (%2) hittades i filen"
 msgstr[1] "%1 träffar (%2) hittades i aktuell fil"
 
-#: MatchModel.cpp:745
+#: MatchModel.cpp:746
 #, kde-format
 msgid "One match (%2) found in open files"
 msgid_plural "%1 matches (%2) found in open files"
 msgstr[0] "En träff (%2) hittades i öppna filer"
 msgstr[1] "%1 träffar (%2) hittades i öppna filer"
 
-#: MatchModel.cpp:748
+#: MatchModel.cpp:749
 #, kde-format
 msgid "One match (%3) found in folder %2"
 msgid_plural "%1 matches (%3) found in folder %2"
 msgstr[0] "En träff (%3) hittades i katalogen %2"
 msgstr[1] "%1 träffar (%3) hittades i katalogen %2"
 
-#: MatchModel.cpp:751
+#: MatchModel.cpp:752
 #, kde-format
 msgid "One match (%4) found in project %2 (%3)"
 msgid_plural "%1 matches (%4) found in project %2 (%3)"
 msgstr[0] "En träff (%4) hittades i projektet %2 (%3)"
 msgstr[1] "%1 träffar (%4) hittades i projektet %2 (%3)"
 
-#: MatchModel.cpp:760
+#: MatchModel.cpp:761
 #, kde-format
 msgid "One match (%3) found in all open projects (common parent: %2)"
 msgid_plural "%1 matches (%3) found in all open projects (common parent: %2)"
@@ -227,7 +227,7 @@ msgstr ""
 "Sök i nuvarande flik. Tryck och håll nere Ctrl för att söka i en ny flik."
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1192
+#: search.ui:40 SearchPlugin.cpp:302 SearchPlugin.cpp:1199
 #, kde-format
 msgid "Search"
 msgstr "Sök"
@@ -282,7 +282,7 @@ msgstr ""
 "och ersätt.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QPushButton, replaceButton)
-#: search.ui:185 SearchPlugin.cpp:508
+#: search.ui:185 SearchPlugin.cpp:515
 #, kde-format
 msgid "Replace"
 msgstr "Ersätt"
@@ -396,197 +396,197 @@ msgstr "MB"
 msgid "Size limit"
 msgstr "Storleksgräns"
 
-#: SearchPlugin.cpp:82 SearchPlugin.cpp:115
+#: SearchPlugin.cpp:89 SearchPlugin.cpp:122
 #, kde-format
 msgid "Line break"
 msgstr "Radbrytning"
 
-#: SearchPlugin.cpp:83 SearchPlugin.cpp:116
+#: SearchPlugin.cpp:90 SearchPlugin.cpp:123
 #, kde-format
 msgid "Tab"
 msgstr "Tabulator"
 
-#: SearchPlugin.cpp:94
+#: SearchPlugin.cpp:101
 #, kde-format
 msgid "Beginning of line"
 msgstr "Radens början"
 
-#: SearchPlugin.cpp:95
+#: SearchPlugin.cpp:102
 #, kde-format
 msgid "End of line"
 msgstr "Radens slut"
 
-#: SearchPlugin.cpp:97
+#: SearchPlugin.cpp:104
 #, kde-format
 msgid "Any single character (excluding line breaks)"
 msgstr "Vilket enstaka tecken som helst (med undantag för radbrytningar)"
 
-#: SearchPlugin.cpp:98
+#: SearchPlugin.cpp:105
 #, kde-format
 msgid "Literal dot"
 msgstr "Verklig punkt"
 
-#: SearchPlugin.cpp:100
+#: SearchPlugin.cpp:107
 #, kde-format
 msgid "One or more occurrences"
 msgstr "En eller flera förekomster"
 
-#: SearchPlugin.cpp:101
+#: SearchPlugin.cpp:108
 #, kde-format
 msgid "Zero or more occurrences"
 msgstr "Noll eller flera förekomster"
 
-#: SearchPlugin.cpp:102
+#: SearchPlugin.cpp:109
 #, kde-format
 msgid "Zero or one occurrences"
 msgstr "Noll eller en förekomst"
 
-#: SearchPlugin.cpp:104
+#: SearchPlugin.cpp:111
 #, kde-format
 msgid "<a> through <b> occurrences"
 msgstr "<a> till <b> förekomster"
 
-#: SearchPlugin.cpp:106
+#: SearchPlugin.cpp:113
 #, kde-format
 msgid "Group, capturing"
 msgstr "Grupp, sparas"
 
-#: SearchPlugin.cpp:107
+#: SearchPlugin.cpp:114
 #, kde-format
 msgid "Or"
 msgstr "Eller"
 
-#: SearchPlugin.cpp:108
+#: SearchPlugin.cpp:115
 #, kde-format
 msgid "Set of characters"
 msgstr "Uppsättning tecken"
 
-#: SearchPlugin.cpp:109
+#: SearchPlugin.cpp:116
 #, kde-format
 msgid "Negative set of characters"
 msgstr "Negativ uppsättning tecken"
 
-#: SearchPlugin.cpp:110
+#: SearchPlugin.cpp:117
 #, kde-format
 msgid "Group, non-capturing"
 msgstr "Grupp, sparas inte"
 
-#: SearchPlugin.cpp:111
+#: SearchPlugin.cpp:118
 #, kde-format
 msgid "Lookahead"
 msgstr "Framåtreferens"
 
-#: SearchPlugin.cpp:112
+#: SearchPlugin.cpp:119
 #, kde-format
 msgid "Negative lookahead"
 msgstr "Negativ framåtreferens"
 
-#: SearchPlugin.cpp:117
+#: SearchPlugin.cpp:124
 #, kde-format
 msgid "Word boundary"
 msgstr "Ordgräns"
 
-#: SearchPlugin.cpp:118
+#: SearchPlugin.cpp:125
 #, kde-format
 msgid "Not word boundary"
 msgstr "Inte ordgräns"
 
-#: SearchPlugin.cpp:119
+#: SearchPlugin.cpp:126
 #, kde-format
 msgid "Digit"
 msgstr "Siffra"
 
-#: SearchPlugin.cpp:120
+#: SearchPlugin.cpp:127
 #, kde-format
 msgid "Non-digit"
 msgstr "Inte siffra"
 
-#: SearchPlugin.cpp:121
+#: SearchPlugin.cpp:128
 #, kde-format
 msgid "Whitespace (excluding line breaks)"
 msgstr "Blanktecken (med undantag för radbrytningar)"
 
-#: SearchPlugin.cpp:122
+#: SearchPlugin.cpp:129
 #, kde-format
 msgid "Non-whitespace (excluding line breaks)"
 msgstr "Inte blanktecken (med undantag för radbrytningar)"
 
-#: SearchPlugin.cpp:123
+#: SearchPlugin.cpp:130
 #, kde-format
 msgid "Word character (alphanumerics plus '_')"
 msgstr "Ordtecken (alfanumeriska tecken samt '_')"
 
-#: SearchPlugin.cpp:124
+#: SearchPlugin.cpp:131
 #, kde-format
 msgid "Non-word character"
 msgstr "Inte ordtecken"
 
-#: SearchPlugin.cpp:136
+#: SearchPlugin.cpp:143
 #, kde-format
 msgid "Regular expression capture 0 (whole match)"
 msgstr "Reguljärt uttryck resultat 0 (hela matchningen)"
 
-#: SearchPlugin.cpp:137
+#: SearchPlugin.cpp:144
 #, kde-format
 msgid "Regular expression capture 1-9"
 msgstr "Reguljärt uttryck resultat 1-9"
 
-#: SearchPlugin.cpp:138
+#: SearchPlugin.cpp:145
 #, kde-format
 msgid "Regular expression capture 0-999"
 msgstr "Reguljärt uttryck resultat 0-999"
 
-#: SearchPlugin.cpp:140
+#: SearchPlugin.cpp:147
 #, kde-format
 msgid "Upper-cased capture 0-9"
 msgstr "Resultat 0-9 med stora bokstäver"
 
-#: SearchPlugin.cpp:141
+#: SearchPlugin.cpp:148
 #, kde-format
 msgid "Upper-cased capture 0-999"
 msgstr "Resultat 0-999 med stora bokstäver"
 
-#: SearchPlugin.cpp:142
+#: SearchPlugin.cpp:149
 #, kde-format
 msgid "Lower-cased capture 0-9"
 msgstr "Resultat 0-9 med små bokstäver"
 
-#: SearchPlugin.cpp:143
+#: SearchPlugin.cpp:150
 #, kde-format
 msgid "Lower-cased capture 0-999"
 msgstr "Resultat 0-999 med små bokstäver"
 
-#: SearchPlugin.cpp:288
+#: SearchPlugin.cpp:295
 #, kde-format
 msgid "Search & Replace"
 msgstr "Sök och ersätt"
 
-#: SearchPlugin.cpp:329
+#: SearchPlugin.cpp:336
 #, kde-format
 msgid "Find in Files"
 msgstr "Sök i filer"
 
-#: SearchPlugin.cpp:335
+#: SearchPlugin.cpp:342
 #, kde-format
 msgid "Find in Files (in a New Tab)"
 msgstr "Sök i filer (under ny flik)"
 
-#: SearchPlugin.cpp:341
+#: SearchPlugin.cpp:348
 #, kde-format
 msgid "Go to Next Match"
 msgstr "Gå till nästa träff"
 
-#: SearchPlugin.cpp:347
+#: SearchPlugin.cpp:354
 #, kde-format
 msgid "Go to Previous Match"
 msgstr "Gå till föregående träff"
 
-#: SearchPlugin.cpp:353
+#: SearchPlugin.cpp:360
 #, kde-format
 msgid "Cut Matching Lines"
 msgstr "Klipp ut matchande rader"
 
-#: SearchPlugin.cpp:355
+#: SearchPlugin.cpp:362
 #, kde-format
 msgid ""
 "This will cut all highlighted search match lines from the current document "
@@ -595,12 +595,12 @@ msgstr ""
 "Klipper ut alla markerade matchande sökrader i det aktuella dokumentet till "
 "klippbordet"
 
-#: SearchPlugin.cpp:360
+#: SearchPlugin.cpp:367
 #, kde-format
 msgid "Copy Matching Lines"
 msgstr "Kopiera matchande rader"
 
-#: SearchPlugin.cpp:362
+#: SearchPlugin.cpp:369
 #, kde-format
 msgid ""
 "This will copy all highlighted search match lines in the current document to "
@@ -609,13 +609,13 @@ msgstr ""
 "Kopierar alla markerade matchande sökrader i det aktuella dokumentet till "
 "klippbordet"
 
-#: SearchPlugin.cpp:394
+#: SearchPlugin.cpp:401
 #, kde-format
 msgid "Comma separated list of file types to search in. Example: \"*.cpp,*.h\""
 msgstr ""
 "Lista med filtyper att söka i åtskilda av kommatecken. Exempel: \"*.cpp,*.h\""
 
-#: SearchPlugin.cpp:396
+#: SearchPlugin.cpp:403
 #, kde-format
 msgid ""
 "Comma separated list of wildcard patterns to match files or directory names "
@@ -628,73 +628,73 @@ msgstr ""
 "Exempel: \"build*\"\n"
 "Om mönstret innehåller ett '/' kontrolleras hela sökvägen för matchningen."
 
-#: SearchPlugin.cpp:488
+#: SearchPlugin.cpp:495
 #, kde-format
 msgid "Find"
 msgstr "Sök"
 
-#: SearchPlugin.cpp:1185
+#: SearchPlugin.cpp:1192
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr ""
 "Sökningen startades inte eftersom katalogen '%1' att söka i inte finns."
 
-#: SearchPlugin.cpp:1368
+#: SearchPlugin.cpp:1375
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr "Sökning medan du skriver avbröts. Den skulle ha tagit för lång tid."
 
-#: SearchPlugin.cpp:1712
+#: SearchPlugin.cpp:1719
 #, kde-format
 msgid "Search Match"
 msgstr "Sökmatchning"
 
-#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
+#: SearchPlugin.cpp:1883 SearchPlugin.cpp:1959
 #, kde-format
 msgid "Next from cursor"
 msgstr "Nästa från markören"
 
-#: SearchPlugin.cpp:1893
+#: SearchPlugin.cpp:1900
 #, kde-format
 msgid "Starting from first match"
 msgstr "Börjar från första träff"
 
-#: SearchPlugin.cpp:1913
+#: SearchPlugin.cpp:1920
 #, kde-format
 msgid "Continuing from first match"
 msgstr "Fortsätter från första träff"
 
-#: SearchPlugin.cpp:1969
+#: SearchPlugin.cpp:1976
 #, kde-format
 msgid "Starting from last match"
 msgstr "Börjar från sista träff"
 
-#: SearchPlugin.cpp:1989
+#: SearchPlugin.cpp:1996
 #, kde-format
 msgid "Continuing from last match"
 msgstr "Fortsätter från sista träff"
 
-#: SearchPlugin.cpp:2166
+#: SearchPlugin.cpp:2173
 #, kde-format
 msgid "Search: %1"
 msgstr "Sök: %1"
 
-#: SearchPlugin.cpp:2313
+#: SearchPlugin.cpp:2320
 #, kde-format
 msgid "Copy all"
 msgstr "Kopiera alla"
 
-#: SearchPlugin.cpp:2318
+#: SearchPlugin.cpp:2325
 #, kde-format
 msgid "Copy expanded"
 msgstr "Kopiera expanderade"
 
-#: SearchPlugin.cpp:2321
+#: SearchPlugin.cpp:2328
 #, kde-format
 msgid "Export matches"
 msgstr "Exportera träffar"
 
-#: SearchPlugin.cpp:2323
+#: SearchPlugin.cpp:2330
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
@@ -706,37 +706,37 @@ msgstr ""
 "uttryck, använd \\1,\\2,... Den andra texten i mönstret returneras i "
 "exportresultaten."
 
-#: SearchPlugin.cpp:2329
+#: SearchPlugin.cpp:2336
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr "Öppna som editorflik"
 
-#: SearchPlugin.cpp:2337
+#: SearchPlugin.cpp:2344
 #, kde-format
 msgid "Clear"
 msgstr "Rensa"
 
-#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
+#: SearchPlugin.cpp:2453 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Clear history"
 msgstr "Rensa historik"
 
-#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
+#: SearchPlugin.cpp:2461 SearchPlugin.cpp:2502
 #, kde-format
 msgid "Add..."
 msgstr "Lägg till..."
 
-#: SearchPlugin.cpp:2466
+#: SearchPlugin.cpp:2473
 #, kde-format
 msgid "Search As You Type"
 msgstr "Sök medan du skriver"
 
-#: SearchPlugin.cpp:2544
+#: SearchPlugin.cpp:2551
 #, kde-format
 msgid "In Current Project"
 msgstr "I aktuellt projekt"
 
-#: SearchPlugin.cpp:2546
+#: SearchPlugin.cpp:2553
 #, kde-format
 msgid "In All Open Projects"
 msgstr "I alla öppna projekt"

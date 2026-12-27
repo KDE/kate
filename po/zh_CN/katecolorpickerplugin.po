@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-19 00:50+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -17,12 +17,12 @@ msgstr ""
 "X-Crowdin-File: /kf6-trunk/messages/kate/katecolorpickerplugin.pot\n"
 "X-Crowdin-File-ID: 44797\n"
 
-#: colorpickerconfigpage.cpp:34
+#: colorpickerconfigpage.cpp:36
 #, kde-format
 msgid "Show preview for known color names"
 msgstr "显示具名颜色的预览"
 
-#: colorpickerconfigpage.cpp:36
+#: colorpickerconfigpage.cpp:38
 #, kde-format
 msgid ""
 "Also show the color picker for known color names (e.g. skyblue).\n"
@@ -31,57 +31,57 @@ msgstr ""
 "同时为具名颜色显示拾色器 (例如 skyblue - 天蓝).\n"
 "具名颜色列表请参考： https://www.w3.org/TR/css-color-4/#named-colors"
 
-#: colorpickerconfigpage.cpp:39
+#: colorpickerconfigpage.cpp:41
 #, kde-format
 msgid "Place preview after text color"
 msgstr "在文本颜色之后放置预览"
 
-#: colorpickerconfigpage.cpp:53
+#: colorpickerconfigpage.cpp:55
 #, kde-format
 msgid "Hex color matching"
 msgstr "十六进制颜色匹配"
 
-#: colorpickerconfigpage.cpp:56
+#: colorpickerconfigpage.cpp:58
 #, kde-format
 msgid "12 digits (#RRRRGGGGBBBB)"
 msgstr "12 位 (#RRRRGGGGBBBB)"
 
-#: colorpickerconfigpage.cpp:57
+#: colorpickerconfigpage.cpp:59
 #, kde-format
 msgid "9 digits (#RRRGGGBBB)"
 msgstr "9 位 (#RRRGGGBBB)"
 
-#: colorpickerconfigpage.cpp:58
+#: colorpickerconfigpage.cpp:60
 #, kde-format
 msgid "8 digits (#AARRGGBB)"
 msgstr "8 位 (#AARRGGBB)"
 
-#: colorpickerconfigpage.cpp:59
+#: colorpickerconfigpage.cpp:61
 #, kde-format
 msgid "6 digits (#RRGGBB)"
 msgstr "6 位 (#RRGGBB)"
 
-#: colorpickerconfigpage.cpp:60
+#: colorpickerconfigpage.cpp:62
 #, kde-format
 msgid "3 digits (#RGB)"
 msgstr "3 位 (#RGB)"
 
-#: colorpickerconfigpage.cpp:84
+#: colorpickerconfigpage.cpp:86
 #, kde-format
 msgid "Color Picker"
 msgstr "拾色器"
 
-#: colorpickerconfigpage.cpp:89
+#: colorpickerconfigpage.cpp:91
 #, kde-format
 msgid "Color Picker Settings"
 msgstr "拾色器设置"
 
-#: katecolorpickerplugin.cpp:256
+#: katecolorpickerplugin.cpp:257
 #, kde-format
 msgid "Select Color (Hex output)"
 msgstr "选择颜色 (输出十六进制)"
 
-#: katecolorpickerplugin.cpp:259
+#: katecolorpickerplugin.cpp:260
 #, kde-format
 msgid "View Color [Read only]"
 msgstr "查看颜色 [只读]"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-20 00:56+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-11-16 09:41+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -17,91 +17,91 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
 
-#: keyboardmacrosplugin.cpp:66 keyboardmacrosplugin.cpp:102
+#: keyboardmacrosplugin.cpp:70 keyboardmacrosplugin.cpp:106
 #, kde-format
 msgid "Could not open file ‘%1’."
 msgstr "Ne mogu da otvorim fajl „%1“."
 
-#: keyboardmacrosplugin.cpp:72
+#: keyboardmacrosplugin.cpp:76
 #, kde-format
 msgctxt "%2 is an error message"
 msgid "Malformed JSON file ‘%1’: %2"
 msgstr "Loše oblikovan JSON fajl „%1“: %2"
 
-#: keyboardmacrosplugin.cpp:80
+#: keyboardmacrosplugin.cpp:84
 #, kde-format
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Could not load ‘%1’: malformed macro; wiping it."
 msgstr "Ne mogu da učitam „%1“: loše oblikovan makro; brišem ga."
 
 #. i18n: ectx: ToolBar (keyboardmacros)
-#: keyboardmacrosplugin.cpp:120 keyboardmacrospluginview.cpp:30
+#: keyboardmacrosplugin.cpp:124 keyboardmacrospluginview.cpp:30
 #: keyboardmacrospluginview.cpp:289 keyboardmacrospluginview.cpp:323 ui.rc:12
 #, kde-format
 msgid "Keyboard Macros"
 msgstr "Makroi tastature"
 
-#: keyboardmacrosplugin.cpp:129
+#: keyboardmacrosplugin.cpp:133
 #, kde-format
 msgid "<b>Keyboard Macros:</b> %1"
 msgstr "<b>Makroi tastature:</b> %1"
 
-#: keyboardmacrosplugin.cpp:170
+#: keyboardmacrosplugin.cpp:174
 #, kde-format
 msgid "Can’t save macro during recording. Please end recording first"
 msgstr "Ne mogu da sačuvam makro tokom snimanja. Prvo završite snimanje"
 
-#: keyboardmacrosplugin.cpp:241
+#: keyboardmacrosplugin.cpp:245
 #, kde-format
 msgctxt "@info:progress Macro is being recorded right now"
 msgid "Recording…"
 msgstr "Snimam…"
 
-#: keyboardmacrosplugin.cpp:277
+#: keyboardmacrosplugin.cpp:281
 #, kde-format
 msgid "Recording ended"
 msgstr "Snimanje završeno"
 
-#: keyboardmacrosplugin.cpp:277
+#: keyboardmacrosplugin.cpp:281
 #, kde-format
 msgid "Recording canceled"
 msgstr "Snimanje otkazano"
 
-#: keyboardmacrosplugin.cpp:327
+#: keyboardmacrosplugin.cpp:331
 #, kde-format
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Saved ‘%1’"
 msgstr "Makro „%1“ sačuvan"
 
-#: keyboardmacrosplugin.cpp:347
+#: keyboardmacrosplugin.cpp:351
 #, kde-format
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Loaded ‘%1’"
 msgstr "Makro „%1“ učitan"
 
-#: keyboardmacrosplugin.cpp:365
+#: keyboardmacrosplugin.cpp:369
 #, kde-format
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Wiped ‘%1’"
 msgstr "Makro „%1“ obrisan"
 
-#: keyboardmacrosplugincommands.cpp:27
+#: keyboardmacrosplugincommands.cpp:35
 #, kde-format
 msgid "Usage: %1 <name>."
 msgstr "Upotreba: %1 <ime>."
 
-#: keyboardmacrosplugincommands.cpp:41 keyboardmacrosplugincommands.cpp:56
-#: keyboardmacrosplugincommands.cpp:62
+#: keyboardmacrosplugincommands.cpp:49 keyboardmacrosplugincommands.cpp:64
+#: keyboardmacrosplugincommands.cpp:70
 #, kde-format
 msgid "No keyboard macro named '%1' found."
 msgstr "Nije nađen makro tastature po imenu „%1“."
 
-#: keyboardmacrosplugincommands.cpp:50
+#: keyboardmacrosplugincommands.cpp:58
 #, kde-format
 msgid "Cannot save empty keyboard macro."
 msgstr "Ne mogu da sačuvam prazan makro tastature."
 
-#: keyboardmacrosplugincommands.cpp:82
+#: keyboardmacrosplugincommands.cpp:90
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmsave &lt;name&gt;</code></p><p>Save current keyboard "
@@ -110,7 +110,7 @@ msgstr ""
 "<qt><p>Upotreba: <code>kmsave &lt;ime&gt;</code></p><p>Sačuvaj tekući makro "
 "tastature kao <code>&lt;ime&gt;</code>.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:85
+#: keyboardmacrosplugincommands.cpp:93
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmload &lt;name&gt;</code></p><p>Load saved keyboard "
@@ -119,7 +119,7 @@ msgstr ""
 "<qt><p>Upotreba: <code>kmload &lt;ime&gt;</code></p><p>Učitaj sačuvani makro "
 "tastature <code>&lt;ime&gt;</code> kao tekući makro.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:89
+#: keyboardmacrosplugincommands.cpp:97
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmplay &lt;name&gt;</code></p><p>Play saved keyboard "
@@ -128,7 +128,7 @@ msgstr ""
 "<qt><p>Upotreba: <code>kmplay &lt;ime&gt;</code></p><p>Pusti sačuvani makro "
 "tastature <code>&lt;ime&gt;</code> bez učitavanja.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:93
+#: keyboardmacrosplugincommands.cpp:101
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmwipe &lt;name&gt;</code></p><p>Wipe saved keyboard "

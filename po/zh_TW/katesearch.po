@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:11+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-12-08 23:09+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -75,54 +75,54 @@ msgstr "產生"
 msgid "Result"
 msgstr "結果"
 
-#: MatchModel.cpp:562 MatchModel.cpp:564
+#: MatchModel.cpp:563 MatchModel.cpp:565
 #, kde-format
 msgid "<b><i>Generating file list: ...%1</i></b>"
 msgstr "<b><i>正在產生檔案清單：...%1</i></b>"
 
-#: MatchModel.cpp:572
+#: MatchModel.cpp:573
 #, kde-format
 msgid "<b><i>One match found, searching: ...%2</i></b>"
 msgid_plural "<b><i>%1 matches found, searching: ...%2</i></b>"
 msgstr[0] "<b><i>找到 %1 個相符項目，搜尋中：...%2</i></b>"
 
-#: MatchModel.cpp:577
+#: MatchModel.cpp:578
 #, kde-format
 msgid "<b><i>One match found, searching: %2</i></b>"
 msgid_plural "<b><i>%1 matches found, searching: %2</i></b>"
 msgstr[0] "<b><i>找到 %1 個相符項目，搜尋中：%2</i></b>"
 
-#: MatchModel.cpp:584 MatchModel.cpp:739
+#: MatchModel.cpp:585 MatchModel.cpp:740
 #, kde-format
 msgid "One checked"
 msgid_plural "%1 checked"
 msgstr[0] "%1 項已勾選"
 
-#: MatchModel.cpp:588
+#: MatchModel.cpp:589
 #, kde-format
 msgid "<b><i>One match (%2) found in file</i></b>"
 msgid_plural "<b><i>%1 matches (%2) found in current file</i></b>"
 msgstr[0] "<b><i>在目前檔案中找到 %1 個相符項目 (%2)</i></b>"
 
-#: MatchModel.cpp:590
+#: MatchModel.cpp:591
 #, kde-format
 msgid "<b><i>One match (%2) found in open files</i></b>"
 msgid_plural "<b><i>%1 matches (%2) found in open files</i></b>"
 msgstr[0] "<b><i>在已開啟檔案中找到 %1 個相符項目 (%2)</i></b>"
 
-#: MatchModel.cpp:593
+#: MatchModel.cpp:594
 #, kde-format
 msgid "<b><i>One match (%3) found in folder %2</i></b>"
 msgid_plural "<b><i>%1 matches (%3) found in folder %2</i></b>"
 msgstr[0] "<b><i>在資料夾 %2 中找到 %1 個相符項目 (%3)</i></b>"
 
-#: MatchModel.cpp:600
+#: MatchModel.cpp:601
 #, kde-format
 msgid "<b><i>One match (%4) found in project %2 (%3)</i></b>"
 msgid_plural "<b><i>%1 matches (%4) found in project %2 (%3)</i></b>"
 msgstr[0] "<b><i>在專案 %2 (%3) 中找到 %1 個相符項目 (%4)</i></b>"
 
-#: MatchModel.cpp:609
+#: MatchModel.cpp:610
 #, kde-format
 msgid ""
 "<b><i>One match (%3) found in all open projects (common parent: %2)</i></b>"
@@ -131,48 +131,48 @@ msgid_plural ""
 msgstr[0] ""
 "<b><i>在所有開啟專案（共同親專案：%2）中找到 %1 個相符項目 (%3)</i></b>"
 
-#: MatchModel.cpp:723 MatchModel.cpp:725
+#: MatchModel.cpp:724 MatchModel.cpp:726
 #, kde-format
 msgid "Generating file list: ...%1"
 msgstr "正在產生檔案清單：...%1"
 
-#: MatchModel.cpp:733
+#: MatchModel.cpp:734
 #, kde-format
 msgid "One match found, searching: ...%2"
 msgid_plural "%1 matches found, searching: ...%2"
 msgstr[0] "找到 %1 個相符項目，搜尋中：...%2"
 
-#: MatchModel.cpp:735
+#: MatchModel.cpp:736
 #, kde-format
 msgid "One match found, searching: %2"
 msgid_plural "%1 matches found, searching: %2"
 msgstr[0] "找到 %1 個相符項目，搜尋中：%2"
 
-#: MatchModel.cpp:743
+#: MatchModel.cpp:744
 #, kde-format
 msgid "One match (%2) found in file"
 msgid_plural "%1 matches (%2) found in current file"
 msgstr[0] "在目前檔案中找到 %1 個相符項目 (%2)"
 
-#: MatchModel.cpp:745
+#: MatchModel.cpp:746
 #, kde-format
 msgid "One match (%2) found in open files"
 msgid_plural "%1 matches (%2) found in open files"
 msgstr[0] "在已開啟檔案中找到 %1 個相符項目 (%2)"
 
-#: MatchModel.cpp:748
+#: MatchModel.cpp:749
 #, kde-format
 msgid "One match (%3) found in folder %2"
 msgid_plural "%1 matches (%3) found in folder %2"
 msgstr[0] "在資料夾 %2 中找到 %1 個相符項目 (%3)"
 
-#: MatchModel.cpp:751
+#: MatchModel.cpp:752
 #, kde-format
 msgid "One match (%4) found in project %2 (%3)"
 msgid_plural "%1 matches (%4) found in project %2 (%3)"
 msgstr[0] "在專案 %2 (%3) 中找到 %1 個相符項目 (%4)"
 
-#: MatchModel.cpp:760
+#: MatchModel.cpp:761
 #, kde-format
 msgid "One match (%3) found in all open projects (common parent: %2)"
 msgid_plural "%1 matches (%3) found in all open projects (common parent: %2)"
@@ -205,7 +205,7 @@ msgid "Search in current tab; press and hold Ctrl to search in a new tab."
 msgstr "在目前分頁中搜尋；按住 Ctrl 來在新分頁搜尋。"
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1192
+#: search.ui:40 SearchPlugin.cpp:302 SearchPlugin.cpp:1199
 #, kde-format
 msgid "Search"
 msgstr "搜尋"
@@ -259,7 +259,7 @@ msgstr ""
 "以取得關於正規表示式語法的說明。</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QPushButton, replaceButton)
-#: search.ui:185 SearchPlugin.cpp:508
+#: search.ui:185 SearchPlugin.cpp:515
 #, kde-format
 msgid "Replace"
 msgstr "取代"
@@ -373,221 +373,221 @@ msgstr "MB"
 msgid "Size limit"
 msgstr "大小限制"
 
-#: SearchPlugin.cpp:82 SearchPlugin.cpp:115
+#: SearchPlugin.cpp:89 SearchPlugin.cpp:122
 #, kde-format
 msgid "Line break"
 msgstr "斷行"
 
-#: SearchPlugin.cpp:83 SearchPlugin.cpp:116
+#: SearchPlugin.cpp:90 SearchPlugin.cpp:123
 #, kde-format
 msgid "Tab"
 msgstr "Tab"
 
-#: SearchPlugin.cpp:94
+#: SearchPlugin.cpp:101
 #, kde-format
 msgid "Beginning of line"
 msgstr "行開頭"
 
-#: SearchPlugin.cpp:95
+#: SearchPlugin.cpp:102
 #, kde-format
 msgid "End of line"
 msgstr "行結尾"
 
-#: SearchPlugin.cpp:97
+#: SearchPlugin.cpp:104
 #, kde-format
 msgid "Any single character (excluding line breaks)"
 msgstr "任何單一字元（不含行中斷）"
 
-#: SearchPlugin.cpp:98
+#: SearchPlugin.cpp:105
 #, kde-format
 msgid "Literal dot"
 msgstr "「.」文字"
 
-#: SearchPlugin.cpp:100
+#: SearchPlugin.cpp:107
 #, kde-format
 msgid "One or more occurrences"
 msgstr "一次或一次以上"
 
-#: SearchPlugin.cpp:101
+#: SearchPlugin.cpp:108
 #, kde-format
 msgid "Zero or more occurrences"
 msgstr "零次或一次以上"
 
-#: SearchPlugin.cpp:102
+#: SearchPlugin.cpp:109
 #, kde-format
 msgid "Zero or one occurrences"
 msgstr "零次或一次"
 
-#: SearchPlugin.cpp:104
+#: SearchPlugin.cpp:111
 #, kde-format
 msgid "<a> through <b> occurrences"
 msgstr "<a> 次到 <b> 次之間"
 
-#: SearchPlugin.cpp:106
+#: SearchPlugin.cpp:113
 #, kde-format
 msgid "Group, capturing"
 msgstr "群組，擷取中"
 
-#: SearchPlugin.cpp:107
+#: SearchPlugin.cpp:114
 #, kde-format
 msgid "Or"
 msgstr "或"
 
-#: SearchPlugin.cpp:108
+#: SearchPlugin.cpp:115
 #, kde-format
 msgid "Set of characters"
 msgstr "字元集"
 
-#: SearchPlugin.cpp:109
+#: SearchPlugin.cpp:116
 #, kde-format
 msgid "Negative set of characters"
 msgstr "字元補集"
 
-#: SearchPlugin.cpp:110
+#: SearchPlugin.cpp:117
 #, kde-format
 msgid "Group, non-capturing"
 msgstr "群組，不擷取"
 
-#: SearchPlugin.cpp:111
+#: SearchPlugin.cpp:118
 #, kde-format
 msgid "Lookahead"
 msgstr "Lookahead"
 
-#: SearchPlugin.cpp:112
+#: SearchPlugin.cpp:119
 #, kde-format
 msgid "Negative lookahead"
 msgstr "Negative lookahead"
 
-#: SearchPlugin.cpp:117
+#: SearchPlugin.cpp:124
 #, kde-format
 msgid "Word boundary"
 msgstr "單字邊界"
 
-#: SearchPlugin.cpp:118
+#: SearchPlugin.cpp:125
 #, kde-format
 msgid "Not word boundary"
 msgstr "非單字邊界"
 
-#: SearchPlugin.cpp:119
+#: SearchPlugin.cpp:126
 #, kde-format
 msgid "Digit"
 msgstr "數字"
 
-#: SearchPlugin.cpp:120
+#: SearchPlugin.cpp:127
 #, kde-format
 msgid "Non-digit"
 msgstr "非數字"
 
-#: SearchPlugin.cpp:121
+#: SearchPlugin.cpp:128
 #, kde-format
 msgid "Whitespace (excluding line breaks)"
 msgstr "空白（不含行中斷）"
 
-#: SearchPlugin.cpp:122
+#: SearchPlugin.cpp:129
 #, kde-format
 msgid "Non-whitespace (excluding line breaks)"
 msgstr "非空白（不含行中斷）"
 
-#: SearchPlugin.cpp:123
+#: SearchPlugin.cpp:130
 #, kde-format
 msgid "Word character (alphanumerics plus '_')"
 msgstr "單字字元（字母、數字與底線）"
 
-#: SearchPlugin.cpp:124
+#: SearchPlugin.cpp:131
 #, kde-format
 msgid "Non-word character"
 msgstr "非單字字元"
 
-#: SearchPlugin.cpp:136
+#: SearchPlugin.cpp:143
 #, kde-format
 msgid "Regular expression capture 0 (whole match)"
 msgstr "正則表達式擷取 0 (整個相符項目)"
 
-#: SearchPlugin.cpp:137
+#: SearchPlugin.cpp:144
 #, kde-format
 msgid "Regular expression capture 1-9"
 msgstr "正則表達式擷取 1-9"
 
-#: SearchPlugin.cpp:138
+#: SearchPlugin.cpp:145
 #, kde-format
 msgid "Regular expression capture 0-999"
 msgstr "正則表達式擷取 0-999"
 
-#: SearchPlugin.cpp:140
+#: SearchPlugin.cpp:147
 #, kde-format
 msgid "Upper-cased capture 0-9"
 msgstr "大寫擷取 0-9"
 
-#: SearchPlugin.cpp:141
+#: SearchPlugin.cpp:148
 #, kde-format
 msgid "Upper-cased capture 0-999"
 msgstr "大寫擷取 0-999"
 
-#: SearchPlugin.cpp:142
+#: SearchPlugin.cpp:149
 #, kde-format
 msgid "Lower-cased capture 0-9"
 msgstr "小寫擷取 0-9"
 
-#: SearchPlugin.cpp:143
+#: SearchPlugin.cpp:150
 #, kde-format
 msgid "Lower-cased capture 0-999"
 msgstr "小寫擷取 0-999"
 
-#: SearchPlugin.cpp:288
+#: SearchPlugin.cpp:295
 #, kde-format
 msgid "Search & Replace"
 msgstr "搜尋與取代"
 
-#: SearchPlugin.cpp:329
+#: SearchPlugin.cpp:336
 #, kde-format
 msgid "Find in Files"
 msgstr "在檔案中尋找"
 
-#: SearchPlugin.cpp:335
+#: SearchPlugin.cpp:342
 #, kde-format
 msgid "Find in Files (in a New Tab)"
 msgstr "在檔案中尋找（新分頁）"
 
-#: SearchPlugin.cpp:341
+#: SearchPlugin.cpp:348
 #, kde-format
 msgid "Go to Next Match"
 msgstr "跳到下一筆符合"
 
-#: SearchPlugin.cpp:347
+#: SearchPlugin.cpp:354
 #, kde-format
 msgid "Go to Previous Match"
 msgstr "跳到上一筆符合"
 
-#: SearchPlugin.cpp:353
+#: SearchPlugin.cpp:360
 #, kde-format
 msgid "Cut Matching Lines"
 msgstr "剪下符合的行"
 
-#: SearchPlugin.cpp:355
+#: SearchPlugin.cpp:362
 #, kde-format
 msgid ""
 "This will cut all highlighted search match lines from the current document "
 "to the clipboard"
 msgstr "這會將目前文件中所有符合搜尋而突顯的行剪下到剪貼簿中"
 
-#: SearchPlugin.cpp:360
+#: SearchPlugin.cpp:367
 #, kde-format
 msgid "Copy Matching Lines"
 msgstr "複製符合的行"
 
-#: SearchPlugin.cpp:362
+#: SearchPlugin.cpp:369
 #, kde-format
 msgid ""
 "This will copy all highlighted search match lines in the current document to "
 "the clipboard"
 msgstr "這會將目前文件中所有符合搜尋而突顯的行複製到剪貼簿中"
 
-#: SearchPlugin.cpp:394
+#: SearchPlugin.cpp:401
 #, kde-format
 msgid "Comma separated list of file types to search in. Example: \"*.cpp,*.h\""
 msgstr "要搜尋的檔案型態，以逗號分隔。如：\"*.cpp,*.h\""
 
-#: SearchPlugin.cpp:396
+#: SearchPlugin.cpp:403
 #, kde-format
 msgid ""
 "Comma separated list of wildcard patterns to match files or directory names "
@@ -599,72 +599,72 @@ msgstr ""
 "如：\"build*\"\n"
 "如果樣式包含「/」，則會在判斷符合時檢查整個路徑。"
 
-#: SearchPlugin.cpp:488
+#: SearchPlugin.cpp:495
 #, kde-format
 msgid "Find"
 msgstr "尋找"
 
-#: SearchPlugin.cpp:1185
+#: SearchPlugin.cpp:1192
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr "沒有進行搜尋，因為要在其中搜尋的目錄 '%1' 不存在。"
 
-#: SearchPlugin.cpp:1368
+#: SearchPlugin.cpp:1375
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr "您的輸入搜尋被中斷。它花了太長的時間。"
 
-#: SearchPlugin.cpp:1712
+#: SearchPlugin.cpp:1719
 #, kde-format
 msgid "Search Match"
 msgstr "搜尋符合"
 
-#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
+#: SearchPlugin.cpp:1883 SearchPlugin.cpp:1959
 #, kde-format
 msgid "Next from cursor"
 msgstr "從游標開始的下一個"
 
-#: SearchPlugin.cpp:1893
+#: SearchPlugin.cpp:1900
 #, kde-format
 msgid "Starting from first match"
 msgstr "從第一個符合的地方開始"
 
-#: SearchPlugin.cpp:1913
+#: SearchPlugin.cpp:1920
 #, kde-format
 msgid "Continuing from first match"
 msgstr "從第一個符合的地方繼續"
 
-#: SearchPlugin.cpp:1969
+#: SearchPlugin.cpp:1976
 #, kde-format
 msgid "Starting from last match"
 msgstr "從最後一個符合的地方開始"
 
-#: SearchPlugin.cpp:1989
+#: SearchPlugin.cpp:1996
 #, kde-format
 msgid "Continuing from last match"
 msgstr "從最後一個符合的地方繼續"
 
-#: SearchPlugin.cpp:2166
+#: SearchPlugin.cpp:2173
 #, kde-format
 msgid "Search: %1"
 msgstr "搜尋：%1"
 
-#: SearchPlugin.cpp:2313
+#: SearchPlugin.cpp:2320
 #, kde-format
 msgid "Copy all"
 msgstr "全部複製"
 
-#: SearchPlugin.cpp:2318
+#: SearchPlugin.cpp:2325
 #, kde-format
 msgid "Copy expanded"
 msgstr "複製擴充部份"
 
-#: SearchPlugin.cpp:2321
+#: SearchPlugin.cpp:2328
 #, kde-format
 msgid "Export matches"
 msgstr "匯出符合"
 
-#: SearchPlugin.cpp:2323
+#: SearchPlugin.cpp:2330
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
@@ -674,37 +674,37 @@ msgstr ""
 "用替換樣式來改變並匯出搜尋的符合項目。用 \\0 匯出整個符合項目。用 \\1、\\2、"
 "… 來匯出正則表達式的捕捉範圍；樣式裡其他的文字會回傳到匯出結果裡。"
 
-#: SearchPlugin.cpp:2329
+#: SearchPlugin.cpp:2336
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr "作為編輯器分頁開啟"
 
-#: SearchPlugin.cpp:2337
+#: SearchPlugin.cpp:2344
 #, kde-format
 msgid "Clear"
 msgstr "清除"
 
-#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
+#: SearchPlugin.cpp:2453 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Clear history"
 msgstr "清除歷史"
 
-#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
+#: SearchPlugin.cpp:2461 SearchPlugin.cpp:2502
 #, kde-format
 msgid "Add..."
 msgstr "新增..."
 
-#: SearchPlugin.cpp:2466
+#: SearchPlugin.cpp:2473
 #, kde-format
 msgid "Search As You Type"
 msgstr "打字同時搜尋"
 
-#: SearchPlugin.cpp:2544
+#: SearchPlugin.cpp:2551
 #, kde-format
 msgid "In Current Project"
 msgstr "在目前的專案中"
 
-#: SearchPlugin.cpp:2546
+#: SearchPlugin.cpp:2553
 #, kde-format
 msgid "In All Open Projects"
 msgstr "在所有已開啟專案中"

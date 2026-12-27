@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:11+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2013-06-03 03:51+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -73,13 +73,13 @@ msgstr ""
 msgid "Result"
 msgstr ""
 
-#: MatchModel.cpp:562 MatchModel.cpp:564
+#: MatchModel.cpp:563 MatchModel.cpp:565
 #, fuzzy, kde-format
 #| msgid "<b>Searching: ...%1</b>"
 msgid "<b><i>Generating file list: ...%1</i></b>"
 msgstr "<b>Іздеу: ...%1</b>"
 
-#: MatchModel.cpp:572
+#: MatchModel.cpp:573
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in folder %2</i></b>"
 #| msgid_plural "<b><i>%1 matches found in folder %2</i></b>"
@@ -87,7 +87,7 @@ msgid "<b><i>One match found, searching: ...%2</i></b>"
 msgid_plural "<b><i>%1 matches found, searching: ...%2</i></b>"
 msgstr[0] "<b><i>%2 қапшығында %1 сәйкестік табылды</i></b>"
 
-#: MatchModel.cpp:577
+#: MatchModel.cpp:578
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in folder %2</i></b>"
 #| msgid_plural "<b><i>%1 matches found in folder %2</i></b>"
@@ -95,14 +95,14 @@ msgid "<b><i>One match found, searching: %2</i></b>"
 msgid_plural "<b><i>%1 matches found, searching: %2</i></b>"
 msgstr[0] "<b><i>%2 қапшығында %1 сәйкестік табылды</i></b>"
 
-#: MatchModel.cpp:584 MatchModel.cpp:739
+#: MatchModel.cpp:585 MatchModel.cpp:740
 #, fuzzy, kde-format
 #| msgid "Replace checked"
 msgid "One checked"
 msgid_plural "%1 checked"
 msgstr[0] "Белгілегенді ауыстыу"
 
-#: MatchModel.cpp:588
+#: MatchModel.cpp:589
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found</i></b>"
 #| msgid_plural "<b><i>%1 matches found</i></b>"
@@ -110,7 +110,7 @@ msgid "<b><i>One match (%2) found in file</i></b>"
 msgid_plural "<b><i>%1 matches (%2) found in current file</i></b>"
 msgstr[0] "<b><i>%1 сәйкестік табылды</i></b>"
 
-#: MatchModel.cpp:590
+#: MatchModel.cpp:591
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in open files</i></b>"
 #| msgid_plural "<b><i>%1 matches found in open files</i></b>"
@@ -118,7 +118,7 @@ msgid "<b><i>One match (%2) found in open files</i></b>"
 msgid_plural "<b><i>%1 matches (%2) found in open files</i></b>"
 msgstr[0] "<b><i>Ашық файлдарда %1 сәйкестік табылды</i></b>"
 
-#: MatchModel.cpp:593
+#: MatchModel.cpp:594
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in folder %2</i></b>"
 #| msgid_plural "<b><i>%1 matches found in folder %2</i></b>"
@@ -126,7 +126,7 @@ msgid "<b><i>One match (%3) found in folder %2</i></b>"
 msgid_plural "<b><i>%1 matches (%3) found in folder %2</i></b>"
 msgstr[0] "<b><i>%2 қапшығында %1 сәйкестік табылды</i></b>"
 
-#: MatchModel.cpp:600
+#: MatchModel.cpp:601
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in project %2 (%3)</i></b>"
 #| msgid_plural "<b><i>%1 matches found in project %2 (%3)</i></b>"
@@ -134,7 +134,7 @@ msgid "<b><i>One match (%4) found in project %2 (%3)</i></b>"
 msgid_plural "<b><i>%1 matches (%4) found in project %2 (%3)</i></b>"
 msgstr[0] "<b><i>%2 (%3) жобасында %1 сәйкестік табылды</i></b>"
 
-#: MatchModel.cpp:609
+#: MatchModel.cpp:610
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in project %2 (%3)</i></b>"
 #| msgid_plural "<b><i>%1 matches found in project %2 (%3)</i></b>"
@@ -144,24 +144,24 @@ msgid_plural ""
 "<b><i>%1 matches (%3) found in all open projects (common parent: %2)</i></b>"
 msgstr[0] "<b><i>%2 (%3) жобасында %1 сәйкестік табылды</i></b>"
 
-#: MatchModel.cpp:723 MatchModel.cpp:725
+#: MatchModel.cpp:724 MatchModel.cpp:726
 #, kde-format
 msgid "Generating file list: ...%1"
 msgstr ""
 
-#: MatchModel.cpp:733
+#: MatchModel.cpp:734
 #, kde-format
 msgid "One match found, searching: ...%2"
 msgid_plural "%1 matches found, searching: ...%2"
 msgstr[0] ""
 
-#: MatchModel.cpp:735
+#: MatchModel.cpp:736
 #, kde-format
 msgid "One match found, searching: %2"
 msgid_plural "%1 matches found, searching: %2"
 msgstr[0] ""
 
-#: MatchModel.cpp:743
+#: MatchModel.cpp:744
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found</i></b>"
 #| msgid_plural "<b><i>%1 matches found</i></b>"
@@ -169,7 +169,7 @@ msgid "One match (%2) found in file"
 msgid_plural "%1 matches (%2) found in current file"
 msgstr[0] "<b><i>%1 сәйкестік табылды</i></b>"
 
-#: MatchModel.cpp:745
+#: MatchModel.cpp:746
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in open files</i></b>"
 #| msgid_plural "<b><i>%1 matches found in open files</i></b>"
@@ -177,7 +177,7 @@ msgid "One match (%2) found in open files"
 msgid_plural "%1 matches (%2) found in open files"
 msgstr[0] "<b><i>Ашық файлдарда %1 сәйкестік табылды</i></b>"
 
-#: MatchModel.cpp:748
+#: MatchModel.cpp:749
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in folder %2</i></b>"
 #| msgid_plural "<b><i>%1 matches found in folder %2</i></b>"
@@ -185,7 +185,7 @@ msgid "One match (%3) found in folder %2"
 msgid_plural "%1 matches (%3) found in folder %2"
 msgstr[0] "<b><i>%2 қапшығында %1 сәйкестік табылды</i></b>"
 
-#: MatchModel.cpp:751
+#: MatchModel.cpp:752
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in project %2 (%3)</i></b>"
 #| msgid_plural "<b><i>%1 matches found in project %2 (%3)</i></b>"
@@ -193,7 +193,7 @@ msgid "One match (%4) found in project %2 (%3)"
 msgid_plural "%1 matches (%4) found in project %2 (%3)"
 msgstr[0] "<b><i>%2 (%3) жобасында %1 сәйкестік табылды</i></b>"
 
-#: MatchModel.cpp:760
+#: MatchModel.cpp:761
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in project %2 (%3)</i></b>"
 #| msgid_plural "<b><i>%1 matches found in project %2 (%3)</i></b>"
@@ -229,7 +229,7 @@ msgid "Search in current tab; press and hold Ctrl to search in a new tab."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1192
+#: search.ui:40 SearchPlugin.cpp:302 SearchPlugin.cpp:1199
 #, kde-format
 msgid "Search"
 msgstr "Іздеу"
@@ -283,7 +283,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, replaceButton)
-#: search.ui:185 SearchPlugin.cpp:508
+#: search.ui:185 SearchPlugin.cpp:515
 #, kde-format
 msgid "Replace"
 msgstr "Ауыстыру"
@@ -404,221 +404,221 @@ msgstr ""
 msgid "Size limit"
 msgstr ""
 
-#: SearchPlugin.cpp:82 SearchPlugin.cpp:115
+#: SearchPlugin.cpp:89 SearchPlugin.cpp:122
 #, kde-format
 msgid "Line break"
 msgstr "Жол үзілмі"
 
-#: SearchPlugin.cpp:83 SearchPlugin.cpp:116
+#: SearchPlugin.cpp:90 SearchPlugin.cpp:123
 #, kde-format
 msgid "Tab"
 msgstr "Кестелеу"
 
-#: SearchPlugin.cpp:94
+#: SearchPlugin.cpp:101
 #, kde-format
 msgid "Beginning of line"
 msgstr "Жолдың басы"
 
-#: SearchPlugin.cpp:95
+#: SearchPlugin.cpp:102
 #, kde-format
 msgid "End of line"
 msgstr "Жолдың соңы"
 
-#: SearchPlugin.cpp:97
+#: SearchPlugin.cpp:104
 #, kde-format
 msgid "Any single character (excluding line breaks)"
 msgstr "Кез-келген таңба (жол үзілімінен басқа)"
 
-#: SearchPlugin.cpp:98
+#: SearchPlugin.cpp:105
 #, kde-format
 msgid "Literal dot"
 msgstr ""
 
-#: SearchPlugin.cpp:100
+#: SearchPlugin.cpp:107
 #, kde-format
 msgid "One or more occurrences"
 msgstr "Бір не бірнеше кездесу"
 
-#: SearchPlugin.cpp:101
+#: SearchPlugin.cpp:108
 #, kde-format
 msgid "Zero or more occurrences"
 msgstr "Нөл не бірнеше кездесу"
 
-#: SearchPlugin.cpp:102
+#: SearchPlugin.cpp:109
 #, kde-format
 msgid "Zero or one occurrences"
 msgstr "Нөл не бір рет кездесу"
 
-#: SearchPlugin.cpp:104
+#: SearchPlugin.cpp:111
 #, kde-format
 msgid "<a> through <b> occurrences"
 msgstr "<a> - <b> аралықтағының кедесуі"
 
-#: SearchPlugin.cpp:106
+#: SearchPlugin.cpp:113
 #, kde-format
 msgid "Group, capturing"
 msgstr "Топ, қармап алу"
 
-#: SearchPlugin.cpp:107
+#: SearchPlugin.cpp:114
 #, kde-format
 msgid "Or"
 msgstr "Немесе"
 
-#: SearchPlugin.cpp:108
+#: SearchPlugin.cpp:115
 #, kde-format
 msgid "Set of characters"
 msgstr "Таңбалар жиыны"
 
-#: SearchPlugin.cpp:109
+#: SearchPlugin.cpp:116
 #, kde-format
 msgid "Negative set of characters"
 msgstr "Таңбалар теріс жиыны"
 
-#: SearchPlugin.cpp:110
+#: SearchPlugin.cpp:117
 #, kde-format
 msgid "Group, non-capturing"
 msgstr "Топ, қармаудан тыс"
 
-#: SearchPlugin.cpp:111
+#: SearchPlugin.cpp:118
 #, kde-format
 msgid "Lookahead"
 msgstr "Алдын-ала қарастыру"
 
-#: SearchPlugin.cpp:112
+#: SearchPlugin.cpp:119
 #, kde-format
 msgid "Negative lookahead"
 msgstr "Теріс алдын-ала қарастыру"
 
-#: SearchPlugin.cpp:117
+#: SearchPlugin.cpp:124
 #, kde-format
 msgid "Word boundary"
 msgstr "Сөздің шегі"
 
-#: SearchPlugin.cpp:118
+#: SearchPlugin.cpp:125
 #, kde-format
 msgid "Not word boundary"
 msgstr "Сөздің шегі емес"
 
-#: SearchPlugin.cpp:119
+#: SearchPlugin.cpp:126
 #, kde-format
 msgid "Digit"
 msgstr "Цифр"
 
-#: SearchPlugin.cpp:120
+#: SearchPlugin.cpp:127
 #, kde-format
 msgid "Non-digit"
 msgstr "Цифр емес"
 
-#: SearchPlugin.cpp:121
+#: SearchPlugin.cpp:128
 #, kde-format
 msgid "Whitespace (excluding line breaks)"
 msgstr "Бос орынды (жол үзілімінен басқа)"
 
-#: SearchPlugin.cpp:122
+#: SearchPlugin.cpp:129
 #, kde-format
 msgid "Non-whitespace (excluding line breaks)"
 msgstr "Бос орынды емес (жол үзілімінен басқа)"
 
-#: SearchPlugin.cpp:123
+#: SearchPlugin.cpp:130
 #, kde-format
 msgid "Word character (alphanumerics plus '_')"
 msgstr "Сөз-таңба (әріпті-цифрлыққа '_' жалғаған)"
 
-#: SearchPlugin.cpp:124
+#: SearchPlugin.cpp:131
 #, kde-format
 msgid "Non-word character"
 msgstr "Сөз-таңба емес"
 
-#: SearchPlugin.cpp:136
+#: SearchPlugin.cpp:143
 #, kde-format
 msgid "Regular expression capture 0 (whole match)"
 msgstr ""
 
-#: SearchPlugin.cpp:137
+#: SearchPlugin.cpp:144
 #, fuzzy, kde-format
 #| msgid "Regular e&xpressions"
 msgid "Regular expression capture 1-9"
 msgstr "Үлгі ө&рнектер"
 
-#: SearchPlugin.cpp:138
+#: SearchPlugin.cpp:145
 #, fuzzy, kde-format
 #| msgid "Regular e&xpressions"
 msgid "Regular expression capture 0-999"
 msgstr "Үлгі ө&рнектер"
 
-#: SearchPlugin.cpp:140
+#: SearchPlugin.cpp:147
 #, kde-format
 msgid "Upper-cased capture 0-9"
 msgstr ""
 
-#: SearchPlugin.cpp:141
+#: SearchPlugin.cpp:148
 #, kde-format
 msgid "Upper-cased capture 0-999"
 msgstr ""
 
-#: SearchPlugin.cpp:142
+#: SearchPlugin.cpp:149
 #, kde-format
 msgid "Lower-cased capture 0-9"
 msgstr ""
 
-#: SearchPlugin.cpp:143
+#: SearchPlugin.cpp:150
 #, kde-format
 msgid "Lower-cased capture 0-999"
 msgstr ""
 
-#: SearchPlugin.cpp:288
+#: SearchPlugin.cpp:295
 #, fuzzy, kde-format
 #| msgid "Search and Replace"
 msgid "Search & Replace"
 msgstr "Іздеу және Ауыстыру"
 
-#: SearchPlugin.cpp:329
+#: SearchPlugin.cpp:336
 #, fuzzy, kde-format
 #| msgid "in Open files"
 msgid "Find in Files"
 msgstr "ашық файлдарда"
 
-#: SearchPlugin.cpp:335
+#: SearchPlugin.cpp:342
 #, fuzzy, kde-format
 #| msgid "Search in Files (in new tab)"
 msgid "Find in Files (in a New Tab)"
 msgstr "Файлдарда іздеу (жаңа қойынды)"
 
-#: SearchPlugin.cpp:341
+#: SearchPlugin.cpp:348
 #, kde-format
 msgid "Go to Next Match"
 msgstr "Келесі табылғанға"
 
-#: SearchPlugin.cpp:347
+#: SearchPlugin.cpp:354
 #, kde-format
 msgid "Go to Previous Match"
 msgstr "Алдыңғы табылғанға"
 
-#: SearchPlugin.cpp:353
+#: SearchPlugin.cpp:360
 #, kde-format
 msgid "Cut Matching Lines"
 msgstr ""
 
-#: SearchPlugin.cpp:355
+#: SearchPlugin.cpp:362
 #, kde-format
 msgid ""
 "This will cut all highlighted search match lines from the current document "
 "to the clipboard"
 msgstr ""
 
-#: SearchPlugin.cpp:360
+#: SearchPlugin.cpp:367
 #, kde-format
 msgid "Copy Matching Lines"
 msgstr ""
 
-#: SearchPlugin.cpp:362
+#: SearchPlugin.cpp:369
 #, kde-format
 msgid ""
 "This will copy all highlighted search match lines in the current document to "
 "the clipboard"
 msgstr ""
 
-#: SearchPlugin.cpp:394
+#: SearchPlugin.cpp:401
 #, fuzzy, kde-format
 #| msgid ""
 #| "Comma separated list of file types to search in. Example: \"*.cpp,*.h\"\n"
@@ -627,7 +627,7 @@ msgstr ""
 "Қай файлдарда іздеу керек (үтірмен бөлінген файл түрілер тізімі). Мысалы: "
 "\"*.cpp,*.h\"\n"
 
-#: SearchPlugin.cpp:396
+#: SearchPlugin.cpp:403
 #, fuzzy, kde-format
 #| msgid ""
 #| "Comma separated list of files and directories to exclude from the search. "
@@ -641,75 +641,75 @@ msgstr ""
 "Қай файлдар мен қапшықтар іздеуге кірмеу керек (үтірмен бөлінген тізімі). "
 "Мысалы: \"build*\""
 
-#: SearchPlugin.cpp:488
+#: SearchPlugin.cpp:495
 #, fuzzy, kde-format
 #| msgid "Find"
 msgid "Find"
 msgstr "Табу"
 
-#: SearchPlugin.cpp:1185
+#: SearchPlugin.cpp:1192
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr ""
 
-#: SearchPlugin.cpp:1368
+#: SearchPlugin.cpp:1375
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr ""
 
-#: SearchPlugin.cpp:1712
+#: SearchPlugin.cpp:1719
 #, fuzzy, kde-format
 #| msgid "Search"
 msgid "Search Match"
 msgstr "Іздеу"
 
-#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
+#: SearchPlugin.cpp:1883 SearchPlugin.cpp:1959
 #, kde-format
 msgid "Next from cursor"
 msgstr ""
 
-#: SearchPlugin.cpp:1893
+#: SearchPlugin.cpp:1900
 #, kde-format
 msgid "Starting from first match"
 msgstr ""
 
-#: SearchPlugin.cpp:1913
+#: SearchPlugin.cpp:1920
 #, kde-format
 msgid "Continuing from first match"
 msgstr ""
 
-#: SearchPlugin.cpp:1969
+#: SearchPlugin.cpp:1976
 #, kde-format
 msgid "Starting from last match"
 msgstr ""
 
-#: SearchPlugin.cpp:1989
+#: SearchPlugin.cpp:1996
 #, kde-format
 msgid "Continuing from last match"
 msgstr ""
 
-#: SearchPlugin.cpp:2166
+#: SearchPlugin.cpp:2173
 #, fuzzy, kde-format
 #| msgid "Search"
 msgid "Search: %1"
 msgstr "Іздеу"
 
-#: SearchPlugin.cpp:2313
+#: SearchPlugin.cpp:2320
 #, kde-format
 msgid "Copy all"
 msgstr ""
 
-#: SearchPlugin.cpp:2318
+#: SearchPlugin.cpp:2325
 #, kde-format
 msgid "Copy expanded"
 msgstr ""
 
-#: SearchPlugin.cpp:2321
+#: SearchPlugin.cpp:2328
 #, kde-format
 msgid "Export matches"
 msgstr ""
 
-#: SearchPlugin.cpp:2323
+#: SearchPlugin.cpp:2330
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
@@ -717,39 +717,39 @@ msgid ""
 "\\2,... The other text in the pattern is returned in the export results."
 msgstr ""
 
-#: SearchPlugin.cpp:2329
+#: SearchPlugin.cpp:2336
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr ""
 
-#: SearchPlugin.cpp:2337
+#: SearchPlugin.cpp:2344
 #, kde-format
 msgid "Clear"
 msgstr ""
 
-#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
+#: SearchPlugin.cpp:2453 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Clear history"
 msgstr ""
 
-#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
+#: SearchPlugin.cpp:2461 SearchPlugin.cpp:2502
 #, kde-format
 msgid "Add..."
 msgstr "Қосу..."
 
-#: SearchPlugin.cpp:2466
+#: SearchPlugin.cpp:2473
 #, fuzzy, kde-format
 #| msgid "Search"
 msgid "Search As You Type"
 msgstr "Іздеу"
 
-#: SearchPlugin.cpp:2544
+#: SearchPlugin.cpp:2551
 #, fuzzy, kde-format
 #| msgid "in Project"
 msgid "In Current Project"
 msgstr "қай жобада:"
 
-#: SearchPlugin.cpp:2546
+#: SearchPlugin.cpp:2553
 #, fuzzy, kde-format
 #| msgid "in Project"
 msgid "In All Open Projects"

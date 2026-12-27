@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-25 00:47+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -281,88 +281,88 @@ msgstr "导出模型到文件："
 msgid "Test models:"
 msgstr "测试模型："
 
-#: replicodeconfigpage.cpp:35
+#: replicodeconfigpage.cpp:34
 #, kde-format
 msgid "Path to replicode executor:"
 msgstr "Replicode 执行器的路径："
 
-#: replicodeconfigpage.cpp:50 replicodeview.cpp:51
+#: replicodeconfigpage.cpp:49 replicodeview.cpp:50
 #, kde-format
 msgid "Replicode"
 msgstr "Replicode"
 
-#: replicodeconfigpage.cpp:55
+#: replicodeconfigpage.cpp:54
 #, kde-format
 msgid "Replicode configuration"
 msgstr "Replicode 配置"
 
-#: replicodeview.cpp:38
+#: replicodeview.cpp:37
 #, kde-format
 msgid "Run replicode"
 msgstr "运行 replicode"
 
-#: replicodeview.cpp:42
+#: replicodeview.cpp:41
 #, kde-format
 msgid "Stop replicode"
 msgstr "停止 replicode"
 
-#: replicodeview.cpp:61
+#: replicodeview.cpp:60
 #, kde-format
 msgid "Replicode Config"
 msgstr "Replicode 配置"
 
-#: replicodeview.cpp:64
+#: replicodeview.cpp:63
 #, kde-format
 msgctxt "shortcut for action"
 msgid "Run (%1)"
 msgstr "运行 (%1)"
 
-#: replicodeview.cpp:65
+#: replicodeview.cpp:64
 #, kde-format
 msgctxt "shortcut for action"
 msgid "Stop (%1)"
 msgstr "停止 (%1)"
 
-#: replicodeview.cpp:100
+#: replicodeview.cpp:99
 #, kde-format
 msgctxt "@title:window"
 msgid "Active Document Not Found"
 msgstr "活动文档未找到"
 
-#: replicodeview.cpp:100
+#: replicodeview.cpp:99
 #, kde-format
 msgid "Could not find an active document to run."
 msgstr "无法找到可以运行的活动的文档"
 
-#: replicodeview.cpp:105
+#: replicodeview.cpp:104
 #, kde-format
 msgctxt "@title:window"
 msgid "Empty Document"
 msgstr "空文档"
 
-#: replicodeview.cpp:105
+#: replicodeview.cpp:104
 #, kde-format
 msgid "Cannot execute an empty document."
 msgstr "无法执行空文档"
 
-#: replicodeview.cpp:112
+#: replicodeview.cpp:111
 #, kde-format
 msgctxt "@title:window"
 msgid "File Not Found"
 msgstr "找不到文件"
 
-#: replicodeview.cpp:112
+#: replicodeview.cpp:111
 #, kde-format
 msgid "Unable to open source file for reading."
 msgstr "无法打开源文件进行读取。"
 
-#: replicodeview.cpp:127
+#: replicodeview.cpp:126
 #, kde-format
 msgctxt "@title:window"
 msgid "Replicode Executable Not Found"
 msgstr "找不到 Replicode 可执行文件"
 
-#: replicodeview.cpp:128
+#: replicodeview.cpp:127
 #, kde-format
 msgid ""
 "Unable to find replicode executor.\n"
@@ -371,13 +371,13 @@ msgstr ""
 "无法找到 Replicode 可执行文件。\n"
 "请转到设置并设定 Replicode 可执行文件的路径。"
 
-#: replicodeview.cpp:135
+#: replicodeview.cpp:134
 #, kde-format
 msgctxt "@title:window"
 msgid "User Operator Library Not Found"
 msgstr "未找到用户操作库"
 
-#: replicodeview.cpp:136
+#: replicodeview.cpp:135
 #, kde-format
 msgid ""
 "Unable to find user operator library.\n"
@@ -386,12 +386,12 @@ msgstr ""
 "无法找到用户操作库。\n"
 "请转到设置并设定用户操作库的路径。"
 
-#: replicodeview.cpp:201
+#: replicodeview.cpp:200
 #, kde-format
 msgid "Replicode execution failed: %1"
 msgstr "Replicode 执行失败：%1"
 
-#: replicodeview.cpp:211
+#: replicodeview.cpp:210
 #, kde-format
 msgid "Replicode execution finished."
 msgstr "Replicode 执行完成。"

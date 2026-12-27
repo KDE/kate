@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:55+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2022-08-24 18:09+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -18,42 +18,42 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.1.1\n"
 
-#: tabswitcher.cpp:57
+#: tabswitcher.cpp:58
 #, kde-format
 msgid "Document Switcher"
 msgstr "დოკუმენტის გადამრთველი"
 
-#: tabswitcher.cpp:102
+#: tabswitcher.cpp:103
 #, kde-format
 msgid "Last Used Views"
 msgstr "ბოლოს გამოყენებული ხედები"
 
-#: tabswitcher.cpp:105
+#: tabswitcher.cpp:106
 #, kde-format
 msgid "Opens a list to walk through the list of last used views."
 msgstr "ბოლოს გამოყენებული ხედების სიის დათვალიერება."
 
-#: tabswitcher.cpp:106 tabswitcher.cpp:114
+#: tabswitcher.cpp:107 tabswitcher.cpp:115
 #, kde-format
 msgid "Walk through the list of last used views"
 msgstr "ბოლოს გამოყენებული ხედების სიის დათვალიერება"
 
-#: tabswitcher.cpp:110
+#: tabswitcher.cpp:111
 #, kde-format
 msgid "Last Used Views (Reverse)"
 msgstr "ბოლოს გამოყენებული ხედები (რევერსი)"
 
-#: tabswitcher.cpp:113
+#: tabswitcher.cpp:114
 #, kde-format
 msgid "Opens a list to walk through the list of last used views in reverse."
 msgstr "ბოლოს გამოყენებული ხედების სიის უკუღმა დათვალიერება."
 
-#: tabswitcher.cpp:118
+#: tabswitcher.cpp:119
 #, kde-format
 msgid "Close View"
 msgstr "ხედის დახურვა"
 
-#: tabswitcher.cpp:121 tabswitcher.cpp:122
+#: tabswitcher.cpp:122 tabswitcher.cpp:123
 #, kde-format
 msgid "Closes the selected view in the list of last used views."
 msgstr "ბოლოს გამოყენებული ხედებიდან მონიშნულების დახურვა."

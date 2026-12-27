@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:14+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-12-04 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -77,7 +77,7 @@ msgstr "Последняя активность"
 msgid "Last Commit"
 msgstr "Последняя фиксация"
 
-#: branchdeletedialog.cpp:137 kateprojecttreeviewcontextmenu.cpp:323
+#: branchdeletedialog.cpp:137 kateprojecttreeviewcontextmenu.cpp:318
 #, kde-format
 msgid "Delete"
 msgstr "Удалить"
@@ -91,13 +91,13 @@ msgstr[1] "Удалить выбранные ветви?"
 msgstr[2] "Удалить выбранные ветви?"
 msgstr[3] "Удалить выбранную ветвь?"
 
-#: branchesdialog.cpp:96
+#: branchesdialog.cpp:93
 #, kde-format
 msgid "Select Branch..."
 msgstr "Выбрать ветвь…"
 
-#: branchesdialog.cpp:108 gitwidget.cpp:552 kateprojectconfigpage.cpp:32
-#: kateprojectpluginview.cpp:80
+#: branchesdialog.cpp:105 gitwidget.cpp:550 kateprojectconfigpage.cpp:32
+#: kateprojectpluginview.cpp:79
 #, kde-format
 msgid "Git"
 msgstr "Git"
@@ -112,7 +112,7 @@ msgstr "Создать ветвь"
 msgid "Create New Branch From..."
 msgstr "Создать ветвь из…"
 
-#: comparebranchesview.cpp:131
+#: comparebranchesview.cpp:132
 #, kde-format
 msgid "Back"
 msgstr "Назад"
@@ -301,8 +301,8 @@ msgstr " ‣ Конфликтующие"
 msgid "Commit Changes"
 msgstr "Зафиксировать изменения"
 
-#: gitcommitdialog.cpp:74 gitcommitdialog.cpp:120 gitwidget.cpp:266
-#: gitwidget.cpp:1098
+#: gitcommitdialog.cpp:74 gitcommitdialog.cpp:120 gitwidget.cpp:264
+#: gitwidget.cpp:1096
 #, kde-format
 msgid "Commit"
 msgstr "Зафиксировать"
@@ -332,7 +332,7 @@ msgstr "Подпись"
 msgid "Amend"
 msgstr "Исправить"
 
-#: gitcommitdialog.cpp:113 gitwidget.cpp:1051
+#: gitcommitdialog.cpp:113 gitwidget.cpp:1049
 #, kde-format
 msgid "Amend Last Commit"
 msgstr "Исправить последнюю фиксацию"
@@ -354,346 +354,346 @@ msgctxt "Number of characters"
 msgid "<span style=\"color:%1;\">%2</span> / 52"
 msgstr "<span style=\"color:%1;\">%2</span> / 52"
 
-#: gitstatusmodel.cpp:97
+#: gitstatusmodel.cpp:98
 #, kde-format
 msgid "Staged"
 msgstr "Промежуточно сохранённые"
 
-#: gitstatusmodel.cpp:99
+#: gitstatusmodel.cpp:100
 #, kde-format
 msgid "Untracked"
 msgstr "Неотслеживаемые"
 
-#: gitstatusmodel.cpp:101
+#: gitstatusmodel.cpp:102
 #, kde-format
 msgid "Conflict"
 msgstr "Конфликтующие"
 
-#: gitstatusmodel.cpp:103
+#: gitstatusmodel.cpp:104
 #, kde-format
 msgid "Modified"
 msgstr "Изменённые"
 
-#: gitwidget.cpp:274
+#: gitwidget.cpp:272
 #, kde-format
 msgid "Git Push"
 msgstr "Отправить в Git"
 
-#: gitwidget.cpp:287
+#: gitwidget.cpp:285
 #, kde-format
 msgid "Git Pull"
 msgstr "Получить из Git"
 
-#: gitwidget.cpp:300
+#: gitwidget.cpp:298
 #, kde-format
 msgid "Cancel Operation"
 msgstr "Отмена операции"
 
-#: gitwidget.cpp:308
+#: gitwidget.cpp:306
 #, kde-format
 msgid " canceled."
 msgstr " отменено."
 
-#: gitwidget.cpp:316
+#: gitwidget.cpp:314
 #, kde-format
 msgid "Refresh git status"
 msgstr "Обновить состояние Git"
 
-#: gitwidget.cpp:338 kateprojectview.cpp:61
+#: gitwidget.cpp:336 kateprojectview.cpp:52
 #, kde-format
 msgid "Filter…"
 msgstr "Фильтр…"
 
-#: gitwidget.cpp:429
+#: gitwidget.cpp:427
 #, kde-format
 msgid "Failed to find .git directory for '%1', things may not work correctly"
 msgstr ""
 "Не удалось найти каталог .git для «%1», модуль может работать неправильно"
 
-#: gitwidget.cpp:649
+#: gitwidget.cpp:647
 #, kde-format
 msgid " error: %1"
 msgstr " ошибка: %1"
 
-#: gitwidget.cpp:655
+#: gitwidget.cpp:653
 #, kde-format
 msgid "\"%1\" executed successfully: %2"
 msgstr "«%1» выполнено успешно: %2"
 
-#: gitwidget.cpp:675
+#: gitwidget.cpp:673
 #, kde-format
 msgid "Failed to stage file. Error:"
 msgstr "Не удалось применить промежуточное сохранение файла. Ошибка:"
 
-#: gitwidget.cpp:688
+#: gitwidget.cpp:686
 #, kde-format
 msgid "Failed to unstage file. Error:"
 msgstr "Не удалось отменить промежуточное сохранение файла. Ошибка:"
 
-#: gitwidget.cpp:699
+#: gitwidget.cpp:697
 #, kde-format
 msgid "Failed to discard changes. Error:"
 msgstr "Не удалось отменить изменения. Ошибка:"
 
-#: gitwidget.cpp:710
+#: gitwidget.cpp:708
 #, kde-format
 msgid "Failed to remove. Error:"
 msgstr "Не удалось удалить. Ошибка:"
 
-#: gitwidget.cpp:725
+#: gitwidget.cpp:723
 #, kde-format
 msgid "Failed to open file at HEAD: %1"
 msgstr "Не удалось открыть файл в HEAD: %1"
 
-#: gitwidget.cpp:758
+#: gitwidget.cpp:756
 #, kde-format
 msgid "Failed to get Diff of file: %1"
 msgstr "Не удалось получить различия для файла: %1"
 
-#: gitwidget.cpp:828
+#: gitwidget.cpp:826
 #, kde-format
 msgid "Failed to commit: %1"
 msgstr "Не удалось выполнить фиксацию: %1"
 
-#: gitwidget.cpp:832
+#: gitwidget.cpp:830
 #, kde-format
 msgid "Changes committed successfully."
 msgstr "Изменения успешно зафиксированы."
 
-#: gitwidget.cpp:842
+#: gitwidget.cpp:840
 #, kde-format
 msgid "Nothing to commit. Please stage your changes first."
 msgstr ""
 "Нечего фиксировать. Сначала примените промежуточное сохранение изменений."
 
-#: gitwidget.cpp:856
+#: gitwidget.cpp:854
 #, kde-format
 msgid "Commit message cannot be empty."
 msgstr "Сообщение фиксации не может быть пустым."
 
-#: gitwidget.cpp:987
+#: gitwidget.cpp:985
 #, kde-format
 msgid "No diff for %1...%2"
 msgstr "Нет различий %1...%2"
 
-#: gitwidget.cpp:993
+#: gitwidget.cpp:991
 #, kde-format
 msgid "Failed to compare %1...%2"
 msgstr "Не удалось сравнить %1...%2"
 
-#: gitwidget.cpp:1008
+#: gitwidget.cpp:1006
 #, kde-format
 msgid "Failed to get numstat when diffing %1...%2"
 msgstr ""
 "Не удалось получить числовые статистические данные при сравнении %1...%2"
 
-#: gitwidget.cpp:1043
+#: gitwidget.cpp:1041
 #, kde-format
 msgid "Refresh"
 msgstr "Обновить"
 
-#: gitwidget.cpp:1060
+#: gitwidget.cpp:1058
 #, kde-format
 msgid "Checkout Branch"
 msgstr "Извлечь ветвь"
 
-#: gitwidget.cpp:1072
+#: gitwidget.cpp:1070
 #, kde-format
 msgid "Delete Branch"
 msgstr "Удалить ветвь"
 
-#: gitwidget.cpp:1086
+#: gitwidget.cpp:1084
 #, kde-format
 msgid "Compare Branch with..."
 msgstr "Сравнить ветвь с…"
 
-#: gitwidget.cpp:1092
+#: gitwidget.cpp:1090
 #, kde-format
 msgid "Show Commit"
 msgstr "Показать фиксацию"
 
-#: gitwidget.cpp:1110
+#: gitwidget.cpp:1108
 #, kde-format
 msgid "Show Last Commit"
 msgstr "Показать последнюю фиксацию"
 
-#: gitwidget.cpp:1128
+#: gitwidget.cpp:1126
 #, kde-format
 msgid "Open Commit..."
 msgstr "Открыть фиксацию…"
 
-#: gitwidget.cpp:1131 gitwidget.cpp:1165
+#: gitwidget.cpp:1129 gitwidget.cpp:1163
 #, kde-format
 msgid "Stash"
 msgstr "Поместить в запасник"
 
-#: gitwidget.cpp:1135
+#: gitwidget.cpp:1133
 #, kde-format
 msgid "Show history"
 msgstr "Показать журнал"
 
-#: gitwidget.cpp:1169
+#: gitwidget.cpp:1167
 #, kde-format
 msgid "Pop Last Stash"
 msgstr "Использовать последний запасник"
 
-#: gitwidget.cpp:1173
+#: gitwidget.cpp:1171
 #, kde-format
 msgid "Pop Stash"
 msgstr "Использовать запасник"
 
-#: gitwidget.cpp:1177
+#: gitwidget.cpp:1175
 #, kde-format
 msgid "Apply Last Stash"
 msgstr "Применить последний запасник"
 
-#: gitwidget.cpp:1179
+#: gitwidget.cpp:1177
 #, kde-format
 msgid "Stash (Keep Staged)"
 msgstr "Запасник (сохранить промежуточно сохранённые)"
 
-#: gitwidget.cpp:1183
+#: gitwidget.cpp:1181
 #, kde-format
 msgid "Stash (Include Untracked)"
 msgstr "Запасник (включить неотслеживаемые)"
 
-#: gitwidget.cpp:1187
+#: gitwidget.cpp:1185
 #, kde-format
 msgid "Apply Stash"
 msgstr "Применить запасник"
 
-#: gitwidget.cpp:1188
+#: gitwidget.cpp:1186
 #, kde-format
 msgid "Drop Stash"
 msgstr "Сбросить запасник"
 
-#: gitwidget.cpp:1192
+#: gitwidget.cpp:1190
 #, kde-format
 msgid "Show Stash"
 msgstr "Показать запасник"
 
-#: gitwidget.cpp:1196
+#: gitwidget.cpp:1194
 #, kde-format
 msgid "Show Stash Diff"
 msgstr "Показать различия с запасником"
 
-#: gitwidget.cpp:1234
+#: gitwidget.cpp:1232
 #, kde-format
 msgid "Stage All"
 msgstr "Применить промежуточное сохранение всех файлов"
 
-#: gitwidget.cpp:1236
+#: gitwidget.cpp:1234
 #, kde-format
 msgid "Remove All"
 msgstr "Удалить все"
 
-#: gitwidget.cpp:1236
+#: gitwidget.cpp:1234
 #, kde-format
 msgid "Discard All"
 msgstr "Отменить все"
 
-#: gitwidget.cpp:1239
+#: gitwidget.cpp:1237
 #, kde-format
 msgid "Open .gitignore"
 msgstr "Открыть .gitignore"
 
-#: gitwidget.cpp:1240 gitwidget.cpp:1289 gitwidget.cpp:1340
+#: gitwidget.cpp:1238 gitwidget.cpp:1287 gitwidget.cpp:1338
 #: kateprojectconfigpage.cpp:137 kateprojectconfigpage.cpp:149
 #, kde-format
 msgid "Show Diff"
 msgstr "Показать различия"
 
-#: gitwidget.cpp:1257
+#: gitwidget.cpp:1255
 #, kde-format
 msgid "Are you sure you want to discard all changes?"
 msgstr "Действительно отменить все изменения?"
 
-#: gitwidget.cpp:1262
+#: gitwidget.cpp:1260
 #, kde-format
 msgid "Are you sure you want to remove these files?"
 msgstr "Действительно удалить эти файлы?"
 
-#: gitwidget.cpp:1280
+#: gitwidget.cpp:1278
 #, kde-format
 msgid "Open File"
 msgstr "Открыть файл"
 
-#: gitwidget.cpp:1281
+#: gitwidget.cpp:1279
 #, kde-format
 msgid "Unstage File"
 msgstr "Отменить промежуточное сохранение файла"
 
-#: gitwidget.cpp:1281
+#: gitwidget.cpp:1279
 #, kde-format
 msgid "Stage File"
 msgstr "Применить промежуточное сохранение файла"
 
-#: gitwidget.cpp:1282
+#: gitwidget.cpp:1280
 #, kde-format
 msgid "Remove"
 msgstr "Удалить"
 
-#: gitwidget.cpp:1282
+#: gitwidget.cpp:1280
 #, kde-format
 msgid "Discard"
 msgstr "Отменить"
 
-#: gitwidget.cpp:1290
+#: gitwidget.cpp:1288
 #, kde-format
 msgid "Show in External Git Diff Tool"
 msgstr "Показать во внешнем приложении для показа различий git"
 
-#: gitwidget.cpp:1291
+#: gitwidget.cpp:1289
 #, kde-format
 msgid "Open at HEAD"
 msgstr "Открыть HEAD"
 
-#: gitwidget.cpp:1295
+#: gitwidget.cpp:1293
 #, kde-format
 msgid "Show History"
 msgstr "Показать журнал"
 
-#: gitwidget.cpp:1311
+#: gitwidget.cpp:1309
 #, kde-format
 msgid "Are you sure you want to discard the changes in this file?"
 msgstr "Действительно отменить все изменения в этом файле?"
 
-#: gitwidget.cpp:1322
+#: gitwidget.cpp:1320
 #, kde-format
 msgid "Are you sure you want to remove this file?"
 msgstr "Действительно удалить этот файл?"
 
-#: gitwidget.cpp:1339
+#: gitwidget.cpp:1337
 #, kde-format
 msgid "Unstage All"
 msgstr "Отменить промежуточное сохранение всех файлов"
 
-#: gitwidget.cpp:1406
+#: gitwidget.cpp:1404
 #, kde-format
 msgid "Unstage Selected Files"
 msgstr "Отменить промежуточное сохранение выбранных файлов"
 
-#: gitwidget.cpp:1406
+#: gitwidget.cpp:1404
 #, kde-format
 msgid "Stage Selected Files"
 msgstr "Применить промежуточное сохранение выбранных файлов"
 
-#: gitwidget.cpp:1407
+#: gitwidget.cpp:1405
 #, kde-format
 msgid "Discard Selected Files"
 msgstr "Отменить изменения в выбранных файлах"
 
-#: gitwidget.cpp:1411
+#: gitwidget.cpp:1409
 #, kde-format
 msgid "Remove Selected Files"
 msgstr "Удалить выбранные файлы"
 
-#: gitwidget.cpp:1424
+#: gitwidget.cpp:1422
 #, kde-format
 msgid "Are you sure you want to discard the changes?"
 msgstr "Действительно отменить изменения?"
 
-#: gitwidget.cpp:1429
+#: gitwidget.cpp:1427
 #, kde-format
 msgid "Are you sure you want to remove these untracked changes?"
 msgstr "Действительно удалить эти неотслеживаемые изменения?"
@@ -733,10 +733,10 @@ msgstr "Не удалось переименовать «%1» в «%2»: %3"
 msgid "Malformed JSON file '%1': %2"
 msgstr "Некорректный файл в формате JSON «%1»: %2"
 
-#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:85
-#: kateprojectpluginview.cpp:241 kateprojectviewtree.cpp:384
-#: kateprojectviewtree.cpp:395 kateprojectviewtree.cpp:425
-#: kateprojectviewtree.cpp:432
+#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:84
+#: kateprojectpluginview.cpp:240 kateprojectviewtree.cpp:382
+#: kateprojectviewtree.cpp:393 kateprojectviewtree.cpp:423
+#: kateprojectviewtree.cpp:430
 #, kde-format
 msgid "Project"
 msgstr "Проект"
@@ -964,8 +964,8 @@ msgctxt "Groupbox title"
 msgid "Git Hosting"
 msgstr "Размещение Git"
 
-#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:79
-#: kateprojecttreeviewcontextmenu.cpp:315
+#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:78
+#: kateprojecttreeviewcontextmenu.cpp:310
 #, kde-format
 msgid "Projects"
 msgstr "Проекты"
@@ -976,57 +976,57 @@ msgctxt "Groupbox title"
 msgid "Projects Properties"
 msgstr "Управление проектами"
 
-#: kateprojectinfoview.cpp:84
+#: kateprojectinfoview.cpp:83
 #, kde-format
 msgctxt "@title:tab"
 msgid "Terminal"
 msgstr "Терминал"
 
-#: kateprojectinfoview.cpp:93
+#: kateprojectinfoview.cpp:92
 #, kde-format
 msgctxt "@title:tab"
 msgid "Terminal (Project)"
 msgstr "Терминал (проект)"
 
-#: kateprojectinfoview.cpp:102
+#: kateprojectinfoview.cpp:101
 #, kde-format
 msgctxt "@title:tab"
 msgid "Terminal (Base)"
 msgstr "Терминал (основной)"
 
-#: kateprojectinfoview.cpp:111
+#: kateprojectinfoview.cpp:110
 #, kde-format
 msgctxt "@title:tab"
 msgid "Terminal (Build)"
 msgstr "Терминал (сборка)"
 
-#: kateprojectinfoview.cpp:118
+#: kateprojectinfoview.cpp:117
 #, kde-format
 msgid "Code Index"
 msgstr "Индекс кода"
 
-#: kateprojectinfoview.cpp:123
+#: kateprojectinfoview.cpp:122
 #, kde-format
 msgid "Code Analysis"
 msgstr "Анализ кода"
 
-#: kateprojectinfoview.cpp:128
+#: kateprojectinfoview.cpp:127
 #, kde-format
 msgid "Notes"
 msgstr "Примечания"
 
-#: kateprojectinfoviewcodeanalysis.cpp:34
+#: kateprojectinfoviewcodeanalysis.cpp:30
 #, kde-format
 msgid "Start Analysis..."
 msgstr "Начать анализ…"
 
-#: kateprojectinfoviewcodeanalysis.cpp:42
+#: kateprojectinfoviewcodeanalysis.cpp:38
 #, kde-format
 msgctxt "'%1' refers to project name, e.g,. Code Analysis - MyProject"
 msgid "Code Analysis - %1"
 msgstr "Анализ кода — %1"
 
-#: kateprojectinfoviewcodeanalysis.cpp:96
+#: kateprojectinfoviewcodeanalysis.cpp:92
 #, kde-format
 msgid ""
 "'%1' is not installed on your system, %2.<br/><br/>%3. The tool will be run "
@@ -1035,7 +1035,7 @@ msgstr ""
 "Программа «%1» не установлена, %2.<br/><br/>%3. Инструмент будет применён ко "
 "всем файлам проекта, расширения которых присутствуют в списке:<br/><b>%4</b>"
 
-#: kateprojectinfoviewcodeanalysis.cpp:106
+#: kateprojectinfoviewcodeanalysis.cpp:102
 #, kde-format
 msgid ""
 "Using %1 installed at: %2.<br/><br/>%3. The tool will be run on all project "
@@ -1045,14 +1045,14 @@ msgstr ""
 "Инструмент будет применён ко всем файлам проекта, расширения которых "
 "присутствуют в списке:<br/><b>%4</b>"
 
-#: kateprojectinfoviewcodeanalysis.cpp:148
+#: kateprojectinfoviewcodeanalysis.cpp:144
+#: kateprojectinfoviewcodeanalysis.cpp:204
 #: kateprojectinfoviewcodeanalysis.cpp:208
-#: kateprojectinfoviewcodeanalysis.cpp:212
 #, kde-format
 msgid "CodeAnalysis"
 msgstr "Анализ кода"
 
-#: kateprojectinfoviewcodeanalysis.cpp:203
+#: kateprojectinfoviewcodeanalysis.cpp:199
 #, kde-format
 msgctxt ""
 "Message to the user that analysis finished. %1 is the name of the program "
@@ -1065,7 +1065,7 @@ msgstr[1] "[%1] Анализ %2 файлов завершён."
 msgstr[2] "[%1] Анализ %2 файлов завершён."
 msgstr[3] "[%1] Анализ %2 файла завершён."
 
-#: kateprojectinfoviewcodeanalysis.cpp:211
+#: kateprojectinfoviewcodeanalysis.cpp:207
 #, kde-format
 msgid "Analysis failed with exit code %1, Error: %2"
 msgstr ""
@@ -1136,238 +1136,238 @@ msgstr ""
 msgid "File path relative to the project directory"
 msgstr "Путь к файлу относительно папки проекта"
 
-#: kateprojectpluginview.cpp:69
+#: kateprojectpluginview.cpp:68
 #, kde-format
 msgid "Project Manager"
 msgstr "Управление проектами"
 
-#: kateprojectpluginview.cpp:90
+#: kateprojectpluginview.cpp:89
 #, kde-format
 msgid "Current Project"
 msgstr "Текущий проект"
 
-#: kateprojectpluginview.cpp:92
+#: kateprojectpluginview.cpp:91
 #, kde-format
 msgid "Open projects list"
 msgstr "Открыть список проектов"
 
-#: kateprojectpluginview.cpp:100
+#: kateprojectpluginview.cpp:99
 #, kde-format
 msgid "Reload project"
 msgstr "Перечитать проект"
 
-#: kateprojectpluginview.cpp:103
+#: kateprojectpluginview.cpp:102
 #, kde-format
 msgid "Close project"
 msgstr "Закрыть проект"
 
-#: kateprojectpluginview.cpp:179
+#: kateprojectpluginview.cpp:178
 #, kde-format
 msgid "Open &Folder..."
 msgstr "Открыть &папку…"
 
-#: kateprojectpluginview.cpp:185
+#: kateprojectpluginview.cpp:184
 #, kde-format
 msgid "Project TODOs"
 msgstr "Задачи проекта"
 
-#: kateprojectpluginview.cpp:190
+#: kateprojectpluginview.cpp:189
 #, kde-format
 msgid "Activate Previous Project"
 msgstr "Активировать предыдущий проект"
 
-#: kateprojectpluginview.cpp:196
+#: kateprojectpluginview.cpp:195
 #, kde-format
 msgid "Activate Next Project"
 msgstr "Активировать следующий проект"
 
-#: kateprojectpluginview.cpp:202
+#: kateprojectpluginview.cpp:201
 #, kde-format
 msgid "Lookup"
 msgstr "Поиск"
 
-#: kateprojectpluginview.cpp:207
+#: kateprojectpluginview.cpp:206
 #, kde-format
 msgid "Close Project"
 msgstr "Закрыть проект"
 
-#: kateprojectpluginview.cpp:212
+#: kateprojectpluginview.cpp:211
 #, kde-format
 msgid "Close All Projects"
 msgstr "Закрыть все проекты"
 
-#: kateprojectpluginview.cpp:217
+#: kateprojectpluginview.cpp:216
 #, kde-format
 msgid "Close Orphaned Projects"
 msgstr "Закрыть недоступные проекты"
 
-#: kateprojectpluginview.cpp:222
+#: kateprojectpluginview.cpp:221
 #, kde-format
 msgid "Reload Project"
 msgstr "Перечитать проект"
 
-#: kateprojectpluginview.cpp:227
+#: kateprojectpluginview.cpp:226
 #, kde-format
 msgid "Reload All Projects"
 msgstr "Перечитать все проекты"
 
-#: kateprojectpluginview.cpp:238
+#: kateprojectpluginview.cpp:237
 #, kde-format
 msgid "Checkout Git Branch"
 msgstr "Извлечь ветвь Git"
 
-#: kateprojectpluginview.cpp:244 kateprojectpluginview.cpp:900
+#: kateprojectpluginview.cpp:243 kateprojectpluginview.cpp:899
 #, kde-format
 msgid "Lookup: %1"
 msgstr "Поиск: %1"
 
-#: kateprojectpluginview.cpp:245 kateprojectpluginview.cpp:901
+#: kateprojectpluginview.cpp:244 kateprojectpluginview.cpp:900
 #, kde-format
 msgid "Goto: %1"
 msgstr "Переход: %1"
 
-#: kateprojectpluginview.cpp:247 kateprojecttreeviewcontextmenu.cpp:330
+#: kateprojectpluginview.cpp:246 kateprojecttreeviewcontextmenu.cpp:325
 #, kde-format
 msgid "Git Hosting"
 msgstr "Размещение Git"
 
-#: kateprojectpluginview.cpp:251 kateprojectpluginview.cpp:915
-#: kateprojectpluginview.cpp:945
+#: kateprojectpluginview.cpp:250 kateprojectpluginview.cpp:914
+#: kateprojectpluginview.cpp:944
 #, kde-format
 msgid "Open on Git Hosting Service"
 msgstr "Открыть в службе размещения Git"
 
-#: kateprojectpluginview.cpp:252 kateprojectpluginview.cpp:911
+#: kateprojectpluginview.cpp:251 kateprojectpluginview.cpp:910
 #, kde-format
 msgid "Copy Git Hosting Link"
 msgstr "Копировать ссылку на службу размещения Git"
 
-#: kateprojectpluginview.cpp:339
+#: kateprojectpluginview.cpp:338
 #, kde-format
 msgid "Projects Index"
 msgstr "Индекс проектов"
 
-#: kateprojectpluginview.cpp:910 kateprojecttreeviewcontextmenu.cpp:204
+#: kateprojectpluginview.cpp:909 kateprojecttreeviewcontextmenu.cpp:199
 #, kde-format
 msgid "Detecting Git hosting service…"
 msgstr "Определение службы размещения Git…"
 
-#: kateprojectpluginview.cpp:942 kateprojecttreeviewcontextmenu.cpp:217
+#: kateprojectpluginview.cpp:941 kateprojecttreeviewcontextmenu.cpp:212
 #, kde-format
 msgid "Open on %1"
 msgstr "Открыть в %1"
 
-#: kateprojectpluginview.cpp:943 kateprojecttreeviewcontextmenu.cpp:220
+#: kateprojectpluginview.cpp:942 kateprojecttreeviewcontextmenu.cpp:215
 #, kde-format
 msgid "Copy %1 Link"
 msgstr "Копировать ссылку %1"
 
-#: kateprojectpluginview.cpp:1008
+#: kateprojectpluginview.cpp:1007
 #, kde-format
 msgid "Choose a directory"
 msgstr "Выбор папки"
 
-#: kateprojecttreeviewcontextmenu.cpp:55
+#: kateprojecttreeviewcontextmenu.cpp:50
 #, kde-format
 msgid "Enter name:"
 msgstr "Введите имя:"
 
-#: kateprojecttreeviewcontextmenu.cpp:296
+#: kateprojecttreeviewcontextmenu.cpp:291
 #, kde-format
 msgid "New File"
 msgstr "Создать файл"
 
-#: kateprojecttreeviewcontextmenu.cpp:301
+#: kateprojecttreeviewcontextmenu.cpp:296
 #, kde-format
 msgid "New Folder"
 msgstr "Создать папку"
 
-#: kateprojecttreeviewcontextmenu.cpp:319
+#: kateprojecttreeviewcontextmenu.cpp:314
 #, kde-format
 msgid "Copy Location"
 msgstr "Копировать расположение"
 
-#: kateprojecttreeviewcontextmenu.cpp:320
+#: kateprojecttreeviewcontextmenu.cpp:315
 #, kde-format
 msgid "New File…"
 msgstr "Создать файл…"
 
-#: kateprojecttreeviewcontextmenu.cpp:321
+#: kateprojecttreeviewcontextmenu.cpp:316
 #, kde-format
 msgid "New Folder…"
 msgstr "Создать папку…"
 
-#: kateprojecttreeviewcontextmenu.cpp:322
+#: kateprojecttreeviewcontextmenu.cpp:317
 #, kde-format
 msgid "&Rename"
 msgstr "&Переименовать"
 
-#: kateprojecttreeviewcontextmenu.cpp:324
+#: kateprojecttreeviewcontextmenu.cpp:319
 #, kde-format
 msgid "Properties"
 msgstr "Свойства"
 
-#: kateprojecttreeviewcontextmenu.cpp:325
+#: kateprojecttreeviewcontextmenu.cpp:320
 #, kde-format
 msgid "Open With"
 msgstr "Открыть с помощью"
 
-#: kateprojecttreeviewcontextmenu.cpp:326
+#: kateprojecttreeviewcontextmenu.cpp:321
 #, kde-format
 msgid "Open Internal Terminal Here"
 msgstr "Открыть встроенный терминал в этой папке"
 
-#: kateprojecttreeviewcontextmenu.cpp:327
+#: kateprojecttreeviewcontextmenu.cpp:322
 #, kde-format
 msgid "Open External Terminal Here"
 msgstr "Открыть внешний терминал в этой папке"
 
-#: kateprojecttreeviewcontextmenu.cpp:328
+#: kateprojecttreeviewcontextmenu.cpp:323
 #, kde-format
 msgid "&Open Containing Folder"
 msgstr "&Открыть папку с файлом"
 
-#: kateprojecttreeviewcontextmenu.cpp:329
+#: kateprojecttreeviewcontextmenu.cpp:324
 #, kde-format
 msgid "Show Git History"
 msgstr "Показать журнал Git"
 
-#: kateprojecttreeviewcontextmenu.cpp:331
+#: kateprojecttreeviewcontextmenu.cpp:326
 #, kde-format
 msgid "External Tools"
 msgstr "Внешние инструменты"
 
-#: kateprojectviewtree.cpp:384
+#: kateprojectviewtree.cpp:382
 #, kde-format
 msgid "The file already exists"
 msgstr "Файл уже существует"
 
-#: kateprojectviewtree.cpp:395
+#: kateprojectviewtree.cpp:393
 #, kde-format
 msgid "Failed to create file: %1, Error: %2"
 msgstr "Не удалось создать файл: %1. Ошибка: %2"
 
-#: kateprojectviewtree.cpp:425
+#: kateprojectviewtree.cpp:423
 #, kde-format
 msgid "The directory already exists"
 msgstr "Папка уже существует"
 
-#: kateprojectviewtree.cpp:432
+#: kateprojectviewtree.cpp:430
 #, kde-format
 msgid "Failed to create dir: %1"
 msgstr "Не удалось создать папку: %1"
 
-#: kateprojectworker.cpp:215
+#: kateprojectworker.cpp:211
 #, kde-format
 msgid "Unable to find directory: %1"
 msgstr "Не удалось найти папку: %1"
 
-#: kateprojectworker.cpp:318
+#: kateprojectworker.cpp:314
 #, kde-format
 msgid "Invalid regex pattern in exclude_patterns %1"
 msgstr "Недопустимое регулярное выражение в exclude_patterns: %1"
 
-#: kateprojectworker.cpp:804
+#: kateprojectworker.cpp:800
 #, kde-format
 msgid ""
 "Unable to load %1 based project because either %1 is not installed or it "
@@ -1395,81 +1395,81 @@ msgstr "Не указана команда"
 msgid "Project Command"
 msgstr "Команда в проекте"
 
-#: stashdialog.cpp:40
+#: stashdialog.cpp:35
 #, kde-format
 msgid "Stash message (optional). Enter to confirm, Esc to leave."
 msgstr ""
 "Сообщение запасника (необязательно). Нажмите клавишу «Enter» для "
 "подтверждения или клавишу «Esc» для отмены."
 
-#: stashdialog.cpp:48
+#: stashdialog.cpp:43
 #, kde-format
 msgid "Type to filter, Enter to pop stash, Esc to leave."
 msgstr ""
 "Введите текст для применения фильтра, нажмите клавишу «Enter» для "
 "использования запасника, нажмите клавишу «Esc» для выхода."
 
-#: stashdialog.cpp:142 stashdialog.cpp:204
+#: stashdialog.cpp:137 stashdialog.cpp:199
 #, kde-format
 msgid "Failed to run git: %1"
 msgstr "Не удалось запустить git: %1"
 
-#: stashdialog.cpp:168
+#: stashdialog.cpp:163
 #, kde-format
 msgid "Failed to stash changes %1"
 msgstr "Не удалось поместить в запасник изменения %1"
 
-#: stashdialog.cpp:170
+#: stashdialog.cpp:165
 #, kde-format
 msgid "Changes stashed successfully."
 msgstr "Изменения успешно помещены в запасник."
 
-#: stashdialog.cpp:189
+#: stashdialog.cpp:184
 #, kde-format
 msgid "Loading..."
 msgstr "Загрузка…"
 
-#: stashdialog.cpp:198
+#: stashdialog.cpp:193
 #, kde-format
 msgid "Failed to get stash list. Error: "
 msgstr "Не удалось получить список запасника. Ошибка: "
 
-#: stashdialog.cpp:224
+#: stashdialog.cpp:219
 #, kde-format
 msgid "Failed to apply stash. Error: "
 msgstr "Не удалось применить запасник. Ошибка: "
 
-#: stashdialog.cpp:226
+#: stashdialog.cpp:221
 #, kde-format
 msgid "Failed to drop stash. Error: "
 msgstr "Не удалось сбросить запасник. Ошибка: "
 
-#: stashdialog.cpp:228
+#: stashdialog.cpp:223
 #, kde-format
 msgid "Failed to pop stash. Error: "
 msgstr "Не удалось использовать запасник. Ошибка: "
 
-#: stashdialog.cpp:232
+#: stashdialog.cpp:227
 #, kde-format
 msgid "Stash applied successfully."
 msgstr "Запасник успешно применён."
 
-#: stashdialog.cpp:234
+#: stashdialog.cpp:229
 #, kde-format
 msgid "Stash dropped successfully."
 msgstr "Запасник успешно сброшен."
 
-#: stashdialog.cpp:236
+#: stashdialog.cpp:231
 #, kde-format
 msgid "Stash popped successfully."
 msgstr "Запасник успешно использован."
 
-#: stashdialog.cpp:266
+#: stashdialog.cpp:261
 #, kde-format
 msgid "Show stash failed. Error: "
 msgstr "Не удалось показать запасник. Ошибка: "
 
-#: stashdialog.cpp:269
+#: stashdialog.cpp:264
 #, kde-format
 msgid "Diff - stash"
 msgstr "Различия с запасником"
@@ -1563,17 +1563,17 @@ msgstr "Flake8 — средство проверки стиля кода на Py
 msgid "Please install 'flake8'"
 msgstr "Установите программу «flake8»"
 
-#: tools/ruff.h:28
+#: tools/ruff.h:24
 #, kde-format
 msgid "Ruff (Python)"
 msgstr "Ruff (Python)"
 
-#: tools/ruff.h:33
+#: tools/ruff.h:29
 #, kde-format
 msgid "An extremely fast Python linter"
 msgstr "Чрезвычайно быстрое средство проверки кода на Python"
 
-#: tools/ruff.h:64
+#: tools/ruff.h:60
 #, kde-format
 msgid ""
 "Ruff is not installed. Please use your package manager to install it. See "

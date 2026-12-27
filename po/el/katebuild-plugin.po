@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katebuild-plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:14+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2024-09-19 15:20+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -20,16 +20,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 24.08.1\n"
-
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "Stelios"
-
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "sstavra@gmail.com"
 
 #. i18n: ectx: attribute (title), widget (QWidget, buildOutput)
 #: build.ui:36
@@ -112,66 +102,66 @@ msgstr ""
 msgid "Allowed && Blocked Commands"
 msgstr ""
 
-#: plugin_katebuild.cpp:267 plugin_katebuild.cpp:274 plugin_katebuild.cpp:758
-#: plugin_katebuild.cpp:1004 plugin_katebuild.cpp:1017
+#: plugin_katebuild.cpp:268 plugin_katebuild.cpp:275 plugin_katebuild.cpp:759
+#: plugin_katebuild.cpp:1005 plugin_katebuild.cpp:1018
 #, kde-format
 msgid "Build"
 msgstr "Κατασκευή"
 
-#: plugin_katebuild.cpp:277
+#: plugin_katebuild.cpp:278
 #, kde-format
 msgid "Select Target..."
 msgstr "Επιλογή προορισμού..."
 
-#: plugin_katebuild.cpp:282
+#: plugin_katebuild.cpp:283
 #, kde-format
 msgid "Build Selected Target"
 msgstr "Κατασκευή επιλεγμένου προορισμού"
 
-#: plugin_katebuild.cpp:287
+#: plugin_katebuild.cpp:288
 #, kde-format
 msgid "Build and Run Selected Target"
 msgstr "Κατασκευή και εκτέλεση επιλεγμένου προορισμού"
 
-#: plugin_katebuild.cpp:292
+#: plugin_katebuild.cpp:293
 #, kde-format
 msgid "Compile Current File"
 msgstr ""
 
-#: plugin_katebuild.cpp:293
+#: plugin_katebuild.cpp:294
 #, kde-format
 msgid "Try to compile the current file by searching a compile_commands.json"
 msgstr ""
 
-#: plugin_katebuild.cpp:298
+#: plugin_katebuild.cpp:299
 #, kde-format
 msgid "Stop"
 msgstr "Διακοπή"
 
-#: plugin_katebuild.cpp:303
+#: plugin_katebuild.cpp:304
 #, kde-format
 msgid "Load targets from CMake Build Dir"
 msgstr ""
 
-#: plugin_katebuild.cpp:307
+#: plugin_katebuild.cpp:308
 #, kde-format
 msgctxt "Left is also left in RTL mode"
 msgid "Focus Next Tab to the Left"
 msgstr ""
 
-#: plugin_katebuild.cpp:327
+#: plugin_katebuild.cpp:328
 #, kde-format
 msgctxt "Right is right also in RTL mode"
 msgid "Focus Next Tab to the Right"
 msgstr ""
 
-#: plugin_katebuild.cpp:360
+#: plugin_katebuild.cpp:361
 #, kde-format
 msgctxt "Tab label"
 msgid "Target Settings"
 msgstr "Ρυθμίσεις προορισμού"
 
-#: plugin_katebuild.cpp:409
+#: plugin_katebuild.cpp:410
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid ""
@@ -185,18 +175,18 @@ msgstr ""
 "προσθέσετε μια διαδρομή αναζήτησης στον κατάλογο εργασίας στις ρυθμίσεις "
 "προορισμού"
 
-#: plugin_katebuild.cpp:506
+#: plugin_katebuild.cpp:507
 #, fuzzy, kde-format
 #| msgid "Build Command:"
 msgid "Build Information"
 msgstr "Εντολή κατασκευής:"
 
-#: plugin_katebuild.cpp:765
+#: plugin_katebuild.cpp:766
 #, kde-format
 msgid "There is no file or directory specified for building."
 msgstr "Δεν υπάρχει αρχείο ή κατάλογος καθορισμένο για κατασκευή."
 
-#: plugin_katebuild.cpp:769
+#: plugin_katebuild.cpp:770
 #, kde-format
 msgid ""
 "The file \"%1\" is not a local file. Non-local files cannot be compiled."
@@ -204,76 +194,76 @@ msgstr ""
 "Το αρχείο \"%1\" δεν είναι ένα τοπικό αρχείο. Μη τοπικά αρχεία δεν είναι "
 "δυνατό να μεταγλωττιστούν."
 
-#: plugin_katebuild.cpp:845
+#: plugin_katebuild.cpp:846
 #, kde-format
 msgid "Create directory"
 msgstr ""
 
-#: plugin_katebuild.cpp:848
+#: plugin_katebuild.cpp:849
 #, kde-format
 msgid ""
 "The configured working directory <b>%1</b> for the targetset <b>%2</b> does "
 "not exist.<br><br>Create the directory?"
 msgstr ""
 
-#: plugin_katebuild.cpp:856
+#: plugin_katebuild.cpp:857
 #, kde-format
 msgid "Failed to create the directory <b>%1</b>"
 msgstr ""
 
-#: plugin_katebuild.cpp:881
+#: plugin_katebuild.cpp:882
 #, kde-format
 msgid "Failed to run \"%1\". exitStatus = %2"
 msgstr "Αποτυχία εκτέλεσης \"%1\". κατάσταση Εξόδου = %2"
 
-#: plugin_katebuild.cpp:897
+#: plugin_katebuild.cpp:898
 #, fuzzy, kde-format
 #| msgid "Building <b>%1</b> cancelled"
 msgid "Building <b>%1: %2</b> cancelled"
 msgstr "Η κατασκευή του <b>%1</b> ακυρώθηκε"
 
-#: plugin_katebuild.cpp:1003
+#: plugin_katebuild.cpp:1004
 #, kde-format
 msgid "Did not find a compile_commands.json for file \"%1\". "
 msgstr ""
 
-#: plugin_katebuild.cpp:1016
+#: plugin_katebuild.cpp:1017
 #, kde-format
 msgid "Did not find a compile command for file \"%1\" in \"%2\". "
 msgstr ""
 
-#: plugin_katebuild.cpp:1035
+#: plugin_katebuild.cpp:1036
 #, kde-format
 msgid ""
 "Cannot make \"%f\" substitution. No open file or the current file is "
 "untitled!"
 msgstr ""
 
-#: plugin_katebuild.cpp:1039
+#: plugin_katebuild.cpp:1040
 #, kde-format
 msgid ""
 "Cannot make \"%d\" substitution. No open file or the current file is "
 "untitled!"
 msgstr ""
 
-#: plugin_katebuild.cpp:1043
+#: plugin_katebuild.cpp:1044
 #, kde-format
 msgid ""
 "Cannot make \"%n\" substitution. No open file or the current file is "
 "untitled!"
 msgstr ""
 
-#: plugin_katebuild.cpp:1054
+#: plugin_katebuild.cpp:1055
 #, kde-format
 msgid "Cannot make project substitution (%B). No open project!"
 msgstr ""
 
-#: plugin_katebuild.cpp:1067
+#: plugin_katebuild.cpp:1068
 #, kde-format
 msgid "Already building..."
 msgstr "Υπό κατασκευή..."
 
-#: plugin_katebuild.cpp:1105
+#: plugin_katebuild.cpp:1106
 #, fuzzy, kde-format
 #| msgid "There is no local file or directory specified for building."
 msgid ""
@@ -281,42 +271,42 @@ msgid ""
 "There is no local file or directory specified for building."
 msgstr "Δεν υπάρχει τοπικό αρχείο ή κατάλογος καθορισμένος για κατασκευή."
 
-#: plugin_katebuild.cpp:1226
+#: plugin_katebuild.cpp:1227
 #, fuzzy, kde-format
 #| msgid "Building target <b>%1</b> ..."
 msgid "Building target <b>%1: %2</b> ..."
 msgstr "Κατασκευή προορισμού <b>%1</b> ..."
 
-#: plugin_katebuild.cpp:1263
+#: plugin_katebuild.cpp:1264
 #, kde-format
 msgid ""
 "Cannot load targets, the file %1 does not contain a proper CMAKE_COMMAND "
 "entry !"
 msgstr ""
 
-#: plugin_katebuild.cpp:1276
+#: plugin_katebuild.cpp:1277
 #, kde-format
 msgid "Could not write CMake File API query files for build directory %1 !"
 msgstr ""
 
-#: plugin_katebuild.cpp:1282
+#: plugin_katebuild.cpp:1283
 #, kde-format
 msgid "Could not run CMake (%2) for build directory %1 !"
 msgstr ""
 
-#: plugin_katebuild.cpp:1291
+#: plugin_katebuild.cpp:1292
 #, kde-format
 msgid ""
 "Generating CMake File API reply files for build directory %1 failed (using "
 "%2) !"
 msgstr ""
 
-#: plugin_katebuild.cpp:1416
+#: plugin_katebuild.cpp:1417
 #, kde-format
 msgid "Build plugin wants to execute program"
 msgstr ""
 
-#: plugin_katebuild.cpp:1419
+#: plugin_katebuild.cpp:1420
 #, kde-format
 msgid ""
 "The Kate build plugin needs to execute an external command to read the "
@@ -325,7 +315,7 @@ msgid ""
 "altered via the config page of the plugin."
 msgstr ""
 
-#: plugin_katebuild.cpp:1451
+#: plugin_katebuild.cpp:1452
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid "<title>Could not open file:</title><nl/>%1"
@@ -333,26 +323,26 @@ msgctxt "@info"
 msgid "<title>Build Finished:</title>%1"
 msgstr "<title>Αδυναμία ανοίγματος αρχείου:</title><nl/>%1"
 
-#: plugin_katebuild.cpp:1514
+#: plugin_katebuild.cpp:1515
 #, kde-format
 msgid "Build <b>%1: %2</b> completed. %3 error(s), %4 warning(s), %5 note(s)"
 msgstr ""
 
-#: plugin_katebuild.cpp:1526
+#: plugin_katebuild.cpp:1527
 #, kde-format
 msgid "Found one error."
 msgid_plural "Found %1 errors."
 msgstr[0] "Βρέθηκε ένα σφάλμα."
 msgstr[1] "Βρέθηκαν %1 σφάλματα."
 
-#: plugin_katebuild.cpp:1530
+#: plugin_katebuild.cpp:1531
 #, kde-format
 msgid "Found one warning."
 msgid_plural "Found %1 warnings."
 msgstr[0] "Βρέθηκε μία προειδοποίηση."
 msgstr[1] "Βρέθηκαν %1 προειδοποιήσεις."
 
-#: plugin_katebuild.cpp:1533
+#: plugin_katebuild.cpp:1534
 #, fuzzy, kde-format
 #| msgid "Found one error."
 #| msgid_plural "Found %1 errors."
@@ -361,69 +351,69 @@ msgid_plural "Found %1 notes."
 msgstr[0] "Βρέθηκε ένα σφάλμα."
 msgstr[1] "Βρέθηκαν %1 σφάλματα."
 
-#: plugin_katebuild.cpp:1537
+#: plugin_katebuild.cpp:1538
 #, fuzzy, kde-format
 #| msgid "Build failed."
 msgid "Build canceled."
 msgstr "Η κατασκευή απέτυχε."
 
-#: plugin_katebuild.cpp:1541
+#: plugin_katebuild.cpp:1542
 #, kde-format
 msgid "Build failed."
 msgstr "Η κατασκευή απέτυχε."
 
-#: plugin_katebuild.cpp:1543
+#: plugin_katebuild.cpp:1544
 #, kde-format
 msgid "Build completed without problems."
 msgstr "Ολοκλήρωση κατασκευής χωρίς προβλήματα."
 
-#: plugin_katebuild.cpp:1547
+#: plugin_katebuild.cpp:1548
 #, kde-format
 msgid "Build <b>%1: %2 canceled</b>. %3 error(s), %4 warning(s), %5 note(s)"
 msgstr ""
 
-#: plugin_katebuild.cpp:1832
+#: plugin_katebuild.cpp:1833
 #, kde-format
 msgctxt "The same word as 'gcc' uses for an error."
 msgid "error"
 msgstr "σφάλμα"
 
-#: plugin_katebuild.cpp:1835
+#: plugin_katebuild.cpp:1836
 #, kde-format
 msgctxt "The same word as 'gcc' uses for a warning."
 msgid "warning"
 msgstr "προειδοποίηση"
 
-#: plugin_katebuild.cpp:1838
+#: plugin_katebuild.cpp:1839
 #, kde-format
 msgctxt "The same words as 'gcc' uses for note or info."
 msgid "note|info"
 msgstr "σημείωση|πληροφορίες"
 
-#: plugin_katebuild.cpp:1841
+#: plugin_katebuild.cpp:1842
 #, kde-format
 msgctxt "The same word as 'ld' uses to mark an ..."
 msgid "undefined reference"
 msgstr "μη ορισμένη αναφορά"
 
-#: plugin_katebuild.cpp:2145
+#: plugin_katebuild.cpp:2146
 #, kde-format
 msgid "Cannot save build targets in: %1"
 msgstr "Αδυναμία αποθήκευσης στόχων κατασκευής στο: %1"
 
-#: TargetHtmlDelegate.cpp:48
+#: TargetHtmlDelegate.cpp:46
 #, kde-format
 msgctxt "T as in Target set"
 msgid "<B>T:</B> %1"
 msgstr "<B>Π:</B> %1"
 
-#: TargetHtmlDelegate.cpp:50
+#: TargetHtmlDelegate.cpp:48
 #, kde-format
 msgctxt "Dir as in working Directory"
 msgid "<B>Dir:</B> %1"
 msgstr "<B>Καταλ:</B> %1"
 
-#: TargetHtmlDelegate.cpp:95
+#: TargetHtmlDelegate.cpp:93
 #, kde-format
 msgid ""
 "Leave empty to use the directory of the current document.\n"
@@ -433,7 +423,7 @@ msgstr ""
 "Να προστεθούν κατάλογοι αναζήτησης προσθέτοντας διαδρομές με διαχωριστικό το "
 "';'"
 
-#: TargetHtmlDelegate.cpp:102
+#: TargetHtmlDelegate.cpp:100
 #, kde-format
 msgid ""
 "Use:\n"
@@ -441,7 +431,7 @@ msgid ""
 "\"%b\" for name of project base directory"
 msgstr ""
 
-#: TargetHtmlDelegate.cpp:106
+#: TargetHtmlDelegate.cpp:104
 #, fuzzy, kde-format
 #| msgid ""
 #| "Use:\n"
@@ -461,106 +451,106 @@ msgstr ""
 "\"%d\" για τον κατάλογο του τρέχοντος αρχείου\"%n\" για το τρέχον όνομα "
 "αρχείου χωρίς κατάληξη"
 
-#: TargetModel.cpp:315 TargetModel.cpp:327 targets.cpp:262
+#: TargetModel.cpp:314 TargetModel.cpp:326 targets.cpp:259
 #, kde-format
 msgid "Target Set"
 msgstr "Σύνολο προορισμών"
 
-#: TargetModel.cpp:566
+#: TargetModel.cpp:565
 #, fuzzy, kde-format
 #| msgid "Project"
 msgid "Projects"
 msgstr "Έργο"
 
-#: TargetModel.cpp:566
+#: TargetModel.cpp:565
 #, kde-format
 msgid "Session"
 msgstr "Συνεδρία"
 
-#: TargetModel.cpp:678
+#: TargetModel.cpp:677
 #, kde-format
 msgid "Command/Target-set Name"
 msgstr "Εντολή/Όνομα συνόλου προορισμών"
 
-#: TargetModel.cpp:681
+#: TargetModel.cpp:680
 #, kde-format
 msgid "Build Command / Working Directory"
 msgstr ""
 
-#: TargetModel.cpp:684
+#: TargetModel.cpp:683
 #, kde-format
 msgid "Run Command"
 msgstr "Εκτέλεση εντολής"
 
-#: targets.cpp:36
+#: targets.cpp:33
 #, kde-format
 msgid "Filter targets, use arrow keys to select, Enter to execute"
 msgstr ""
 "Φιλτράρισμα προορισμών, με τα βελάκια επιλέγονται, με το Enter εκτελούνται"
 
-#: targets.cpp:40
+#: targets.cpp:37
 #, kde-format
 msgid "Create new set of targets"
 msgstr "Δημιουργία νέου συνόλου προορισμών"
 
-#: targets.cpp:44
+#: targets.cpp:41
 #, kde-format
 msgid "Clone command or target set"
 msgstr "Κλωνοποίηση εντολής ή συνόλου προορισμών"
 
-#: targets.cpp:48
+#: targets.cpp:45
 #, kde-format
 msgid "Delete current target or current set of targets"
 msgstr "Διαγραφή του τρέχοντος προορισμού ή του τρέχοντος συνόλου προορισμών"
 
-#: targets.cpp:53
+#: targets.cpp:50
 #, kde-format
 msgid "Add new target"
 msgstr "Προσθήκη νέου προορισμού"
 
-#: targets.cpp:57
+#: targets.cpp:54
 #, kde-format
 msgid "Build selected target"
 msgstr "Κατασκευή επιλεγμένου προορισμού"
 
-#: targets.cpp:61
+#: targets.cpp:58
 #, kde-format
 msgid "Build and run selected target"
 msgstr "Κατασκευή και εκτέλεση επιλεγμένου προορισμού"
 
-#: targets.cpp:65
+#: targets.cpp:62
 #, kde-format
 msgid "Move selected target up"
 msgstr "Μετακίνηση επιλεγμένου προορισμού επάνω"
 
-#: targets.cpp:69
+#: targets.cpp:66
 #, kde-format
 msgid "Move selected target down"
 msgstr "Μετακίνηση επιλεγμένου προορισμού κάτω"
 
-#: targets.cpp:211
+#: targets.cpp:208
 #, kde-format
 msgid "Copy"
 msgstr "Αντιγραφή"
 
-#: targets.cpp:215
+#: targets.cpp:212
 #, kde-format
 msgid "Cut"
 msgstr "Αποκοπή"
 
-#: targets.cpp:219
+#: targets.cpp:216
 #, kde-format
 msgid "Paste after"
 msgstr "Επικόλληση μετά"
 
-#: targets.cpp:237 targets.cpp:264
+#: targets.cpp:234 targets.cpp:261
 #, fuzzy, kde-format
 #| msgid "Run Command"
 msgctxt "Name/Label for a compilation or build command"
 msgid "Build Command"
 msgstr "Εκτέλεση εντολής"
 
-#: targets.cpp:263
+#: targets.cpp:260
 #, kde-format
 msgctxt "Name/Label for a command to configure a build"
 msgid "Configure"
@@ -579,15 +569,23 @@ msgstr "&Κατασκευή"
 msgid "Build Plugin Toolbar"
 msgstr "Πρόσθετο κατασκευής Kate"
 
-#: UrlInserter.cpp:31
+#: UrlInserter.cpp:33
 #, kde-format
 msgid "Insert path"
 msgstr "Εισαγωγή διαδρομής"
 
-#: UrlInserter.cpp:50
+#: UrlInserter.cpp:52
 #, kde-format
 msgid "Select directory to insert"
 msgstr "Επιλογή καταλόγου για εισαγωγή"
+
+#~ msgctxt "NAME OF TRANSLATORS"
+#~ msgid "Your names"
+#~ msgstr "Stelios"
+
+#~ msgctxt "EMAIL OF TRANSLATORS"
+#~ msgid "Your emails"
+#~ msgstr "sstavra@gmail.com"
 
 #~ msgid "No target available for building."
 #~ msgstr "Μη διαθέσιμος προορισμός προς κατασκευή."

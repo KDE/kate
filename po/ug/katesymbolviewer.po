@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katesymbolviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-04-07 00:47+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -19,35 +19,35 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 
 #: bash_parser.cpp:25 cpp_parser.cpp:31 fortran_parser.cpp:37
-#: julia_parser.cpp:34 plugin_katesymbolviewer.cpp:86 python_parser.cpp:25
+#: julia_parser.cpp:37 plugin_katesymbolviewer.cpp:91 python_parser.cpp:25
 #: ruby_parser.cpp:21
 #, kde-format
 msgid "Show Functions"
 msgstr "فۇنكسىيەنى كۆرسەت"
 
 #: bash_parser.cpp:28 cpp_parser.cpp:43 fortran_parser.cpp:40
-#: julia_parser.cpp:57 php_parser.cpp:34 python_parser.cpp:45
+#: julia_parser.cpp:60 php_parser.cpp:37 python_parser.cpp:45
 #: ruby_parser.cpp:33 tcl_parser.cpp:35
 #, kde-format
 msgid "Functions"
 msgstr "فۇنكسىيە"
 
-#: cpp_parser.cpp:29 julia_parser.cpp:32 plugin_katesymbolviewer.cpp:82
+#: cpp_parser.cpp:29 julia_parser.cpp:35 plugin_katesymbolviewer.cpp:87
 #, kde-format
 msgid "Show Macros"
 msgstr "ماكرونى كۆرسەت"
 
-#: cpp_parser.cpp:30 julia_parser.cpp:33 plugin_katesymbolviewer.cpp:84
+#: cpp_parser.cpp:30 julia_parser.cpp:36 plugin_katesymbolviewer.cpp:89
 #, kde-format
 msgid "Show Structures"
 msgstr "قۇرۇلمىلارنى كۆرسەت"
 
-#: cpp_parser.cpp:41 julia_parser.cpp:58
+#: cpp_parser.cpp:41 julia_parser.cpp:61
 #, kde-format
 msgid "Macros"
 msgstr "ماكرو"
 
-#: cpp_parser.cpp:42 julia_parser.cpp:56
+#: cpp_parser.cpp:42 julia_parser.cpp:59
 #, kde-format
 msgid "Structures"
 msgstr "قۇرۇلمىلار"
@@ -92,109 +92,109 @@ msgstr "ئىشلىتىلىشى"
 msgid "Pragmas"
 msgstr "ھاسىللاش ئەسكەرتىشى"
 
-#: php_parser.cpp:31
+#: php_parser.cpp:34
 #, kde-format
 msgid "Namespaces"
 msgstr "ئات بوشلۇقى"
 
-#: php_parser.cpp:32
+#: php_parser.cpp:35
 #, kde-format
 msgid "Defines"
 msgstr "ئېنىقلىما"
 
-#: php_parser.cpp:33 python_parser.cpp:44 ruby_parser.cpp:32
+#: php_parser.cpp:36 python_parser.cpp:44 ruby_parser.cpp:32
 #, kde-format
 msgid "Classes"
 msgstr "تىپ"
 
-#: plugin_katesymbolviewer.cpp:66
+#: plugin_katesymbolviewer.cpp:71
 #, kde-format
 msgid "SymbolViewer"
 msgstr "بەلگە كۆرگۈچ"
 
-#: plugin_katesymbolviewer.cpp:75
+#: plugin_katesymbolviewer.cpp:80
 #, kde-format
 msgid "Tree Mode"
 msgstr "شاخ ھالىتى"
 
-#: plugin_katesymbolviewer.cpp:77
+#: plugin_katesymbolviewer.cpp:82
 #, kde-format
 msgid "Expand Tree"
 msgstr "شاخنى ياي"
 
-#: plugin_katesymbolviewer.cpp:79
+#: plugin_katesymbolviewer.cpp:84
 #, kde-format
 msgid "Show Sorted"
 msgstr "تەرتىپنى كۆرسەت"
 
-#: plugin_katesymbolviewer.cpp:88
+#: plugin_katesymbolviewer.cpp:93
 #, kde-format
 msgid "Show Parameters"
 msgstr "ئۆزگەرگۈچىنى كۆرسەت"
 
-#: plugin_katesymbolviewer.cpp:114
+#: plugin_katesymbolviewer.cpp:119
 #, kde-format
 msgid "Symbol List"
 msgstr "بەلگە تىزىمى"
 
-#: plugin_katesymbolviewer.cpp:133
+#: plugin_katesymbolviewer.cpp:138
 #, kde-format
 msgid "Filter…"
 msgstr "سۈزگۈچ…"
 
-#: plugin_katesymbolviewer.cpp:143
+#: plugin_katesymbolviewer.cpp:148
 #, kde-format
 msgctxt "@title:column"
 msgid "Symbols"
 msgstr "بەلگە"
 
-#: plugin_katesymbolviewer.cpp:143
+#: plugin_katesymbolviewer.cpp:148
 #, kde-format
 msgctxt "@title:column"
 msgid "Position"
 msgstr "ئورنى"
 
-#: plugin_katesymbolviewer.cpp:361
+#: plugin_katesymbolviewer.cpp:366
 #, kde-format
 msgid "Sorry, not supported yet!"
 msgstr "كەچۈرۈڭ، تېخى قوللىمايدۇ!"
 
-#: plugin_katesymbolviewer.cpp:365
+#: plugin_katesymbolviewer.cpp:370
 #, kde-format
 msgid "File type: %1"
 msgstr "ھۆججەت تۈرى: %1"
 
-#: plugin_katesymbolviewer.cpp:476
+#: plugin_katesymbolviewer.cpp:481
 #, kde-format
 msgid "Display functions parameters"
 msgstr "فۇنكسىيە پارامېتىرىنى كۆرسەت"
 
-#: plugin_katesymbolviewer.cpp:477
+#: plugin_katesymbolviewer.cpp:482
 #, kde-format
 msgid "Automatically expand nodes in tree mode"
 msgstr "تۈگۈننى شاخسىمان تىزىمدا ئۆزلۈكىدىن ياي"
 
-#: plugin_katesymbolviewer.cpp:478
+#: plugin_katesymbolviewer.cpp:483
 #, kde-format
 msgid "Always display symbols in tree mode"
 msgstr "شاخ ھالىتىدە بەلگىنى ھەمىشە كۆرسىتىدۇ"
 
-#: plugin_katesymbolviewer.cpp:479
+#: plugin_katesymbolviewer.cpp:484
 #, kde-format
 msgid "Always sort symbols"
 msgstr "بەلگىنى ھەمىشە تەرتىپلەيدۇ"
 
-#: plugin_katesymbolviewer.cpp:481
+#: plugin_katesymbolviewer.cpp:486
 #, kde-format
 msgid "Parser Options"
 msgstr "تەھلىل قىلىش تاللانمىسى"
 
-#: plugin_katesymbolviewer.cpp:507
+#: plugin_katesymbolviewer.cpp:512
 #, kde-format
 msgid "Symbol Viewer"
 msgstr "بەلگە كۆرگۈچ"
 
-#: plugin_katesymbolviewer.cpp:512
+#: plugin_katesymbolviewer.cpp:517
 #, kde-format
 msgid "Symbol Viewer Configuration Page"
 msgstr "بەلگە كۆرگۈچ سەپلىمە بېتى"

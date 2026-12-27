@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-05-11 00:47+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-05-25 19:03+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -175,7 +175,7 @@ msgstr "편집(&E)..."
 msgid "&Remove"
 msgstr "삭제(&R)"
 
-#: externaltoolsplugin.cpp:289
+#: externaltoolsplugin.cpp:288
 #, kde-format
 msgid ""
 "Failed to find executable '%1'. Please make sure the executable file exists "
@@ -184,36 +184,36 @@ msgstr ""
 "'%1' 실행 파일을 찾을 수 없습니다. 실행 파일이 존재하고 사용된 변수 이름이 올"
 "바른지 확인하십시오"
 
-#: externaltoolsplugin.cpp:291 externaltoolsplugin.cpp:300
-#: externaltoolsplugin.cpp:417 kateexternaltoolsconfigwidget.cpp:270
-#: kateexternaltoolsconfigwidget.cpp:275 kateexternaltoolsview.cpp:156
-#: kateexternaltoolsview.cpp:160 kateexternaltoolsview.cpp:208
-#: kateexternaltoolsview.cpp:277
+#: externaltoolsplugin.cpp:290 externaltoolsplugin.cpp:299
+#: externaltoolsplugin.cpp:416 kateexternaltoolsconfigwidget.cpp:268
+#: kateexternaltoolsconfigwidget.cpp:273 kateexternaltoolsview.cpp:153
+#: kateexternaltoolsview.cpp:157 kateexternaltoolsview.cpp:205
+#: kateexternaltoolsview.cpp:274
 #, kde-format
 msgid "External Tools"
 msgstr "외부 도구"
 
-#: externaltoolsplugin.cpp:296
+#: externaltoolsplugin.cpp:295
 #, kde-format
 msgid "Running %1: %2 %3"
 msgstr "%1 실행: %2 %3"
 
-#: externaltoolsplugin.cpp:297
+#: externaltoolsplugin.cpp:296
 #, kde-format
 msgid "Running %1: %2 %3 with input %4"
 msgstr "%1 실행: %2 %3, 입력 %4"
 
-#: externaltoolsplugin.cpp:400
+#: externaltoolsplugin.cpp:399
 #, kde-format
 msgid "Data written to stderr:\n"
 msgstr "표준 오류에 기록된 데이터:\n"
 
-#: externaltoolsplugin.cpp:411
+#: externaltoolsplugin.cpp:410
 #, kde-format
 msgid "%1 crashed"
 msgstr "%1 충돌함"
 
-#: externaltoolsplugin.cpp:413
+#: externaltoolsplugin.cpp:412
 #, kde-format
 msgid "%1 finished with exit code %2"
 msgstr "%1 실행 후 다음 종료 코드를 반환함: %2"
@@ -223,78 +223,78 @@ msgstr "%1 실행 후 다음 종료 코드를 반환함: %2"
 msgid "Starts the external tool '%1'"
 msgstr "외부 도구 '%1' 시작"
 
-#: kateexternaltoolsconfigwidget.cpp:131
+#: kateexternaltoolsconfigwidget.cpp:129
 #, kde-format
 msgid "Edit External Tool"
 msgstr "외부 도구 편집"
 
-#: kateexternaltoolsconfigwidget.cpp:164
+#: kateexternaltoolsconfigwidget.cpp:162
 #, kde-format
 msgid "Revert tool to default settings"
 msgstr "도구 기본 설정 복원"
 
-#: kateexternaltoolsconfigwidget.cpp:189 kateexternaltoolsconfigwidget.cpp:195
+#: kateexternaltoolsconfigwidget.cpp:187 kateexternaltoolsconfigwidget.cpp:193
 #, kde-format
 msgid "External Tool"
 msgstr "외부 도구"
 
-#: kateexternaltoolsconfigwidget.cpp:189
+#: kateexternaltoolsconfigwidget.cpp:187
 #, kde-format
 msgid "You must specify at least a name and an executable"
 msgstr "이름과 실행 파일을 입력해야 합니다"
 
-#: kateexternaltoolsconfigwidget.cpp:195
+#: kateexternaltoolsconfigwidget.cpp:193
 #, kde-format
 msgid "With 'Trigger' enabled, at least one mimetype needs to be specified."
 msgstr "'트리거'를 활성화하면 MIME 형식을 하나 이상 지정해야 합니다."
 
-#: kateexternaltoolsconfigwidget.cpp:204
+#: kateexternaltoolsconfigwidget.cpp:202
 #, kde-format
 msgid "Select the MimeTypes for which to enable this tool."
 msgstr "이 도구를 활성화할 MIME 형식을 선택하십시오."
 
-#: kateexternaltoolsconfigwidget.cpp:207
+#: kateexternaltoolsconfigwidget.cpp:205
 #, kde-format
 msgid "Select Mime Types"
 msgstr "MIME 형식 선택"
 
-#: kateexternaltoolsconfigwidget.cpp:241
+#: kateexternaltoolsconfigwidget.cpp:239
 #, kde-format
 msgid "Add Tool..."
 msgstr "도구 추가..."
 
-#: kateexternaltoolsconfigwidget.cpp:242
+#: kateexternaltoolsconfigwidget.cpp:240
 #, kde-format
 msgid "Add Tool from Defaults"
 msgstr "기본값에서 도구 추가"
 
-#: kateexternaltoolsconfigwidget.cpp:244
+#: kateexternaltoolsconfigwidget.cpp:242
 #, kde-format
 msgid "Add Category"
 msgstr "분류 추가"
 
-#: kateexternaltoolsconfigwidget.cpp:289 kateexternaltoolsconfigwidget.cpp:402
-#: kateexternaltoolsconfigwidget.cpp:449
+#: kateexternaltoolsconfigwidget.cpp:287 kateexternaltoolsconfigwidget.cpp:400
+#: kateexternaltoolsconfigwidget.cpp:447
 #, kde-format
 msgid "Uncategorized"
 msgstr "분류 없음"
 
-#: kateexternaltoolsconfigwidget.cpp:491
+#: kateexternaltoolsconfigwidget.cpp:489
 #, kde-format
 msgid "New Category"
 msgstr "새 분류"
 
-#: kateexternaltoolsconfigwidget.cpp:494
+#: kateexternaltoolsconfigwidget.cpp:492
 #, kde-format
 msgid "New Category %1"
 msgstr "새 분류 %1"
 
-#: kateexternaltoolsview.cpp:100
+#: kateexternaltoolsview.cpp:97
 #, kde-format
 msgid "Configure..."
 msgstr "설정..."
 
-#: kateexternaltoolsview.cpp:162
+#: kateexternaltoolsview.cpp:159
 #, kde-format
 msgid "Launch external helper applications"
 msgstr "외부 도우미 앱 실행"

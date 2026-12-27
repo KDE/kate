@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-25 00:47+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2025-08-05 12:57+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -283,88 +283,88 @@ msgstr "تفريغ النماذج للملف:"
 msgid "Test models:"
 msgstr "نماذج الاختبار:"
 
-#: replicodeconfigpage.cpp:35
+#: replicodeconfigpage.cpp:34
 #, kde-format
 msgid "Path to replicode executor:"
 msgstr "مسار تنفيذيّ ريبلكود:"
 
-#: replicodeconfigpage.cpp:50 replicodeview.cpp:51
+#: replicodeconfigpage.cpp:49 replicodeview.cpp:50
 #, kde-format
 msgid "Replicode"
 msgstr "ريبلكود"
 
-#: replicodeconfigpage.cpp:55
+#: replicodeconfigpage.cpp:54
 #, kde-format
 msgid "Replicode configuration"
 msgstr "ضبط ريبلكود"
 
-#: replicodeview.cpp:38
+#: replicodeview.cpp:37
 #, kde-format
 msgid "Run replicode"
 msgstr "شغّل ريبلكود"
 
-#: replicodeview.cpp:42
+#: replicodeview.cpp:41
 #, kde-format
 msgid "Stop replicode"
 msgstr "أوقف ريبلكود"
 
-#: replicodeview.cpp:61
+#: replicodeview.cpp:60
 #, kde-format
 msgid "Replicode Config"
 msgstr "ضبط ريبلكود"
 
-#: replicodeview.cpp:64
+#: replicodeview.cpp:63
 #, kde-format
 msgctxt "shortcut for action"
 msgid "Run (%1)"
 msgstr "شغّل (%1)"
 
-#: replicodeview.cpp:65
+#: replicodeview.cpp:64
 #, kde-format
 msgctxt "shortcut for action"
 msgid "Stop (%1)"
 msgstr "أوقف (%1)"
 
-#: replicodeview.cpp:100
+#: replicodeview.cpp:99
 #, kde-format
 msgctxt "@title:window"
 msgid "Active Document Not Found"
 msgstr "لم يوجد مستند نشط"
 
-#: replicodeview.cpp:100
+#: replicodeview.cpp:99
 #, kde-format
 msgid "Could not find an active document to run."
 msgstr "تعذّر إيجاد مستند نشط لتشغيله."
 
-#: replicodeview.cpp:105
+#: replicodeview.cpp:104
 #, kde-format
 msgctxt "@title:window"
 msgid "Empty Document"
 msgstr "مستند فارغ"
 
-#: replicodeview.cpp:105
+#: replicodeview.cpp:104
 #, kde-format
 msgid "Cannot execute an empty document."
 msgstr "لا يمكن تنفيذ مستند فارغ."
 
-#: replicodeview.cpp:112
+#: replicodeview.cpp:111
 #, kde-format
 msgctxt "@title:window"
 msgid "File Not Found"
 msgstr "لم يوجد الملفّ"
 
-#: replicodeview.cpp:112
+#: replicodeview.cpp:111
 #, kde-format
 msgid "Unable to open source file for reading."
 msgstr "تعذّر فتح الملفّ المصدر للقراءة."
 
-#: replicodeview.cpp:127
+#: replicodeview.cpp:126
 #, kde-format
 msgctxt "@title:window"
 msgid "Replicode Executable Not Found"
 msgstr "لم يوجد تنفيذيّ ريبلكود"
 
-#: replicodeview.cpp:128
+#: replicodeview.cpp:127
 #, kde-format
 msgid ""
 "Unable to find replicode executor.\n"
@@ -373,13 +373,13 @@ msgstr ""
 "تعذّر إيجاد تنفيذيّ ريبلكود.\n"
 "فضلًا انتقل إلى الإعدادات واضبط مسار تنفيذيّ ريبلكود."
 
-#: replicodeview.cpp:135
+#: replicodeview.cpp:134
 #, kde-format
 msgctxt "@title:window"
 msgid "User Operator Library Not Found"
 msgstr "لم يعثر على مكتبة مشغل المستخدم"
 
-#: replicodeview.cpp:136
+#: replicodeview.cpp:135
 #, kde-format
 msgid ""
 "Unable to find user operator library.\n"
@@ -388,12 +388,12 @@ msgstr ""
 "تعذر العثور على مكتبة مشغل المستخدم.\n"
 "يرجى الانتقال إلى الإعدادات وتعيين المسار إلى المكتبة."
 
-#: replicodeview.cpp:201
+#: replicodeview.cpp:200
 #, kde-format
 msgid "Replicode execution failed: %1"
 msgstr "فشل تنفيذ ريبلكود: %1"
 
-#: replicodeview.cpp:211
+#: replicodeview.cpp:210
 #, kde-format
 msgid "Replicode execution finished."
 msgstr "انتهى تنفيذ ريبلكود."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-20 00:56+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2026-10-06 05:51+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -18,42 +18,42 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.9\n"
 
-#: deploymentconfig.cpp:108
+#: deploymentconfig.cpp:109
 #, kde-format
 msgid "deployment must be an object"
 msgstr "განლაგება ობიექტი უნდა იყოს"
 
-#: deploymentconfig.cpp:123
+#: deploymentconfig.cpp:124
 #, kde-format
 msgid "deployment host must not be empty"
 msgstr "განლაგება ცარიელი უნდა იყოს"
 
-#: deploymentconfig.cpp:126 deploymentconfig.cpp:130 deploymentconfig.cpp:193
+#: deploymentconfig.cpp:127 deploymentconfig.cpp:131 deploymentconfig.cpp:194
 #, kde-format
 msgid "deployment host is invalid"
 msgstr "განლაგების ჰოსტი არასწორია"
 
-#: deploymentconfig.cpp:139
+#: deploymentconfig.cpp:140
 #, kde-format
 msgid "deployment port must be between 1 and 65535"
 msgstr "განლაგების პორტი უნდა იყოს შუალედიდან 1-65535"
 
-#: deploymentconfig.cpp:145
+#: deploymentconfig.cpp:146
 #, kde-format
 msgid "project base must not be empty"
 msgstr "პროექტის ბაზა ცარიელი არ უნდა იყოს"
 
-#: deploymentconfig.cpp:150
+#: deploymentconfig.cpp:151
 #, kde-format
 msgid "project base must be an existing directory"
 msgstr "პროექტის ბაზა არსებულ საქაღალდეს უნდა წარმოადგენდეს"
 
-#: deploymentconfig.cpp:157
+#: deploymentconfig.cpp:158
 #, kde-format
 msgid "deployment localRoot must not contain traversal"
 msgstr "განლაგების localRoot გავლას არ უნდა შეიცავდეს"
 
-#: deploymentconfig.cpp:165
+#: deploymentconfig.cpp:166
 #, kde-format
 msgid ""
 "deployment localRoot must be an existing directory inside the project base"
@@ -61,17 +61,17 @@ msgstr ""
 "განლაგების localroot პროექტის ბაზის შიგნით არსებულ საქაღალდეს უნდა "
 "წარმოადგენდეს"
 
-#: deploymentconfig.cpp:170
+#: deploymentconfig.cpp:171
 #, kde-format
 msgid "deployment remoteRoot must be an absolute path without traversal"
 msgstr "განლაგების remoteRoot აბსოლუტური ბილიკი უნდა იყოს გავლის გარეშე"
 
-#: deploymentconfig.cpp:182
+#: deploymentconfig.cpp:183
 #, kde-format
 msgid "deployment exclude entries must be strings"
 msgstr "განლაგებიდან ამოღებული ჩანაწერები სტრიქონებს უნდა წარმოადგენდნენ"
 
-#: deploymentconfig.cpp:187
+#: deploymentconfig.cpp:188
 #, kde-format
 msgid "deployment exclude must be a list of strings"
 msgstr "განლაგებიდან ამოღებულები სტრიქონის სიებს უნდა წარმოადგენდნენ"

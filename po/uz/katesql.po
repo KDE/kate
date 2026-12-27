@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katesql\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 01:00+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -114,7 +114,7 @@ msgstr ""
 msgid "Database files"
 msgstr "Maʼlumotlar bazasi fayllari"
 
-#: connectionwizard.cpp:178 exportwizard.cpp:54
+#: connectionwizard.cpp:178 exportwizard.cpp:52
 #, kde-format
 msgid "All files"
 msgstr "Barça fayllar"
@@ -149,102 +149,102 @@ msgctxt "@label:textbox"
 msgid "Connection name:"
 msgstr "Ulaniş nomi:"
 
-#: dataoutputwidget.cpp:93 katesqlview.cpp:47
+#: dataoutputwidget.cpp:87 katesqlview.cpp:45
 #, kde-format
 msgid "SQL"
 msgstr "SQL"
 
-#: dataoutputwidget.cpp:117
+#: dataoutputwidget.cpp:111
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Refresh"
 msgstr "Yangilaş"
 
-#: dataoutputwidget.cpp:128
+#: dataoutputwidget.cpp:122
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Resize columns to contents"
 msgstr "Ustunlar ölçamini tarkibga moslaştiriş"
 
-#: dataoutputwidget.cpp:134
+#: dataoutputwidget.cpp:128
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Resize rows to contents"
 msgstr "Qatorlar ölçamini tarkibga moslaştiriş"
 
-#: dataoutputwidget.cpp:140
+#: dataoutputwidget.cpp:134
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Export..."
 msgstr "Eksport qiliş..."
 
-#: dataoutputwidget.cpp:147
+#: dataoutputwidget.cpp:141
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Copy"
 msgstr "Nusxalaş"
 
-#: dataoutputwidget.cpp:157 textoutputwidget.cpp:47
+#: dataoutputwidget.cpp:151 textoutputwidget.cpp:47
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Clear"
 msgstr "Tozalaş"
 
-#: dataoutputwidget.cpp:165
+#: dataoutputwidget.cpp:159
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Use system locale"
 msgstr "Tizim hududiy sozlamasidan foydalaniş"
 
-#: dataoutputwidget.cpp:181
+#: dataoutputwidget.cpp:175
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Paste"
 msgstr "Qöyiş"
 
-#: dataoutputwidget.cpp:191
+#: dataoutputwidget.cpp:185
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Set Null"
 msgstr "NULL örnatiş"
 
-#: dataoutputwidget.cpp:201
+#: dataoutputwidget.cpp:195
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Insert Row"
 msgstr "Satrni qöyiş"
 
-#: dataoutputwidget.cpp:211
+#: dataoutputwidget.cpp:205
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Remove Selected Rows"
 msgstr "Tanlangan qatorlarni olib taşlaş"
 
-#: dataoutputwidget.cpp:221
+#: dataoutputwidget.cpp:215
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Duplicate Selected Rows"
 msgstr "Tanlangan qatorlardan nusxa oliş"
 
-#: dataoutputwidget.cpp:231
+#: dataoutputwidget.cpp:225
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Undo"
 msgstr "Bekor qiliş"
 
-#: dataoutputwidget.cpp:241
+#: dataoutputwidget.cpp:235
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Save"
 msgstr "Saqlaş"
 
-#: dataoutputwidget.cpp:251
+#: dataoutputwidget.cpp:245
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Make this column presentable for related tables"
 msgstr "Uşbu ustunni aloqador jadvallar uçun körinadigan qiliş"
 
-#: dataoutputwidget.cpp:254
+#: dataoutputwidget.cpp:248
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid ""
@@ -254,84 +254,84 @@ msgstr ""
 "Ogohlantiriş! Yagona çeklovga ega bölmagan ustunlar uçun töğri nusxalaş "
 "kafolatlanmaydi."
 
-#: dataoutputwidget.cpp:265
+#: dataoutputwidget.cpp:259
 #, kde-format
 msgctxt "@label"
 msgid "Where:"
 msgstr "Qayerda:"
 
-#: dataoutputwidget.cpp:273
+#: dataoutputwidget.cpp:267
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "id > 0"
 msgstr "id > 0"
 
-#: dataoutputwidget.cpp:274
+#: dataoutputwidget.cpp:268
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enter SQL WHERE clause to filter data"
 msgstr "Maʼlumotlarni filtrlaş uçun SQL WHERE şartini kiriting"
 
-#: dataoutputwidget.cpp:730
+#: dataoutputwidget.cpp:724
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to open file <filename>%1</filename>"
 msgstr "<filename>%1</filename> faylini oçib bölmadi"
 
-#: dataoutputwidget.cpp:750
+#: dataoutputwidget.cpp:744
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to save changes: <message>%1</message>"
 msgstr "Özgarişlarni saqlab bölmadi: <message>%1</message>"
 
-#: exportwizard.cpp:27
+#: exportwizard.cpp:25
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Wizard"
 msgstr "Eksport ustasi"
 
-#: exportwizard.cpp:40
+#: exportwizard.cpp:38
 #, kde-format
 msgctxt "@title Wizard page title"
 msgid "Output Target"
 msgstr "Çiqiş manzili"
 
-#: exportwizard.cpp:41
+#: exportwizard.cpp:39
 #, kde-format
 msgctxt "@title Wizard page subtitle"
 msgid "Select the output target."
 msgstr "Çiqiş nişonini tanlang."
 
-#: exportwizard.cpp:45
+#: exportwizard.cpp:43
 #, kde-format
 msgctxt "@option:radio Output target"
 msgid "Current document"
 msgstr "Joriy hujjat"
 
-#: exportwizard.cpp:46
+#: exportwizard.cpp:44
 #, kde-format
 msgctxt "@option:radio Output target"
 msgid "Clipboard"
 msgstr "Almaşiş buferi"
 
-#: exportwizard.cpp:47
+#: exportwizard.cpp:45
 #, kde-format
 msgctxt "@option:radio Output target"
 msgid "File"
 msgstr "Fayl"
 
-#: exportwizard.cpp:54
+#: exportwizard.cpp:52
 #, kde-format
 msgid "Comma Separated Values"
 msgstr "Vergul bilan ajratilgan qiymatlar (CSV)"
 
-#: exportwizard.cpp:96
+#: exportwizard.cpp:94
 #, kde-format
 msgctxt "@title Wizard page title"
 msgid "Fields Format"
 msgstr "Maydonlar formati"
 
-#: exportwizard.cpp:97
+#: exportwizard.cpp:95
 #, kde-format
 msgctxt "@title Wizard page subtitle"
 msgid ""
@@ -341,55 +341,55 @@ msgstr ""
 "Maydonlar formatini tanlang.\n"
 "Maʼlumotlarni eksport qiliş uçun \"Tayyor\" tugmasini bosing."
 
-#: exportwizard.cpp:101
+#: exportwizard.cpp:99
 #, kde-format
 msgctxt "@title:group"
 msgid "Headers"
 msgstr "Sarlavhalar"
 
-#: exportwizard.cpp:104
+#: exportwizard.cpp:102
 #, kde-format
 msgctxt "@option:check"
 msgid "Export column names"
 msgstr "Ustun nomlarini eksport qiliş"
 
-#: exportwizard.cpp:105
+#: exportwizard.cpp:103
 #, kde-format
 msgctxt "@option:check"
 msgid "Export line numbers"
 msgstr "Qator raqamlarini eksport qiliş"
 
-#: exportwizard.cpp:112
+#: exportwizard.cpp:110
 #, kde-format
 msgctxt "@title:group"
 msgid "Quotes"
 msgstr "Qöştirnoqlar"
 
-#: exportwizard.cpp:115
+#: exportwizard.cpp:113
 #, kde-format
 msgctxt "@option:check"
 msgid "Quote strings"
 msgstr "Satrlarni qöştirnoqqa oliş"
 
-#: exportwizard.cpp:116
+#: exportwizard.cpp:114
 #, kde-format
 msgctxt "@option:check"
 msgid "Quote numbers"
 msgstr "Raqamlarni qöştirnoqqa oliş"
 
-#: exportwizard.cpp:124 exportwizard.cpp:127
+#: exportwizard.cpp:122 exportwizard.cpp:125
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Character:"
 msgstr "Belgi:"
 
-#: exportwizard.cpp:133
+#: exportwizard.cpp:131
 #, kde-format
 msgctxt "@title:group"
 msgid "Delimiters"
 msgstr "Ajratuvçilar"
 
-#: exportwizard.cpp:139
+#: exportwizard.cpp:137
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Field delimiter:"
@@ -455,115 +455,115 @@ msgctxt "@title:window"
 msgid "SQL ConfigPage Settings"
 msgstr "SQL sozlaş sahifasi moslamalari"
 
-#: katesqlview.cpp:54
+#: katesqlview.cpp:52
 #, kde-format
 msgctxt "@title:window"
 msgid "SQL"
 msgstr "SQL"
 
-#: katesqlview.cpp:60
+#: katesqlview.cpp:58
 #, kde-format
 msgctxt "@title:window"
 msgid "SQL Schema"
 msgstr "SQL sxemasi"
 
-#: katesqlview.cpp:145
+#: katesqlview.cpp:143
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Connection..."
 msgstr "Ulaniş qöşiş..."
 
-#: katesqlview.cpp:150
+#: katesqlview.cpp:148
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove Connection"
 msgstr "Ulanişni olib taşlaş"
 
-#: katesqlview.cpp:155
+#: katesqlview.cpp:153
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Edit Connection..."
 msgstr "Ulanişni tahrirlaş..."
 
-#: katesqlview.cpp:160
+#: katesqlview.cpp:158
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reconnect"
 msgstr "Qayta ulaniş"
 
-#: katesqlview.cpp:166
+#: katesqlview.cpp:164
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Connection"
 msgstr "Ulaniş"
 
-#: katesqlview.cpp:170
+#: katesqlview.cpp:168
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Run Query"
 msgstr "Sörovni bajariş"
 
-#: outputstylewidget.cpp:38
+#: outputstylewidget.cpp:35
 #, kde-format
 msgctxt "@title:column"
 msgid "Context"
 msgstr "Kontekst"
 
-#: outputstylewidget.cpp:38
+#: outputstylewidget.cpp:35
 #, kde-format
 msgctxt "@title:column"
 msgid "Text Color"
 msgstr "Matnning rangi"
 
-#: outputstylewidget.cpp:39
+#: outputstylewidget.cpp:36
 #, kde-format
 msgctxt "@title:column"
 msgid "Background Color"
 msgstr "Qöşimça orqa fon rangi"
 
-#: outputstylewidget.cpp:39
+#: outputstylewidget.cpp:36
 #, kde-format
 msgctxt "@title:column"
 msgid "Changed Text Color"
 msgstr "Matn rangi özgartirildi"
 
-#: outputstylewidget.cpp:40
+#: outputstylewidget.cpp:37
 #, kde-format
 msgctxt "@title:column"
 msgid "Changed Background Color"
 msgstr "Fon rangi özgartirildi"
 
-#: outputstylewidget.cpp:49
+#: outputstylewidget.cpp:46
 #, kde-format
 msgctxt "@item:intable"
 msgid "Text"
 msgstr "Matn"
 
-#: outputstylewidget.cpp:50
+#: outputstylewidget.cpp:47
 #, kde-format
 msgctxt "@item:intable"
 msgid "Number"
 msgstr "Son"
 
-#: outputstylewidget.cpp:51
+#: outputstylewidget.cpp:48
 #, kde-format
 msgctxt "@item:intable"
 msgid "Bool"
 msgstr "Mantiqiy (Bool)"
 
-#: outputstylewidget.cpp:52
+#: outputstylewidget.cpp:49
 #, kde-format
 msgctxt "@item:intable"
 msgid "Date & Time"
 msgstr "Sana va vaqt"
 
-#: outputstylewidget.cpp:53
+#: outputstylewidget.cpp:50
 #, kde-format
 msgctxt "@item:intable"
 msgid "NULL"
 msgstr "NULL"
 
-#: outputstylewidget.cpp:54
+#: outputstylewidget.cpp:51
 #, kde-format
 msgctxt "@item:intable"
 msgid "BLOB"
@@ -581,79 +581,79 @@ msgctxt "@title:window"
 msgid "SQL Data Output"
 msgstr "SQL maʼlumotlar çiqişi"
 
-#: schemabrowserwidget.cpp:26
+#: schemabrowserwidget.cpp:25
 #, kde-format
 msgid "Filter tables and views..."
 msgstr "Jadvallar va körinişlarni filtrlaş..."
 
-#: schemawidget.cpp:45
+#: schemawidget.cpp:42
 #, kde-format
 msgctxt "@title:column"
 msgid "Database schema"
 msgstr "Maʼlumotlar bazasi sxemasi"
 
-#: schemawidget.cpp:144
+#: schemawidget.cpp:141
 #, kde-format
 msgctxt "@title Folder name"
 msgid "Tables"
 msgstr "Jadvallar"
 
-#: schemawidget.cpp:149
+#: schemawidget.cpp:146
 #, kde-format
 msgctxt "@title Folder name"
 msgid "Views"
 msgstr "Körinişlar"
 
-#: schemawidget.cpp:163
+#: schemawidget.cpp:160
 #, kde-format
 msgctxt "@title Folder name"
 msgid "System Tables"
 msgstr "Tizim jadvallari"
 
-#: schemawidget.cpp:363
+#: schemawidget.cpp:360
 #, kde-format
 msgctxt "@action:inmenu Context menu"
 msgid "Select Data"
 msgstr "Maʼlumotlarni tanlang"
 
-#: schemawidget.cpp:367
+#: schemawidget.cpp:364
 #, kde-format
 msgctxt "@action:inmenu Submenu title"
 msgid "Generate"
 msgstr "Yaratiş"
 
-#: schemawidget.cpp:368
+#: schemawidget.cpp:365
 #, kde-format
 msgid "SELECT"
 msgstr "SELECT"
 
-#: schemawidget.cpp:369
+#: schemawidget.cpp:366
 #, kde-format
 msgid "UPDATE"
 msgstr "YANGILAŞ (UPDATE)"
 
-#: schemawidget.cpp:370
+#: schemawidget.cpp:367
 #, kde-format
 msgid "INSERT"
 msgstr "QÖŞIŞ (INSERT)"
 
-#: schemawidget.cpp:371
+#: schemawidget.cpp:368
 #, kde-format
 msgid "DELETE"
 msgstr "ÖÇIRIŞ (DELETE)"
 
-#: schemawidget.cpp:375
+#: schemawidget.cpp:372
 #, kde-format
 msgctxt "@action:inmenu Context menu"
 msgid "Refresh"
 msgstr "Yangilaş"
 
-#: sqlmanager.cpp:335
+#: sqlmanager.cpp:336
 #, kde-format
 msgid "Prepare Statement Failure"
 msgstr "Ifodani tayyorlaş xatosi"
 
-#: sqlmanager.cpp:336
+#: sqlmanager.cpp:337
 #, kde-format
 msgid ""
 "<p>Preparing the query failed with the following error: %1</p><p>Do you want "
@@ -662,13 +662,13 @@ msgstr ""
 "<p>Sörovni tayyorlaşda xatolik: %1</p><p>Sörovni tayyorlamasdan davom etişni "
 "xohlaysizmi?</p>"
 
-#: sqlmanager.cpp:366
+#: sqlmanager.cpp:367
 #, kde-format
 msgctxt "@info"
 msgid "Query completed successfully"
 msgstr "Sörov muvaffaqiyatli yakunlandi"
 
-#: sqlmanager.cpp:369 sqlmanager.cpp:407 sqlmanager.cpp:468
+#: sqlmanager.cpp:370 sqlmanager.cpp:408 sqlmanager.cpp:469
 #, kde-format
 msgctxt "@info"
 msgid "%1 record selected"
@@ -676,7 +676,7 @@ msgid_plural "%1 records selected"
 msgstr[0] "%1 ta yozuv tanlandi"
 msgstr[1] "%1 ta yozuv tanlandi"
 
-#: sqlmanager.cpp:373
+#: sqlmanager.cpp:374
 #, kde-format
 msgctxt "@info"
 msgid "%1 row affected"

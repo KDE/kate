@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kategdbplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:14+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-12-25 12:00+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
 
-#: backend.cpp:48 dapbackend.cpp:175
+#: backend.cpp:47 dapbackend.cpp:175
 #, kde-format
 msgid ""
 "A debugging session is on course. Please, use re-run or stop the current "
@@ -94,93 +94,93 @@ msgstr "Dodavanje prelomne tačke na funkciji"
 msgid "Function name:"
 msgstr "Ime funkcije:"
 
-#: configview.cpp:92
+#: configview.cpp:88
 #, kde-format
 msgid "Add new target"
 msgstr "Dodaj novi cilj"
 
-#: configview.cpp:96
+#: configview.cpp:92
 #, kde-format
 msgid "Copy target"
 msgstr "Kopiraj cilj"
 
-#: configview.cpp:100
+#: configview.cpp:96
 #, kde-format
 msgid "Delete target"
 msgstr "Obriši cilj"
 
-#: configview.cpp:104
+#: configview.cpp:100
 #, kde-format
 msgid "Reload launch.json targets"
 msgstr "Ponovo učitaj ciljeve iz launch.json"
 
 # >> executable file
-#: configview.cpp:109
+#: configview.cpp:105
 #, kde-format
 msgid "Executable:"
 msgstr "Izvršni:"
 
-#: configview.cpp:129
+#: configview.cpp:125
 #, kde-format
 msgid "Working Directory:"
 msgstr "Radna fascikla:"
 
-#: configview.cpp:137
+#: configview.cpp:133
 #, kde-format
 msgid "Process Id:"
 msgstr "ID procesa:"
 
-#: configview.cpp:142
+#: configview.cpp:138
 #, kde-format
 msgctxt "Program argument list"
 msgid "Arguments:"
 msgstr "Argumenti:"
 
-#: configview.cpp:145
+#: configview.cpp:141
 #, kde-format
 msgctxt "Checkbox to for keeping focus on the command line"
 msgid "Keep focus"
 msgstr "Drži fokus"
 
-#: configview.cpp:146
+#: configview.cpp:142
 #, kde-format
 msgid "Keep the focus on the command line"
 msgstr "Drži fokus na komandnoj liniji"
 
-#: configview.cpp:148
+#: configview.cpp:144
 #, kde-format
 msgid "Redirect IO"
 msgstr "Preusmjeri U/I"
 
-#: configview.cpp:149
+#: configview.cpp:145
 #, kde-format
 msgid "Redirect the debugged programs IO to a separate tab"
 msgstr "Preusmjeri U/I ispravljanog programa u zaseban jezičak"
 
-#: configview.cpp:397
+#: configview.cpp:393
 #, kde-format
 msgctxt "Error message"
 msgid "No executable target set"
 msgstr "Nije zadat izvršni cilj"
 
-#: configview.cpp:407
+#: configview.cpp:403
 #, kde-format
 msgctxt "Error message"
 msgid "Invalid process id"
 msgstr "Loš ID procesa"
 
-#: configview.cpp:529 configview.cpp:542
+#: configview.cpp:525 configview.cpp:538
 #, kde-format
 msgid "Target %1"
 msgstr "Cilj %1"
 
 # >> executable file
-#: configview.cpp:765
+#: configview.cpp:761
 #, kde-format
 msgid "Select Executable"
 msgstr "Izbor izvršnog fajla"
 
-#: configview.cpp:778
+#: configview.cpp:774
 #, kde-format
 msgid "Select Working Directory"
 msgstr "Izbor radne fascikle"
@@ -494,7 +494,7 @@ msgid "Current frame [%3]: %1:%2 (%4)"
 msgstr "Tekući okvir [%3]: %1:%2 (%4)"
 
 # >> @title:menu
-#: debugconfigpage.cpp:57 debugconfigpage.cpp:62
+#: debugconfigpage.cpp:42 debugconfigpage.cpp:47
 #, kde-format
 msgid "Debugger"
 msgstr "Ispravljač"
@@ -511,222 +511,222 @@ msgctxt "at line no:column no"
 msgid " at %1:%2"
 msgstr " na %1:%2"
 
-#: localsview.cpp:40
+#: localsview.cpp:39
 #, kde-format
 msgid "type"
 msgstr "tip"
 
-#: localsview.cpp:49
+#: localsview.cpp:48
 #, kde-format
 msgid "indexed items"
 msgstr "indeksirane stavke"
 
-#: localsview.cpp:52
+#: localsview.cpp:51
 #, kde-format
 msgid "named items"
 msgstr "imenovane stavke"
 
-#: localsview.cpp:68 localsview.cpp:69
+#: localsview.cpp:67 localsview.cpp:68
 #, kde-format
 msgid "Loading..."
 msgstr "Učitavam..."
 
 # >> @title:column
-#: localsview.cpp:118
+#: localsview.cpp:117
 #, kde-format
 msgid "Symbol"
 msgstr "simbol"
 
-#: localsview.cpp:119
+#: localsview.cpp:118
 #, kde-format
 msgid "Type"
 msgstr "tip"
 
 # >> @title:column
-#: localsview.cpp:120
+#: localsview.cpp:119
 #, kde-format
 msgid "Value"
 msgstr "vrijednost"
 
 # >> @title:column
-#: localsview.cpp:326
+#: localsview.cpp:325
 #, kde-format
 msgid "Copy Symbol"
 msgstr "Kopiraj simbol"
 
-#: localsview.cpp:341
+#: localsview.cpp:340
 #, kde-format
 msgid "Copy Value"
 msgstr "Kopiraj vrijednost"
 
-#: plugin_kategdb.cpp:121
+#: plugin_kategdb.cpp:120
 #, kde-format
 msgid "Kate Debug"
 msgstr "Katein ispravljač"
 
-#: plugin_kategdb.cpp:125
+#: plugin_kategdb.cpp:124
 #, kde-format
 msgid "Debug View"
 msgstr "Ispravljački prikaz"
 
 # >> @title:menu
-#: plugin_kategdb.cpp:125 plugin_kategdb.cpp:356
+#: plugin_kategdb.cpp:124 plugin_kategdb.cpp:355
 #, kde-format
 msgid "Debug"
 msgstr "Ispravljanje"
 
-#: plugin_kategdb.cpp:128 plugin_kategdb.cpp:131
+#: plugin_kategdb.cpp:127 plugin_kategdb.cpp:130
 #, kde-format
 msgid "Locals and Stack"
 msgstr "Lokalne i stek"
 
-#: plugin_kategdb.cpp:137
+#: plugin_kategdb.cpp:136
 #, kde-format
 msgid "Breakpoints"
 msgstr "Prelomne tačke"
 
-#: plugin_kategdb.cpp:224
+#: plugin_kategdb.cpp:223
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>Could not open file:</title><nl/>%1"
 msgstr "<title>Ne mogu da otvorim fajl:</title><nl/>%1"
 
-#: plugin_kategdb.cpp:238
+#: plugin_kategdb.cpp:237
 #, kde-format
 msgid "Targets"
 msgstr "Ciljevi"
 
-#: plugin_kategdb.cpp:243
+#: plugin_kategdb.cpp:242
 #, kde-format
 msgid "Start Debugging"
 msgstr "Pokreni ispravljanje"
 
-#: plugin_kategdb.cpp:253
+#: plugin_kategdb.cpp:252
 #, kde-format
 msgid "Kill / Stop Debugging"
 msgstr "Ukini/zaustavi ispravljanje"
 
-#: plugin_kategdb.cpp:260
+#: plugin_kategdb.cpp:259
 #, kde-format
 msgid "Continue"
 msgstr "Nastavi"
 
-#: plugin_kategdb.cpp:266
+#: plugin_kategdb.cpp:265
 #, kde-format
 msgid "Toggle Breakpoint / Break"
 msgstr "Prelomna tačka ili prelom"
 
-#: plugin_kategdb.cpp:273
+#: plugin_kategdb.cpp:272
 #, kde-format
 msgid "Clear All Breakpoints"
 msgstr "Očisti sve prelomne tačke"
 
-#: plugin_kategdb.cpp:278
+#: plugin_kategdb.cpp:277
 #, kde-format
 msgid "Step In"
 msgstr "Ukorači"
 
-#: plugin_kategdb.cpp:285
+#: plugin_kategdb.cpp:284
 #, kde-format
 msgid "Step Over"
 msgstr "Prekorači"
 
-#: plugin_kategdb.cpp:292
+#: plugin_kategdb.cpp:291
 #, kde-format
 msgid "Step Out"
 msgstr "Iskorači"
 
-#: plugin_kategdb.cpp:299 plugin_kategdb.cpp:363
+#: plugin_kategdb.cpp:298 plugin_kategdb.cpp:362
 #, kde-format
 msgid "Run To Cursor"
 msgstr "Izvrši do kursora"
 
-#: plugin_kategdb.cpp:306
+#: plugin_kategdb.cpp:305
 #, kde-format
 msgid "Restart Debugging"
 msgstr "Ponovo pokreni ispravljanje"
 
-#: plugin_kategdb.cpp:313
+#: plugin_kategdb.cpp:312
 #, kde-format
 msgid "Clear Output"
 msgstr "Očisti izlaz"
 
-#: plugin_kategdb.cpp:321
+#: plugin_kategdb.cpp:320
 #, kde-format
 msgid "Hot Reload"
 msgstr "Vruće ponovo učitaj"
 
-#: plugin_kategdb.cpp:328
+#: plugin_kategdb.cpp:327
 #, kde-format
 msgid "Hot Restart"
 msgstr "Vruće ponovo pokreni"
 
-#: plugin_kategdb.cpp:337
+#: plugin_kategdb.cpp:336
 #, kde-format
 msgid "Enable Hot Reload on Save"
 msgstr "Uključi vruće ponovno učitavanje pri upisivanju"
 
-#: plugin_kategdb.cpp:346 plugin_kategdb.cpp:365
+#: plugin_kategdb.cpp:345 plugin_kategdb.cpp:364
 #, kde-format
 msgctxt "Move Program Counter (next execution)"
 msgid "Move PC"
 msgstr "Pomjeri ⁠PC"
 
-#: plugin_kategdb.cpp:351
+#: plugin_kategdb.cpp:350
 #, kde-format
 msgid "Print Value"
 msgstr "Ispiši vrijednost"
 
-#: plugin_kategdb.cpp:416
+#: plugin_kategdb.cpp:415
 #, kde-format
 msgid "Error: %1"
 msgstr "Greška: %1"
 
-#: plugin_kategdb.cpp:447
+#: plugin_kategdb.cpp:446
 #, kde-format
 msgid "Insert breakpoint"
 msgstr "Umetni prelomnu tačku"
 
-#: plugin_kategdb.cpp:453
+#: plugin_kategdb.cpp:452
 #, kde-format
 msgid "Toggle breakpoint"
 msgstr "Uključi/isključi prelomnu tačku"
 
-#: plugin_kategdb.cpp:568
+#: plugin_kategdb.cpp:567
 #, kde-format
 msgid "Execution point"
 msgstr "Izvršna tačka"
 
-#: plugin_kategdb.cpp:677
+#: plugin_kategdb.cpp:676
 #, kde-format
 msgctxt "Tab label"
 msgid "Debug Output"
 msgstr "Ispravljački izlaz"
 
-#: plugin_kategdb.cpp:678
+#: plugin_kategdb.cpp:677
 #, kde-format
 msgctxt "Tab label"
 msgid "Settings"
 msgstr "Postavke"
 
-#: plugin_kategdb.cpp:713
+#: plugin_kategdb.cpp:712
 #, kde-format
 msgid "IO"
 msgstr "U/I"
 
-#: stackframe_model.cpp:95
+#: stackframe_model.cpp:93
 #, kde-format
 msgctxt "Column label (frame number)"
 msgid "Nr"
 msgstr "br."
 
-#: stackframe_model.cpp:97
+#: stackframe_model.cpp:95
 #, kde-format
 msgctxt "Column label"
 msgid "Function"
 msgstr "funkcija"
 
-#: stackframe_model.cpp:99
+#: stackframe_model.cpp:97
 #, kde-format
 msgctxt "Column label"
 msgid "Location"

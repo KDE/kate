@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katetextfilter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-22 16:04+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2006-04-02 10:53+0200\n"
 "Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
 "Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "X-Generator: KBabel 1.11.1\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: plugin_katetextfilter.cpp:89
+#: plugin_katetextfilter.cpp:94
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -25,42 +25,42 @@ msgid ""
 "<nl />%2</code></pre>"
 msgstr ""
 
-#: plugin_katetextfilter.cpp:142
+#: plugin_katetextfilter.cpp:147
 #, kde-format
 msgid "Failed to start process"
 msgstr ""
 
-#: plugin_katetextfilter.cpp:156
+#: plugin_katetextfilter.cpp:161
 #, kde-format
 msgid ""
 "You are not allowed to execute arbitrary external applications. If you want "
 "to be able to do this, contact your system administrator."
 msgstr ""
 
-#: plugin_katetextfilter.cpp:158
+#: plugin_katetextfilter.cpp:163
 #, kde-format
 msgid "Access Restrictions"
 msgstr ""
 
-#: plugin_katetextfilter.cpp:176 plugin_katetextfilter.cpp:261
+#: plugin_katetextfilter.cpp:181 plugin_katetextfilter.cpp:266
 #, fuzzy, kde-format
 #| msgid "Filter"
 msgid "Text Filter"
 msgstr "Филтер"
 
-#: plugin_katetextfilter.cpp:239
+#: plugin_katetextfilter.cpp:244
 #, kde-format
 msgid "Usage: textfilter COMMAND"
 msgstr "Фойдаланиш: textfilter буйруқ"
 
-#: plugin_katetextfilter.cpp:250
+#: plugin_katetextfilter.cpp:255
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>textfilter COMMAND</code></p><p>Replace the selection "
 "with the output of the specified shell command.</p></qt>"
 msgstr ""
 
-#: plugin_katetextfilter.cpp:266
+#: plugin_katetextfilter.cpp:271
 #, kde-format
 msgid "&Filter Through Command..."
 msgstr ""

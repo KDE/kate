@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2026-10-04 12:25+0200\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -27,22 +27,22 @@ msgstr "வரியெண்"
 msgid "File Path"
 msgstr "கோப்புப்பாதை"
 
-#: bookmarksplugin.cpp:146
+#: bookmarksplugin.cpp:147
 #, kde-format
 msgid "Bookmarks"
 msgstr "நினைவுக்குறிகள்"
 
-#: bookmarksplugin.cpp:168
+#: bookmarksplugin.cpp:169
 #, kde-format
 msgid "Go to Previous Bookmark"
 msgstr "முந்தைய நினைவுக்குறிக்கு செல்"
 
-#: bookmarksplugin.cpp:174
+#: bookmarksplugin.cpp:175
 #, kde-format
 msgid "Go to Next Bookmark"
 msgstr "அடுத்த நினைவுக்குறிக்கு செல்"
 
-#: bookmarksplugin.cpp:180
+#: bookmarksplugin.cpp:181
 #, kde-format
 msgid "Remove Bookmark"
 msgstr "நினைவுக்குறியை நீக்கு"

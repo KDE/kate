@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-25 00:47+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2020-02-17 10:17+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -284,88 +284,88 @@ msgstr "Odloži modele v datoteko:"
 msgid "Test models:"
 msgstr "Preizkusi modele:"
 
-#: replicodeconfigpage.cpp:35
+#: replicodeconfigpage.cpp:34
 #, kde-format
 msgid "Path to replicode executor:"
 msgstr "Pot do izvajalnika replicode:"
 
-#: replicodeconfigpage.cpp:50 replicodeview.cpp:51
+#: replicodeconfigpage.cpp:49 replicodeview.cpp:50
 #, kde-format
 msgid "Replicode"
 msgstr "Replicode"
 
-#: replicodeconfigpage.cpp:55
+#: replicodeconfigpage.cpp:54
 #, kde-format
 msgid "Replicode configuration"
 msgstr "Nastavitve za replicode"
 
-#: replicodeview.cpp:38
+#: replicodeview.cpp:37
 #, kde-format
 msgid "Run replicode"
 msgstr "Zaženi replicode"
 
-#: replicodeview.cpp:42
+#: replicodeview.cpp:41
 #, kde-format
 msgid "Stop replicode"
 msgstr "Zaustavi replicode"
 
-#: replicodeview.cpp:61
+#: replicodeview.cpp:60
 #, kde-format
 msgid "Replicode Config"
 msgstr "Nastavitve za replicode"
 
-#: replicodeview.cpp:64
+#: replicodeview.cpp:63
 #, kde-format
 msgctxt "shortcut for action"
 msgid "Run (%1)"
 msgstr "Zaženi (%1)"
 
-#: replicodeview.cpp:65
+#: replicodeview.cpp:64
 #, kde-format
 msgctxt "shortcut for action"
 msgid "Stop (%1)"
 msgstr "Zaustavi (%1)"
 
-#: replicodeview.cpp:100
+#: replicodeview.cpp:99
 #, kde-format
 msgctxt "@title:window"
 msgid "Active Document Not Found"
 msgstr "Dejavni dokument ni bil najden"
 
-#: replicodeview.cpp:100
+#: replicodeview.cpp:99
 #, kde-format
 msgid "Could not find an active document to run."
 msgstr "Ni bilo mogoče najti dejavnega dokumenta za zagon."
 
-#: replicodeview.cpp:105
+#: replicodeview.cpp:104
 #, kde-format
 msgctxt "@title:window"
 msgid "Empty Document"
 msgstr "Prazen dokument"
 
-#: replicodeview.cpp:105
+#: replicodeview.cpp:104
 #, kde-format
 msgid "Cannot execute an empty document."
 msgstr "Praznega dokumenta ni mogoče izvesti."
 
-#: replicodeview.cpp:112
+#: replicodeview.cpp:111
 #, kde-format
 msgctxt "@title:window"
 msgid "File Not Found"
 msgstr "Datoteka ni bila najdena"
 
-#: replicodeview.cpp:112
+#: replicodeview.cpp:111
 #, kde-format
 msgid "Unable to open source file for reading."
 msgstr "Izvorne datoteke ni mogoče odpreti za branje."
 
-#: replicodeview.cpp:127
+#: replicodeview.cpp:126
 #, kde-format
 msgctxt "@title:window"
 msgid "Replicode Executable Not Found"
 msgstr "Izvedljiva datoteka Replicode ni bila najdena"
 
-#: replicodeview.cpp:128
+#: replicodeview.cpp:127
 #, kde-format
 msgid ""
 "Unable to find replicode executor.\n"
@@ -374,13 +374,13 @@ msgstr ""
 "Izvajalnika replicode ni mogoče najti.\n"
 "V nastavitvah nastavite pot do izvedljive datoteke Replicode."
 
-#: replicodeview.cpp:135
+#: replicodeview.cpp:134
 #, kde-format
 msgctxt "@title:window"
 msgid "User Operator Library Not Found"
 msgstr "Uporabniška knjižnica z operatorji ni bila najdena"
 
-#: replicodeview.cpp:136
+#: replicodeview.cpp:135
 #, kde-format
 msgid ""
 "Unable to find user operator library.\n"
@@ -389,12 +389,12 @@ msgstr ""
 "Uporabniške knjižnice z operatorji ni mogoče najti.\n"
 "V nastavitvah nastavite pot do knjižnice."
 
-#: replicodeview.cpp:201
+#: replicodeview.cpp:200
 #, kde-format
 msgid "Replicode execution failed: %1"
 msgstr "Izvajanje replicode je spodletelo: %1"
 
-#: replicodeview.cpp:211
+#: replicodeview.cpp:210
 #, kde-format
 msgid "Replicode execution finished."
 msgstr "Izvajanje replicode zaključeno."

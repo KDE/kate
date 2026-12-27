@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katefiletree\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-05-11 00:47+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-01-30 21:22+0000\n"
 "Last-Translator: César A. P. Cláudio <cesarapclaudio@gmail.com>\n"
 "Language-Team: pt\n"
@@ -181,7 +181,7 @@ msgstr "&Editar..."
 msgid "&Remove"
 msgstr "&Remover"
 
-#: externaltoolsplugin.cpp:289
+#: externaltoolsplugin.cpp:288
 #, kde-format
 msgid ""
 "Failed to find executable '%1'. Please make sure the executable file exists "
@@ -191,36 +191,36 @@ msgstr ""
 "executável existe e de que os nomes das variáveis, se utilizados, estão "
 "corretos."
 
-#: externaltoolsplugin.cpp:291 externaltoolsplugin.cpp:300
-#: externaltoolsplugin.cpp:417 kateexternaltoolsconfigwidget.cpp:270
-#: kateexternaltoolsconfigwidget.cpp:275 kateexternaltoolsview.cpp:156
-#: kateexternaltoolsview.cpp:160 kateexternaltoolsview.cpp:208
-#: kateexternaltoolsview.cpp:277
+#: externaltoolsplugin.cpp:290 externaltoolsplugin.cpp:299
+#: externaltoolsplugin.cpp:416 kateexternaltoolsconfigwidget.cpp:268
+#: kateexternaltoolsconfigwidget.cpp:273 kateexternaltoolsview.cpp:153
+#: kateexternaltoolsview.cpp:157 kateexternaltoolsview.cpp:205
+#: kateexternaltoolsview.cpp:274
 #, kde-format
 msgid "External Tools"
 msgstr "Ferramentas externas"
 
-#: externaltoolsplugin.cpp:296
+#: externaltoolsplugin.cpp:295
 #, kde-format
 msgid "Running %1: %2 %3"
 msgstr "A executar %1: %2 %3"
 
-#: externaltoolsplugin.cpp:297
+#: externaltoolsplugin.cpp:296
 #, kde-format
 msgid "Running %1: %2 %3 with input %4"
 msgstr "A executar %1: %2 %3 com dados de entrada %4"
 
-#: externaltoolsplugin.cpp:400
+#: externaltoolsplugin.cpp:399
 #, kde-format
 msgid "Data written to stderr:\n"
 msgstr "Dados escritos no 'stderr':\n"
 
-#: externaltoolsplugin.cpp:411
+#: externaltoolsplugin.cpp:410
 #, kde-format
 msgid "%1 crashed"
 msgstr "%1 falhou inesperadamente"
 
-#: externaltoolsplugin.cpp:413
+#: externaltoolsplugin.cpp:412
 #, kde-format
 msgid "%1 finished with exit code %2"
 msgstr "%1 terminou com o código de saída %2"
@@ -230,79 +230,79 @@ msgstr "%1 terminou com o código de saída %2"
 msgid "Starts the external tool '%1'"
 msgstr "Inicia a ferramenta externa '%1'"
 
-#: kateexternaltoolsconfigwidget.cpp:131
+#: kateexternaltoolsconfigwidget.cpp:129
 #, kde-format
 msgid "Edit External Tool"
 msgstr "Editar ferramenta externa"
 
-#: kateexternaltoolsconfigwidget.cpp:164
+#: kateexternaltoolsconfigwidget.cpp:162
 #, kde-format
 msgid "Revert tool to default settings"
 msgstr "Reverter ferramenta para as predefinições"
 
-#: kateexternaltoolsconfigwidget.cpp:189 kateexternaltoolsconfigwidget.cpp:195
+#: kateexternaltoolsconfigwidget.cpp:187 kateexternaltoolsconfigwidget.cpp:193
 #, kde-format
 msgid "External Tool"
 msgstr "Ferramenta externa"
 
-#: kateexternaltoolsconfigwidget.cpp:189
+#: kateexternaltoolsconfigwidget.cpp:187
 #, kde-format
 msgid "You must specify at least a name and an executable"
 msgstr "Tem de especificar, pelo menos, um nome e um executável"
 
-#: kateexternaltoolsconfigwidget.cpp:195
+#: kateexternaltoolsconfigwidget.cpp:193
 #, kde-format
 msgid "With 'Trigger' enabled, at least one mimetype needs to be specified."
 msgstr ""
 "Com o 'Acionador' ativado, é necessário especificar pelo menos um tipo MIME."
 
-#: kateexternaltoolsconfigwidget.cpp:204
+#: kateexternaltoolsconfigwidget.cpp:202
 #, kde-format
 msgid "Select the MimeTypes for which to enable this tool."
 msgstr "Selecione os tipos MIME para os quais deseja ativar esta ferramenta."
 
-#: kateexternaltoolsconfigwidget.cpp:207
+#: kateexternaltoolsconfigwidget.cpp:205
 #, kde-format
 msgid "Select Mime Types"
 msgstr "Selecionar tipos MIME"
 
-#: kateexternaltoolsconfigwidget.cpp:241
+#: kateexternaltoolsconfigwidget.cpp:239
 #, kde-format
 msgid "Add Tool..."
 msgstr "Adicionar ferramenta..."
 
-#: kateexternaltoolsconfigwidget.cpp:242
+#: kateexternaltoolsconfigwidget.cpp:240
 #, kde-format
 msgid "Add Tool from Defaults"
 msgstr "Adicionar ferramenta das predefinições"
 
-#: kateexternaltoolsconfigwidget.cpp:244
+#: kateexternaltoolsconfigwidget.cpp:242
 #, kde-format
 msgid "Add Category"
 msgstr "Adicionar categoria"
 
-#: kateexternaltoolsconfigwidget.cpp:289 kateexternaltoolsconfigwidget.cpp:402
-#: kateexternaltoolsconfigwidget.cpp:449
+#: kateexternaltoolsconfigwidget.cpp:287 kateexternaltoolsconfigwidget.cpp:400
+#: kateexternaltoolsconfigwidget.cpp:447
 #, kde-format
 msgid "Uncategorized"
 msgstr "Sem categoria"
 
-#: kateexternaltoolsconfigwidget.cpp:491
+#: kateexternaltoolsconfigwidget.cpp:489
 #, kde-format
 msgid "New Category"
 msgstr "Nova categoria"
 
-#: kateexternaltoolsconfigwidget.cpp:494
+#: kateexternaltoolsconfigwidget.cpp:492
 #, kde-format
 msgid "New Category %1"
 msgstr "Nova categoria %1"
 
-#: kateexternaltoolsview.cpp:100
+#: kateexternaltoolsview.cpp:97
 #, kde-format
 msgid "Configure..."
 msgstr "Configurar..."
 
-#: kateexternaltoolsview.cpp:162
+#: kateexternaltoolsview.cpp:159
 #, kde-format
 msgid "Launch external helper applications"
 msgstr "Iniciar aplicações auxiliares externas"

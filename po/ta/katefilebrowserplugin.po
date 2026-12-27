@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 12:31+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2022-08-23 21:20+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-i18n-doc@kde.org>\n"
@@ -101,7 +101,7 @@ msgstr "கோப்புமுறைமை உலாவி"
 msgid "Filesystem Browser Settings"
 msgstr "கோப்புமுறைமை உலாவிக்கான அமைப்புகள்"
 
-#: katefilebrowserplugin.cpp:66
+#: katefilebrowserplugin.cpp:67
 #, kde-format
 msgid "Filesystem"
 msgstr "கோப்புமுறைமை"

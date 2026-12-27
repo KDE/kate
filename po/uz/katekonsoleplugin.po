@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katekonsoleplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-13 00:48+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -16,66 +16,66 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: kateconsole.cpp:123 kateconsole.cpp:155 kateconsole.cpp:796
+#: kateconsole.cpp:124 kateconsole.cpp:156 kateconsole.cpp:797
 #, kde-format
 msgid "Terminal"
 msgstr "Terminal"
 
-#: kateconsole.cpp:164
+#: kateconsole.cpp:165
 #, kde-format
 msgctxt "@action"
 msgid "&Pipe to Terminal"
 msgstr "&Terminalga ötkaziş (pipe)"
 
-#: kateconsole.cpp:168
+#: kateconsole.cpp:169
 #, kde-format
 msgctxt "@action"
 msgid "S&ynchronize Terminal with Current Document"
 msgstr "Terminalni joriy hujjat bilan &sinxronlaş"
 
-#: kateconsole.cpp:172
+#: kateconsole.cpp:173
 #, kde-format
 msgctxt "@action"
 msgid "Run Current Document"
 msgstr "Joriy hujjatni işga tuşiriş"
 
-#: kateconsole.cpp:177 kateconsole.cpp:580
+#: kateconsole.cpp:178 kateconsole.cpp:581
 #, kde-format
 msgctxt "@action"
 msgid "S&how Terminal Panel"
 msgstr "Terminal panelini &körsatiş"
 
-#: kateconsole.cpp:183
+#: kateconsole.cpp:184
 #, kde-format
 msgctxt "@action"
 msgid "&Focus Terminal Panel"
 msgstr "&Terminal paneliga fokus beriş"
 
-#: kateconsole.cpp:189
+#: kateconsole.cpp:190
 #, kde-format
 msgctxt "@action"
 msgid "&Split Terminal Vertically"
 msgstr "&Terminalni vertikal böliş"
 
-#: kateconsole.cpp:194
+#: kateconsole.cpp:195
 #, kde-format
 msgctxt "@action"
 msgid "&Split Terminal Horizontally"
 msgstr "&Terminalni gorizontal böliş"
 
-#: kateconsole.cpp:199
+#: kateconsole.cpp:200
 #, kde-format
 msgctxt "@action"
 msgid "&New Terminal Tab"
 msgstr "&Yangi terminal varaği"
 
-#: kateconsole.cpp:363
+#: kateconsole.cpp:364
 #, kde-format
 msgid ""
 "Konsole not installed. Please install konsole to be able to use the terminal."
 msgstr "Konsole örnatilmagan. Terminaldan foydalaniş uçun konsole-ni örnating."
 
-#: kateconsole.cpp:439
+#: kateconsole.cpp:440
 #, kde-format
 msgid ""
 "Do you really want to pipe the text to the console? This will execute any "
@@ -84,22 +84,22 @@ msgstr ""
 "Haqiqatan ham matnni konsolga uzatişni xohlaysizmi? Bu undagi barça "
 "buyruqlarni sizning foydalanuvçi huquqlaringiz bilan bajaradi."
 
-#: kateconsole.cpp:440
+#: kateconsole.cpp:441
 #, kde-format
 msgid "Pipe to Terminal?"
 msgstr "Terminalga ötkazilsinmi?"
 
-#: kateconsole.cpp:441
+#: kateconsole.cpp:442
 #, kde-format
 msgid "Pipe to Terminal"
 msgstr "Terminalga ötkaziş"
 
-#: kateconsole.cpp:509
+#: kateconsole.cpp:510
 #, kde-format
 msgid "Not a local file: '%1'"
 msgstr "Mahalliy fayl emas: '%1'"
 
-#: kateconsole.cpp:542
+#: kateconsole.cpp:543
 #, kde-format
 msgid ""
 "Do you really want to Run the document ?\n"
@@ -112,43 +112,43 @@ msgstr ""
 "quyidagi buyruqni bajaradi:\n"
 "'%1'"
 
-#: kateconsole.cpp:549
+#: kateconsole.cpp:550
 #, kde-format
 msgid "Run in Terminal?"
 msgstr "Terminalda işga tuşirilsinmi?"
 
-#: kateconsole.cpp:550
+#: kateconsole.cpp:551
 #, kde-format
 msgid "Run"
 msgstr "Işga tuşiriş"
 
-#: kateconsole.cpp:582
+#: kateconsole.cpp:583
 #, kde-format
 msgctxt "@action"
 msgid "&Hide Terminal Panel"
 msgstr "&Terminal panelini yaşiriş"
 
-#: kateconsole.cpp:590
+#: kateconsole.cpp:591
 #, kde-format
 msgid "Defocus Terminal Panel"
 msgstr "Terminal panelidan fokusni oliş"
 
-#: kateconsole.cpp:591 kateconsole.cpp:592
+#: kateconsole.cpp:592 kateconsole.cpp:593
 #, kde-format
 msgid "Focus Terminal Panel"
 msgstr "Terminal paneliga fokus beriş"
 
-#: kateconsole.cpp:704
+#: kateconsole.cpp:705
 #, kde-format
 msgid "Terminal Synchronization Mode"
 msgstr "Terminal sinxronlaş rejimi"
 
-#: kateconsole.cpp:707
+#: kateconsole.cpp:708
 #, kde-format
 msgid "&Don't synchronize terminal tab with current document"
 msgstr "&Terminal varağini joriy hujjat bilan sinxronlamaslik"
 
-#: kateconsole.cpp:710
+#: kateconsole.cpp:711
 #, kde-format
 msgid ""
 "&Automatically synchronize the current terminal tab with the current "
@@ -156,7 +156,7 @@ msgid ""
 msgstr ""
 "&Iloji boriça joriy terminal varağini joriy hujjat bilan avtomatik sinxronlaş"
 
-#: kateconsole.cpp:713
+#: kateconsole.cpp:714
 #, kde-format
 msgid ""
 "&Automatically create a terminal tab for the directory of the current "
@@ -165,27 +165,27 @@ msgstr ""
 "&Joriy hujjat jildi uçun avtomatik ravişda terminal varağini yaratiş va unga "
 "ötiş"
 
-#: kateconsole.cpp:720 kateconsole.cpp:741
+#: kateconsole.cpp:721 kateconsole.cpp:742
 #, kde-format
 msgid "Run in terminal"
 msgstr "Terminalda işga tuşiriş"
 
-#: kateconsole.cpp:722
+#: kateconsole.cpp:723
 #, kde-format
 msgid "&Remove extension"
 msgstr "&Kengaytmani olib taşlaş"
 
-#: kateconsole.cpp:727
+#: kateconsole.cpp:728
 #, kde-format
 msgid "Prefix:"
 msgstr "Prefiks matni:"
 
-#: kateconsole.cpp:735
+#: kateconsole.cpp:736
 #, kde-format
 msgid "&Show warning next time"
 msgstr "&Keyingi safar ogohlantirişni körsatiş"
 
-#: kateconsole.cpp:737
+#: kateconsole.cpp:738
 #, kde-format
 msgid ""
 "The next time '%1' is executed, make sure a warning window will pop up, "
@@ -194,24 +194,24 @@ msgstr ""
 "Keyingi safar '%1' bajarilganda, tekşiriş uçun terminalga yuboriladigan "
 "buyruqni körsatuvçi ogohlantiriş oynasi çiqişini taʼminlang."
 
-#: kateconsole.cpp:748
+#: kateconsole.cpp:749
 #, kde-format
 msgid "Set &EDITOR environment variable to 'kate -b'"
 msgstr "&EDITOR muhit özgaruvçisini 'kate -b' ga örnatiş"
 
-#: kateconsole.cpp:751
+#: kateconsole.cpp:752
 #, kde-format
 msgid ""
 "Important: The document has to be closed to make the console application "
 "continue"
 msgstr "Muhim: Konsol ilovasi davom etişi uçun hujjat yopilişi kerak"
 
-#: kateconsole.cpp:754
+#: kateconsole.cpp:755
 #, kde-format
 msgid "Hide Konsole on pressing 'Esc'"
 msgstr "'Esc' bosilganda Konsole-ni yaşiriş"
 
-#: kateconsole.cpp:757
+#: kateconsole.cpp:758
 #, kde-format
 msgid ""
 "This may cause issues with terminal apps that use Esc key, for e.g., vim. "
@@ -220,7 +220,7 @@ msgstr ""
 "Bu Esc tugmasidan foydalanadigan terminal ilovalarida (masalan, vim) "
 "muammolar keltirib çiqarişi mumkin."
 
-#: kateconsole.cpp:801
+#: kateconsole.cpp:802
 #, kde-format
 msgid "Terminal Settings"
 msgstr "Terminal sozlamalari"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katefilebrowserplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 12:31+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2023-03-09 22:47+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-doc@kde.org>\n"
@@ -103,7 +103,7 @@ msgstr "Foliumilo de dosiersistemo"
 msgid "Filesystem Browser Settings"
 msgstr "Agordoj de foliumilo de dosiersistemo"
 
-#: katefilebrowserplugin.cpp:66
+#: katefilebrowserplugin.cpp:67
 #, kde-format
 msgid "Filesystem"
 msgstr "Dosiersistemo"

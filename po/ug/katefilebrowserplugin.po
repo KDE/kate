@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katefilebrowserplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 12:31+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -101,7 +101,7 @@ msgstr "ھۆججەت سىستېمىسى كۆرگۈچ"
 msgid "Filesystem Browser Settings"
 msgstr "ھۆججەت سىستېمىسى كۆرگۈچ تەڭشەكلىرى"
 
-#: katefilebrowserplugin.cpp:66
+#: katefilebrowserplugin.cpp:67
 #, kde-format
 msgid "Filesystem"
 msgstr "ھۆججەت سىستېمىسى"

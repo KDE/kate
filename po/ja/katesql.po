@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katesql\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 01:00+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-08-28 16:39+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -114,7 +114,7 @@ msgstr ""
 msgid "Database files"
 msgstr "データベースファイル"
 
-#: connectionwizard.cpp:178 exportwizard.cpp:54
+#: connectionwizard.cpp:178 exportwizard.cpp:52
 #, kde-format
 msgid "All files"
 msgstr "すべてのファイル"
@@ -149,102 +149,102 @@ msgctxt "@label:textbox"
 msgid "Connection name:"
 msgstr "接続名:"
 
-#: dataoutputwidget.cpp:93 katesqlview.cpp:47
+#: dataoutputwidget.cpp:87 katesqlview.cpp:45
 #, kde-format
 msgid "SQL"
 msgstr "SQL"
 
-#: dataoutputwidget.cpp:117
+#: dataoutputwidget.cpp:111
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Refresh"
 msgstr "更新"
 
-#: dataoutputwidget.cpp:128
+#: dataoutputwidget.cpp:122
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Resize columns to contents"
 msgstr "列幅を内容に合わせる"
 
-#: dataoutputwidget.cpp:134
+#: dataoutputwidget.cpp:128
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Resize rows to contents"
 msgstr "行の高さを内容に合わせる"
 
-#: dataoutputwidget.cpp:140
+#: dataoutputwidget.cpp:134
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Export..."
 msgstr "エクスポート..."
 
-#: dataoutputwidget.cpp:147
+#: dataoutputwidget.cpp:141
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Copy"
 msgstr "コピー"
 
-#: dataoutputwidget.cpp:157 textoutputwidget.cpp:47
+#: dataoutputwidget.cpp:151 textoutputwidget.cpp:47
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Clear"
 msgstr "クリア"
 
-#: dataoutputwidget.cpp:165
+#: dataoutputwidget.cpp:159
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Use system locale"
 msgstr "システムのロケールを使用"
 
-#: dataoutputwidget.cpp:181
+#: dataoutputwidget.cpp:175
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Paste"
 msgstr "貼り付け"
 
-#: dataoutputwidget.cpp:191
+#: dataoutputwidget.cpp:185
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Set Null"
 msgstr "NULL に設定"
 
-#: dataoutputwidget.cpp:201
+#: dataoutputwidget.cpp:195
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Insert Row"
 msgstr "行を挿入"
 
-#: dataoutputwidget.cpp:211
+#: dataoutputwidget.cpp:205
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Remove Selected Rows"
 msgstr "選択した行を削除"
 
-#: dataoutputwidget.cpp:221
+#: dataoutputwidget.cpp:215
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Duplicate Selected Rows"
 msgstr "選択した行を複製"
 
-#: dataoutputwidget.cpp:231
+#: dataoutputwidget.cpp:225
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Undo"
 msgstr "元に戻す"
 
-#: dataoutputwidget.cpp:241
+#: dataoutputwidget.cpp:235
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Save"
 msgstr "保存"
 
-#: dataoutputwidget.cpp:251
+#: dataoutputwidget.cpp:245
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Make this column presentable for related tables"
 msgstr "関連テーブルの表示列にする"
 
-#: dataoutputwidget.cpp:254
+#: dataoutputwidget.cpp:248
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid ""
@@ -254,84 +254,84 @@ msgstr ""
 "【警告】 一意制約のない列では、正しいコピー&&ペーストを保証できません (外部"
 "キーの代わりに列が表示されている場合)"
 
-#: dataoutputwidget.cpp:265
+#: dataoutputwidget.cpp:259
 #, kde-format
 msgctxt "@label"
 msgid "Where:"
 msgstr "WHERE:"
 
-#: dataoutputwidget.cpp:273
+#: dataoutputwidget.cpp:267
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "id > 0"
 msgstr "id > 0"
 
-#: dataoutputwidget.cpp:274
+#: dataoutputwidget.cpp:268
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enter SQL WHERE clause to filter data"
 msgstr "SQL WHERE 句を入力してデータを絞り込み"
 
-#: dataoutputwidget.cpp:730
+#: dataoutputwidget.cpp:724
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to open file <filename>%1</filename>"
 msgstr "ファイル <filename>%1</filename> を開けません"
 
-#: dataoutputwidget.cpp:750
+#: dataoutputwidget.cpp:744
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to save changes: <message>%1</message>"
 msgstr "変更の保存に失敗しました: <message>%1</message>"
 
-#: exportwizard.cpp:27
+#: exportwizard.cpp:25
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Wizard"
 msgstr "エクスポートウィザード"
 
-#: exportwizard.cpp:40
+#: exportwizard.cpp:38
 #, kde-format
 msgctxt "@title Wizard page title"
 msgid "Output Target"
 msgstr "出力先"
 
-#: exportwizard.cpp:41
+#: exportwizard.cpp:39
 #, kde-format
 msgctxt "@title Wizard page subtitle"
 msgid "Select the output target."
 msgstr "出力先を選択してください。"
 
-#: exportwizard.cpp:45
+#: exportwizard.cpp:43
 #, kde-format
 msgctxt "@option:radio Output target"
 msgid "Current document"
 msgstr "現在のドキュメント"
 
-#: exportwizard.cpp:46
+#: exportwizard.cpp:44
 #, kde-format
 msgctxt "@option:radio Output target"
 msgid "Clipboard"
 msgstr "クリップボード"
 
-#: exportwizard.cpp:47
+#: exportwizard.cpp:45
 #, kde-format
 msgctxt "@option:radio Output target"
 msgid "File"
 msgstr "ファイル"
 
-#: exportwizard.cpp:54
+#: exportwizard.cpp:52
 #, kde-format
 msgid "Comma Separated Values"
 msgstr "コンマ区切り値"
 
-#: exportwizard.cpp:96
+#: exportwizard.cpp:94
 #, kde-format
 msgctxt "@title Wizard page title"
 msgid "Fields Format"
 msgstr "フィールド形式"
 
-#: exportwizard.cpp:97
+#: exportwizard.cpp:95
 #, kde-format
 msgctxt "@title Wizard page subtitle"
 msgid ""
@@ -341,55 +341,55 @@ msgstr ""
 "フィールド形式を選択してください。\n"
 "\"完了\" ボタンをクリックするとデータをエクスポートします。"
 
-#: exportwizard.cpp:101
+#: exportwizard.cpp:99
 #, kde-format
 msgctxt "@title:group"
 msgid "Headers"
 msgstr "ヘッダー"
 
-#: exportwizard.cpp:104
+#: exportwizard.cpp:102
 #, kde-format
 msgctxt "@option:check"
 msgid "Export column names"
 msgstr "列名をエクスポート"
 
-#: exportwizard.cpp:105
+#: exportwizard.cpp:103
 #, kde-format
 msgctxt "@option:check"
 msgid "Export line numbers"
 msgstr "行番号をエクスポート"
 
-#: exportwizard.cpp:112
+#: exportwizard.cpp:110
 #, kde-format
 msgctxt "@title:group"
 msgid "Quotes"
 msgstr "引用符"
 
-#: exportwizard.cpp:115
+#: exportwizard.cpp:113
 #, kde-format
 msgctxt "@option:check"
 msgid "Quote strings"
 msgstr "文字列を引用符で囲む"
 
-#: exportwizard.cpp:116
+#: exportwizard.cpp:114
 #, kde-format
 msgctxt "@option:check"
 msgid "Quote numbers"
 msgstr "数値を引用符で囲む"
 
-#: exportwizard.cpp:124 exportwizard.cpp:127
+#: exportwizard.cpp:122 exportwizard.cpp:125
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Character:"
 msgstr "文字:"
 
-#: exportwizard.cpp:133
+#: exportwizard.cpp:131
 #, kde-format
 msgctxt "@title:group"
 msgid "Delimiters"
 msgstr "区切り文字"
 
-#: exportwizard.cpp:139
+#: exportwizard.cpp:137
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Field delimiter:"
@@ -455,115 +455,115 @@ msgctxt "@title:window"
 msgid "SQL ConfigPage Settings"
 msgstr "SQL 構成ページの設定"
 
-#: katesqlview.cpp:54
+#: katesqlview.cpp:52
 #, kde-format
 msgctxt "@title:window"
 msgid "SQL"
 msgstr "SQL "
 
-#: katesqlview.cpp:60
+#: katesqlview.cpp:58
 #, kde-format
 msgctxt "@title:window"
 msgid "SQL Schema"
 msgstr "SQL スキーマ"
 
-#: katesqlview.cpp:145
+#: katesqlview.cpp:143
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Connection..."
 msgstr "接続先を追加..."
 
-#: katesqlview.cpp:150
+#: katesqlview.cpp:148
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove Connection"
 msgstr "接続先を削除"
 
-#: katesqlview.cpp:155
+#: katesqlview.cpp:153
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Edit Connection..."
 msgstr "接続先を編集..."
 
-#: katesqlview.cpp:160
+#: katesqlview.cpp:158
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reconnect"
 msgstr "再接続"
 
-#: katesqlview.cpp:166
+#: katesqlview.cpp:164
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Connection"
 msgstr "接続"
 
-#: katesqlview.cpp:170
+#: katesqlview.cpp:168
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Run Query"
 msgstr "クエリを実行"
 
-#: outputstylewidget.cpp:38
+#: outputstylewidget.cpp:35
 #, kde-format
 msgctxt "@title:column"
 msgid "Context"
 msgstr "コンテキスト"
 
-#: outputstylewidget.cpp:38
+#: outputstylewidget.cpp:35
 #, kde-format
 msgctxt "@title:column"
 msgid "Text Color"
 msgstr "文字色"
 
-#: outputstylewidget.cpp:39
+#: outputstylewidget.cpp:36
 #, kde-format
 msgctxt "@title:column"
 msgid "Background Color"
 msgstr "背景色"
 
-#: outputstylewidget.cpp:39
+#: outputstylewidget.cpp:36
 #, kde-format
 msgctxt "@title:column"
 msgid "Changed Text Color"
 msgstr "変更後の文字色"
 
-#: outputstylewidget.cpp:40
+#: outputstylewidget.cpp:37
 #, kde-format
 msgctxt "@title:column"
 msgid "Changed Background Color"
 msgstr "変更後の背景色"
 
-#: outputstylewidget.cpp:49
+#: outputstylewidget.cpp:46
 #, kde-format
 msgctxt "@item:intable"
 msgid "Text"
 msgstr "テキスト"
 
-#: outputstylewidget.cpp:50
+#: outputstylewidget.cpp:47
 #, kde-format
 msgctxt "@item:intable"
 msgid "Number"
 msgstr "数値"
 
-#: outputstylewidget.cpp:51
+#: outputstylewidget.cpp:48
 #, kde-format
 msgctxt "@item:intable"
 msgid "Bool"
 msgstr "ブール値"
 
-#: outputstylewidget.cpp:52
+#: outputstylewidget.cpp:49
 #, kde-format
 msgctxt "@item:intable"
 msgid "Date & Time"
 msgstr "日付と時刻"
 
-#: outputstylewidget.cpp:53
+#: outputstylewidget.cpp:50
 #, kde-format
 msgctxt "@item:intable"
 msgid "NULL"
 msgstr "NULL"
 
-#: outputstylewidget.cpp:54
+#: outputstylewidget.cpp:51
 #, kde-format
 msgctxt "@item:intable"
 msgid "BLOB"
@@ -581,79 +581,79 @@ msgctxt "@title:window"
 msgid "SQL Data Output"
 msgstr "SQL データ出力"
 
-#: schemabrowserwidget.cpp:26
+#: schemabrowserwidget.cpp:25
 #, kde-format
 msgid "Filter tables and views..."
 msgstr "テーブルとビューを絞り込み..."
 
-#: schemawidget.cpp:45
+#: schemawidget.cpp:42
 #, kde-format
 msgctxt "@title:column"
 msgid "Database schema"
 msgstr "データベーススキーマ"
 
-#: schemawidget.cpp:144
+#: schemawidget.cpp:141
 #, kde-format
 msgctxt "@title Folder name"
 msgid "Tables"
 msgstr "テーブル"
 
-#: schemawidget.cpp:149
+#: schemawidget.cpp:146
 #, kde-format
 msgctxt "@title Folder name"
 msgid "Views"
 msgstr "ビュー"
 
-#: schemawidget.cpp:163
+#: schemawidget.cpp:160
 #, kde-format
 msgctxt "@title Folder name"
 msgid "System Tables"
 msgstr "システムテーブル"
 
-#: schemawidget.cpp:363
+#: schemawidget.cpp:360
 #, kde-format
 msgctxt "@action:inmenu Context menu"
 msgid "Select Data"
 msgstr "データを選択"
 
-#: schemawidget.cpp:367
+#: schemawidget.cpp:364
 #, kde-format
 msgctxt "@action:inmenu Submenu title"
 msgid "Generate"
 msgstr "生成"
 
-#: schemawidget.cpp:368
+#: schemawidget.cpp:365
 #, kde-format
 msgid "SELECT"
 msgstr "SELECT"
 
-#: schemawidget.cpp:369
+#: schemawidget.cpp:366
 #, kde-format
 msgid "UPDATE"
 msgstr "UPDATE"
 
-#: schemawidget.cpp:370
+#: schemawidget.cpp:367
 #, kde-format
 msgid "INSERT"
 msgstr "INSERT"
 
-#: schemawidget.cpp:371
+#: schemawidget.cpp:368
 #, kde-format
 msgid "DELETE"
 msgstr "DELETE"
 
-#: schemawidget.cpp:375
+#: schemawidget.cpp:372
 #, kde-format
 msgctxt "@action:inmenu Context menu"
 msgid "Refresh"
 msgstr "更新"
 
-#: sqlmanager.cpp:335
+#: sqlmanager.cpp:336
 #, kde-format
 msgid "Prepare Statement Failure"
 msgstr "クエリのプリペアに失敗"
 
-#: sqlmanager.cpp:336
+#: sqlmanager.cpp:337
 #, kde-format
 msgid ""
 "<p>Preparing the query failed with the following error: %1</p><p>Do you want "
@@ -662,20 +662,20 @@ msgstr ""
 "<p>クエリのプリペアに失敗しました。エラー内容: %1</p><p>プリペアせずに実行し"
 "ますか？</p>"
 
-#: sqlmanager.cpp:366
+#: sqlmanager.cpp:367
 #, kde-format
 msgctxt "@info"
 msgid "Query completed successfully"
 msgstr "クエリが正常に完了しました"
 
-#: sqlmanager.cpp:369 sqlmanager.cpp:407 sqlmanager.cpp:468
+#: sqlmanager.cpp:370 sqlmanager.cpp:408 sqlmanager.cpp:469
 #, kde-format
 msgctxt "@info"
 msgid "%1 record selected"
 msgid_plural "%1 records selected"
 msgstr[0] "%1 件のレコードが選択されました"
 
-#: sqlmanager.cpp:373
+#: sqlmanager.cpp:374
 #, kde-format
 msgctxt "@info"
 msgid "%1 row affected"

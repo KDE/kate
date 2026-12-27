@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: applications-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 12:31+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2024-03-21 20:43+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -107,7 +107,7 @@ msgstr "Dosya Sistemi Tarayıcısı"
 msgid "Filesystem Browser Settings"
 msgstr "Dosya Sistemi Tarayıcısı Ayarları"
 
-#: katefilebrowserplugin.cpp:66
+#: katefilebrowserplugin.cpp:67
 #, kde-format
 msgid "Filesystem"
 msgstr "Dosya Sistemi"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditorpreviewplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-03 00:48+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2017-12-08 16:53+0100\n"
 "Last-Translator: Vincent Pinon <vpinon@kde.org>\n"
 "Language-Team: French <kde-francophone@kde.org>\n"
@@ -22,44 +22,44 @@ msgstr ""
 msgid "Preview"
 msgstr "Aperçu"
 
-#: previewwidget.cpp:44
+#: previewwidget.cpp:43
 #, kde-format
 msgid "Lock Current Document"
 msgstr "Verrouiller le document actuel"
 
-#: previewwidget.cpp:45
+#: previewwidget.cpp:44
 #, kde-format
 msgid "Lock preview to current document"
 msgstr "Verrouiller l'aperçu sur le document actuel"
 
-#: previewwidget.cpp:46
+#: previewwidget.cpp:45
 #, kde-format
 msgid "Unlock Current View"
 msgstr "Déverrouiller la vue actuelle"
 
-#: previewwidget.cpp:46
+#: previewwidget.cpp:45
 #, kde-format
 msgid "Unlock current view"
 msgstr "Déverrouiller la vue actuelle"
 
-#: previewwidget.cpp:53
+#: previewwidget.cpp:52
 #, kde-format
 msgid "Automatically Update Preview"
 msgstr "Actualiser l'aperçu automatiquement"
 
-#: previewwidget.cpp:54
+#: previewwidget.cpp:53
 #, kde-format
 msgid "Enable automatic updates of the preview to the current document content"
 msgstr ""
 "Active l'actualisation automatique de l'aperçu sur le contenu du document "
 "courant"
 
-#: previewwidget.cpp:55
+#: previewwidget.cpp:54
 #, kde-format
 msgid "Manually Update Preview"
 msgstr "Actualiser l'aperçu manuellement"
 
-#: previewwidget.cpp:57
+#: previewwidget.cpp:56
 #, kde-format
 msgid ""
 "Disable automatic updates of the preview to the current document content"
@@ -67,27 +67,27 @@ msgstr ""
 "Désactive l'actualisation automatique de l'aperçu sur le contenu du document "
 "courant"
 
-#: previewwidget.cpp:62
+#: previewwidget.cpp:61
 #, kde-format
 msgid "Update Preview"
 msgstr "Actualiser l'aperçu"
 
-#: previewwidget.cpp:63
+#: previewwidget.cpp:62
 #, kde-format
 msgid "Update the preview to the current document content"
 msgstr "Actualise l'aperçu sur le contenu du document courant"
 
-#: previewwidget.cpp:71
+#: previewwidget.cpp:70
 #, kde-format
 msgid "View"
 msgstr "Affichage"
 
-#: previewwidget.cpp:96
+#: previewwidget.cpp:95
 #, kde-format
 msgid "No preview available."
 msgstr "Aucun aperçu disponible."
 
-#: previewwidget.cpp:241
+#: previewwidget.cpp:240
 #, kde-format
 msgid "About %1"
 msgstr "A propos de %1"

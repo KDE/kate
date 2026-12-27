@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:08+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2020-04-28 19:33+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -19,41 +19,31 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "Karl Ove Hufthammer"
-
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "karl@huftis.org"
-
-#: close_confirm_dialog.cpp:67
+#: close_confirm_dialog.cpp:68
 #, kde-format
 msgctxt "@title:window"
 msgid "Close files confirmation"
 msgstr "Stadfesting av fillukking"
 
-#: close_confirm_dialog.cpp:73
+#: close_confirm_dialog.cpp:74
 #, kde-format
 msgctxt "@label:listbox"
 msgid "You are about to close the following documents:"
 msgstr "Du er i ferd med å lukka desse dokumenta:"
 
-#: close_confirm_dialog.cpp:76
+#: close_confirm_dialog.cpp:77
 #, kde-format
 msgctxt "@title:column"
 msgid "Document"
 msgstr "Dokument"
 
-#: close_confirm_dialog.cpp:76
+#: close_confirm_dialog.cpp:77
 #, kde-format
 msgctxt "@title:column"
 msgid "Location"
 msgstr "Plassering"
 
-#: close_confirm_dialog.cpp:88
+#: close_confirm_dialog.cpp:89
 #, kde-format
 msgctxt "option:check"
 msgid "Do not ask again"
@@ -78,56 +68,64 @@ msgstr ""
 msgid "CheckBox"
 msgstr ""
 
-#: close_except_plugin.cpp:74
+#: close_except_plugin.cpp:78
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Confirmation"
 msgstr "Spør om stadfesting"
 
-#: close_except_plugin.cpp:75
+#: close_except_plugin.cpp:79
 #, kde-format
 msgctxt "@action:inmenu close docs except the following..."
 msgid "Close Except"
 msgstr "Lukk utanom"
 
-#: close_except_plugin.cpp:76
+#: close_except_plugin.cpp:80
 #, kde-format
 msgctxt "@action:inmenu close docs like the following..."
 msgid "Close Like"
 msgstr "Lukk lik"
 
-#: close_except_plugin.cpp:79
+#: close_except_plugin.cpp:83
 #, kde-format
 msgid "Close Except/Like Plugin"
 msgstr "Tillegg for «lukk utanom/lik»"
 
-#: close_except_plugin.cpp:248 close_except_plugin.cpp:256
+#: close_except_plugin.cpp:252 close_except_plugin.cpp:260
 #, kde-format
 msgctxt "@title:window"
 msgid "Error"
 msgstr "Feil"
 
-#: close_except_plugin.cpp:248 close_except_plugin.cpp:256
+#: close_except_plugin.cpp:252 close_except_plugin.cpp:260
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "No files to close ..."
 msgstr "Ingen filer å lukka …"
 
-#: close_except_plugin.cpp:261
+#: close_except_plugin.cpp:265
 #, kde-format
 msgctxt "@title:window"
 msgid "Done"
 msgstr "Fullført"
 
-#: close_except_plugin.cpp:261
+#: close_except_plugin.cpp:265
 #, kde-format
 msgid "%1 file closed"
 msgid_plural "%1 files closed"
 msgstr[0] "%1 fil lukka"
 msgstr[1] "%1 filer lukka"
 
-#: close_except_plugin.cpp:274
+#: close_except_plugin.cpp:278
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>%1</title><nl/>%2"
 msgstr "<title>%1</title><nl/>%2"
+
+#~ msgctxt "NAME OF TRANSLATORS"
+#~ msgid "Your names"
+#~ msgstr "Karl Ove Hufthammer"
+
+#~ msgctxt "EMAIL OF TRANSLATORS"
+#~ msgid "Your emails"
+#~ msgstr "karl@huftis.org"

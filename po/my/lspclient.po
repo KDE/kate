@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:14+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2024-09-10 15:18+0630\n"
 "Last-Translator: \n"
 "Language-Team: Burmese <kde-i18n-doc@kde.org>\n"
@@ -18,44 +18,44 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.5\n"
 
-#: gotosymboldialog.cpp:157 lspclientsymbolview.cpp:357
+#: gotosymboldialog.cpp:157 lspclientsymbolview.cpp:360
 #, fuzzy, kde-format
 #| msgid "Filter..."
 msgid "Filter…"
 msgstr "စစ်ထုတ်မည်…"
 
-#: lspclientconfigpage.cpp:44
+#: lspclientconfigpage.cpp:32
 #, kde-format
 msgid "User Server Settings"
 msgstr "အသုံးပြုသူဆာဗာသတ်မှတ်ချက်များ"
 
-#: lspclientconfigpage.cpp:45
+#: lspclientconfigpage.cpp:33
 #, kde-format
 msgid "Default Server Settings"
 msgstr "ဆာဗာမူလသတ်မှတ်ချက်များ"
 
-#: lspclientconfigpage.cpp:88 lspclientconfigpage.cpp:93
-#: lspclientpluginview.cpp:493 lspclientpluginview.cpp:645
+#: lspclientconfigpage.cpp:76 lspclientconfigpage.cpp:81
+#: lspclientpluginview.cpp:487 lspclientpluginview.cpp:639
 #, kde-format
 msgid "LSP Client"
 msgstr "LSPပရိုဂရမ်ငယ်"
 
-#: lspclientconfigpage.cpp:195
+#: lspclientconfigpage.cpp:183
 #, kde-format
 msgid "Delete selected entries"
 msgstr "ရွေးထားသည်များဖျက်မည်"
 
-#: lspclientconfigpage.cpp:201
+#: lspclientconfigpage.cpp:189
 #, kde-format
 msgid "Delete all entries"
 msgstr "အားလုံးဖျက်မည်"
 
-#: lspclientplugin.cpp:237
+#: lspclientplugin.cpp:236
 #, kde-format
 msgid "LSP server start requested"
 msgstr "LSPဆာဗာစတင်ခွင့်တောင်းလာပါသည်"
 
-#: lspclientplugin.cpp:240
+#: lspclientplugin.cpp:239
 #, kde-format
 msgid ""
 "Do you want the LSP server to be started?<br><br>The full command line is:"
@@ -63,382 +63,382 @@ msgid ""
 "the plugin."
 msgstr ""
 
-#: lspclientplugin.cpp:253
+#: lspclientplugin.cpp:252
 #, kde-format
 msgid ""
 "User permanently blocked start of: '%1'.\n"
 "Use the config page of the plugin to undo this block."
 msgstr ""
 
-#: lspclientpluginview.cpp:420 lspclientpluginview.cpp:707
+#: lspclientpluginview.cpp:414 lspclientpluginview.cpp:701
 #, kde-format
 msgid "LSP"
 msgstr "LSP"
 
-#: lspclientpluginview.cpp:523
+#: lspclientpluginview.cpp:517
 #, kde-format
 msgid "Go to Definition"
 msgstr "အဓိပ္ပါယ်ဖွင့်ဆိုချက်သို့ သွားမည်"
 
-#: lspclientpluginview.cpp:525
+#: lspclientpluginview.cpp:519
 #, kde-format
 msgid "Go to Declaration"
 msgstr "ကျေညာချက်သို့သွားမည်"
 
-#: lspclientpluginview.cpp:527
+#: lspclientpluginview.cpp:521
 #, kde-format
 msgid "Go to Type Definition"
 msgstr "အမျိုးအစားအဓိပ္ပါယ်ဖွင့်ဆိုချက်သို့ သွားမည်"
 
-#: lspclientpluginview.cpp:529
+#: lspclientpluginview.cpp:523
 #, kde-format
 msgid "Find References"
 msgstr "အကိုးအကားများရှာဖွေမည်"
 
-#: lspclientpluginview.cpp:532
+#: lspclientpluginview.cpp:526
 #, kde-format
 msgid "Find Implementations"
 msgstr "အကောင်အထည်ဖော်ချက်များရှာဖွမည်"
 
-#: lspclientpluginview.cpp:534
+#: lspclientpluginview.cpp:528
 #, kde-format
 msgid "Highlight"
 msgstr "အရောင်ချယ်"
 
-#: lspclientpluginview.cpp:536
+#: lspclientpluginview.cpp:530
 #, kde-format
 msgid "Symbol Info"
 msgstr "သင်္ကေတ အချက်အလက်"
 
-#: lspclientpluginview.cpp:538
+#: lspclientpluginview.cpp:532
 #, kde-format
 msgid "Search and Go to Symbol"
 msgstr "ရှာ၍သင်္ကေတသို့သွားမည်"
 
-#: lspclientpluginview.cpp:543
+#: lspclientpluginview.cpp:537
 #, kde-format
 msgid "Format"
 msgstr "ပုံစံချ"
 
-#: lspclientpluginview.cpp:546
+#: lspclientpluginview.cpp:540
 #, kde-format
 msgid "Rename"
 msgstr "အမည်ပြောင်း"
 
-#: lspclientpluginview.cpp:549
+#: lspclientpluginview.cpp:543
 #, kde-format
 msgid "Expand Selection"
 msgstr "ရွေးထားသည်များဖြန့်ပြမည်"
 
-#: lspclientpluginview.cpp:552
+#: lspclientpluginview.cpp:546
 #, kde-format
 msgid "Shrink Selection"
 msgstr ""
 
-#: lspclientpluginview.cpp:555
+#: lspclientpluginview.cpp:549
 #, kde-format
 msgid "Switch Source Header"
 msgstr "မူလခေါင်းစီးဖိုင်ပြောင်းမည်"
 
-#: lspclientpluginview.cpp:558
+#: lspclientpluginview.cpp:552
 #, kde-format
 msgid "Expand Macro"
 msgstr "မာခရိုဖြန့်ပြမည်"
 
-#: lspclientpluginview.cpp:560
+#: lspclientpluginview.cpp:554
 #, kde-format
 msgid "Code Action"
 msgstr "ကုဒ်လုပ်ဆောင်ချက်"
 
-#: lspclientpluginview.cpp:575
+#: lspclientpluginview.cpp:569
 #, fuzzy, kde-format
 #| msgid "Completions:"
 msgid "Show lsp completions"
 msgstr "ကူးရေးမှု-"
 
-#: lspclientpluginview.cpp:578
+#: lspclientpluginview.cpp:572
 #, kde-format
 msgid "Show selected completion documentation"
 msgstr ""
 
-#: lspclientpluginview.cpp:581
+#: lspclientpluginview.cpp:575
 #, kde-format
 msgid "Enable signature help with auto completion"
 msgstr ""
 
-#: lspclientpluginview.cpp:584
+#: lspclientpluginview.cpp:578
 #, kde-format
 msgid "Include declaration in references"
 msgstr "အကိုးအကားများတွင် ကျေညာချက်ပါဝင်စေမည်"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkComplParens)
-#: lspclientpluginview.cpp:587 lspconfigwidget.ui:131
+#: lspclientpluginview.cpp:581 lspconfigwidget.ui:131
 #, kde-format
 msgid "Add parentheses upon function completion"
 msgstr "functionရေးပြီးသည်နှင့် ကွင်းစ၊ကွင်းပိတ်ထည့်မည်"
 
-#: lspclientpluginview.cpp:590
+#: lspclientpluginview.cpp:584
 #, kde-format
 msgid "Show hover information"
 msgstr "မောက်စ်မြားဝဲနေစဉ်အချက်အလက်ပြမည်"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkOnTypeFormatting)
-#: lspclientpluginview.cpp:593 lspconfigwidget.ui:75
+#: lspclientpluginview.cpp:587 lspconfigwidget.ui:75
 #, kde-format
 msgid "Format on typing"
 msgstr "ရေးနေစဉ်ပုံစံချမည်"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkFmtOnSave)
-#: lspclientpluginview.cpp:596 lspconfigwidget.ui:82
+#: lspclientpluginview.cpp:590 lspconfigwidget.ui:82
 #, kde-format
 msgid "Format on save"
 msgstr "သိမ်းဆည်းချိန်တွင်ပုံစံချမည်"
 
-#: lspclientpluginview.cpp:599
+#: lspclientpluginview.cpp:593
 #, kde-format
 msgid "Incremental document synchronization"
 msgstr ""
 
-#: lspclientpluginview.cpp:602
+#: lspclientpluginview.cpp:596
 #, kde-format
 msgid "Highlight goto location"
 msgstr "သွားရန်နေရာ အရောင်ချယ်ပြမည်"
 
-#: lspclientpluginview.cpp:611
+#: lspclientpluginview.cpp:605
 #, kde-format
 msgid "Show Inlay Hints"
 msgstr ""
 
-#: lspclientpluginview.cpp:615
+#: lspclientpluginview.cpp:609
 #, kde-format
 msgid "Show Diagnostics Notifications"
 msgstr "ရှာဖွေစစ်ဆေးမှုဆိုင်ရာအသိပေးချက်များပြမည်"
 
-#: lspclientpluginview.cpp:620
+#: lspclientpluginview.cpp:614
 #, kde-format
 msgid "Show Messages"
 msgstr "မှတ်စာများပြမည်"
 
-#: lspclientpluginview.cpp:625
+#: lspclientpluginview.cpp:619
 #, kde-format
 msgid "Server Memory Usage"
 msgstr "ဆာဗာမှတ်ဉာဏ်သုံးစွဲမှု"
 
-#: lspclientpluginview.cpp:629
+#: lspclientpluginview.cpp:623
 #, kde-format
 msgid "Close All Dynamic Reference Tabs"
 msgstr ""
 
-#: lspclientpluginview.cpp:631
+#: lspclientpluginview.cpp:625
 #, kde-format
 msgid "Restart LSP Server"
 msgstr "LSPဆာဗာ ပြန်စတင်မည်"
 
-#: lspclientpluginview.cpp:633
+#: lspclientpluginview.cpp:627
 #, kde-format
 msgid "Restart All LSP Servers"
 msgstr "LSPဆာဗာအားလုံးပြန်စတင်မည်"
 
-#: lspclientpluginview.cpp:637
+#: lspclientpluginview.cpp:631
 #, fuzzy, kde-format
 #| msgid "Expand All"
 msgid "Suspend All"
 msgstr "အားလုံးဖြန့်မည်"
 
-#: lspclientpluginview.cpp:641
+#: lspclientpluginview.cpp:635
 #, kde-format
 msgid "Go To"
 msgstr "သို့သွား"
 
-#: lspclientpluginview.cpp:661
+#: lspclientpluginview.cpp:655
 #, kde-format
 msgid "More options"
 msgstr "နောက်ထပ်ရွေးချယ်စရာများ…"
 
-#: lspclientpluginview.cpp:888 lspclientsymbolview.cpp:393
+#: lspclientpluginview.cpp:882 lspclientsymbolview.cpp:396
 #, kde-format
 msgid "Expand All"
 msgstr "အားလုံးဖြန့်မည်"
 
-#: lspclientpluginview.cpp:889 lspclientsymbolview.cpp:394
+#: lspclientpluginview.cpp:883 lspclientsymbolview.cpp:397
 #, kde-format
 msgid "Collapse All"
 msgstr "အားလုံးပိတ်မည်"
 
-#: lspclientpluginview.cpp:1097
+#: lspclientpluginview.cpp:1091
 #, kde-format
 msgid "RangeHighLight"
 msgstr ""
 
-#: lspclientpluginview.cpp:1382
+#: lspclientpluginview.cpp:1376
 #, kde-format
 msgid "Line: %1: "
 msgstr "စာကြောင်း- %1: "
 
-#: lspclientpluginview.cpp:1534 lspclientpluginview.cpp:1883
-#: lspclientpluginview.cpp:2003
+#: lspclientpluginview.cpp:1528 lspclientpluginview.cpp:1877
+#: lspclientpluginview.cpp:1997
 #, kde-format
 msgid "No results"
 msgstr "ရလဒ်မရှိ"
 
-#: lspclientpluginview.cpp:1593
+#: lspclientpluginview.cpp:1587
 #, kde-format
 msgctxt "@title:tab"
 msgid "Definition: %1"
 msgstr "အဓိပ္ပါယ်ဖွင့်ဆိုချက်- %1"
 
-#: lspclientpluginview.cpp:1599
+#: lspclientpluginview.cpp:1593
 #, kde-format
 msgctxt "@title:tab"
 msgid "Declaration: %1"
 msgstr "ကျေညာချက် - %1"
 
-#: lspclientpluginview.cpp:1605
+#: lspclientpluginview.cpp:1599
 #, kde-format
 msgctxt "@title:tab"
 msgid "Type Definition: %1"
 msgstr "အမျိုးအစားအဓိပ္ပါယ်ဖွင့်ဆိုချက် - %1"
 
-#: lspclientpluginview.cpp:1611
+#: lspclientpluginview.cpp:1605
 #, kde-format
 msgctxt "@title:tab"
 msgid "References: %1"
 msgstr "အကိုးအကားများ - %1"
 
-#: lspclientpluginview.cpp:1623
+#: lspclientpluginview.cpp:1617
 #, kde-format
 msgctxt "@title:tab"
 msgid "Implementation: %1"
 msgstr "အကောင်အထည်ဖော်ချက်- %1"
 
-#: lspclientpluginview.cpp:1636
+#: lspclientpluginview.cpp:1630
 #, kde-format
 msgctxt "@title:tab"
 msgid "Highlight: %1"
 msgstr "အရောင်ချယ်ပြ- %1"
 
-#: lspclientpluginview.cpp:1660 lspclientpluginview.cpp:1671
-#: lspclientpluginview.cpp:1684
+#: lspclientpluginview.cpp:1654 lspclientpluginview.cpp:1665
+#: lspclientpluginview.cpp:1678
 #, kde-format
 msgid "No Actions"
 msgstr "လုပ်ဆောင်ချက်မရှိ"
 
-#: lspclientpluginview.cpp:1675
+#: lspclientpluginview.cpp:1669
 #, kde-format
 msgid "Loading..."
 msgstr "တွန်းတင်နေသည်…"
 
-#: lspclientpluginview.cpp:1767
+#: lspclientpluginview.cpp:1761
 #, kde-format
 msgid "No edits"
 msgstr "မတည်းဖြတ်ရသေး"
 
-#: lspclientpluginview.cpp:1842
+#: lspclientpluginview.cpp:1836
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename"
 msgstr "အမည်ပြောင်း"
 
-#: lspclientpluginview.cpp:1843
+#: lspclientpluginview.cpp:1837
 #, kde-format
 msgctxt "@label:textbox"
 msgid "New name (caution: not all references may be replaced)"
 msgstr "အမည်အသစ် (သတိ - အကိုးအကားအားလုံးကို အစားထိုးပေးနိုင်မည်မဟုတ်ပါ)"
 
-#: lspclientpluginview.cpp:1889
+#: lspclientpluginview.cpp:1883
 #, kde-format
 msgid "Not enough results"
 msgstr "ရလဒ်များမလုံလောက်ပါ"
 
-#: lspclientpluginview.cpp:1958
+#: lspclientpluginview.cpp:1952
 #, kde-format
 msgid "Corresponding Header/Source not found"
 msgstr "သက်ဆိုင်သော ခေါင်းစီးဖိုင်/ဇစ်မြစ်ဖိုင် ရှာမတွေ့ပါ"
 
-#: lspclientpluginview.cpp:2156 lspclientpluginview.cpp:2199
+#: lspclientpluginview.cpp:2150 lspclientpluginview.cpp:2193
 #, kde-format
 msgctxt "@info"
 msgid "LSP Server"
 msgstr "LSPဆာဗာ"
 
-#: lspclientpluginview.cpp:2222
+#: lspclientpluginview.cpp:2216
 #, kde-format
 msgctxt "@info"
 msgid "LSP Client"
 msgstr "LSPပရိုဂရမ်ငယ်"
 
-#: lspclientpluginview.cpp:2487
+#: lspclientpluginview.cpp:2481
 #, kde-format
 msgid "Question from LSP server"
 msgstr "LSPဆာဗာမှမေးခွန်းများ"
 
-#: lspclientservermanager.cpp:653
+#: lspclientservermanager.cpp:656
 #, kde-format
 msgid "Restarting"
 msgstr "ပြန်စတင်နေသည်"
 
-#: lspclientservermanager.cpp:653
+#: lspclientservermanager.cpp:656
 #, kde-format
 msgid "NOT Restarting"
 msgstr "ပြန်မစတင်ပါ"
 
-#: lspclientservermanager.cpp:654
+#: lspclientservermanager.cpp:657
 #, kde-format
 msgid "Server terminated unexpectedly ... %1 [%2] [homepage: %3] "
 msgstr ""
 
-#: lspclientservermanager.cpp:730
+#: lspclientservermanager.cpp:733
 #, kde-format
 msgid ""
 "Found old LSP config format for language '%1', please migrate to the new "
 "format with a 'servers' sub-object."
 msgstr ""
 
-#: lspclientservermanager.cpp:875
+#: lspclientservermanager.cpp:878
 #, kde-format
 msgid ""
 "Found old LSP command format for '%1', please migrate to a JSON array of "
 "strings."
 msgstr ""
 
-#: lspclientservermanager.cpp:976
+#: lspclientservermanager.cpp:979
 #, fuzzy, kde-format
 #| msgid "Failed to find server binary: %1"
 msgid "Failed to find server binary '%1' for language '%2'"
 msgstr "ဆာဗာဘိုင်နရီကိုမရှာနိုင်ခဲ့ပါ- %1"
 
-#: lspclientservermanager.cpp:979 lspclientservermanager.cpp:1050
+#: lspclientservermanager.cpp:982 lspclientservermanager.cpp:1053
 #, kde-format
 msgid "Please check your PATH for the binary"
 msgstr ""
 
-#: lspclientservermanager.cpp:980 lspclientservermanager.cpp:1051
+#: lspclientservermanager.cpp:983 lspclientservermanager.cpp:1054
 #, kde-format
 msgid "See also %1 for installation or details"
 msgstr ""
 
-#: lspclientservermanager.cpp:1047
+#: lspclientservermanager.cpp:1050
 #, fuzzy, kde-format
 #| msgid "Failed to start server: %1"
 msgid "Failed to start server '%1' for language '%2'"
 msgstr "ဆာဗာ မစတင်နိုင်ခဲ့ပါ- %1"
 
-#: lspclientservermanager.cpp:1055
+#: lspclientservermanager.cpp:1058
 #, kde-format
 msgid "Started server %2: %1"
 msgstr "ဆာဗာ %2: %1 စတင်ခဲ့သည်"
 
-#: lspclientservermanager.cpp:1150
+#: lspclientservermanager.cpp:1153
 #, kde-format
 msgid "Failed to parse server configuration '%1': no JSON object"
 msgstr ""
 
-#: lspclientservermanager.cpp:1153
+#: lspclientservermanager.cpp:1156
 #, kde-format
 msgid "Failed to parse server configuration '%1': %2"
 msgstr ""
 
-#: lspclientservermanager.cpp:1157
+#: lspclientservermanager.cpp:1160
 #, kde-format
 msgid "Failed to read server configuration: %1"
 msgstr "ဆာဗာပြင်ဆင်ချက်များကိုမဖတ်နိုင်ခဲ့ပါ- %1"
@@ -455,42 +455,42 @@ msgctxt "@action"
 msgid "Go to previous symbol highlight"
 msgstr ""
 
-#: lspclientsymbolview.cpp:338
+#: lspclientsymbolview.cpp:341
 #, kde-format
 msgid "Symbol Outline"
 msgstr "သင်္ကေတ ထုတ်နုတ်ချက်"
 
-#: lspclientsymbolview.cpp:384
+#: lspclientsymbolview.cpp:387
 #, kde-format
 msgid "Tree Mode"
 msgstr "သစ်ပင်ပုံစံမြင်ကွင်း"
 
-#: lspclientsymbolview.cpp:386
+#: lspclientsymbolview.cpp:389
 #, kde-format
 msgid "Automatically Expand Tree"
 msgstr "သစ်ပင်ပုံစံမြင်ကွင်းကိုအလိုအလျောက်ဖြန့်ပြမည်"
 
-#: lspclientsymbolview.cpp:388
+#: lspclientsymbolview.cpp:391
 #, kde-format
 msgid "Sort Alphabetically"
 msgstr "အက္ခရာစဥ်ဖြင့်စီမည်"
 
-#: lspclientsymbolview.cpp:390
+#: lspclientsymbolview.cpp:393
 #, kde-format
 msgid "Show Details"
 msgstr "အသေးစိတ်ပြ"
 
-#: lspclientsymbolview.cpp:552
+#: lspclientsymbolview.cpp:555
 #, kde-format
 msgid "Symbols"
 msgstr "သင်္ကေတများ"
 
-#: lspclientsymbolview.cpp:612
+#: lspclientsymbolview.cpp:615
 #, kde-format
 msgid "LSP server does not support symbol outline."
 msgstr ""
 
-#: lspclientsymbolview.cpp:690
+#: lspclientsymbolview.cpp:693
 #, kde-format
 msgid "No LSP server for this document."
 msgstr "ဤမှတ်တမ်းစာအုပ်အတွက်LSPဆာဗာမရှိပါ။"

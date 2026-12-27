@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-03-08 00:49+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-03-09 19:34\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -17,12 +17,12 @@ msgstr ""
 "X-Crowdin-File: /kf6-trunk/messages/kate/kateshownonprintableplugin.pot\n"
 "X-Crowdin-File-ID: 60094\n"
 
-#: kateshownonprintableplugin.cpp:353
+#: kateshownonprintableplugin.cpp:354
 #, kde-format
 msgid "Show Non-Printable Characters"
 msgstr "显示不可打印字符"
 
-#: kateshownonprintableplugin.cpp:356
+#: kateshownonprintableplugin.cpp:357
 #, kde-format
 msgid "Toggle Show Non-Printable Characters"
 msgstr "显示/隐藏不可打印的字符"

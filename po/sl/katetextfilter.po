@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katetextfilter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-22 16:04+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2024-10-20 10:48+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
 "X-Generator: Poedit 3.5\n"
 
-#: plugin_katetextfilter.cpp:89
+#: plugin_katetextfilter.cpp:94
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -33,12 +33,12 @@ msgstr ""
 "<title>Rezultat:</title><nl /><pre><code>$ %1\n"
 "<nl />%2</code></pre>"
 
-#: plugin_katetextfilter.cpp:142
+#: plugin_katetextfilter.cpp:147
 #, kde-format
 msgid "Failed to start process"
 msgstr "Neuspel zagon procesa"
 
-#: plugin_katetextfilter.cpp:156
+#: plugin_katetextfilter.cpp:161
 #, kde-format
 msgid ""
 "You are not allowed to execute arbitrary external applications. If you want "
@@ -47,22 +47,22 @@ msgstr ""
 "Ni vam dovoljeno izvesti poljubnih zunanjih programov. Če želite več pravic, "
 "obvestite sistemskega skrbnika."
 
-#: plugin_katetextfilter.cpp:158
+#: plugin_katetextfilter.cpp:163
 #, kde-format
 msgid "Access Restrictions"
 msgstr "Omejitve dostopa"
 
-#: plugin_katetextfilter.cpp:176 plugin_katetextfilter.cpp:261
+#: plugin_katetextfilter.cpp:181 plugin_katetextfilter.cpp:266
 #, kde-format
 msgid "Text Filter"
 msgstr "Filter besedila"
 
-#: plugin_katetextfilter.cpp:239
+#: plugin_katetextfilter.cpp:244
 #, kde-format
 msgid "Usage: textfilter COMMAND"
 msgstr "Uporaba: textfilter UKAZ"
 
-#: plugin_katetextfilter.cpp:250
+#: plugin_katetextfilter.cpp:255
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>textfilter COMMAND</code></p><p>Replace the selection "
@@ -71,7 +71,7 @@ msgstr ""
 "<qt><p>Uporaba: <code>textfilter UKAZ</code></p><p>Zamenja izbrano z izhodom "
 "navedenega lupinskega ukaza.</p></qt>"
 
-#: plugin_katetextfilter.cpp:266
+#: plugin_katetextfilter.cpp:271
 #, kde-format
 msgid "&Filter Through Command..."
 msgstr "&Filter prek ukaza..."

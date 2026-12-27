@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katexmltools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2023-12-22 03:19+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -21,93 +21,93 @@ msgstr ""
 "X-Generator: Lokalize 24.01.80\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: plugin_katexmltools.cpp:117
+#: plugin_katexmltools.cpp:119
 #, kde-format
 msgid "XML Tools"
 msgstr "XML 工具"
 
-#: plugin_katexmltools.cpp:120
+#: plugin_katexmltools.cpp:122
 #, kde-format
 msgid "&Insert Element..."
 msgstr "插入元素(&I)..."
 
-#: plugin_katexmltools.cpp:124
+#: plugin_katexmltools.cpp:126
 #, kde-format
 msgid "&Close Element"
 msgstr "關閉元素(&C)"
 
-#: plugin_katexmltools.cpp:128
+#: plugin_katexmltools.cpp:130
 #, kde-format
 msgid "Assign Meta &DTD..."
 msgstr "指派 Meta DTD(&D)"
 
-#: plugin_katexmltools.cpp:440
+#: plugin_katexmltools.cpp:442
 #, kde-format
 msgid "Assign Meta DTD in XML Format"
 msgstr "以 XML 格式指派 Meta DTD"
 
-#: plugin_katexmltools.cpp:446
+#: plugin_katexmltools.cpp:448
 #, kde-format
 msgid ""
 "The current file has been identified as a document of type \"%1\". The meta "
 "DTD for this document type will now be loaded."
 msgstr "這個檔案已經被辨識為 \"%1\" 文件類型。將載入此類型文件的 meta DTD"
 
-#: plugin_katexmltools.cpp:450
+#: plugin_katexmltools.cpp:452
 #, kde-format
 msgid "Loading XML Meta DTD"
 msgstr "正在載入 XML Meta DTD"
 
-#: plugin_katexmltools.cpp:483
+#: plugin_katexmltools.cpp:485
 #, kde-format
 msgid "The file '%1' could not be opened. The server returned an error."
 msgstr "無法開啟檔案 '%1'，伺服器傳回錯誤。"
 
-#: plugin_katexmltools.cpp:486 pseudo_dtd.cpp:46 pseudo_dtd.cpp:58
+#: plugin_katexmltools.cpp:488 pseudo_dtd.cpp:48 pseudo_dtd.cpp:60
 #, kde-format
 msgid "XML Plugin Error"
 msgstr "XML 外掛程式錯誤"
 
-#: plugin_katexmltools.cpp:993
+#: plugin_katexmltools.cpp:995
 #, kde-format
 msgid "XML entities"
 msgstr "XML 實體"
 
-#: plugin_katexmltools.cpp:995
+#: plugin_katexmltools.cpp:997
 #, kde-format
 msgid "XML attribute values"
 msgstr "XML 屬性值"
 
-#: plugin_katexmltools.cpp:997
+#: plugin_katexmltools.cpp:999
 #, kde-format
 msgid "XML attributes"
 msgstr "XML 屬性"
 
-#: plugin_katexmltools.cpp:1000
+#: plugin_katexmltools.cpp:1002
 #, kde-format
 msgid "XML elements"
 msgstr "XML 元素"
 
-#: plugin_katexmltools.cpp:1039
+#: plugin_katexmltools.cpp:1041
 #, kde-format
 msgid "Insert XML Element"
 msgstr "插入 XML 元素"
 
-#: plugin_katexmltools.cpp:1044
+#: plugin_katexmltools.cpp:1046
 #, kde-format
 msgid ""
 "Enter XML tag name and attributes (\"<\", \">\" and closing tag will be "
 "supplied):"
 msgstr "輸入 XML 標籤名稱及屬性。\"<\", \">\"及關閉標籤將由程式提供："
 
-#: pseudo_dtd.cpp:43
+#: pseudo_dtd.cpp:45
 #, kde-format
 msgid ""
 "The file '%1' could not be parsed. Please check that the file is well-formed "
 "XML."
 msgstr "檔案 '%1' 無法被解析。請確認這個檔案是否為良好格式的 XML。"
 
-#: pseudo_dtd.cpp:52
+#: pseudo_dtd.cpp:54
 #, kde-format
 msgid ""
 "The file '%1' is not in the expected format. Please check that the file is "
@@ -120,12 +120,12 @@ msgstr ""
 "-//Norman Walsh//DTD DTDParse V2.0//EN\n"
 "您可以用 dtdparse 製作這類檔案。請看 Kate 外掛程式文件來獲取更多資訊"
 
-#: pseudo_dtd.cpp:68
+#: pseudo_dtd.cpp:70
 #, kde-format
 msgid "Analyzing meta DTD..."
 msgstr "正在分析 meta DTD..."
 
-#: pseudo_dtd.cpp:68
+#: pseudo_dtd.cpp:70
 #, kde-format
 msgid "Cancel"
 msgstr "取消"

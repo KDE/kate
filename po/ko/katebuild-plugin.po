@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katebuild-plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:14+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2025-10-09 00:28+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -16,16 +16,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 25.12.3\n"
-
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "박신조"
-
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "kde@peremen.name"
 
 #. i18n: ectx: attribute (title), widget (QWidget, buildOutput)
 #: build.ui:36
@@ -105,66 +95,66 @@ msgstr "출력 패널을 숨겼을 때 빌드 진행 상황을 메시지로 표�
 msgid "Allowed && Blocked Commands"
 msgstr "허용 및 차단된 명령"
 
-#: plugin_katebuild.cpp:267 plugin_katebuild.cpp:274 plugin_katebuild.cpp:758
-#: plugin_katebuild.cpp:1004 plugin_katebuild.cpp:1017
+#: plugin_katebuild.cpp:268 plugin_katebuild.cpp:275 plugin_katebuild.cpp:759
+#: plugin_katebuild.cpp:1005 plugin_katebuild.cpp:1018
 #, kde-format
 msgid "Build"
 msgstr "빌드"
 
-#: plugin_katebuild.cpp:277
+#: plugin_katebuild.cpp:278
 #, kde-format
 msgid "Select Target..."
 msgstr "대상 선택..."
 
-#: plugin_katebuild.cpp:282
+#: plugin_katebuild.cpp:283
 #, kde-format
 msgid "Build Selected Target"
 msgstr "선택한 대상 빌드"
 
-#: plugin_katebuild.cpp:287
+#: plugin_katebuild.cpp:288
 #, kde-format
 msgid "Build and Run Selected Target"
 msgstr "선택한 대상 빌드 후 실행"
 
-#: plugin_katebuild.cpp:292
+#: plugin_katebuild.cpp:293
 #, kde-format
 msgid "Compile Current File"
 msgstr "현재 파일 컴파일"
 
-#: plugin_katebuild.cpp:293
+#: plugin_katebuild.cpp:294
 #, kde-format
 msgid "Try to compile the current file by searching a compile_commands.json"
 msgstr "compile_commands.json 파일을 검색하여 현재 파일 컴파일 시도"
 
-#: plugin_katebuild.cpp:298
+#: plugin_katebuild.cpp:299
 #, kde-format
 msgid "Stop"
 msgstr "정지"
 
-#: plugin_katebuild.cpp:303
+#: plugin_katebuild.cpp:304
 #, kde-format
 msgid "Load targets from CMake Build Dir"
 msgstr "CMake 빌드 디렉터리에서 대상 불러오기"
 
-#: plugin_katebuild.cpp:307
+#: plugin_katebuild.cpp:308
 #, kde-format
 msgctxt "Left is also left in RTL mode"
 msgid "Focus Next Tab to the Left"
 msgstr "왼쪽에 있는 탭에 포커스 맞추기"
 
-#: plugin_katebuild.cpp:327
+#: plugin_katebuild.cpp:328
 #, kde-format
 msgctxt "Right is right also in RTL mode"
 msgid "Focus Next Tab to the Right"
 msgstr "오른쪽에 있는 탭에 포커스 맞추기"
 
-#: plugin_katebuild.cpp:360
+#: plugin_katebuild.cpp:361
 #, kde-format
 msgctxt "Tab label"
 msgid "Target Settings"
 msgstr "대상 설정"
 
-#: plugin_katebuild.cpp:409
+#: plugin_katebuild.cpp:410
 #, kde-format
 msgid ""
 "<b>File not found:</b> %1<br><b>Search paths:</b><br>%2<br>Try adding a "
@@ -173,29 +163,29 @@ msgstr ""
 "<b>파일을 찾을 수 없음:</b>%1<br><b>검색 경로:</b><br>%2<br>\"작업 디렉터리"
 "\"에 검색 경로를 추가하십시오"
 
-#: plugin_katebuild.cpp:506
+#: plugin_katebuild.cpp:507
 #, kde-format
 msgid "Build Information"
 msgstr "빌드 정보"
 
-#: plugin_katebuild.cpp:765
+#: plugin_katebuild.cpp:766
 #, kde-format
 msgid "There is no file or directory specified for building."
 msgstr "빌드할 파일이나 디렉터리가 지정되지 않았습니다."
 
-#: plugin_katebuild.cpp:769
+#: plugin_katebuild.cpp:770
 #, kde-format
 msgid ""
 "The file \"%1\" is not a local file. Non-local files cannot be compiled."
 msgstr ""
 "파일 \"%1\"이(가) 로컬 파일이 아닙니다. 로컬 파일만 컴파일할 수 있습니다."
 
-#: plugin_katebuild.cpp:845
+#: plugin_katebuild.cpp:846
 #, kde-format
 msgid "Create directory"
 msgstr "디렉터리 만들기"
 
-#: plugin_katebuild.cpp:848
+#: plugin_katebuild.cpp:849
 #, kde-format
 msgid ""
 "The configured working directory <b>%1</b> for the targetset <b>%2</b> does "
@@ -204,32 +194,32 @@ msgstr ""
 "대상 세트 <b>%2</b>에 설정한 작업 디렉터리 <b>%1</b>이(가) 없습니다.<br><br>"
 "디렉터리를 생성하시겠습니까?"
 
-#: plugin_katebuild.cpp:856
+#: plugin_katebuild.cpp:857
 #, kde-format
 msgid "Failed to create the directory <b>%1</b>"
 msgstr "<b>%1</b> 디렉터리를 생성할 수 없음"
 
-#: plugin_katebuild.cpp:881
+#: plugin_katebuild.cpp:882
 #, kde-format
 msgid "Failed to run \"%1\". exitStatus = %2"
 msgstr "\"%1\"을(를) 실행할 수 없습니다. 종료 상태 = %2"
 
-#: plugin_katebuild.cpp:897
+#: plugin_katebuild.cpp:898
 #, kde-format
 msgid "Building <b>%1: %2</b> cancelled"
 msgstr "<b>%1:%2</b> 빌드 취소됨"
 
-#: plugin_katebuild.cpp:1003
+#: plugin_katebuild.cpp:1004
 #, kde-format
 msgid "Did not find a compile_commands.json for file \"%1\". "
 msgstr "\"%1\" 파일에 대한 compile_commands.json을 찾을 수 없습니다."
 
-#: plugin_katebuild.cpp:1016
+#: plugin_katebuild.cpp:1017
 #, kde-format
 msgid "Did not find a compile command for file \"%1\" in \"%2\". "
 msgstr "\"%2\"에서 \"%1\" 파일 컴파일 명령을 찾을 수 없습니다."
 
-#: plugin_katebuild.cpp:1035
+#: plugin_katebuild.cpp:1036
 #, kde-format
 msgid ""
 "Cannot make \"%f\" substitution. No open file or the current file is "
@@ -238,7 +228,7 @@ msgstr ""
 "\"%f\" 문자열을 대체할 수 없습니다. 열린 파일이 없거나 현재 파일이 아직 저장"
 "되지 않았습니다!"
 
-#: plugin_katebuild.cpp:1039
+#: plugin_katebuild.cpp:1040
 #, kde-format
 msgid ""
 "Cannot make \"%d\" substitution. No open file or the current file is "
@@ -247,7 +237,7 @@ msgstr ""
 "\"%d\" 문자열을 대체할 수 없습니다. 열린 파일이 없거나 현재 파일이 아직 저장"
 "되지 않았습니다!"
 
-#: plugin_katebuild.cpp:1043
+#: plugin_katebuild.cpp:1044
 #, kde-format
 msgid ""
 "Cannot make \"%n\" substitution. No open file or the current file is "
@@ -256,17 +246,17 @@ msgstr ""
 "\"%n\" 문자열을 대체할 수 없습니다. 열린 파일이 없거나 현재 파일이 아직 저장"
 "되지 않았습니다!"
 
-#: plugin_katebuild.cpp:1054
+#: plugin_katebuild.cpp:1055
 #, kde-format
 msgid "Cannot make project substitution (%B). No open project!"
 msgstr "프로젝트를 대체할 수 없습니다(%B). 열린 프로젝트가 없습니다!"
 
-#: plugin_katebuild.cpp:1067
+#: plugin_katebuild.cpp:1068
 #, kde-format
 msgid "Already building..."
 msgstr "이미 빌드 중..."
 
-#: plugin_katebuild.cpp:1105
+#: plugin_katebuild.cpp:1106
 #, kde-format
 msgid ""
 "Cannot execute: %1: %2 No working directory set.\n"
@@ -275,41 +265,41 @@ msgstr ""
 "%1: %2을(를) 실행할 수 없습니다. 작업 디렉터리를 설정하지 않았습니다.\n"
 "빌드할 로컬 파일이나 디렉터리가 지정되지 않았습니다."
 
-#: plugin_katebuild.cpp:1226
+#: plugin_katebuild.cpp:1227
 #, kde-format
 msgid "Building target <b>%1: %2</b> ..."
 msgstr "대상 <b>%1: %2</b> 빌드 중..."
 
-#: plugin_katebuild.cpp:1263
+#: plugin_katebuild.cpp:1264
 #, kde-format
 msgid ""
 "Cannot load targets, the file %1 does not contain a proper CMAKE_COMMAND "
 "entry !"
 msgstr "대상을 불러올 수 없음. %1 파일에 올바른 CMAKE_COMMAND 항목이 없음!"
 
-#: plugin_katebuild.cpp:1276
+#: plugin_katebuild.cpp:1277
 #, kde-format
 msgid "Could not write CMake File API query files for build directory %1 !"
 msgstr "%1 빌드 디렉터리에 CMake 파일 API 질의 파일을 기록할 수 없음!"
 
-#: plugin_katebuild.cpp:1282
+#: plugin_katebuild.cpp:1283
 #, kde-format
 msgid "Could not run CMake (%2) for build directory %1 !"
 msgstr "%1 빌드 디렉터리에서 CMake를 실행할 수 없음(%2)!"
 
-#: plugin_katebuild.cpp:1291
+#: plugin_katebuild.cpp:1292
 #, kde-format
 msgid ""
 "Generating CMake File API reply files for build directory %1 failed (using "
 "%2) !"
 msgstr "%1 빌드 디렉터리에서 CMake 파일 API의 응답 파일 생성 실패(%2 사용)!"
 
-#: plugin_katebuild.cpp:1416
+#: plugin_katebuild.cpp:1417
 #, kde-format
 msgid "Build plugin wants to execute program"
 msgstr "빌드 플러그인에서 프로그램을 실행하려고 함"
 
-#: plugin_katebuild.cpp:1419
+#: plugin_katebuild.cpp:1420
 #, kde-format
 msgid ""
 "The Kate build plugin needs to execute an external command to read the "
@@ -321,56 +311,56 @@ msgstr ""
 "야 합니다.<br><br>전체 명령행:<br><br><b>%1</b><br><br>이 명령을 실행하시겠습"
 "니까?<br><br>플러그인 설정 페이지에서 선택 사항을 나중에 변경할 수 있습니다."
 
-#: plugin_katebuild.cpp:1451
+#: plugin_katebuild.cpp:1452
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>Build Finished:</title>%1"
 msgstr "<title>빌드 완료됨:</title>%1"
 
-#: plugin_katebuild.cpp:1514
+#: plugin_katebuild.cpp:1515
 #, kde-format
 msgid "Build <b>%1: %2</b> completed. %3 error(s), %4 warning(s), %5 note(s)"
 msgstr "<b>%1: %2</b> 빌드가 완료되었습니다. 오류 %3개, 경고 %4개, 메모 %5개"
 
-#: plugin_katebuild.cpp:1526
+#: plugin_katebuild.cpp:1527
 #, kde-format
 msgid "Found one error."
 msgid_plural "Found %1 errors."
 msgstr[0] "오류 %1개를 발견했습니다."
 
-#: plugin_katebuild.cpp:1530
+#: plugin_katebuild.cpp:1531
 #, kde-format
 msgid "Found one warning."
 msgid_plural "Found %1 warnings."
 msgstr[0] "경고 %1개를 발견했습니다."
 
-#: plugin_katebuild.cpp:1533
+#: plugin_katebuild.cpp:1534
 #, kde-format
 msgid "Found one note."
 msgid_plural "Found %1 notes."
 msgstr[0] "메모 %1개를 발견했습니다."
 
-#: plugin_katebuild.cpp:1537
+#: plugin_katebuild.cpp:1538
 #, kde-format
 msgid "Build canceled."
 msgstr "빌드가 취소되었습니다."
 
-#: plugin_katebuild.cpp:1541
+#: plugin_katebuild.cpp:1542
 #, kde-format
 msgid "Build failed."
 msgstr "빌드가 실패했습니다."
 
-#: plugin_katebuild.cpp:1543
+#: plugin_katebuild.cpp:1544
 #, kde-format
 msgid "Build completed without problems."
 msgstr "빌드가 성공적으로 끝났습니다."
 
-#: plugin_katebuild.cpp:1547
+#: plugin_katebuild.cpp:1548
 #, kde-format
 msgid "Build <b>%1: %2 canceled</b>. %3 error(s), %4 warning(s), %5 note(s)"
 msgstr "<b>%1: %2 빌드가 취소되었습니다</b>. 오류 %3개, 경고 %4개, 메모 %5개"
 
-#: plugin_katebuild.cpp:1832
+#: plugin_katebuild.cpp:1833
 #, fuzzy, kde-format
 #| msgctxt "The same word as 'make' uses to mark an error."
 #| msgid "error"
@@ -378,7 +368,7 @@ msgctxt "The same word as 'gcc' uses for an error."
 msgid "error"
 msgstr "오류"
 
-#: plugin_katebuild.cpp:1835
+#: plugin_katebuild.cpp:1836
 #, fuzzy, kde-format
 #| msgctxt "The same word as 'make' uses to mark a warning."
 #| msgid "warning"
@@ -386,13 +376,13 @@ msgctxt "The same word as 'gcc' uses for a warning."
 msgid "warning"
 msgstr "경고"
 
-#: plugin_katebuild.cpp:1838
+#: plugin_katebuild.cpp:1839
 #, kde-format
 msgctxt "The same words as 'gcc' uses for note or info."
 msgid "note|info"
 msgstr ""
 
-#: plugin_katebuild.cpp:1841
+#: plugin_katebuild.cpp:1842
 #, fuzzy, kde-format
 #| msgctxt "The same word as 'ld' uses to mark an ..."
 #| msgid "undefined reference"
@@ -400,24 +390,24 @@ msgctxt "The same word as 'ld' uses to mark an ..."
 msgid "undefined reference"
 msgstr "정의되지 않은 참조"
 
-#: plugin_katebuild.cpp:2145
+#: plugin_katebuild.cpp:2146
 #, kde-format
 msgid "Cannot save build targets in: %1"
 msgstr "빌드 대상을 다음에 저장할 수 없음: %1"
 
-#: TargetHtmlDelegate.cpp:48
+#: TargetHtmlDelegate.cpp:46
 #, kde-format
 msgctxt "T as in Target set"
 msgid "<B>T:</B> %1"
 msgstr "<B>대상:</B> %1"
 
-#: TargetHtmlDelegate.cpp:50
+#: TargetHtmlDelegate.cpp:48
 #, kde-format
 msgctxt "Dir as in working Directory"
 msgid "<B>Dir:</B> %1"
 msgstr "<B>디렉터리:</B> %1"
 
-#: TargetHtmlDelegate.cpp:95
+#: TargetHtmlDelegate.cpp:93
 #, kde-format
 msgid ""
 "Leave empty to use the directory of the current document.\n"
@@ -426,7 +416,7 @@ msgstr ""
 "비워 두면 현재 문서의 디렉터리를 사용합니다.\n"
 "검색할 디렉터리를 ';' 문자로 구분해서 입력하십시오"
 
-#: TargetHtmlDelegate.cpp:102
+#: TargetHtmlDelegate.cpp:100
 #, kde-format
 msgid ""
 "Use:\n"
@@ -437,7 +427,7 @@ msgstr ""
 "\"%B\": 프로젝트 기반 디렉터리\n"
 "\"%b\": 프로젝트 기반 디렉터리의 이름"
 
-#: TargetHtmlDelegate.cpp:106
+#: TargetHtmlDelegate.cpp:104
 #, kde-format
 msgid ""
 "Use:\n"
@@ -454,103 +444,103 @@ msgstr ""
 "현재 프로젝트의 기반 디렉터리: \"%B\"\n"
 "현재 대상의 작업 디렉터리: \"%w\""
 
-#: TargetModel.cpp:315 TargetModel.cpp:327 targets.cpp:262
+#: TargetModel.cpp:314 TargetModel.cpp:326 targets.cpp:259
 #, kde-format
 msgid "Target Set"
 msgstr "대상 설정"
 
-#: TargetModel.cpp:566
+#: TargetModel.cpp:565
 #, kde-format
 msgid "Projects"
 msgstr "프로젝트"
 
-#: TargetModel.cpp:566
+#: TargetModel.cpp:565
 #, kde-format
 msgid "Session"
 msgstr "세션"
 
-#: TargetModel.cpp:678
+#: TargetModel.cpp:677
 #, kde-format
 msgid "Command/Target-set Name"
 msgstr "명령/대상 집합 이름"
 
-#: TargetModel.cpp:681
+#: TargetModel.cpp:680
 #, kde-format
 msgid "Build Command / Working Directory"
 msgstr "빌드 명령/작업 디렉터리"
 
-#: TargetModel.cpp:684
+#: TargetModel.cpp:683
 #, kde-format
 msgid "Run Command"
 msgstr "실행 명령"
 
-#: targets.cpp:36
+#: targets.cpp:33
 #, kde-format
 msgid "Filter targets, use arrow keys to select, Enter to execute"
 msgstr "대상 필터입니다. 화살표 키로 선택하고 Enter 키로 실행"
 
-#: targets.cpp:40
+#: targets.cpp:37
 #, kde-format
 msgid "Create new set of targets"
 msgstr "새 대상 집합 만들기"
 
-#: targets.cpp:44
+#: targets.cpp:41
 #, kde-format
 msgid "Clone command or target set"
 msgstr "명령이나 대상 집합 복제"
 
-#: targets.cpp:48
+#: targets.cpp:45
 #, kde-format
 msgid "Delete current target or current set of targets"
 msgstr "현재 대상이나 대상 집합 삭제"
 
-#: targets.cpp:53
+#: targets.cpp:50
 #, kde-format
 msgid "Add new target"
 msgstr "새 대상 추가"
 
-#: targets.cpp:57
+#: targets.cpp:54
 #, kde-format
 msgid "Build selected target"
 msgstr "선택한 대상 빌드"
 
-#: targets.cpp:61
+#: targets.cpp:58
 #, kde-format
 msgid "Build and run selected target"
 msgstr "선택한 대상 빌드 후 실행"
 
-#: targets.cpp:65
+#: targets.cpp:62
 #, kde-format
 msgid "Move selected target up"
 msgstr "선택한 대상 위로 이동"
 
-#: targets.cpp:69
+#: targets.cpp:66
 #, kde-format
 msgid "Move selected target down"
 msgstr "선택한 대상 아래로 이동"
 
-#: targets.cpp:211
+#: targets.cpp:208
 #, kde-format
 msgid "Copy"
 msgstr "복사"
 
-#: targets.cpp:215
+#: targets.cpp:212
 #, kde-format
 msgid "Cut"
 msgstr "잘라내기"
 
-#: targets.cpp:219
+#: targets.cpp:216
 #, kde-format
 msgid "Paste after"
 msgstr "뒤에 붙여넣기"
 
-#: targets.cpp:237 targets.cpp:264
+#: targets.cpp:234 targets.cpp:261
 #, kde-format
 msgctxt "Name/Label for a compilation or build command"
 msgid "Build Command"
 msgstr "빌드 명령"
 
-#: targets.cpp:263
+#: targets.cpp:260
 #, kde-format
 msgctxt "Name/Label for a command to configure a build"
 msgid "Configure"
@@ -568,15 +558,23 @@ msgstr "빌드(&B)"
 msgid "Build Plugin Toolbar"
 msgstr "빌드 플러그인 도구 모음"
 
-#: UrlInserter.cpp:31
+#: UrlInserter.cpp:33
 #, kde-format
 msgid "Insert path"
 msgstr "삽입 경로"
 
-#: UrlInserter.cpp:50
+#: UrlInserter.cpp:52
 #, kde-format
 msgid "Select directory to insert"
 msgstr "삽입할 디렉터리 선택"
+
+#~ msgctxt "NAME OF TRANSLATORS"
+#~ msgid "Your names"
+#~ msgstr "박신조"
+
+#~ msgctxt "EMAIL OF TRANSLATORS"
+#~ msgid "Your emails"
+#~ msgstr "kde@peremen.name"
 
 #~ msgid "No target available for building."
 #~ msgstr "빌드할 대상이 없습니다."

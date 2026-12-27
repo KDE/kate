@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-07 00:48+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2026-02-13 13:02+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>\n"
 "Language-Team: Irish Gaelic <kde-i18n-doc@kde.org>\n"
@@ -34,49 +34,49 @@ msgstr "Earráid i gcriptiú siméadrach: "
 msgid "Encryption Failed: "
 msgstr "Theip ar an gcriptiú: "
 
-#: kategpgplugin.cpp:70
+#: kategpgplugin.cpp:75
 #, kde-format
 msgid "GPG Plugin"
 msgstr "Breiseán GPG"
 
-#: kategpgplugin.cpp:75
+#: kategpgplugin.cpp:80
 #, kde-format
 msgid "GPG Decrypt current document"
 msgstr "GPG Díchriptigh an doiciméad reatha"
 
-#: kategpgplugin.cpp:76
+#: kategpgplugin.cpp:81
 #, kde-format
 msgid "GPG Encrypt current document"
 msgstr "GPG Criptigh an doiciméad reatha"
 
-#: kategpgplugin.cpp:80
+#: kategpgplugin.cpp:85
 #, kde-format
 msgid "<b>GPG Plugin Settings</b>"
 msgstr "<b>Socruithe Breiseáin GPG</b>"
 
-#: kategpgplugin.cpp:83
+#: kategpgplugin.cpp:88
 #, kde-format
 msgid "Key ID"
 msgstr "Aitheantas Eochrach"
 
-#: kategpgplugin.cpp:84
+#: kategpgplugin.cpp:89
 #, kde-format
 msgid "A search string used to filter keys by available email addresses"
 msgstr ""
 "Teaghrán cuardaigh a úsáidtear chun eochracha a scagadh de réir seoltaí "
 "ríomhphoist atá ar fáil"
 
-#: kategpgplugin.cpp:87
+#: kategpgplugin.cpp:92
 #, kde-format
 msgid "Selected GPG Key finerprint for encryption"
 msgstr "Méarlorg Eochair GPG roghnaithe le haghaidh criptithe"
 
-#: kategpgplugin.cpp:88
+#: kategpgplugin.cpp:93
 #, kde-format
 msgid "<b>To: Email address used for encryption</b>"
 msgstr "<b>Chuig: Seoladh ríomhphoist a úsáidtear le haghaidh criptithe</b>"
 
-#: kategpgplugin.cpp:97
+#: kategpgplugin.cpp:102
 #, kde-format
 msgid ""
 "Select an email address to which to encrypt.\n"
@@ -87,7 +87,7 @@ msgstr ""
 "Níl ach seoltaí ríomhphoist a bhaineann le do mhéarlorg\n"
 "eochrach atá roghnaithe agat ar fáil."
 
-#: kategpgplugin.cpp:101
+#: kategpgplugin.cpp:106
 #, kde-format
 msgid ""
 "This is your currently selected GPG key fingerprint that will be used for "
@@ -96,39 +96,39 @@ msgstr ""
 "Seo é an méarlorg eochrach GPG atá roghnaithe agat faoi láthair a úsáidfear "
 "le haghaidh criptithe."
 
-#: kategpgplugin.cpp:104
+#: kategpgplugin.cpp:109
 #, kde-format
 msgid "Enable symmetric encryption"
 msgstr "Cumasaigh criptiú siméadrach"
 
-#: kategpgplugin.cpp:107
+#: kategpgplugin.cpp:112
 #, kde-format
 msgid "Show only keys for which a private key is available"
 msgstr ""
 "Taispeáin eochracha amháin a bhfuil eochair phríobháideach ar fáil dóibh"
 
-#: kategpgplugin.cpp:110
+#: kategpgplugin.cpp:115
 #, kde-format
 msgid "Hide Expired Keys"
 msgstr "Folaigh Eochracha atá imithe in Éag"
 
-#: kategpgplugin.cpp:223
+#: kategpgplugin.cpp:228
 #, kde-format
 msgid "  Decrypted  "
 msgstr ""
 
-#: kategpgplugin.cpp:229
+#: kategpgplugin.cpp:234
 #, fuzzy, kde-format
 #| msgid "Encryption Failed: "
 msgid "  Encrypted  "
 msgstr "Theip ar an gcriptiú: "
 
-#: kategpgplugin.cpp:320 kategpgplugin.cpp:451
+#: kategpgplugin.cpp:325 kategpgplugin.cpp:456
 #, kde-format
 msgid "Error Decrypting Text! No fingerprint selected..."
 msgstr "Earráid ag Díchriptiú Téacs! Níl aon mhéarloirg roghnaithe..."
 
-#: kategpgplugin.cpp:326 kategpgplugin.cpp:456
+#: kategpgplugin.cpp:331 kategpgplugin.cpp:461
 #, kde-format
 msgid ""
 "Error Decrypting Text!\n"
@@ -139,12 +139,12 @@ msgstr ""
 "Níor aimsíodh aon mhéarloirg chomhoiriúnach!\n"
 "Nó ní téacs criptithe GPG é seo..."
 
-#: kategpgplugin.cpp:334 kategpgplugin.cpp:464
+#: kategpgplugin.cpp:339 kategpgplugin.cpp:469
 #, kde-format
 msgid "Error Decrypting Text!\n"
 msgstr "Earráid ag díchriptiú Téacs!\n"
 
-#: kategpgplugin.cpp:416 kategpgplugin.cpp:503
+#: kategpgplugin.cpp:421 kategpgplugin.cpp:508
 #, kde-format
 msgid ""
 "Error Encrypting Text!\n"
@@ -153,38 +153,38 @@ msgstr ""
 "Earráid ag criptiú Téacs!\n"
 "Níor roghnaíodh aon mhéarloirg..."
 
-#: kategpgplugin.cpp:423 kategpgplugin.cpp:547
+#: kategpgplugin.cpp:428 kategpgplugin.cpp:552
 #, kde-format
 msgid "Error Encrypting Text! No Matching Fingerprint found...\n"
 msgstr ""
 "Earráid ag criptiú Téacs! Níor aimsíodh aon mhéarlorg comhoiriúnach...\n"
 
-#: kategpgplugin.cpp:427 kategpgplugin.cpp:551
+#: kategpgplugin.cpp:432 kategpgplugin.cpp:556
 #, kde-format
 msgid "Error Encrypting Text!"
 msgstr "Earráid ag criptiú Téacs!"
 
-#: kategpgplugin.cpp:443 kategpgplugin.cpp:490
+#: kategpgplugin.cpp:448 kategpgplugin.cpp:495
 #, kde-format
 msgid "Error! No views available..."
 msgstr "Earráid! Níl aon radharcanna ar fáil..."
 
-#: kategpgplugin.cpp:447
+#: kategpgplugin.cpp:452
 #, kde-format
 msgid "Error Decrypting Text! Document is empty..."
 msgstr "Earráid ag díchriptiú Téacs! Tá an doiciméad folamh..."
 
-#: kategpgplugin.cpp:495
+#: kategpgplugin.cpp:500
 #, kde-format
 msgid "Error Encrypting Text! No document available..."
 msgstr "Earráid ag criptiú Téacs! Níl aon doiciméad ar fáil..."
 
-#: kategpgplugin.cpp:499
+#: kategpgplugin.cpp:504
 #, kde-format
 msgid "Error Encrypting Text! Document is empty..."
 msgstr "Earráid ag criptiú Téacs! Tá an doiciméad folamh..."
 
-#: kategpgplugin.cpp:507
+#: kategpgplugin.cpp:512
 #, kde-format
 msgid ""
 "Attempted double encryption detected! Encrypting twice is disabled for now..."
@@ -192,38 +192,38 @@ msgstr ""
 "Braitheadh ​​iarracht ar chriptiú dúbailte! Tá criptiú faoi dhó díchumasaithe "
 "faoi láthair..."
 
-#: kategpgplugin.cpp:528
+#: kategpgplugin.cpp:533
 #, fuzzy, kde-format
 #| msgid "Encryption Failed: "
 msgid "Save Encrypted File As"
 msgstr "Theip ar an gcriptiú: "
 
-#: kategpgplugin.cpp:530
+#: kategpgplugin.cpp:535
 #, kde-format
 msgid "GPG Files (*.gpg *.asc)"
 msgstr ""
 
-#: kategpgplugin.cpp:619
+#: kategpgplugin.cpp:624
 #, kde-format
 msgid "Key Fingerprint"
 msgstr "Méarlorg Eochrach"
 
-#: kategpgplugin.cpp:619
+#: kategpgplugin.cpp:624
 #, kde-format
 msgid "Creation Date"
 msgstr "Dáta Cruthaithe"
 
-#: kategpgplugin.cpp:619
+#: kategpgplugin.cpp:624
 #, kde-format
 msgid "Expiry Date"
 msgstr "Dáta Éaga"
 
-#: kategpgplugin.cpp:619
+#: kategpgplugin.cpp:624
 #, kde-format
 msgid "Key Length"
 msgstr "Fad Eochrach"
 
-#: kategpgplugin.cpp:619
+#: kategpgplugin.cpp:624
 #, kde-format
 msgid "User IDs"
 msgstr "Aitheantais Úsáideora"

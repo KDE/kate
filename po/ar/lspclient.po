@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:14+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-12-03 12:02+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -18,43 +18,43 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Lokalize 26.08.1\n"
 
-#: gotosymboldialog.cpp:157 lspclientsymbolview.cpp:357
+#: gotosymboldialog.cpp:157 lspclientsymbolview.cpp:360
 #, kde-format
 msgid "Filter…"
 msgstr "رشّح…"
 
-#: lspclientconfigpage.cpp:44
+#: lspclientconfigpage.cpp:32
 #, kde-format
 msgid "User Server Settings"
 msgstr "إعدادات الخادم للمستخدم"
 
-#: lspclientconfigpage.cpp:45
+#: lspclientconfigpage.cpp:33
 #, kde-format
 msgid "Default Server Settings"
 msgstr "إعدادات الخادم المبدئية"
 
-#: lspclientconfigpage.cpp:88 lspclientconfigpage.cpp:93
-#: lspclientpluginview.cpp:493 lspclientpluginview.cpp:645
+#: lspclientconfigpage.cpp:76 lspclientconfigpage.cpp:81
+#: lspclientpluginview.cpp:487 lspclientpluginview.cpp:639
 #, kde-format
 msgid "LSP Client"
 msgstr "عميل LSP"
 
-#: lspclientconfigpage.cpp:195
+#: lspclientconfigpage.cpp:183
 #, kde-format
 msgid "Delete selected entries"
 msgstr "احذف المدخلات المحددة"
 
-#: lspclientconfigpage.cpp:201
+#: lspclientconfigpage.cpp:189
 #, kde-format
 msgid "Delete all entries"
 msgstr "احذف كل المدخلات"
 
-#: lspclientplugin.cpp:237
+#: lspclientplugin.cpp:236
 #, kde-format
 msgid "LSP server start requested"
 msgstr "طلب بدء خادم LSP"
 
-#: lspclientplugin.cpp:240
+#: lspclientplugin.cpp:239
 #, kde-format
 msgid ""
 "Do you want the LSP server to be started?<br><br>The full command line is:"
@@ -64,7 +64,7 @@ msgstr ""
 "هل تريد بدء تشغيل خادم LSP؟<br><br>سطر الأوامر الكامل هو:<br><br><b>%1</"
 "b><br><br>يمكن تغيير الاختيار عبر صفحة الضبط الخاصة بالملحق."
 
-#: lspclientplugin.cpp:253
+#: lspclientplugin.cpp:252
 #, kde-format
 msgid ""
 "User permanently blocked start of: '%1'.\n"
@@ -73,322 +73,322 @@ msgstr ""
 "حظر المستخدم بداية: '%1' بشكل دائم.\n"
 "استخدم صفحة الضبط الخاصة بالملحق للتراجع عن هذا الحظر."
 
-#: lspclientpluginview.cpp:420 lspclientpluginview.cpp:707
+#: lspclientpluginview.cpp:414 lspclientpluginview.cpp:701
 #, kde-format
 msgid "LSP"
 msgstr "LSP"
 
-#: lspclientpluginview.cpp:523
+#: lspclientpluginview.cpp:517
 #, kde-format
 msgid "Go to Definition"
 msgstr "انتقل إلى التّعريف"
 
-#: lspclientpluginview.cpp:525
+#: lspclientpluginview.cpp:519
 #, kde-format
 msgid "Go to Declaration"
 msgstr "اذهب إلى الإعلان"
 
-#: lspclientpluginview.cpp:527
+#: lspclientpluginview.cpp:521
 #, kde-format
 msgid "Go to Type Definition"
 msgstr "انتقل إلى نوع التّعريف"
 
-#: lspclientpluginview.cpp:529
+#: lspclientpluginview.cpp:523
 #, kde-format
 msgid "Find References"
 msgstr "اعثر على المراجع"
 
-#: lspclientpluginview.cpp:532
+#: lspclientpluginview.cpp:526
 #, kde-format
 msgid "Find Implementations"
 msgstr "اعثر على  إجراءات التنفيذ"
 
-#: lspclientpluginview.cpp:534
+#: lspclientpluginview.cpp:528
 #, kde-format
 msgid "Highlight"
 msgstr "إبراز"
 
-#: lspclientpluginview.cpp:536
+#: lspclientpluginview.cpp:530
 #, kde-format
 msgid "Symbol Info"
 msgstr "معلومات الرمز"
 
-#: lspclientpluginview.cpp:538
+#: lspclientpluginview.cpp:532
 #, kde-format
 msgid "Search and Go to Symbol"
 msgstr "ابحث وانتقل إلى الرمز"
 
-#: lspclientpluginview.cpp:543
+#: lspclientpluginview.cpp:537
 #, kde-format
 msgid "Format"
 msgstr "نسّق"
 
-#: lspclientpluginview.cpp:546
+#: lspclientpluginview.cpp:540
 #, kde-format
 msgid "Rename"
 msgstr "غيّر الاسم"
 
-#: lspclientpluginview.cpp:549
+#: lspclientpluginview.cpp:543
 #, kde-format
 msgid "Expand Selection"
 msgstr "توسيع التحديد"
 
-#: lspclientpluginview.cpp:552
+#: lspclientpluginview.cpp:546
 #, kde-format
 msgid "Shrink Selection"
 msgstr "قلّص التّحديد"
 
-#: lspclientpluginview.cpp:555
+#: lspclientpluginview.cpp:549
 #, kde-format
 msgid "Switch Source Header"
 msgstr "تبديل رأس المصدر"
 
-#: lspclientpluginview.cpp:558
+#: lspclientpluginview.cpp:552
 #, kde-format
 msgid "Expand Macro"
 msgstr "وسّع الماكرو"
 
-#: lspclientpluginview.cpp:560
+#: lspclientpluginview.cpp:554
 #, kde-format
 msgid "Code Action"
 msgstr "إجراء الشفرة"
 
-#: lspclientpluginview.cpp:575
+#: lspclientpluginview.cpp:569
 #, kde-format
 msgid "Show lsp completions"
 msgstr "أظهر إكمال LSP"
 
-#: lspclientpluginview.cpp:578
+#: lspclientpluginview.cpp:572
 #, kde-format
 msgid "Show selected completion documentation"
 msgstr "اعرض توثيق الإكمال المحددة"
 
-#: lspclientpluginview.cpp:581
+#: lspclientpluginview.cpp:575
 #, kde-format
 msgid "Enable signature help with auto completion"
 msgstr "تمكين مساعدة التوقيع في الإكمال الآليّ"
 
-#: lspclientpluginview.cpp:584
+#: lspclientpluginview.cpp:578
 #, kde-format
 msgid "Include declaration in references"
 msgstr "ضمّن إعلان في المراجع"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkComplParens)
-#: lspclientpluginview.cpp:587 lspconfigwidget.ui:131
+#: lspclientpluginview.cpp:581 lspconfigwidget.ui:131
 #, kde-format
 msgid "Add parentheses upon function completion"
 msgstr "أضف قوسين عند إكمال الوظيفة"
 
-#: lspclientpluginview.cpp:590
+#: lspclientpluginview.cpp:584
 #, kde-format
 msgid "Show hover information"
 msgstr "اعرض معلومات التحويم"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkOnTypeFormatting)
-#: lspclientpluginview.cpp:593 lspconfigwidget.ui:75
+#: lspclientpluginview.cpp:587 lspconfigwidget.ui:75
 #, kde-format
 msgid "Format on typing"
 msgstr "تنسيق عند الكتابة"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkFmtOnSave)
-#: lspclientpluginview.cpp:596 lspconfigwidget.ui:82
+#: lspclientpluginview.cpp:590 lspconfigwidget.ui:82
 #, kde-format
 msgid "Format on save"
 msgstr "التنسيق عند الحفظ"
 
-#: lspclientpluginview.cpp:599
+#: lspclientpluginview.cpp:593
 #, kde-format
 msgid "Incremental document synchronization"
 msgstr "مزامنة المستندات المتزايدة"
 
-#: lspclientpluginview.cpp:602
+#: lspclientpluginview.cpp:596
 #, kde-format
 msgid "Highlight goto location"
 msgstr "إبراز موقع goto"
 
-#: lspclientpluginview.cpp:611
+#: lspclientpluginview.cpp:605
 #, kde-format
 msgid "Show Inlay Hints"
 msgstr "أظهر التلميحات المبطنة"
 
-#: lspclientpluginview.cpp:615
+#: lspclientpluginview.cpp:609
 #, kde-format
 msgid "Show Diagnostics Notifications"
 msgstr "أظهر إشعارات التشخيص"
 
-#: lspclientpluginview.cpp:620
+#: lspclientpluginview.cpp:614
 #, kde-format
 msgid "Show Messages"
 msgstr "اعرض الرسائل"
 
-#: lspclientpluginview.cpp:625
+#: lspclientpluginview.cpp:619
 #, kde-format
 msgid "Server Memory Usage"
 msgstr "استخدام ذاكرة الخادم"
 
-#: lspclientpluginview.cpp:629
+#: lspclientpluginview.cpp:623
 #, kde-format
 msgid "Close All Dynamic Reference Tabs"
 msgstr "أغلق جميع الألسنة المرجعية الديناميكية"
 
-#: lspclientpluginview.cpp:631
+#: lspclientpluginview.cpp:625
 #, kde-format
 msgid "Restart LSP Server"
 msgstr "أعد تشغيل خادم LSP"
 
-#: lspclientpluginview.cpp:633
+#: lspclientpluginview.cpp:627
 #, kde-format
 msgid "Restart All LSP Servers"
 msgstr "أعد تشغيل جميع خوادم LSP"
 
-#: lspclientpluginview.cpp:637
+#: lspclientpluginview.cpp:631
 #, kde-format
 msgid "Suspend All"
 msgstr "علّق الكل"
 
-#: lspclientpluginview.cpp:641
+#: lspclientpluginview.cpp:635
 #, kde-format
 msgid "Go To"
 msgstr "انتقل إلى"
 
-#: lspclientpluginview.cpp:661
+#: lspclientpluginview.cpp:655
 #, kde-format
 msgid "More options"
 msgstr "خيارات أخرى"
 
-#: lspclientpluginview.cpp:888 lspclientsymbolview.cpp:393
+#: lspclientpluginview.cpp:882 lspclientsymbolview.cpp:396
 #, kde-format
 msgid "Expand All"
 msgstr "وسّع الكل"
 
-#: lspclientpluginview.cpp:889 lspclientsymbolview.cpp:394
+#: lspclientpluginview.cpp:883 lspclientsymbolview.cpp:397
 #, kde-format
 msgid "Collapse All"
 msgstr "اطوِ الكل"
 
-#: lspclientpluginview.cpp:1097
+#: lspclientpluginview.cpp:1091
 #, kde-format
 msgid "RangeHighLight"
 msgstr "إبراز النطاق"
 
-#: lspclientpluginview.cpp:1382
+#: lspclientpluginview.cpp:1376
 #, kde-format
 msgid "Line: %1: "
 msgstr "السّطر: %1: "
 
-#: lspclientpluginview.cpp:1534 lspclientpluginview.cpp:1883
-#: lspclientpluginview.cpp:2003
+#: lspclientpluginview.cpp:1528 lspclientpluginview.cpp:1877
+#: lspclientpluginview.cpp:1997
 #, kde-format
 msgid "No results"
 msgstr "لا توجد نتائج"
 
-#: lspclientpluginview.cpp:1593
+#: lspclientpluginview.cpp:1587
 #, kde-format
 msgctxt "@title:tab"
 msgid "Definition: %1"
 msgstr "التّعريف: %1"
 
-#: lspclientpluginview.cpp:1599
+#: lspclientpluginview.cpp:1593
 #, kde-format
 msgctxt "@title:tab"
 msgid "Declaration: %1"
 msgstr "الإعلان: %1"
 
-#: lspclientpluginview.cpp:1605
+#: lspclientpluginview.cpp:1599
 #, kde-format
 msgctxt "@title:tab"
 msgid "Type Definition: %1"
 msgstr "نوع التعريف: %1"
 
-#: lspclientpluginview.cpp:1611
+#: lspclientpluginview.cpp:1605
 #, kde-format
 msgctxt "@title:tab"
 msgid "References: %1"
 msgstr "المراجع: %1"
 
-#: lspclientpluginview.cpp:1623
+#: lspclientpluginview.cpp:1617
 #, kde-format
 msgctxt "@title:tab"
 msgid "Implementation: %1"
 msgstr "إجراءات التنفيذ: %1"
 
-#: lspclientpluginview.cpp:1636
+#: lspclientpluginview.cpp:1630
 #, kde-format
 msgctxt "@title:tab"
 msgid "Highlight: %1"
 msgstr "إبراز: %1"
 
-#: lspclientpluginview.cpp:1660 lspclientpluginview.cpp:1671
-#: lspclientpluginview.cpp:1684
+#: lspclientpluginview.cpp:1654 lspclientpluginview.cpp:1665
+#: lspclientpluginview.cpp:1678
 #, kde-format
 msgid "No Actions"
 msgstr "لا يوجد إجراءات"
 
-#: lspclientpluginview.cpp:1675
+#: lspclientpluginview.cpp:1669
 #, kde-format
 msgid "Loading..."
 msgstr "يحمّل..."
 
-#: lspclientpluginview.cpp:1767
+#: lspclientpluginview.cpp:1761
 #, kde-format
 msgid "No edits"
 msgstr "لا يوجد تعديلات"
 
-#: lspclientpluginview.cpp:1842
+#: lspclientpluginview.cpp:1836
 #, kde-format
 msgctxt "@title:window"
 msgid "Rename"
 msgstr "غيّر الاسم"
 
-#: lspclientpluginview.cpp:1843
+#: lspclientpluginview.cpp:1837
 #, kde-format
 msgctxt "@label:textbox"
 msgid "New name (caution: not all references may be replaced)"
 msgstr "اسم جديد (تحذير: لا يمكن استبدال جميع المراجع)"
 
-#: lspclientpluginview.cpp:1889
+#: lspclientpluginview.cpp:1883
 #, kde-format
 msgid "Not enough results"
 msgstr "لا توجد نتائج كافية"
 
-#: lspclientpluginview.cpp:1958
+#: lspclientpluginview.cpp:1952
 #, kde-format
 msgid "Corresponding Header/Source not found"
 msgstr "لم يعثر على الرأس/المصدر المقابل"
 
-#: lspclientpluginview.cpp:2156 lspclientpluginview.cpp:2199
+#: lspclientpluginview.cpp:2150 lspclientpluginview.cpp:2193
 #, kde-format
 msgctxt "@info"
 msgid "LSP Server"
 msgstr "خادم LSP"
 
-#: lspclientpluginview.cpp:2222
+#: lspclientpluginview.cpp:2216
 #, kde-format
 msgctxt "@info"
 msgid "LSP Client"
 msgstr "عميل LSP"
 
-#: lspclientpluginview.cpp:2487
+#: lspclientpluginview.cpp:2481
 #, kde-format
 msgid "Question from LSP server"
 msgstr "سؤال من خادم LSP"
 
-#: lspclientservermanager.cpp:653
+#: lspclientservermanager.cpp:656
 #, kde-format
 msgid "Restarting"
 msgstr "يعيد التشغيل"
 
-#: lspclientservermanager.cpp:653
+#: lspclientservermanager.cpp:656
 #, kde-format
 msgid "NOT Restarting"
 msgstr "لا إعادة التشغيل"
 
-#: lspclientservermanager.cpp:654
+#: lspclientservermanager.cpp:657
 #, kde-format
 msgid "Server terminated unexpectedly ... %1 [%2] [homepage: %3] "
 msgstr "أنهي الخادم بشكل غير متوقع ... %1 [%2] [الصفحة الرئيسة: %3] "
 
-#: lspclientservermanager.cpp:730
+#: lspclientservermanager.cpp:733
 #, kde-format
 msgid ""
 "Found old LSP config format for language '%1', please migrate to the new "
@@ -397,7 +397,7 @@ msgstr ""
 "عثر على تنسيق قديم لإعدادات LSP للغة '%1'؛ يرجى الانتقال إلى التنسيق الجديد "
 "الذي يتضمن كائناً فرعياً باسم 'servers'."
 
-#: lspclientservermanager.cpp:875
+#: lspclientservermanager.cpp:878
 #, kde-format
 msgid ""
 "Found old LSP command format for '%1', please migrate to a JSON array of "
@@ -405,42 +405,42 @@ msgid ""
 msgstr ""
 "عُثر على تنسيق قديم لأمر LSP لـ «%1»، يرجى الترحيل إلى مصفوفة JSON من السلاسل."
 
-#: lspclientservermanager.cpp:976
+#: lspclientservermanager.cpp:979
 #, kde-format
 msgid "Failed to find server binary '%1' for language '%2'"
 msgstr "فشل العثور على ملف التنفيذي الخادم ’%1‘ للغة '%2'"
 
-#: lspclientservermanager.cpp:979 lspclientservermanager.cpp:1050
+#: lspclientservermanager.cpp:982 lspclientservermanager.cpp:1053
 #, kde-format
 msgid "Please check your PATH for the binary"
 msgstr "يرجى التحقق من المسار إلى الملف التنفيذي"
 
-#: lspclientservermanager.cpp:980 lspclientservermanager.cpp:1051
+#: lspclientservermanager.cpp:983 lspclientservermanager.cpp:1054
 #, kde-format
 msgid "See also %1 for installation or details"
 msgstr "انظر أيضًا %1 للتثبيت أو التفاصيل"
 
-#: lspclientservermanager.cpp:1047
+#: lspclientservermanager.cpp:1050
 #, kde-format
 msgid "Failed to start server '%1' for language '%2'"
 msgstr "فشل بدء تشغيل الخادم ’%1‘ للغة '%2'"
 
-#: lspclientservermanager.cpp:1055
+#: lspclientservermanager.cpp:1058
 #, kde-format
 msgid "Started server %2: %1"
 msgstr "بدأ الخادم %2: %1"
 
-#: lspclientservermanager.cpp:1150
+#: lspclientservermanager.cpp:1153
 #, kde-format
 msgid "Failed to parse server configuration '%1': no JSON object"
 msgstr "فشل في تحليل ضبط الخادم \"%1\": لا كائن JSON"
 
-#: lspclientservermanager.cpp:1153
+#: lspclientservermanager.cpp:1156
 #, kde-format
 msgid "Failed to parse server configuration '%1': %2"
 msgstr "فشل في تحليل ضبط الخادم '%1': %2"
 
-#: lspclientservermanager.cpp:1157
+#: lspclientservermanager.cpp:1160
 #, kde-format
 msgid "Failed to read server configuration: %1"
 msgstr "فشل في قراءة ضبط الخادم: %1"
@@ -457,42 +457,42 @@ msgctxt "@action"
 msgid "Go to previous symbol highlight"
 msgstr "اذهب إلى إبراز الرمز السابق"
 
-#: lspclientsymbolview.cpp:338
+#: lspclientsymbolview.cpp:341
 #, kde-format
 msgid "Symbol Outline"
 msgstr "مخطط رمز"
 
-#: lspclientsymbolview.cpp:384
+#: lspclientsymbolview.cpp:387
 #, kde-format
 msgid "Tree Mode"
 msgstr "وضع الشّجرة"
 
-#: lspclientsymbolview.cpp:386
+#: lspclientsymbolview.cpp:389
 #, kde-format
 msgid "Automatically Expand Tree"
 msgstr "وسّع الشجرة آليًّا"
 
-#: lspclientsymbolview.cpp:388
+#: lspclientsymbolview.cpp:391
 #, kde-format
 msgid "Sort Alphabetically"
 msgstr "افرز أبجديًا"
 
-#: lspclientsymbolview.cpp:390
+#: lspclientsymbolview.cpp:393
 #, kde-format
 msgid "Show Details"
 msgstr "أظهر التّفاصيل"
 
-#: lspclientsymbolview.cpp:552
+#: lspclientsymbolview.cpp:555
 #, kde-format
 msgid "Symbols"
 msgstr "الرموز"
 
-#: lspclientsymbolview.cpp:612
+#: lspclientsymbolview.cpp:615
 #, kde-format
 msgid "LSP server does not support symbol outline."
 msgstr "لا يدعم خادم LSP مخطط الرمز."
 
-#: lspclientsymbolview.cpp:690
+#: lspclientsymbolview.cpp:693
 #, kde-format
 msgid "No LSP server for this document."
 msgstr "لا يوجد خادم LSP لهذا المستند."

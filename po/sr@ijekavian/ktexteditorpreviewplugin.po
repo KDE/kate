@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditorpreviewplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-03 00:48+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2017-09-29 18:09+0200\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -23,70 +23,70 @@ msgstr ""
 msgid "Preview"
 msgstr "Преглед"
 
-#: previewwidget.cpp:44
+#: previewwidget.cpp:43
 #, kde-format
 msgid "Lock Current Document"
 msgstr "Закључај тренутни документ"
 
-#: previewwidget.cpp:45
+#: previewwidget.cpp:44
 #, kde-format
 msgid "Lock preview to current document"
 msgstr "Закључај преглед на тренутни документ"
 
-#: previewwidget.cpp:46
+#: previewwidget.cpp:45
 #, kde-format
 msgid "Unlock Current View"
 msgstr "Откључај тренутни приказ"
 
-#: previewwidget.cpp:46
+#: previewwidget.cpp:45
 #, kde-format
 msgid "Unlock current view"
 msgstr "Откључај тренутни приказ"
 
-#: previewwidget.cpp:53
+#: previewwidget.cpp:52
 #, kde-format
 msgid "Automatically Update Preview"
 msgstr "Аутоматски ажурирај преглед"
 
-#: previewwidget.cpp:54
+#: previewwidget.cpp:53
 #, kde-format
 msgid "Enable automatic updates of the preview to the current document content"
 msgstr "Укључује аутоматско ажурирање прегледа на садржај тренутног документа."
 
-#: previewwidget.cpp:55
+#: previewwidget.cpp:54
 #, kde-format
 msgid "Manually Update Preview"
 msgstr "Ручно ажурирај преглед"
 
-#: previewwidget.cpp:57
+#: previewwidget.cpp:56
 #, kde-format
 msgid ""
 "Disable automatic updates of the preview to the current document content"
 msgstr ""
 "Искључује аутоматско ажурирање прегледа на садржај тренутног документа."
 
-#: previewwidget.cpp:62
+#: previewwidget.cpp:61
 #, kde-format
 msgid "Update Preview"
 msgstr "Ажурирај преглед"
 
-#: previewwidget.cpp:63
+#: previewwidget.cpp:62
 #, kde-format
 msgid "Update the preview to the current document content"
 msgstr "Ажурира преглед на садржај тренутног документа."
 
 # >> @title:menu
-#: previewwidget.cpp:71
+#: previewwidget.cpp:70
 #, kde-format
 msgid "View"
 msgstr "Приказ"
 
-#: previewwidget.cpp:96
+#: previewwidget.cpp:95
 #, kde-format
 msgid "No preview available."
 msgstr "Преглед није доступан."
 
-#: previewwidget.cpp:241
+#: previewwidget.cpp:240
 #, kde-format
 msgid "About %1"
 msgstr "О %1|/|О $[дат %1]"

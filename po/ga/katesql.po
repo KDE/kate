@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katesql\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 01:00+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2025-11-30 14:47+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@gmail.com>\n"
 "Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>\n"
@@ -116,7 +116,7 @@ msgstr ""
 msgid "Database files"
 msgstr "Comhaid bhunachair sonraí"
 
-#: connectionwizard.cpp:178 exportwizard.cpp:54
+#: connectionwizard.cpp:178 exportwizard.cpp:52
 #, kde-format
 msgid "All files"
 msgstr "Gach comhad"
@@ -151,12 +151,12 @@ msgctxt "@label:textbox"
 msgid "Connection name:"
 msgstr "Ainm an cheangail:"
 
-#: dataoutputwidget.cpp:93 katesqlview.cpp:47
+#: dataoutputwidget.cpp:87 katesqlview.cpp:45
 #, kde-format
 msgid "SQL"
 msgstr "SQL"
 
-#: dataoutputwidget.cpp:117
+#: dataoutputwidget.cpp:111
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu Context menu"
 #| msgid "Refresh"
@@ -164,91 +164,91 @@ msgctxt "@action:intoolbar"
 msgid "Refresh"
 msgstr "Athnuaigh"
 
-#: dataoutputwidget.cpp:128
+#: dataoutputwidget.cpp:122
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Resize columns to contents"
 msgstr "Oiriúnaigh na colúin don inneachar"
 
-#: dataoutputwidget.cpp:134
+#: dataoutputwidget.cpp:128
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Resize rows to contents"
 msgstr "Oiriúnaigh na rónna don inneachar"
 
-#: dataoutputwidget.cpp:140
+#: dataoutputwidget.cpp:134
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Export..."
 msgstr "Easpórtáil..."
 
-#: dataoutputwidget.cpp:147
+#: dataoutputwidget.cpp:141
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Copy"
 msgstr "Cóipeáil"
 
-#: dataoutputwidget.cpp:157 textoutputwidget.cpp:47
+#: dataoutputwidget.cpp:151 textoutputwidget.cpp:47
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Clear"
 msgstr "Glan"
 
-#: dataoutputwidget.cpp:165
+#: dataoutputwidget.cpp:159
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Use system locale"
 msgstr "Úsáid logchaighdeán an chórais"
 
-#: dataoutputwidget.cpp:181
+#: dataoutputwidget.cpp:175
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Paste"
 msgstr ""
 
-#: dataoutputwidget.cpp:191
+#: dataoutputwidget.cpp:185
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Set Null"
 msgstr ""
 
-#: dataoutputwidget.cpp:201
+#: dataoutputwidget.cpp:195
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Insert Row"
 msgstr ""
 
-#: dataoutputwidget.cpp:211
+#: dataoutputwidget.cpp:205
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Remove Selected Rows"
 msgstr ""
 
-#: dataoutputwidget.cpp:221
+#: dataoutputwidget.cpp:215
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Duplicate Selected Rows"
 msgstr ""
 
-#: dataoutputwidget.cpp:231
+#: dataoutputwidget.cpp:225
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Undo"
 msgstr ""
 
-#: dataoutputwidget.cpp:241
+#: dataoutputwidget.cpp:235
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Save"
 msgstr ""
 
-#: dataoutputwidget.cpp:251
+#: dataoutputwidget.cpp:245
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Make this column presentable for related tables"
 msgstr ""
 
-#: dataoutputwidget.cpp:254
+#: dataoutputwidget.cpp:248
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid ""
@@ -256,31 +256,31 @@ msgid ""
 "correct copy-pasting (when the column is shown instead of the foreign key)"
 msgstr ""
 
-#: dataoutputwidget.cpp:265
+#: dataoutputwidget.cpp:259
 #, kde-format
 msgctxt "@label"
 msgid "Where:"
 msgstr ""
 
-#: dataoutputwidget.cpp:273
+#: dataoutputwidget.cpp:267
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "id > 0"
 msgstr ""
 
-#: dataoutputwidget.cpp:274
+#: dataoutputwidget.cpp:268
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enter SQL WHERE clause to filter data"
 msgstr ""
 
-#: dataoutputwidget.cpp:730
+#: dataoutputwidget.cpp:724
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to open file <filename>%1</filename>"
 msgstr "Ní féidir comhad <filename>%1</filename> a oscailt"
 
-#: dataoutputwidget.cpp:750
+#: dataoutputwidget.cpp:744
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid "Unable to connect to database.<nl/><message>%1</message>"
@@ -288,54 +288,54 @@ msgctxt "@info"
 msgid "Failed to save changes: <message>%1</message>"
 msgstr "Ní féidir ceangal leis an mbunachar sonraí.<nl/><message>%1</message>"
 
-#: exportwizard.cpp:27
+#: exportwizard.cpp:25
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Wizard"
 msgstr "Treoraí Easpórtála"
 
-#: exportwizard.cpp:40
+#: exportwizard.cpp:38
 #, kde-format
 msgctxt "@title Wizard page title"
 msgid "Output Target"
 msgstr "Sprioc Aschurtha"
 
-#: exportwizard.cpp:41
+#: exportwizard.cpp:39
 #, kde-format
 msgctxt "@title Wizard page subtitle"
 msgid "Select the output target."
 msgstr "Roghnaigh an sprioc aschurtha."
 
-#: exportwizard.cpp:45
+#: exportwizard.cpp:43
 #, kde-format
 msgctxt "@option:radio Output target"
 msgid "Current document"
 msgstr "Cáipéis reatha"
 
-#: exportwizard.cpp:46
+#: exportwizard.cpp:44
 #, kde-format
 msgctxt "@option:radio Output target"
 msgid "Clipboard"
 msgstr "Gearrthaisce"
 
-#: exportwizard.cpp:47
+#: exportwizard.cpp:45
 #, kde-format
 msgctxt "@option:radio Output target"
 msgid "File"
 msgstr "Comhad"
 
-#: exportwizard.cpp:54
+#: exportwizard.cpp:52
 #, kde-format
 msgid "Comma Separated Values"
 msgstr "Luachanna Scartha le Camóga"
 
-#: exportwizard.cpp:96
+#: exportwizard.cpp:94
 #, kde-format
 msgctxt "@title Wizard page title"
 msgid "Fields Format"
 msgstr "Formáid Réimsí"
 
-#: exportwizard.cpp:97
+#: exportwizard.cpp:95
 #, kde-format
 msgctxt "@title Wizard page subtitle"
 msgid ""
@@ -345,55 +345,55 @@ msgstr ""
 "Roghnaigh formáid na réimsí.\n"
 "Ansin cliceáil \"Críochnaigh\" chun na sonraí a easpórtáil."
 
-#: exportwizard.cpp:101
+#: exportwizard.cpp:99
 #, kde-format
 msgctxt "@title:group"
 msgid "Headers"
 msgstr "Ceanntásca"
 
-#: exportwizard.cpp:104
+#: exportwizard.cpp:102
 #, kde-format
 msgctxt "@option:check"
 msgid "Export column names"
 msgstr "Easpórtáil ainmneacha na gcolún"
 
-#: exportwizard.cpp:105
+#: exportwizard.cpp:103
 #, kde-format
 msgctxt "@option:check"
 msgid "Export line numbers"
 msgstr "Easpórtáil uimhreacha na línte"
 
-#: exportwizard.cpp:112
+#: exportwizard.cpp:110
 #, kde-format
 msgctxt "@title:group"
 msgid "Quotes"
 msgstr "Comharthaí Athfhriotail"
 
-#: exportwizard.cpp:115
+#: exportwizard.cpp:113
 #, kde-format
 msgctxt "@option:check"
 msgid "Quote strings"
 msgstr "Cuir teaghráin idir comharthaí athfhriotail"
 
-#: exportwizard.cpp:116
+#: exportwizard.cpp:114
 #, kde-format
 msgctxt "@option:check"
 msgid "Quote numbers"
 msgstr "Cuir uimhreacha idir comharthaí athfhriotail"
 
-#: exportwizard.cpp:124 exportwizard.cpp:127
+#: exportwizard.cpp:122 exportwizard.cpp:125
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Character:"
 msgstr "Carachtar:"
 
-#: exportwizard.cpp:133
+#: exportwizard.cpp:131
 #, kde-format
 msgctxt "@title:group"
 msgid "Delimiters"
 msgstr "Teorantóirí"
 
-#: exportwizard.cpp:139
+#: exportwizard.cpp:137
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Field delimiter:"
@@ -461,73 +461,73 @@ msgctxt "@title:window"
 msgid "SQL ConfigPage Settings"
 msgstr "Socruithe Leathanach Cumraíochta SQL"
 
-#: katesqlview.cpp:54
+#: katesqlview.cpp:52
 #, kde-format
 msgctxt "@title:window"
 msgid "SQL"
 msgstr "SQL"
 
-#: katesqlview.cpp:60
+#: katesqlview.cpp:58
 #, kde-format
 msgctxt "@title:window"
 msgid "SQL Schema"
 msgstr "Scéim SQL"
 
-#: katesqlview.cpp:145
+#: katesqlview.cpp:143
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Connection..."
 msgstr "Cuir Nasc leis..."
 
-#: katesqlview.cpp:150
+#: katesqlview.cpp:148
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove Connection"
 msgstr "Bain an Ceangal"
 
-#: katesqlview.cpp:155
+#: katesqlview.cpp:153
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Edit Connection..."
 msgstr "Cuir an Nasc in Eagar..."
 
-#: katesqlview.cpp:160
+#: katesqlview.cpp:158
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reconnect"
 msgstr "Athcheangail"
 
-#: katesqlview.cpp:166
+#: katesqlview.cpp:164
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Connection"
 msgstr "Ceangal"
 
-#: katesqlview.cpp:170
+#: katesqlview.cpp:168
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Run Query"
 msgstr "Rith an Fiosrúchán"
 
-#: outputstylewidget.cpp:38
+#: outputstylewidget.cpp:35
 #, kde-format
 msgctxt "@title:column"
 msgid "Context"
 msgstr "Comhthéacs"
 
-#: outputstylewidget.cpp:38
+#: outputstylewidget.cpp:35
 #, kde-format
 msgctxt "@title:column"
 msgid "Text Color"
 msgstr "Dath Téacs"
 
-#: outputstylewidget.cpp:39
+#: outputstylewidget.cpp:36
 #, kde-format
 msgctxt "@title:column"
 msgid "Background Color"
 msgstr "Dath an Chúlra"
 
-#: outputstylewidget.cpp:39
+#: outputstylewidget.cpp:36
 #, fuzzy, kde-format
 #| msgctxt "@title:column"
 #| msgid "Text Color"
@@ -535,7 +535,7 @@ msgctxt "@title:column"
 msgid "Changed Text Color"
 msgstr "Dath Téacs"
 
-#: outputstylewidget.cpp:40
+#: outputstylewidget.cpp:37
 #, fuzzy, kde-format
 #| msgctxt "@title:column"
 #| msgid "Background Color"
@@ -543,37 +543,37 @@ msgctxt "@title:column"
 msgid "Changed Background Color"
 msgstr "Dath an Chúlra"
 
-#: outputstylewidget.cpp:49
+#: outputstylewidget.cpp:46
 #, kde-format
 msgctxt "@item:intable"
 msgid "Text"
 msgstr "Téacs"
 
-#: outputstylewidget.cpp:50
+#: outputstylewidget.cpp:47
 #, kde-format
 msgctxt "@item:intable"
 msgid "Number"
 msgstr "Uimhir"
 
-#: outputstylewidget.cpp:51
+#: outputstylewidget.cpp:48
 #, kde-format
 msgctxt "@item:intable"
 msgid "Bool"
 msgstr "Bool"
 
-#: outputstylewidget.cpp:52
+#: outputstylewidget.cpp:49
 #, kde-format
 msgctxt "@item:intable"
 msgid "Date & Time"
 msgstr "Dáta agus Am"
 
-#: outputstylewidget.cpp:53
+#: outputstylewidget.cpp:50
 #, kde-format
 msgctxt "@item:intable"
 msgid "NULL"
 msgstr "NULL"
 
-#: outputstylewidget.cpp:54
+#: outputstylewidget.cpp:51
 #, kde-format
 msgctxt "@item:intable"
 msgid "BLOB"
@@ -591,79 +591,79 @@ msgctxt "@title:window"
 msgid "SQL Data Output"
 msgstr "Aschur Sonraí SQL"
 
-#: schemabrowserwidget.cpp:26
+#: schemabrowserwidget.cpp:25
 #, kde-format
 msgid "Filter tables and views..."
 msgstr ""
 
-#: schemawidget.cpp:45
+#: schemawidget.cpp:42
 #, kde-format
 msgctxt "@title:column"
 msgid "Database schema"
 msgstr "Scéimre bunachar sonraí"
 
-#: schemawidget.cpp:144
+#: schemawidget.cpp:141
 #, kde-format
 msgctxt "@title Folder name"
 msgid "Tables"
 msgstr "Táblaí"
 
-#: schemawidget.cpp:149
+#: schemawidget.cpp:146
 #, kde-format
 msgctxt "@title Folder name"
 msgid "Views"
 msgstr "Amhairc"
 
-#: schemawidget.cpp:163
+#: schemawidget.cpp:160
 #, kde-format
 msgctxt "@title Folder name"
 msgid "System Tables"
 msgstr "Táblaí an Chórais"
 
-#: schemawidget.cpp:363
+#: schemawidget.cpp:360
 #, kde-format
 msgctxt "@action:inmenu Context menu"
 msgid "Select Data"
 msgstr "Roghnaigh Sonraí"
 
-#: schemawidget.cpp:367
+#: schemawidget.cpp:364
 #, kde-format
 msgctxt "@action:inmenu Submenu title"
 msgid "Generate"
 msgstr "Gin"
 
-#: schemawidget.cpp:368
+#: schemawidget.cpp:365
 #, kde-format
 msgid "SELECT"
 msgstr "ROGHNAIGH"
 
-#: schemawidget.cpp:369
+#: schemawidget.cpp:366
 #, kde-format
 msgid "UPDATE"
 msgstr "NUASHONRÚ"
 
-#: schemawidget.cpp:370
+#: schemawidget.cpp:367
 #, kde-format
 msgid "INSERT"
 msgstr "IONSÁIGH"
 
-#: schemawidget.cpp:371
+#: schemawidget.cpp:368
 #, kde-format
 msgid "DELETE"
 msgstr "SCRÍOS"
 
-#: schemawidget.cpp:375
+#: schemawidget.cpp:372
 #, kde-format
 msgctxt "@action:inmenu Context menu"
 msgid "Refresh"
 msgstr "Athnuaigh"
 
-#: sqlmanager.cpp:335
+#: sqlmanager.cpp:336
 #, kde-format
 msgid "Prepare Statement Failure"
 msgstr "Teip ar Ráiteas a Ullmhú"
 
-#: sqlmanager.cpp:336
+#: sqlmanager.cpp:337
 #, kde-format
 msgid ""
 "<p>Preparing the query failed with the following error: %1</p><p>Do you want "
@@ -672,13 +672,13 @@ msgstr ""
 "<p>Theip ar ullmhú an fhiosrúcháin agus an earráid seo a leanas ann: %1</"
 "p><p>Ar mhaith leat leanúint ar aghaidh gan an fiosrúchán a ullmhú?</p>"
 
-#: sqlmanager.cpp:366
+#: sqlmanager.cpp:367
 #, kde-format
 msgctxt "@info"
 msgid "Query completed successfully"
 msgstr "Cuireadh an fiosrúchán i gcrích go rathúil"
 
-#: sqlmanager.cpp:369 sqlmanager.cpp:407 sqlmanager.cpp:468
+#: sqlmanager.cpp:370 sqlmanager.cpp:408 sqlmanager.cpp:469
 #, kde-format
 msgctxt "@info"
 msgid "%1 record selected"
@@ -689,7 +689,7 @@ msgstr[2] "%1 taifead roghnaithe"
 msgstr[3] "%1 taifead roghnaithe"
 msgstr[4] "%1 taifead roghnaithe"
 
-#: sqlmanager.cpp:373
+#: sqlmanager.cpp:374
 #, kde-format
 msgctxt "@info"
 msgid "%1 row affected"

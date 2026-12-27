@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-20 00:56+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2026-10-31 19:49+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -18,58 +18,58 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Lokalize 26.08.1\n"
 
-#: deploymentconfig.cpp:108
+#: deploymentconfig.cpp:109
 #, kde-format
 msgid "deployment must be an object"
 msgstr "يجب أن يكون النشر كائنًا"
 
-#: deploymentconfig.cpp:123
+#: deploymentconfig.cpp:124
 #, kde-format
 msgid "deployment host must not be empty"
 msgstr "لا يجوز أن يكون مضيف النشر فارغًا"
 
-#: deploymentconfig.cpp:126 deploymentconfig.cpp:130 deploymentconfig.cpp:193
+#: deploymentconfig.cpp:127 deploymentconfig.cpp:131 deploymentconfig.cpp:194
 #, kde-format
 msgid "deployment host is invalid"
 msgstr "مضيف النشر غير صالح"
 
-#: deploymentconfig.cpp:139
+#: deploymentconfig.cpp:140
 #, kde-format
 msgid "deployment port must be between 1 and 65535"
 msgstr "يجب أن يكون منفذ النشر بين 1 و65535"
 
-#: deploymentconfig.cpp:145
+#: deploymentconfig.cpp:146
 #, kde-format
 msgid "project base must not be empty"
 msgstr "لا يجوز أن يكون أساس المشروع فارغًا"
 
-#: deploymentconfig.cpp:150
+#: deploymentconfig.cpp:151
 #, kde-format
 msgid "project base must be an existing directory"
 msgstr "يجب أن يكون أساس المشروع مجلدًا موجودًا"
 
-#: deploymentconfig.cpp:157
+#: deploymentconfig.cpp:158
 #, kde-format
 msgid "deployment localRoot must not contain traversal"
 msgstr "لا يجوز أن يحتوي localRoot النشر على تجاوز المسار"
 
-#: deploymentconfig.cpp:165
+#: deploymentconfig.cpp:166
 #, kde-format
 msgid ""
 "deployment localRoot must be an existing directory inside the project base"
 msgstr "يجب أن يكون localRoot النشر مجلدًا موجودًا داخل أساس المشروع"
 
-#: deploymentconfig.cpp:170
+#: deploymentconfig.cpp:171
 #, kde-format
 msgid "deployment remoteRoot must be an absolute path without traversal"
 msgstr "يجب أن يكون remoteRoot النشر مسارًا مطلقًا دون تجاوز المسار"
 
-#: deploymentconfig.cpp:182
+#: deploymentconfig.cpp:183
 #, kde-format
 msgid "deployment exclude entries must be strings"
 msgstr "يجب أن تكون مدخلات الاستبعاد في النشر سلاسل نصية"
 
-#: deploymentconfig.cpp:187
+#: deploymentconfig.cpp:188
 #, kde-format
 msgid "deployment exclude must be a list of strings"
 msgstr "يجب أن يكون الاستبعاد في النشر قائمة من السلاسل النصية"

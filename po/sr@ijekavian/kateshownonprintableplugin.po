@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-03-08 00:49+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-11-16 09:41+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -17,12 +17,12 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
 
-#: kateshownonprintableplugin.cpp:353
+#: kateshownonprintableplugin.cpp:354
 #, kde-format
 msgid "Show Non-Printable Characters"
 msgstr "Прикажи неисписиве знакове"
 
-#: kateshownonprintableplugin.cpp:356
+#: kateshownonprintableplugin.cpp:357
 #, kde-format
 msgid "Toggle Show Non-Printable Characters"
 msgstr "Укључи/искључи приказ неисписивих знакова"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katetextfilter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-22 16:04+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-11-16 09:41+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
 
-#: plugin_katetextfilter.cpp:89
+#: plugin_katetextfilter.cpp:94
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -32,12 +32,12 @@ msgstr ""
 "<title>Резултат:</title><nl /><pre><code>$ %1\n"
 "<nl />%2</code></pre>"
 
-#: plugin_katetextfilter.cpp:142
+#: plugin_katetextfilter.cpp:147
 #, kde-format
 msgid "Failed to start process"
 msgstr "Не могу да покренем процес"
 
-#: plugin_katetextfilter.cpp:156
+#: plugin_katetextfilter.cpp:161
 #, kde-format
 msgid ""
 "You are not allowed to execute arbitrary external applications. If you want "
@@ -46,22 +46,22 @@ msgstr ""
 "Није вам дозвољено да извршавате произвољне спољашње програме. Ако ипак то "
 "желите, контактирајте систем-администратора."
 
-#: plugin_katetextfilter.cpp:158
+#: plugin_katetextfilter.cpp:163
 #, kde-format
 msgid "Access Restrictions"
 msgstr "Ограничења приступа"
 
-#: plugin_katetextfilter.cpp:176 plugin_katetextfilter.cpp:261
+#: plugin_katetextfilter.cpp:181 plugin_katetextfilter.cpp:266
 #, kde-format
 msgid "Text Filter"
 msgstr "Филтер текста"
 
-#: plugin_katetextfilter.cpp:239
+#: plugin_katetextfilter.cpp:244
 #, kde-format
 msgid "Usage: textfilter COMMAND"
 msgstr "Употреба: textfilter NAREDBA"
 
-#: plugin_katetextfilter.cpp:250
+#: plugin_katetextfilter.cpp:255
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>textfilter COMMAND</code></p><p>Replace the selection "
@@ -70,7 +70,7 @@ msgstr ""
 "<qt><p>Употреба: <tt>textfilter NAREDBA</tt></p><p>Замењује изабрани текст "
 "излазом задате наредбе шкољке.</p></qt>"
 
-#: plugin_katetextfilter.cpp:266
+#: plugin_katetextfilter.cpp:271
 #, kde-format
 msgid "&Filter Through Command..."
 msgstr "&Филтрирај кроз наредбу..."

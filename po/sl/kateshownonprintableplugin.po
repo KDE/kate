@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-03-08 00:49+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-03-09 09:39+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 
-#: kateshownonprintableplugin.cpp:353
+#: kateshownonprintableplugin.cpp:354
 #, kde-format
 msgid "Show Non-Printable Characters"
 msgstr "Prikaži nenatisljive znake"
 
-#: kateshownonprintableplugin.cpp:356
+#: kateshownonprintableplugin.cpp:357
 #, kde-format
 msgid "Toggle Show Non-Printable Characters"
 msgstr "Preklopi prikaz nenatisljivih znakov"

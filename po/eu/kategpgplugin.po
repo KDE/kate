@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-07 00:48+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2025-12-08 10:01+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -40,49 +40,49 @@ msgstr "Errorea zifratze simetrikoan: "
 msgid "Encryption Failed: "
 msgstr "Zifratzea huts egin du: "
 
-#: kategpgplugin.cpp:70
+#: kategpgplugin.cpp:75
 #, kde-format
 msgid "GPG Plugin"
 msgstr "GPG plugina"
 
-#: kategpgplugin.cpp:75
+#: kategpgplugin.cpp:80
 #, kde-format
 msgid "GPG Decrypt current document"
 msgstr "GPG deszifratu uneko dokumentua"
 
-#: kategpgplugin.cpp:76
+#: kategpgplugin.cpp:81
 #, kde-format
 msgid "GPG Encrypt current document"
 msgstr "GPG zifratu uneko dokumentua"
 
-#: kategpgplugin.cpp:80
+#: kategpgplugin.cpp:85
 #, kde-format
 msgid "<b>GPG Plugin Settings</b>"
 msgstr "<b>GPG Pluginaren ezarpenak</b>"
 
-#: kategpgplugin.cpp:83
+#: kategpgplugin.cpp:88
 #, kde-format
 msgid "Key ID"
 msgstr "Gako ID"
 
-#: kategpgplugin.cpp:84
+#: kategpgplugin.cpp:89
 #, kde-format
 msgid "A search string used to filter keys by available email addresses"
 msgstr ""
 "Gakoak helbide elektroniko erabilgarrien arabera iragazteko erabiltzen den "
 "bilaketa-katea"
 
-#: kategpgplugin.cpp:87
+#: kategpgplugin.cpp:92
 #, kde-format
 msgid "Selected GPG Key finerprint for encryption"
 msgstr "Zifratzeko hautatutako GPG gakoaren hatz-marka"
 
-#: kategpgplugin.cpp:88
+#: kategpgplugin.cpp:93
 #, kde-format
 msgid "<b>To: Email address used for encryption</b>"
 msgstr "<b>Nori: zifratzeko erabiltzen den e-posta helbidea</b>"
 
-#: kategpgplugin.cpp:97
+#: kategpgplugin.cpp:102
 #, kde-format
 msgid ""
 "Select an email address to which to encrypt.\n"
@@ -93,7 +93,7 @@ msgstr ""
 "Une honetan hautatuta duzun hatz-markarekin lotutako\n"
 "posta-helbideak bakarrik daude erabilgarri."
 
-#: kategpgplugin.cpp:101
+#: kategpgplugin.cpp:106
 #, kde-format
 msgid ""
 "This is your currently selected GPG key fingerprint that will be used for "
@@ -102,38 +102,38 @@ msgstr ""
 "Hau da unean hautatuta duzun GPG gakoaren hatz-marka, zifratzeko erabiliko "
 "dena."
 
-#: kategpgplugin.cpp:104
+#: kategpgplugin.cpp:109
 #, kde-format
 msgid "Enable symmetric encryption"
 msgstr "Gaitu zifratze simetrikoa"
 
-#: kategpgplugin.cpp:107
+#: kategpgplugin.cpp:112
 #, kde-format
 msgid "Show only keys for which a private key is available"
 msgstr "Gako pribatua duten gakoak bakarrik erakutsi"
 
-#: kategpgplugin.cpp:110
+#: kategpgplugin.cpp:115
 #, kde-format
 msgid "Hide Expired Keys"
 msgstr "Ezkutatu iraungitako gakoak"
 
-#: kategpgplugin.cpp:223
+#: kategpgplugin.cpp:228
 #, kde-format
 msgid "  Decrypted  "
 msgstr ""
 
-#: kategpgplugin.cpp:229
+#: kategpgplugin.cpp:234
 #, fuzzy, kde-format
 #| msgid "Encryption Failed: "
 msgid "  Encrypted  "
 msgstr "Zifratzea huts egin du: "
 
-#: kategpgplugin.cpp:320 kategpgplugin.cpp:451
+#: kategpgplugin.cpp:325 kategpgplugin.cpp:456
 #, kde-format
 msgid "Error Decrypting Text! No fingerprint selected..."
 msgstr "Errorea testua deszifratzean! Ez da hatz-markarik hautatu..."
 
-#: kategpgplugin.cpp:326 kategpgplugin.cpp:456
+#: kategpgplugin.cpp:331 kategpgplugin.cpp:461
 #, kde-format
 msgid ""
 "Error Decrypting Text!\n"
@@ -144,12 +144,12 @@ msgstr ""
 "Ez da aurkitu bat datorren hatz-markarik!\n"
 "Edo hau ez da GPG bidez zifratutako testu bat..."
 
-#: kategpgplugin.cpp:334 kategpgplugin.cpp:464
+#: kategpgplugin.cpp:339 kategpgplugin.cpp:469
 #, kde-format
 msgid "Error Decrypting Text!\n"
 msgstr "Errorea testua deszifratzean!\n"
 
-#: kategpgplugin.cpp:416 kategpgplugin.cpp:503
+#: kategpgplugin.cpp:421 kategpgplugin.cpp:508
 #, kde-format
 msgid ""
 "Error Encrypting Text!\n"
@@ -158,38 +158,38 @@ msgstr ""
 "Errorea testua zifratzean!\n"
 "Ez da hatz-markarik hautatu..."
 
-#: kategpgplugin.cpp:423 kategpgplugin.cpp:547
+#: kategpgplugin.cpp:428 kategpgplugin.cpp:552
 #, kde-format
 msgid "Error Encrypting Text! No Matching Fingerprint found...\n"
 msgstr ""
 "Errorea testua zifratzean! Ez da bat datorren hatza-markarik aurkitu...\n"
 
-#: kategpgplugin.cpp:427 kategpgplugin.cpp:551
+#: kategpgplugin.cpp:432 kategpgplugin.cpp:556
 #, kde-format
 msgid "Error Encrypting Text!"
 msgstr "Errorea testua zifratzean!"
 
-#: kategpgplugin.cpp:443 kategpgplugin.cpp:490
+#: kategpgplugin.cpp:448 kategpgplugin.cpp:495
 #, kde-format
 msgid "Error! No views available..."
 msgstr "Errorea! Ez dago ikuspegirik erabilgarri..."
 
-#: kategpgplugin.cpp:447
+#: kategpgplugin.cpp:452
 #, kde-format
 msgid "Error Decrypting Text! Document is empty..."
 msgstr "Errorea testua deszifratzean! Dokumentua hutsik dago..."
 
-#: kategpgplugin.cpp:495
+#: kategpgplugin.cpp:500
 #, kde-format
 msgid "Error Encrypting Text! No document available..."
 msgstr "Errorea testua zifratzean! Ez dago dokumenturik erabilgarri..."
 
-#: kategpgplugin.cpp:499
+#: kategpgplugin.cpp:504
 #, kde-format
 msgid "Error Encrypting Text! Document is empty..."
 msgstr "Errorea testua zifratzean! Dokumentua hutsik dago..."
 
-#: kategpgplugin.cpp:507
+#: kategpgplugin.cpp:512
 #, kde-format
 msgid ""
 "Attempted double encryption detected! Encrypting twice is disabled for now..."
@@ -197,38 +197,38 @@ msgstr ""
 "Zifratze bikoitz saiakera antzeman da! Bitan zifratzea ezgaituta dago "
 "oraingoz..."
 
-#: kategpgplugin.cpp:528
+#: kategpgplugin.cpp:533
 #, fuzzy, kde-format
 #| msgid "Encryption Failed: "
 msgid "Save Encrypted File As"
 msgstr "Zifratzea huts egin du: "
 
-#: kategpgplugin.cpp:530
+#: kategpgplugin.cpp:535
 #, kde-format
 msgid "GPG Files (*.gpg *.asc)"
 msgstr ""
 
-#: kategpgplugin.cpp:619
+#: kategpgplugin.cpp:624
 #, kde-format
 msgid "Key Fingerprint"
 msgstr "Gakoaren hatz-marka"
 
-#: kategpgplugin.cpp:619
+#: kategpgplugin.cpp:624
 #, kde-format
 msgid "Creation Date"
 msgstr "Sorrera-data"
 
-#: kategpgplugin.cpp:619
+#: kategpgplugin.cpp:624
 #, kde-format
 msgid "Expiry Date"
 msgstr "Iraungitze-data"
 
-#: kategpgplugin.cpp:619
+#: kategpgplugin.cpp:624
 #, kde-format
 msgid "Key Length"
 msgstr "Gakoaren luzera"
 
-#: kategpgplugin.cpp:619
+#: kategpgplugin.cpp:624
 #, kde-format
 msgid "User IDs"
 msgstr "Erabiltzaile IDak"

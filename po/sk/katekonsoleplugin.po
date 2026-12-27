@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katekonsoleplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-13 00:48+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2021-05-22 20:08+0200\n"
 "Last-Translator: Matej Mrenica <matejm98mthw@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -19,60 +19,60 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Lokalize 21.04.1\n"
 
-#: kateconsole.cpp:123 kateconsole.cpp:155 kateconsole.cpp:796
+#: kateconsole.cpp:124 kateconsole.cpp:156 kateconsole.cpp:797
 #, kde-format
 msgid "Terminal"
 msgstr "Terminál"
 
-#: kateconsole.cpp:164
+#: kateconsole.cpp:165
 #, kde-format
 msgctxt "@action"
 msgid "&Pipe to Terminal"
 msgstr "Zreťaziť &terminál"
 
-#: kateconsole.cpp:168
+#: kateconsole.cpp:169
 #, kde-format
 msgctxt "@action"
 msgid "S&ynchronize Terminal with Current Document"
 msgstr "Synchronizovať terminál s aktuálnym dokumentom"
 
-#: kateconsole.cpp:172
+#: kateconsole.cpp:173
 #, kde-format
 msgctxt "@action"
 msgid "Run Current Document"
 msgstr "Spustiť Aktuálny Dokument"
 
-#: kateconsole.cpp:177 kateconsole.cpp:580
+#: kateconsole.cpp:178 kateconsole.cpp:581
 #, kde-format
 msgctxt "@action"
 msgid "S&how Terminal Panel"
 msgstr "Zo&braziť panel terminálu"
 
-#: kateconsole.cpp:183
+#: kateconsole.cpp:184
 #, kde-format
 msgctxt "@action"
 msgid "&Focus Terminal Panel"
 msgstr "&Zamerať panel terminálu"
 
-#: kateconsole.cpp:189
+#: kateconsole.cpp:190
 #, kde-format
 msgctxt "@action"
 msgid "&Split Terminal Vertically"
 msgstr "&Skryť panel terminálu"
 
-#: kateconsole.cpp:194
+#: kateconsole.cpp:195
 #, kde-format
 msgctxt "@action"
 msgid "&Split Terminal Horizontally"
 msgstr "&Rozdeliť terminál vodorovne"
 
-#: kateconsole.cpp:199
+#: kateconsole.cpp:200
 #, kde-format
 msgctxt "@action"
 msgid "&New Terminal Tab"
 msgstr "Zo&braziť panel terminálu"
 
-#: kateconsole.cpp:363
+#: kateconsole.cpp:364
 #, kde-format
 msgid ""
 "Konsole not installed. Please install konsole to be able to use the terminal."
@@ -80,7 +80,7 @@ msgstr ""
 "Konsole nie je nainštalovaná. Nainštalujte si Konsole, aby ste mohli "
 "používať terminál."
 
-#: kateconsole.cpp:439
+#: kateconsole.cpp:440
 #, kde-format
 msgid ""
 "Do you really want to pipe the text to the console? This will execute any "
@@ -89,22 +89,22 @@ msgstr ""
 "Chcete naozaj zreťaziť text do konzoly? Týmto sa spustí akýkoľvek obsiahnutý "
 "príkaz s použitím vašich užívateľských práv."
 
-#: kateconsole.cpp:440
+#: kateconsole.cpp:441
 #, kde-format
 msgid "Pipe to Terminal?"
 msgstr "Zreťaziť terminál?"
 
-#: kateconsole.cpp:441
+#: kateconsole.cpp:442
 #, kde-format
 msgid "Pipe to Terminal"
 msgstr "Zreťazenie terminálu"
 
-#: kateconsole.cpp:509
+#: kateconsole.cpp:510
 #, kde-format
 msgid "Not a local file: '%1'"
 msgstr "Nie je lokálny súbor: '%1'"
 
-#: kateconsole.cpp:542
+#: kateconsole.cpp:543
 #, kde-format
 msgid ""
 "Do you really want to Run the document ?\n"
@@ -117,43 +117,43 @@ msgstr ""
 "s vašimi používateľskými právami, v termináli:\n"
 "'%1'"
 
-#: kateconsole.cpp:549
+#: kateconsole.cpp:550
 #, kde-format
 msgid "Run in Terminal?"
 msgstr "Spustiť v termináli?"
 
-#: kateconsole.cpp:550
+#: kateconsole.cpp:551
 #, kde-format
 msgid "Run"
 msgstr "Spustiť"
 
-#: kateconsole.cpp:582
+#: kateconsole.cpp:583
 #, kde-format
 msgctxt "@action"
 msgid "&Hide Terminal Panel"
 msgstr "&Skryť panel terminálu"
 
-#: kateconsole.cpp:590
+#: kateconsole.cpp:591
 #, kde-format
 msgid "Defocus Terminal Panel"
 msgstr "Zrušiť zameranie panelu terminálu"
 
-#: kateconsole.cpp:591 kateconsole.cpp:592
+#: kateconsole.cpp:592 kateconsole.cpp:593
 #, kde-format
 msgid "Focus Terminal Panel"
 msgstr "Zamerať panel terminálu"
 
-#: kateconsole.cpp:704
+#: kateconsole.cpp:705
 #, kde-format
 msgid "Terminal Synchronization Mode"
 msgstr "Režim synchronizácie terminálu"
 
-#: kateconsole.cpp:707
+#: kateconsole.cpp:708
 #, kde-format
 msgid "&Don't synchronize terminal tab with current document"
 msgstr "Synchronizovať terminál s aktuálnym dokumentom"
 
-#: kateconsole.cpp:710
+#: kateconsole.cpp:711
 #, kde-format
 msgid ""
 "&Automatically synchronize the current terminal tab with the current "
@@ -161,7 +161,7 @@ msgid ""
 msgstr ""
 "&Automaticky synchronizovať terminál s aktuálnym dokumentom, ak je to možné"
 
-#: kateconsole.cpp:713
+#: kateconsole.cpp:714
 #, kde-format
 msgid ""
 "&Automatically create a terminal tab for the directory of the current "
@@ -169,27 +169,27 @@ msgid ""
 msgstr ""
 "&Automaticky synchronizovať terminál s aktuálnym dokumentom, ak je to možné"
 
-#: kateconsole.cpp:720 kateconsole.cpp:741
+#: kateconsole.cpp:721 kateconsole.cpp:742
 #, kde-format
 msgid "Run in terminal"
 msgstr "Spustiť v termináli"
 
-#: kateconsole.cpp:722
+#: kateconsole.cpp:723
 #, kde-format
 msgid "&Remove extension"
 msgstr "O&dstrániť rozšírenie"
 
-#: kateconsole.cpp:727
+#: kateconsole.cpp:728
 #, kde-format
 msgid "Prefix:"
 msgstr "Predpona:"
 
-#: kateconsole.cpp:735
+#: kateconsole.cpp:736
 #, kde-format
 msgid "&Show warning next time"
 msgstr "Nabudúce zobraziť varovanie"
 
-#: kateconsole.cpp:737
+#: kateconsole.cpp:738
 #, kde-format
 msgid ""
 "The next time '%1' is executed, make sure a warning window will pop up, "
@@ -198,12 +198,12 @@ msgstr ""
 "Nabudúce keď  '%1' je vykonané, zabezpečiť že sa objaví okno s upozornením, "
 "zobrazujúce príkaz na odoslanie do terminálu, pre kontrolu."
 
-#: kateconsole.cpp:748
+#: kateconsole.cpp:749
 #, kde-format
 msgid "Set &EDITOR environment variable to 'kate -b'"
 msgstr "Nastaviť premennú prostredia &EDITOR na 'kate -b'"
 
-#: kateconsole.cpp:751
+#: kateconsole.cpp:752
 #, kde-format
 msgid ""
 "Important: The document has to be closed to make the console application "
@@ -212,12 +212,12 @@ msgstr ""
 "Dôležité: Dokument musí byť zatvorený aby mohla konzolová aplikácia "
 "pokračovať"
 
-#: kateconsole.cpp:754
+#: kateconsole.cpp:755
 #, kde-format
 msgid "Hide Konsole on pressing 'Esc'"
 msgstr "Skryť Konsole po stlačení klávesu „Esc“"
 
-#: kateconsole.cpp:757
+#: kateconsole.cpp:758
 #, kde-format
 msgid ""
 "This may cause issues with terminal apps that use Esc key, for e.g., vim. "
@@ -227,7 +227,7 @@ msgstr ""
 "kláves Esc, napríklad vim. Pridajte tieto aplikácie do nižšie uvedeného "
 "vstupu (zoznam oddelený čiarkami)"
 
-#: kateconsole.cpp:801
+#: kateconsole.cpp:802
 #, kde-format
 msgid "Terminal Settings"
 msgstr "Nastavenia terminálu"

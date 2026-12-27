@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-19 00:50+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-10-19 09:49+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "%100==4 ? 3 : 0);\n"
 "X-Generator: Poedit 3.9\n"
 
-#: colorpickerconfigpage.cpp:34
+#: colorpickerconfigpage.cpp:36
 #, kde-format
 msgid "Show preview for known color names"
 msgstr "Pokaži predogled znanih imen barv"
 
-#: colorpickerconfigpage.cpp:36
+#: colorpickerconfigpage.cpp:38
 #, kde-format
 msgid ""
 "Also show the color picker for known color names (e.g. skyblue).\n"
@@ -32,57 +32,57 @@ msgstr ""
 "Pokaži tudi izbirnik barv za znana imena barv (npr. Skyblue).\n"
 "Glejte https://www.w3.org/TR/css-color-4/#named-colors za seznam barv."
 
-#: colorpickerconfigpage.cpp:39
+#: colorpickerconfigpage.cpp:41
 #, kde-format
 msgid "Place preview after text color"
 msgstr "Postavi predogled za besedilo barve"
 
-#: colorpickerconfigpage.cpp:53
+#: colorpickerconfigpage.cpp:55
 #, kde-format
 msgid "Hex color matching"
 msgstr "Šestnajstiško ujemanje barv"
 
-#: colorpickerconfigpage.cpp:56
+#: colorpickerconfigpage.cpp:58
 #, kde-format
 msgid "12 digits (#RRRRGGGGBBBB)"
 msgstr "12 števk (#RRRRGGGGBBBB)"
 
-#: colorpickerconfigpage.cpp:57
+#: colorpickerconfigpage.cpp:59
 #, kde-format
 msgid "9 digits (#RRRGGGBBB)"
 msgstr "9 števk (#RRRGGGBBB)"
 
-#: colorpickerconfigpage.cpp:58
+#: colorpickerconfigpage.cpp:60
 #, kde-format
 msgid "8 digits (#AARRGGBB)"
 msgstr "8 števk (#AARRGGBB)"
 
-#: colorpickerconfigpage.cpp:59
+#: colorpickerconfigpage.cpp:61
 #, kde-format
 msgid "6 digits (#RRGGBB)"
 msgstr "6 števk (#RRGGBB)"
 
-#: colorpickerconfigpage.cpp:60
+#: colorpickerconfigpage.cpp:62
 #, kde-format
 msgid "3 digits (#RGB)"
 msgstr "3 števke (#RGB)"
 
-#: colorpickerconfigpage.cpp:84
+#: colorpickerconfigpage.cpp:86
 #, kde-format
 msgid "Color Picker"
 msgstr "Izbirnik barv"
 
-#: colorpickerconfigpage.cpp:89
+#: colorpickerconfigpage.cpp:91
 #, kde-format
 msgid "Color Picker Settings"
 msgstr "Nastavitve izbirnika barv"
 
-#: katecolorpickerplugin.cpp:256
+#: katecolorpickerplugin.cpp:257
 #, kde-format
 msgid "Select Color (Hex output)"
 msgstr "Izberi barvo (Šestnajstiški izhod)"
 
-#: katecolorpickerplugin.cpp:259
+#: katecolorpickerplugin.cpp:260
 #, kde-format
 msgid "View Color [Read only]"
 msgstr "Oglejte si barvo (Samo za branje)"

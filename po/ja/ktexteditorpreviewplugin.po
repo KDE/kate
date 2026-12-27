@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktexteditorpreviewplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-03 00:48+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2026-08-01 23:02+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -20,68 +20,68 @@ msgstr ""
 msgid "Preview"
 msgstr "プレビュー"
 
-#: previewwidget.cpp:44
+#: previewwidget.cpp:43
 #, kde-format
 msgid "Lock Current Document"
 msgstr "現在のドキュメントをロック"
 
-#: previewwidget.cpp:45
+#: previewwidget.cpp:44
 #, kde-format
 msgid "Lock preview to current document"
 msgstr "プレビューを現在のドキュメントにロックします"
 
-#: previewwidget.cpp:46
+#: previewwidget.cpp:45
 #, kde-format
 msgid "Unlock Current View"
 msgstr "現在のビューのロックを解除"
 
-#: previewwidget.cpp:46
+#: previewwidget.cpp:45
 #, kde-format
 msgid "Unlock current view"
 msgstr "現在のビューのロックを解除します"
 
-#: previewwidget.cpp:53
+#: previewwidget.cpp:52
 #, kde-format
 msgid "Automatically Update Preview"
 msgstr "プレビューを自動更新する"
 
-#: previewwidget.cpp:54
+#: previewwidget.cpp:53
 #, kde-format
 msgid "Enable automatic updates of the preview to the current document content"
 msgstr "現在のドキュメントの内容に合わせてプレビューの自動更新を有効にします"
 
-#: previewwidget.cpp:55
+#: previewwidget.cpp:54
 #, kde-format
 msgid "Manually Update Preview"
 msgstr "プレビューを手動更新する"
 
-#: previewwidget.cpp:57
+#: previewwidget.cpp:56
 #, kde-format
 msgid ""
 "Disable automatic updates of the preview to the current document content"
 msgstr "現在のドキュメントの内容に合わせたプレビューの自動更新を無効にします"
 
-#: previewwidget.cpp:62
+#: previewwidget.cpp:61
 #, kde-format
 msgid "Update Preview"
 msgstr "プレビューを更新"
 
-#: previewwidget.cpp:63
+#: previewwidget.cpp:62
 #, kde-format
 msgid "Update the preview to the current document content"
 msgstr "プレビューを現在のドキュメントの内容に更新します"
 
-#: previewwidget.cpp:71
+#: previewwidget.cpp:70
 #, kde-format
 msgid "View"
 msgstr "表示"
 
-#: previewwidget.cpp:96
+#: previewwidget.cpp:95
 #, kde-format
 msgid "No preview available."
 msgstr "利用可能なプレビューがありません。"
 
-#: previewwidget.cpp:241
+#: previewwidget.cpp:240
 #, kde-format
 msgid "About %1"
 msgstr "%1 について"

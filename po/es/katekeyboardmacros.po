@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katekeyboardmacros\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-20 00:56+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-07-06 10:57+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -19,92 +19,92 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 26.04.3\n"
 
-#: keyboardmacrosplugin.cpp:66 keyboardmacrosplugin.cpp:102
+#: keyboardmacrosplugin.cpp:70 keyboardmacrosplugin.cpp:106
 #, kde-format
 msgid "Could not open file ‘%1’."
 msgstr "No se ha podido abrir el archivo «%1»."
 
-#: keyboardmacrosplugin.cpp:72
+#: keyboardmacrosplugin.cpp:76
 #, kde-format
 msgctxt "%2 is an error message"
 msgid "Malformed JSON file ‘%1’: %2"
 msgstr "Archivo JSON «%1» mal formado: %2"
 
-#: keyboardmacrosplugin.cpp:80
+#: keyboardmacrosplugin.cpp:84
 #, kde-format
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Could not load ‘%1’: malformed macro; wiping it."
 msgstr "No se ha podido cargar «%1»: macro mal formada; se borra."
 
 #. i18n: ectx: ToolBar (keyboardmacros)
-#: keyboardmacrosplugin.cpp:120 keyboardmacrospluginview.cpp:30
+#: keyboardmacrosplugin.cpp:124 keyboardmacrospluginview.cpp:30
 #: keyboardmacrospluginview.cpp:289 keyboardmacrospluginview.cpp:323 ui.rc:12
 #, kde-format
 msgid "Keyboard Macros"
 msgstr "Macros de teclado"
 
-#: keyboardmacrosplugin.cpp:129
+#: keyboardmacrosplugin.cpp:133
 #, kde-format
 msgid "<b>Keyboard Macros:</b> %1"
 msgstr "<b>Macros de teclado:</b> %1"
 
-#: keyboardmacrosplugin.cpp:170
+#: keyboardmacrosplugin.cpp:174
 #, kde-format
 msgid "Can’t save macro during recording. Please end recording first"
 msgstr ""
 "No se puede guardar una macro mientras se graba. Termine de grabar primero."
 
-#: keyboardmacrosplugin.cpp:241
+#: keyboardmacrosplugin.cpp:245
 #, kde-format
 msgctxt "@info:progress Macro is being recorded right now"
 msgid "Recording…"
 msgstr "Grabando…"
 
-#: keyboardmacrosplugin.cpp:277
+#: keyboardmacrosplugin.cpp:281
 #, kde-format
 msgid "Recording ended"
 msgstr "Grabación terminada"
 
-#: keyboardmacrosplugin.cpp:277
+#: keyboardmacrosplugin.cpp:281
 #, kde-format
 msgid "Recording canceled"
 msgstr "Grabación cancelada"
 
-#: keyboardmacrosplugin.cpp:327
+#: keyboardmacrosplugin.cpp:331
 #, kde-format
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Saved ‘%1’"
 msgstr "Se ha guardado «%1»"
 
-#: keyboardmacrosplugin.cpp:347
+#: keyboardmacrosplugin.cpp:351
 #, kde-format
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Loaded ‘%1’"
 msgstr "Se ha cargado «%1»"
 
-#: keyboardmacrosplugin.cpp:365
+#: keyboardmacrosplugin.cpp:369
 #, kde-format
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Wiped ‘%1’"
 msgstr "Se ha borrado «%1»"
 
-#: keyboardmacrosplugincommands.cpp:27
+#: keyboardmacrosplugincommands.cpp:35
 #, kde-format
 msgid "Usage: %1 <name>."
 msgstr "Uso: %1 <nombre>."
 
-#: keyboardmacrosplugincommands.cpp:41 keyboardmacrosplugincommands.cpp:56
-#: keyboardmacrosplugincommands.cpp:62
+#: keyboardmacrosplugincommands.cpp:49 keyboardmacrosplugincommands.cpp:64
+#: keyboardmacrosplugincommands.cpp:70
 #, kde-format
 msgid "No keyboard macro named '%1' found."
 msgstr "No se ha encontrado ninguna macro de teclado con el nombre «%1»."
 
-#: keyboardmacrosplugincommands.cpp:50
+#: keyboardmacrosplugincommands.cpp:58
 #, kde-format
 msgid "Cannot save empty keyboard macro."
 msgstr "No se puede guardar una macro de teclado vacía."
 
-#: keyboardmacrosplugincommands.cpp:82
+#: keyboardmacrosplugincommands.cpp:90
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmsave &lt;name&gt;</code></p><p>Save current keyboard "
@@ -113,7 +113,7 @@ msgstr ""
 "<qt><p>Uso: <code>kmsave &lt;nombre&gt;</code></p><p>Guardar la macro de "
 "teclado actual como <code>&lt;nombre&gt;</code>.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:85
+#: keyboardmacrosplugincommands.cpp:93
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmload &lt;name&gt;</code></p><p>Load saved keyboard "
@@ -122,7 +122,7 @@ msgstr ""
 "<qt><p>Uso: <code>kmload &lt;nombre&gt;</code></p><p>Cargar la macro de "
 "teclado <code>&lt;nombre&gt;</code> como la macro actual.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:89
+#: keyboardmacrosplugincommands.cpp:97
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmplay &lt;name&gt;</code></p><p>Play saved keyboard "
@@ -131,7 +131,7 @@ msgstr ""
 "<qt><p>Uso: <code>kmplay &lt;nombre&gt;</code></p><p>Reproduce la macro de "
 "teclado guardada <code>&lt;nombre&gt;</code> sin cargarla.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:93
+#: keyboardmacrosplugincommands.cpp:101
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmwipe &lt;name&gt;</code></p><p>Wipe saved keyboard "

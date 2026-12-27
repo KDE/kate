@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-03 00:48+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -22,68 +22,68 @@ msgstr ""
 msgid "Preview"
 msgstr "预览"
 
-#: previewwidget.cpp:44
+#: previewwidget.cpp:43
 #, kde-format
 msgid "Lock Current Document"
 msgstr "锁定当前文档"
 
-#: previewwidget.cpp:45
+#: previewwidget.cpp:44
 #, kde-format
 msgid "Lock preview to current document"
 msgstr "将预览锁定到当前文档"
 
-#: previewwidget.cpp:46
+#: previewwidget.cpp:45
 #, kde-format
 msgid "Unlock Current View"
 msgstr "解锁当前视图"
 
-#: previewwidget.cpp:46
+#: previewwidget.cpp:45
 #, kde-format
 msgid "Unlock current view"
 msgstr "解锁当前视图"
 
-#: previewwidget.cpp:53
+#: previewwidget.cpp:52
 #, kde-format
 msgid "Automatically Update Preview"
 msgstr "自动更新预览"
 
-#: previewwidget.cpp:54
+#: previewwidget.cpp:53
 #, kde-format
 msgid "Enable automatic updates of the preview to the current document content"
 msgstr "启用对当前文档内容的预览的自动更新"
 
-#: previewwidget.cpp:55
+#: previewwidget.cpp:54
 #, kde-format
 msgid "Manually Update Preview"
 msgstr "手动更新预览"
 
-#: previewwidget.cpp:57
+#: previewwidget.cpp:56
 #, kde-format
 msgid ""
 "Disable automatic updates of the preview to the current document content"
 msgstr "禁用对当前文档内容的预览的自动更新"
 
-#: previewwidget.cpp:62
+#: previewwidget.cpp:61
 #, kde-format
 msgid "Update Preview"
 msgstr "更新预览"
 
-#: previewwidget.cpp:63
+#: previewwidget.cpp:62
 #, kde-format
 msgid "Update the preview to the current document content"
 msgstr "更新预览到当前文档内容"
 
-#: previewwidget.cpp:71
+#: previewwidget.cpp:70
 #, kde-format
 msgid "View"
 msgstr "视图"
 
-#: previewwidget.cpp:96
+#: previewwidget.cpp:95
 #, kde-format
 msgid "No preview available."
 msgstr "没有可用的预览。"
 
-#: previewwidget.cpp:241
+#: previewwidget.cpp:240
 #, kde-format
 msgid "About %1"
 msgstr "关于 %1"

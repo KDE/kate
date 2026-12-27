@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-19 00:50+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-10-20 09:27+0200\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -17,12 +17,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 26.08.2\n"
 
-#: colorpickerconfigpage.cpp:34
+#: colorpickerconfigpage.cpp:36
 #, kde-format
 msgid "Show preview for known color names"
 msgstr "Mostra l'anteprima per i nomi dei colori noti"
 
-#: colorpickerconfigpage.cpp:36
+#: colorpickerconfigpage.cpp:38
 #, kde-format
 msgid ""
 "Also show the color picker for known color names (e.g. skyblue).\n"
@@ -33,57 +33,57 @@ msgstr ""
 "Per l'elenco dei colori, vedi https://www.w3.org/TR/css-color-4/#named-"
 "colors."
 
-#: colorpickerconfigpage.cpp:39
+#: colorpickerconfigpage.cpp:41
 #, kde-format
 msgid "Place preview after text color"
 msgstr "Metti l'anteprima dopo il colore del testo"
 
-#: colorpickerconfigpage.cpp:53
+#: colorpickerconfigpage.cpp:55
 #, kde-format
 msgid "Hex color matching"
 msgstr "Corrispondenza coi colori esadecimali"
 
-#: colorpickerconfigpage.cpp:56
+#: colorpickerconfigpage.cpp:58
 #, kde-format
 msgid "12 digits (#RRRRGGGGBBBB)"
 msgstr "12 cifre (#RRRRGGGGBBBB)"
 
-#: colorpickerconfigpage.cpp:57
+#: colorpickerconfigpage.cpp:59
 #, kde-format
 msgid "9 digits (#RRRGGGBBB)"
 msgstr "9 cifre (#RRRGGGBBB)"
 
-#: colorpickerconfigpage.cpp:58
+#: colorpickerconfigpage.cpp:60
 #, kde-format
 msgid "8 digits (#AARRGGBB)"
 msgstr "8 cifre (#AARRGGBB)"
 
-#: colorpickerconfigpage.cpp:59
+#: colorpickerconfigpage.cpp:61
 #, kde-format
 msgid "6 digits (#RRGGBB)"
 msgstr "6 cifre (#RRGGBB)"
 
-#: colorpickerconfigpage.cpp:60
+#: colorpickerconfigpage.cpp:62
 #, kde-format
 msgid "3 digits (#RGB)"
 msgstr "3 cifre (#RGB)"
 
-#: colorpickerconfigpage.cpp:84
+#: colorpickerconfigpage.cpp:86
 #, kde-format
 msgid "Color Picker"
 msgstr "Selettore di colore"
 
-#: colorpickerconfigpage.cpp:89
+#: colorpickerconfigpage.cpp:91
 #, kde-format
 msgid "Color Picker Settings"
 msgstr "Impostazioni del Selettore di colore"
 
-#: katecolorpickerplugin.cpp:256
+#: katecolorpickerplugin.cpp:257
 #, kde-format
 msgid "Select Color (Hex output)"
 msgstr "Seleziona colore (output esadecimale)"
 
-#: katecolorpickerplugin.cpp:259
+#: katecolorpickerplugin.cpp:260
 #, kde-format
 msgid "View Color [Read only]"
 msgstr "Visualizza colore [Sola lettura]"

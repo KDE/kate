@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:14+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-09-21 22:50+0200\n"
 "Last-Translator: Shinjo Park <peremen@gmail.com>\n"
 "Language-Team: Korean\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 26.08.1\n"
 
-#: backend.cpp:48 dapbackend.cpp:175
+#: backend.cpp:47 dapbackend.cpp:175
 #, kde-format
 msgid ""
 "A debugging session is on course. Please, use re-run or stop the current "
@@ -89,91 +89,91 @@ msgstr "함수 중단점 추가"
 msgid "Function name:"
 msgstr "함수 이름:"
 
-#: configview.cpp:92
+#: configview.cpp:88
 #, kde-format
 msgid "Add new target"
 msgstr "새 대상 추가"
 
-#: configview.cpp:96
+#: configview.cpp:92
 #, kde-format
 msgid "Copy target"
 msgstr "대상 복사"
 
-#: configview.cpp:100
+#: configview.cpp:96
 #, kde-format
 msgid "Delete target"
 msgstr "대상 삭제"
 
-#: configview.cpp:104
+#: configview.cpp:100
 #, kde-format
 msgid "Reload launch.json targets"
 msgstr "launch.json 대상 다시 불러오기"
 
-#: configview.cpp:109
+#: configview.cpp:105
 #, kde-format
 msgid "Executable:"
 msgstr "실행 파일:"
 
-#: configview.cpp:129
+#: configview.cpp:125
 #, kde-format
 msgid "Working Directory:"
 msgstr "작업 디렉터리:"
 
-#: configview.cpp:137
+#: configview.cpp:133
 #, kde-format
 msgid "Process Id:"
 msgstr "프로세스 ID:"
 
-#: configview.cpp:142
+#: configview.cpp:138
 #, kde-format
 msgctxt "Program argument list"
 msgid "Arguments:"
 msgstr "인자:"
 
-#: configview.cpp:145
+#: configview.cpp:141
 #, kde-format
 msgctxt "Checkbox to for keeping focus on the command line"
 msgid "Keep focus"
 msgstr "포커스 유지"
 
-#: configview.cpp:146
+#: configview.cpp:142
 #, kde-format
 msgid "Keep the focus on the command line"
 msgstr "명령행에 포커스 유지"
 
-#: configview.cpp:148
+#: configview.cpp:144
 #, kde-format
 msgid "Redirect IO"
 msgstr "입출력 방향 전환"
 
-#: configview.cpp:149
+#: configview.cpp:145
 #, kde-format
 msgid "Redirect the debugged programs IO to a separate tab"
 msgstr "디버깅 중인 프로그램의 입출력을 별도의 탭으로 전환"
 
-#: configview.cpp:397
+#: configview.cpp:393
 #, kde-format
 msgctxt "Error message"
 msgid "No executable target set"
 msgstr "실행 가능 대상을 설정하지 않았음"
 
-#: configview.cpp:407
+#: configview.cpp:403
 #, kde-format
 msgctxt "Error message"
 msgid "Invalid process id"
 msgstr "잘못된 프로세스 ID"
 
-#: configview.cpp:529 configview.cpp:542
+#: configview.cpp:525 configview.cpp:538
 #, kde-format
 msgid "Target %1"
 msgstr "대상 %1"
 
-#: configview.cpp:765
+#: configview.cpp:761
 #, kde-format
 msgid "Select Executable"
 msgstr "실행 파일 선택"
 
-#: configview.cpp:778
+#: configview.cpp:774
 #, kde-format
 msgid "Select Working Directory"
 msgstr "작업 디렉터리 선택"
@@ -485,7 +485,7 @@ msgstr "스레드 ID 없음"
 msgid "Current frame [%3]: %1:%2 (%4)"
 msgstr "현재 프레임 [%3]: %1:%2(%4)"
 
-#: debugconfigpage.cpp:57 debugconfigpage.cpp:62
+#: debugconfigpage.cpp:42 debugconfigpage.cpp:47
 #, kde-format
 msgid "Debugger"
 msgstr "디버거"
@@ -502,218 +502,218 @@ msgctxt "at line no:column no"
 msgid " at %1:%2"
 msgstr " 위치: %1:%2"
 
-#: localsview.cpp:40
+#: localsview.cpp:39
 #, kde-format
 msgid "type"
 msgstr "형식"
 
-#: localsview.cpp:49
+#: localsview.cpp:48
 #, kde-format
 msgid "indexed items"
 msgstr "색인된 항목"
 
-#: localsview.cpp:52
+#: localsview.cpp:51
 #, kde-format
 msgid "named items"
 msgstr "이름이 있는 항목"
 
-#: localsview.cpp:68 localsview.cpp:69
+#: localsview.cpp:67 localsview.cpp:68
 #, kde-format
 msgid "Loading..."
 msgstr "불러오는 중..."
 
-#: localsview.cpp:118
+#: localsview.cpp:117
 #, kde-format
 msgid "Symbol"
 msgstr "기호"
 
-#: localsview.cpp:119
+#: localsview.cpp:118
 #, kde-format
 msgid "Type"
 msgstr "형식"
 
-#: localsview.cpp:120
+#: localsview.cpp:119
 #, kde-format
 msgid "Value"
 msgstr "값"
 
-#: localsview.cpp:326
+#: localsview.cpp:325
 #, kde-format
 msgid "Copy Symbol"
 msgstr "기호 복사"
 
-#: localsview.cpp:341
+#: localsview.cpp:340
 #, kde-format
 msgid "Copy Value"
 msgstr "값 복사"
 
-#: plugin_kategdb.cpp:121
+#: plugin_kategdb.cpp:120
 #, kde-format
 msgid "Kate Debug"
 msgstr "Kate 디버그"
 
-#: plugin_kategdb.cpp:125
+#: plugin_kategdb.cpp:124
 #, kde-format
 msgid "Debug View"
 msgstr "디버그 보기"
 
-#: plugin_kategdb.cpp:125 plugin_kategdb.cpp:356
+#: plugin_kategdb.cpp:124 plugin_kategdb.cpp:355
 #, kde-format
 msgid "Debug"
 msgstr "디버그"
 
-#: plugin_kategdb.cpp:128 plugin_kategdb.cpp:131
+#: plugin_kategdb.cpp:127 plugin_kategdb.cpp:130
 #, kde-format
 msgid "Locals and Stack"
 msgstr "지역 변수와 호출 스택"
 
-#: plugin_kategdb.cpp:137
+#: plugin_kategdb.cpp:136
 #, kde-format
 msgid "Breakpoints"
 msgstr "중단점"
 
-#: plugin_kategdb.cpp:224
+#: plugin_kategdb.cpp:223
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>Could not open file:</title><nl/>%1"
 msgstr "<title>파일을 열 수 없음:</title><nl/>%1"
 
-#: plugin_kategdb.cpp:238
+#: plugin_kategdb.cpp:237
 #, kde-format
 msgid "Targets"
 msgstr "대상"
 
-#: plugin_kategdb.cpp:243
+#: plugin_kategdb.cpp:242
 #, kde-format
 msgid "Start Debugging"
 msgstr "디버깅 시작"
 
-#: plugin_kategdb.cpp:253
+#: plugin_kategdb.cpp:252
 #, kde-format
 msgid "Kill / Stop Debugging"
 msgstr "디버깅 중단/종료"
 
-#: plugin_kategdb.cpp:260
+#: plugin_kategdb.cpp:259
 #, kde-format
 msgid "Continue"
 msgstr "계속"
 
-#: plugin_kategdb.cpp:266
+#: plugin_kategdb.cpp:265
 #, kde-format
 msgid "Toggle Breakpoint / Break"
 msgstr "중단점 설정/해제"
 
-#: plugin_kategdb.cpp:273
+#: plugin_kategdb.cpp:272
 #, kde-format
 msgid "Clear All Breakpoints"
 msgstr "모든 중단점 지우기"
 
-#: plugin_kategdb.cpp:278
+#: plugin_kategdb.cpp:277
 #, kde-format
 msgid "Step In"
 msgstr "한 단계 안으로"
 
-#: plugin_kategdb.cpp:285
+#: plugin_kategdb.cpp:284
 #, kde-format
 msgid "Step Over"
 msgstr "한 단계 건너뜀"
 
-#: plugin_kategdb.cpp:292
+#: plugin_kategdb.cpp:291
 #, kde-format
 msgid "Step Out"
 msgstr "한 단계 밖으로"
 
-#: plugin_kategdb.cpp:299 plugin_kategdb.cpp:363
+#: plugin_kategdb.cpp:298 plugin_kategdb.cpp:362
 #, kde-format
 msgid "Run To Cursor"
 msgstr "커서까지 실행"
 
-#: plugin_kategdb.cpp:306
+#: plugin_kategdb.cpp:305
 #, kde-format
 msgid "Restart Debugging"
 msgstr "디버깅 다시 시작"
 
-#: plugin_kategdb.cpp:313
+#: plugin_kategdb.cpp:312
 #, kde-format
 msgid "Clear Output"
 msgstr "출력 비우기"
 
-#: plugin_kategdb.cpp:321
+#: plugin_kategdb.cpp:320
 #, kde-format
 msgid "Hot Reload"
 msgstr "즉시 새로 고침"
 
-#: plugin_kategdb.cpp:328
+#: plugin_kategdb.cpp:327
 #, kde-format
 msgid "Hot Restart"
 msgstr "즉시 다시 시작"
 
-#: plugin_kategdb.cpp:337
+#: plugin_kategdb.cpp:336
 #, kde-format
 msgid "Enable Hot Reload on Save"
 msgstr "저장할 때 즉시 새로 고침 활성화"
 
-#: plugin_kategdb.cpp:346 plugin_kategdb.cpp:365
+#: plugin_kategdb.cpp:345 plugin_kategdb.cpp:364
 #, kde-format
 msgctxt "Move Program Counter (next execution)"
 msgid "Move PC"
 msgstr "프로그램 카운터 이동"
 
-#: plugin_kategdb.cpp:351
+#: plugin_kategdb.cpp:350
 #, kde-format
 msgid "Print Value"
 msgstr "값 출력"
 
-#: plugin_kategdb.cpp:416
+#: plugin_kategdb.cpp:415
 #, kde-format
 msgid "Error: %1"
 msgstr "오류: %1"
 
-#: plugin_kategdb.cpp:447
+#: plugin_kategdb.cpp:446
 #, kde-format
 msgid "Insert breakpoint"
 msgstr "중단점 삽입"
 
-#: plugin_kategdb.cpp:453
+#: plugin_kategdb.cpp:452
 #, kde-format
 msgid "Toggle breakpoint"
 msgstr "중단점 전환"
 
-#: plugin_kategdb.cpp:568
+#: plugin_kategdb.cpp:567
 #, kde-format
 msgid "Execution point"
 msgstr "실행 지점"
 
-#: plugin_kategdb.cpp:677
+#: plugin_kategdb.cpp:676
 #, kde-format
 msgctxt "Tab label"
 msgid "Debug Output"
 msgstr "디버그 출력"
 
-#: plugin_kategdb.cpp:678
+#: plugin_kategdb.cpp:677
 #, kde-format
 msgctxt "Tab label"
 msgid "Settings"
 msgstr "설정"
 
-#: plugin_kategdb.cpp:713
+#: plugin_kategdb.cpp:712
 #, kde-format
 msgid "IO"
 msgstr "입출력"
 
-#: stackframe_model.cpp:95
+#: stackframe_model.cpp:93
 #, kde-format
 msgctxt "Column label (frame number)"
 msgid "Nr"
 msgstr "번호"
 
-#: stackframe_model.cpp:97
+#: stackframe_model.cpp:95
 #, kde-format
 msgctxt "Column label"
 msgid "Function"
 msgstr "함수"
 
-#: stackframe_model.cpp:99
+#: stackframe_model.cpp:97
 #, kde-format
 msgctxt "Column label"
 msgid "Location"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-19 00:50+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-11-16 09:41+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -17,12 +17,12 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
 
-#: colorpickerconfigpage.cpp:34
+#: colorpickerconfigpage.cpp:36
 #, kde-format
 msgid "Show preview for known color names"
 msgstr "Прикажи преглед за позната имена боја"
 
-#: colorpickerconfigpage.cpp:36
+#: colorpickerconfigpage.cpp:38
 #, kde-format
 msgid ""
 "Also show the color picker for known color names (e.g. skyblue).\n"
@@ -31,57 +31,57 @@ msgstr ""
 "Прикажи бирач боја и за позната имена боја (нпр. skyblue).\n"
 "Списак боја видите на https://www.w3.org/TR/css-color-4/#named-colors."
 
-#: colorpickerconfigpage.cpp:39
+#: colorpickerconfigpage.cpp:41
 #, kde-format
 msgid "Place preview after text color"
 msgstr "Постави преглед послије текста боје"
 
-#: colorpickerconfigpage.cpp:53
+#: colorpickerconfigpage.cpp:55
 #, kde-format
 msgid "Hex color matching"
 msgstr "Препознавање хексадекадних боја"
 
-#: colorpickerconfigpage.cpp:56
+#: colorpickerconfigpage.cpp:58
 #, kde-format
 msgid "12 digits (#RRRRGGGGBBBB)"
 msgstr "12 цифара (#RRRRGGGGBBBB)"
 
-#: colorpickerconfigpage.cpp:57
+#: colorpickerconfigpage.cpp:59
 #, kde-format
 msgid "9 digits (#RRRGGGBBB)"
 msgstr "9 цифара (#RRRGGGBBB)"
 
-#: colorpickerconfigpage.cpp:58
+#: colorpickerconfigpage.cpp:60
 #, kde-format
 msgid "8 digits (#AARRGGBB)"
 msgstr "8 цифара (#AARRGGBB)"
 
-#: colorpickerconfigpage.cpp:59
+#: colorpickerconfigpage.cpp:61
 #, kde-format
 msgid "6 digits (#RRGGBB)"
 msgstr "6 цифара (#RRGGBB)"
 
-#: colorpickerconfigpage.cpp:60
+#: colorpickerconfigpage.cpp:62
 #, kde-format
 msgid "3 digits (#RGB)"
 msgstr "3 цифре (#RGB)"
 
-#: colorpickerconfigpage.cpp:84
+#: colorpickerconfigpage.cpp:86
 #, kde-format
 msgid "Color Picker"
 msgstr "Бирач боја"
 
-#: colorpickerconfigpage.cpp:89
+#: colorpickerconfigpage.cpp:91
 #, kde-format
 msgid "Color Picker Settings"
 msgstr "Поставке бирача боја"
 
-#: katecolorpickerplugin.cpp:256
+#: katecolorpickerplugin.cpp:257
 #, kde-format
 msgid "Select Color (Hex output)"
 msgstr "Избор боје (хексадекадни излаз)"
 
-#: katecolorpickerplugin.cpp:259
+#: katecolorpickerplugin.cpp:260
 #, kde-format
 msgid "View Color [Read only]"
 msgstr "Приказ боје [само за читање]"

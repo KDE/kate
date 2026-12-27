@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katefilebrowserplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 12:31+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2014-09-18 23:25+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -103,7 +103,7 @@ msgstr "Dateisysteem-Kieker"
 msgid "Filesystem Browser Settings"
 msgstr "Instellen för den Dateisysteem-Kieker"
 
-#: katefilebrowserplugin.cpp:66
+#: katefilebrowserplugin.cpp:67
 #, fuzzy, kde-format
 #| msgid "Filesystem Browser"
 msgid "Filesystem"

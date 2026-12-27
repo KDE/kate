@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:11+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -68,61 +68,61 @@ msgstr "जनयतु"
 msgid "Result"
 msgstr "परिणाम"
 
-#: MatchModel.cpp:562 MatchModel.cpp:564
+#: MatchModel.cpp:563 MatchModel.cpp:565
 #, kde-format
 msgid "<b><i>Generating file list: ...%1</i></b>"
 msgstr "<b><i>सञ्चिकासूचीं जनयति : ...%1</i></b>"
 
-#: MatchModel.cpp:572
+#: MatchModel.cpp:573
 #, kde-format
 msgid "<b><i>One match found, searching: ...%2</i></b>"
 msgid_plural "<b><i>%1 matches found, searching: ...%2</i></b>"
 msgstr[0] "<b><i>एकः मेलः प्राप्तः, अन्वेषणं कुर्वन्: ...%2</i></b>"
 msgstr[1] "<b><i>%1 मेलाः प्राप्ताः, अन्वेषणं कुर्वन्: ...%2</i></b>"
 
-#: MatchModel.cpp:577
+#: MatchModel.cpp:578
 #, kde-format
 msgid "<b><i>One match found, searching: %2</i></b>"
 msgid_plural "<b><i>%1 matches found, searching: %2</i></b>"
 msgstr[0] "<b><i>एकः मेलः प्राप्तः, अन्वेषणं कुर्वन्: %2</i></b>"
 msgstr[1] "<b><i>%1 मेलाः प्राप्ताः, अन्वेषणं कुर्वन्: %2</i></b>"
 
-#: MatchModel.cpp:584 MatchModel.cpp:739
+#: MatchModel.cpp:585 MatchModel.cpp:740
 #, kde-format
 msgid "One checked"
 msgid_plural "%1 checked"
 msgstr[0] "एकः परीक्षितवान्"
 msgstr[1] "%1 परीक्षितम्"
 
-#: MatchModel.cpp:588
+#: MatchModel.cpp:589
 #, kde-format
 msgid "<b><i>One match (%2) found in file</i></b>"
 msgid_plural "<b><i>%1 matches (%2) found in current file</i></b>"
 msgstr[0] "<b><i>सञ्चिकायां</i></b>मध्ये एकः मेलः (%2) प्राप्तः"
 msgstr[1] "<b><i>सञ्चिकायां</i></b>मध्ये %1 मेलाः (%2) प्राप्ताः"
 
-#: MatchModel.cpp:590
+#: MatchModel.cpp:591
 #, kde-format
 msgid "<b><i>One match (%2) found in open files</i></b>"
 msgid_plural "<b><i>%1 matches (%2) found in open files</i></b>"
 msgstr[0] "<b><i>एकः मेलः (%2) मुक्तसञ्चिकासु प्राप्यते</i></b>"
 msgstr[1] "<b><i>%1 मेलाः (%2) मुक्तसञ्चिकासु प्राप्यते</i></b>"
 
-#: MatchModel.cpp:593
+#: MatchModel.cpp:594
 #, kde-format
 msgid "<b><i>One match (%3) found in folder %2</i></b>"
 msgid_plural "<b><i>%1 matches (%3) found in folder %2</i></b>"
 msgstr[0] "<b><i>एकः मेलः (%3) %2</i></b>पुटे प्राप्तः"
 msgstr[1] "<b><i>%1 मेलाः(%3) %2</i></b>पुटे प्राप्ताः"
 
-#: MatchModel.cpp:600
+#: MatchModel.cpp:601
 #, kde-format
 msgid "<b><i>One match (%4) found in project %2 (%3)</i></b>"
 msgid_plural "<b><i>%1 matches (%4) found in project %2 (%3)</i></b>"
 msgstr[0] "<b><i>एकः मेलः (%4) परियोजना %2 (%3)</i></b> इत्यत्र प्राप्तः"
 msgstr[1] "<b><i>%1 मेलाः (%4) परियोजना %2 (%3)</i></b> इत्यत्र प्राप्ताः"
 
-#: MatchModel.cpp:609
+#: MatchModel.cpp:610
 #, kde-format
 msgid ""
 "<b><i>One match (%3) found in all open projects (common parent: %2)</i></b>"
@@ -131,54 +131,54 @@ msgid_plural ""
 msgstr[0] "<b><i>एकः मेलः (%3) सर्वेषु मुक्तप्रकल्पेषु (सामान्यमातापिता: %2)</i></b> दृश्यते"
 msgstr[1] "<b><i>%1 मेलाः (%3) सर्वेषु मुक्तप्रकल्पेषु (सामान्यमातापिता: %2)</i></b> दृश्यते"
 
-#: MatchModel.cpp:723 MatchModel.cpp:725
+#: MatchModel.cpp:724 MatchModel.cpp:726
 #, kde-format
 msgid "Generating file list: ...%1"
 msgstr "सञ्चिकासूचीं जनयति: ...%1"
 
-#: MatchModel.cpp:733
+#: MatchModel.cpp:734
 #, kde-format
 msgid "One match found, searching: ...%2"
 msgid_plural "%1 matches found, searching: ...%2"
 msgstr[0] "एकः मेलः प्राप्तः, अन्वेषणं कुर्वन्: ...%2"
 msgstr[1] "%1 मेलाः प्राप्ताः, अन्वेषणं कुर्वन्: ...%2"
 
-#: MatchModel.cpp:735
+#: MatchModel.cpp:736
 #, kde-format
 msgid "One match found, searching: %2"
 msgid_plural "%1 matches found, searching: %2"
 msgstr[0] "एकः मेलः प्राप्तः, अन्वेषणं कुर्वन्: %2"
 msgstr[1] "%1 मेलाः प्राप्ताः, अन्वेषणं कुर्वन्: %2"
 
-#: MatchModel.cpp:743
+#: MatchModel.cpp:744
 #, kde-format
 msgid "One match (%2) found in file"
 msgid_plural "%1 matches (%2) found in current file"
 msgstr[0] "एकः मेलः (%2) सञ्चिकायां प्राप्तः"
 msgstr[1] "%1 मेलाः (%2) सञ्चिकायां प्राप्ताः"
 
-#: MatchModel.cpp:745
+#: MatchModel.cpp:746
 #, kde-format
 msgid "One match (%2) found in open files"
 msgid_plural "%1 matches (%2) found in open files"
 msgstr[0] "एकः मेलः (%2) उद्घाटितसञ्चिकासु प्राप्तः"
 msgstr[1] "%1 मेलाः (%2) उद्घाटितसञ्चिकासु प्राप्ताः"
 
-#: MatchModel.cpp:748
+#: MatchModel.cpp:749
 #, kde-format
 msgid "One match (%3) found in folder %2"
 msgid_plural "%1 matches (%3) found in folder %2"
 msgstr[0] "एकः मेलः (%3) %2 पुटे प्राप्तः"
 msgstr[1] "%1 मेलाः (%3) %2 पुटे प्राप्ताः"
 
-#: MatchModel.cpp:751
+#: MatchModel.cpp:752
 #, kde-format
 msgid "One match (%4) found in project %2 (%3)"
 msgid_plural "%1 matches (%4) found in project %2 (%3)"
 msgstr[0] "एकः मेलः (%4) परियोजना %2 (%3) मध्ये प्राप्तः ।"
 msgstr[1] "%1 मेलाः (%4) परियोजना %2 (%3) मध्ये प्राप्ताः ।"
 
-#: MatchModel.cpp:760
+#: MatchModel.cpp:761
 #, kde-format
 msgid "One match (%3) found in all open projects (common parent: %2)"
 msgid_plural "%1 matches (%3) found in all open projects (common parent: %2)"
@@ -212,7 +212,7 @@ msgid "Search in current tab; press and hold Ctrl to search in a new tab."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1192
+#: search.ui:40 SearchPlugin.cpp:302 SearchPlugin.cpp:1199
 #, kde-format
 msgid "Search"
 msgstr "अन्वेषण"
@@ -266,7 +266,7 @@ msgstr ""
 "syntax कृते सहायतां ज्ञात्वा पाठक्षेत्राणि प्रतिस्थापयन्तु ।</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QPushButton, replaceButton)
-#: search.ui:185 SearchPlugin.cpp:508
+#: search.ui:185 SearchPlugin.cpp:515
 #, kde-format
 msgid "Replace"
 msgstr "प्रत्याहृ"
@@ -380,197 +380,197 @@ msgstr "MB"
 msgid "Size limit"
 msgstr "आकारसीमा"
 
-#: SearchPlugin.cpp:82 SearchPlugin.cpp:115
+#: SearchPlugin.cpp:89 SearchPlugin.cpp:122
 #, kde-format
 msgid "Line break"
 msgstr "रेखाविच्छेदः"
 
-#: SearchPlugin.cpp:83 SearchPlugin.cpp:116
+#: SearchPlugin.cpp:90 SearchPlugin.cpp:123
 #, kde-format
 msgid "Tab"
 msgstr "टेब"
 
-#: SearchPlugin.cpp:94
+#: SearchPlugin.cpp:101
 #, kde-format
 msgid "Beginning of line"
 msgstr "रेखायाः आरम्भः"
 
-#: SearchPlugin.cpp:95
+#: SearchPlugin.cpp:102
 #, kde-format
 msgid "End of line"
 msgstr "रेखायाः अन्तः"
 
-#: SearchPlugin.cpp:97
+#: SearchPlugin.cpp:104
 #, kde-format
 msgid "Any single character (excluding line breaks)"
 msgstr "कोऽपि एकः वर्णः (रेखाविच्छेदं विहाय)"
 
-#: SearchPlugin.cpp:98
+#: SearchPlugin.cpp:105
 #, kde-format
 msgid "Literal dot"
 msgstr "शाब्दिक बिन्दु"
 
-#: SearchPlugin.cpp:100
+#: SearchPlugin.cpp:107
 #, kde-format
 msgid "One or more occurrences"
 msgstr "एकं वा अधिकं वा घटना"
 
-#: SearchPlugin.cpp:101
+#: SearchPlugin.cpp:108
 #, kde-format
 msgid "Zero or more occurrences"
 msgstr "शून्यं वा अधिकानि वा घटनानि"
 
-#: SearchPlugin.cpp:102
+#: SearchPlugin.cpp:109
 #, kde-format
 msgid "Zero or one occurrences"
 msgstr "शून्यं वा एकं वा घटनाः"
 
-#: SearchPlugin.cpp:104
+#: SearchPlugin.cpp:111
 #, kde-format
 msgid "<a> through <b> occurrences"
 msgstr "<a> माध्यमेन <b> घटनाः"
 
-#: SearchPlugin.cpp:106
+#: SearchPlugin.cpp:113
 #, kde-format
 msgid "Group, capturing"
 msgstr "समूहः, ग्रहणम्"
 
-#: SearchPlugin.cpp:107
+#: SearchPlugin.cpp:114
 #, kde-format
 msgid "Or"
 msgstr "वा"
 
-#: SearchPlugin.cpp:108
+#: SearchPlugin.cpp:115
 #, kde-format
 msgid "Set of characters"
 msgstr "वर्णानाम् समुच्चयः"
 
-#: SearchPlugin.cpp:109
+#: SearchPlugin.cpp:116
 #, kde-format
 msgid "Negative set of characters"
 msgstr "वर्णानाम् नकारात्मकः समुच्चयः"
 
-#: SearchPlugin.cpp:110
+#: SearchPlugin.cpp:117
 #, kde-format
 msgid "Group, non-capturing"
 msgstr "समूहः, अग्रहणम्"
 
-#: SearchPlugin.cpp:111
+#: SearchPlugin.cpp:118
 #, kde-format
 msgid "Lookahead"
 msgstr "अग्रे पश्यतु"
 
-#: SearchPlugin.cpp:112
+#: SearchPlugin.cpp:119
 #, kde-format
 msgid "Negative lookahead"
 msgstr "नकारात्मकं अग्रे दृष्टिः"
 
-#: SearchPlugin.cpp:117
+#: SearchPlugin.cpp:124
 #, kde-format
 msgid "Word boundary"
 msgstr "शब्दसीमा"
 
-#: SearchPlugin.cpp:118
+#: SearchPlugin.cpp:125
 #, kde-format
 msgid "Not word boundary"
 msgstr "न शब्दसीमा"
 
-#: SearchPlugin.cpp:119
+#: SearchPlugin.cpp:126
 #, kde-format
 msgid "Digit"
 msgstr "अङ्कः"
 
-#: SearchPlugin.cpp:120
+#: SearchPlugin.cpp:127
 #, kde-format
 msgid "Non-digit"
 msgstr "अ-अङ्कीयवर्णः"
 
-#: SearchPlugin.cpp:121
+#: SearchPlugin.cpp:128
 #, kde-format
 msgid "Whitespace (excluding line breaks)"
 msgstr "श्वेतस्थानम् (रेखाविच्छेदं विहाय)"
 
-#: SearchPlugin.cpp:122
+#: SearchPlugin.cpp:129
 #, kde-format
 msgid "Non-whitespace (excluding line breaks)"
 msgstr "अश्वेतस्थानम् (रेखाविच्छेदं विहाय)"
 
-#: SearchPlugin.cpp:123
+#: SearchPlugin.cpp:130
 #, kde-format
 msgid "Word character (alphanumerics plus '_')"
 msgstr "शब्दवर्णः (वर्णसंख्या योजना '_')"
 
-#: SearchPlugin.cpp:124
+#: SearchPlugin.cpp:131
 #, kde-format
 msgid "Non-word character"
 msgstr "अशब्दवर्णः"
 
-#: SearchPlugin.cpp:136
+#: SearchPlugin.cpp:143
 #, kde-format
 msgid "Regular expression capture 0 (whole match)"
 msgstr "नियमितव्यञ्जनग्रहणम् ० (सम्पूर्णमेलनम्)"
 
-#: SearchPlugin.cpp:137
+#: SearchPlugin.cpp:144
 #, kde-format
 msgid "Regular expression capture 1-9"
 msgstr "नियमितव्यञ्जनग्रहणम् १-९"
 
-#: SearchPlugin.cpp:138
+#: SearchPlugin.cpp:145
 #, kde-format
 msgid "Regular expression capture 0-999"
 msgstr "नियमित अभिव्यक्ति ग्रहणम् ०-९९९"
 
-#: SearchPlugin.cpp:140
+#: SearchPlugin.cpp:147
 #, kde-format
 msgid "Upper-cased capture 0-9"
 msgstr "उच्च-अक्षर-ग्रहणम् ०-९"
 
-#: SearchPlugin.cpp:141
+#: SearchPlugin.cpp:148
 #, kde-format
 msgid "Upper-cased capture 0-999"
 msgstr "उच्च-अक्षर-ग्रहणम् ०-९९९"
 
-#: SearchPlugin.cpp:142
+#: SearchPlugin.cpp:149
 #, kde-format
 msgid "Lower-cased capture 0-9"
 msgstr "लघु-अक्षर-ग्रहणम् ०-९"
 
-#: SearchPlugin.cpp:143
+#: SearchPlugin.cpp:150
 #, kde-format
 msgid "Lower-cased capture 0-999"
 msgstr "लघु-अक्षर-ग्रहणम् ०-९९९"
 
-#: SearchPlugin.cpp:288
+#: SearchPlugin.cpp:295
 #, kde-format
 msgid "Search & Replace"
 msgstr "अन्वेषण एवं प्रतिस्थापन"
 
-#: SearchPlugin.cpp:329
+#: SearchPlugin.cpp:336
 #, kde-format
 msgid "Find in Files"
 msgstr "सञ्चिकासु अन्वेष्टुम्"
 
-#: SearchPlugin.cpp:335
+#: SearchPlugin.cpp:342
 #, kde-format
 msgid "Find in Files (in a New Tab)"
 msgstr "सञ्चिकासु अन्वेष्टुम् (नव ट्याब् मध्ये)"
 
-#: SearchPlugin.cpp:341
+#: SearchPlugin.cpp:348
 #, kde-format
 msgid "Go to Next Match"
 msgstr "अग्रिम-मेलनं गच्छन्तु"
 
-#: SearchPlugin.cpp:347
+#: SearchPlugin.cpp:354
 #, kde-format
 msgid "Go to Previous Match"
 msgstr "पूर्वमेलनं गच्छन्तु"
 
-#: SearchPlugin.cpp:353
+#: SearchPlugin.cpp:360
 #, kde-format
 msgid "Cut Matching Lines"
 msgstr "मिलान रेखाः कटयतु"
 
-#: SearchPlugin.cpp:355
+#: SearchPlugin.cpp:362
 #, kde-format
 msgid ""
 "This will cut all highlighted search match lines from the current document "
@@ -579,12 +579,12 @@ msgstr ""
 "एतेन वर्तमानदस्तावेजात् अंशफलक यावत् सर्वाणि प्रकाशितम् कृतानि अन्वेषणमेलनरेखाः कटितानि "
 "भविष्यन्ति"
 
-#: SearchPlugin.cpp:360
+#: SearchPlugin.cpp:367
 #, kde-format
 msgid "Copy Matching Lines"
 msgstr "मिलान रेखाः प्रतिलिपि कुर्वन्तु"
 
-#: SearchPlugin.cpp:362
+#: SearchPlugin.cpp:369
 #, kde-format
 msgid ""
 "This will copy all highlighted search match lines in the current document to "
@@ -593,14 +593,14 @@ msgstr ""
 "एतेन वर्तमानदस्तावेजे सर्वाणि प्रकाशितानि अन्वेषणमेलनपङ्क्तयः अंशफलक प्रति प्रतिलिपिताः "
 "भविष्यन्ति"
 
-#: SearchPlugin.cpp:394
+#: SearchPlugin.cpp:401
 #, fuzzy, kde-format
 #| msgid ""
 #| "Comma separated list of file types to search in. Example: \"*.cpp,*.h\"\n"
 msgid "Comma separated list of file types to search in. Example: \"*.cpp,*.h\""
 msgstr "अन्वेषणार्थं सञ्चिकाप्रकारस्य अल्पविरामेन पृथक्कृता सूची उदाहरणम् : \"*.cpp,*.h\".\n"
 
-#: SearchPlugin.cpp:396
+#: SearchPlugin.cpp:403
 #, fuzzy, kde-format
 #| msgid ""
 #| "Comma separated list of files and directories to exclude from the search. "
@@ -614,72 +614,72 @@ msgstr ""
 "अन्वेषणात् बहिष्कृत्य सञ्चिकानां पुटानां च अल्पविरामेन पृथक्कृता सूची । उदाहरणम् : \"build*\" "
 "।"
 
-#: SearchPlugin.cpp:488
+#: SearchPlugin.cpp:495
 #, kde-format
 msgid "Find"
 msgstr "अन्वेषय"
 
-#: SearchPlugin.cpp:1185
+#: SearchPlugin.cpp:1192
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr ""
 
-#: SearchPlugin.cpp:1368
+#: SearchPlugin.cpp:1375
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr "टङ्कयन्ते सति अन्वेषणं बाधितं जातम् । बहुकालं यावत् समयः स्यात्।."
 
-#: SearchPlugin.cpp:1712
+#: SearchPlugin.cpp:1719
 #, kde-format
 msgid "Search Match"
 msgstr "मेलनं अन्वेष्टुम्"
 
-#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
+#: SearchPlugin.cpp:1883 SearchPlugin.cpp:1959
 #, kde-format
 msgid "Next from cursor"
 msgstr "अग्रिमः कर्सरतः"
 
-#: SearchPlugin.cpp:1893
+#: SearchPlugin.cpp:1900
 #, kde-format
 msgid "Starting from first match"
 msgstr "प्रथममेलनात् आरभ्य"
 
-#: SearchPlugin.cpp:1913
+#: SearchPlugin.cpp:1920
 #, kde-format
 msgid "Continuing from first match"
 msgstr "प्रथममेलनात् निरन्तरं"
 
-#: SearchPlugin.cpp:1969
+#: SearchPlugin.cpp:1976
 #, kde-format
 msgid "Starting from last match"
 msgstr "अन्तिममेलनात् आरभ्य"
 
-#: SearchPlugin.cpp:1989
+#: SearchPlugin.cpp:1996
 #, kde-format
 msgid "Continuing from last match"
 msgstr "अन्तिमक्रीडायाः निरन्तरम्"
 
-#: SearchPlugin.cpp:2166
+#: SearchPlugin.cpp:2173
 #, kde-format
 msgid "Search: %1"
 msgstr "अन्वेषणम् : %1"
 
-#: SearchPlugin.cpp:2313
+#: SearchPlugin.cpp:2320
 #, kde-format
 msgid "Copy all"
 msgstr "सर्वाणि प्रतिलिख्यताम्"
 
-#: SearchPlugin.cpp:2318
+#: SearchPlugin.cpp:2325
 #, kde-format
 msgid "Copy expanded"
 msgstr "प्रतिलिपिः विस्तारिता"
 
-#: SearchPlugin.cpp:2321
+#: SearchPlugin.cpp:2328
 #, kde-format
 msgid "Export matches"
 msgstr "निर्यात मेलनम्"
 
-#: SearchPlugin.cpp:2323
+#: SearchPlugin.cpp:2330
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
@@ -687,37 +687,37 @@ msgid ""
 "\\2,... The other text in the pattern is returned in the export results."
 msgstr ""
 
-#: SearchPlugin.cpp:2329
+#: SearchPlugin.cpp:2336
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr "सम्पादक ट्याब् रूपेण उद्घाटयन्तु"
 
-#: SearchPlugin.cpp:2337
+#: SearchPlugin.cpp:2344
 #, kde-format
 msgid "Clear"
 msgstr "स्वच्छं कुर्वन्तु"
 
-#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
+#: SearchPlugin.cpp:2453 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Clear history"
 msgstr ""
 
-#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
+#: SearchPlugin.cpp:2461 SearchPlugin.cpp:2502
 #, kde-format
 msgid "Add..."
 msgstr "संयोजयतु..."
 
-#: SearchPlugin.cpp:2466
+#: SearchPlugin.cpp:2473
 #, kde-format
 msgid "Search As You Type"
 msgstr "यथा टङ्कयसि तथा अन्वेष्टुम्"
 
-#: SearchPlugin.cpp:2544
+#: SearchPlugin.cpp:2551
 #, kde-format
 msgid "In Current Project"
 msgstr "वर्तमान परियोजनायां"
 
-#: SearchPlugin.cpp:2546
+#: SearchPlugin.cpp:2553
 #, kde-format
 msgid "In All Open Projects"
 msgstr "सर्वेषु उद्घाटितेषु परियोजनासु"

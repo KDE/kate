@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-20 00:56+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2026-11-21 07:59+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -18,42 +18,42 @@ msgstr ""
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Lokalize 26.08.3\n"
 
-#: deploymentconfig.cpp:108
+#: deploymentconfig.cpp:109
 #, kde-format
 msgid "deployment must be an object"
 msgstr "ההטמעה חייבת להיות עצם"
 
-#: deploymentconfig.cpp:123
+#: deploymentconfig.cpp:124
 #, kde-format
 msgid "deployment host must not be empty"
 msgstr "מארח ההטמעה לא יכול להיות ריק"
 
-#: deploymentconfig.cpp:126 deploymentconfig.cpp:130 deploymentconfig.cpp:193
+#: deploymentconfig.cpp:127 deploymentconfig.cpp:131 deploymentconfig.cpp:194
 #, kde-format
 msgid "deployment host is invalid"
 msgstr "מארח ההטמעה שגוי"
 
-#: deploymentconfig.cpp:139
+#: deploymentconfig.cpp:140
 #, kde-format
 msgid "deployment port must be between 1 and 65535"
 msgstr "פתחת ההטמעה חייבת להיות בין 1 ל־65536"
 
-#: deploymentconfig.cpp:145
+#: deploymentconfig.cpp:146
 #, kde-format
 msgid "project base must not be empty"
 msgstr "בסיס המיזם לא יכול להיות ריק"
 
-#: deploymentconfig.cpp:150
+#: deploymentconfig.cpp:151
 #, kde-format
 msgid "project base must be an existing directory"
 msgstr "בסיס המיזם חייב להיות תיקייה קיימת"
 
-#: deploymentconfig.cpp:157
+#: deploymentconfig.cpp:158
 #, kde-format
 msgid "deployment localRoot must not contain traversal"
 msgstr "תיקיית המקור המקומית (localRoot) של ההטמעה לא יכולה להכיל נסיגות (..)"
 
-#: deploymentconfig.cpp:165
+#: deploymentconfig.cpp:166
 #, kde-format
 msgid ""
 "deployment localRoot must be an existing directory inside the project base"
@@ -61,18 +61,18 @@ msgstr ""
 "תיקיית המקור המקומית (localRoot) של ההטמעה חייבת להיות תיקייה קיימת בתוך "
 "בסיס המיזם"
 
-#: deploymentconfig.cpp:170
+#: deploymentconfig.cpp:171
 #, kde-format
 msgid "deployment remoteRoot must be an absolute path without traversal"
 msgstr ""
 "תיקיית המקור המרוחק (remoteRoot) של ההטמעה חייבת להיות נתיב מוחלט בלי נסיגות"
 
-#: deploymentconfig.cpp:182
+#: deploymentconfig.cpp:183
 #, kde-format
 msgid "deployment exclude entries must be strings"
 msgstr "רשומות החרגה של הטמעה חייבות להיות מחרוזות"
 
-#: deploymentconfig.cpp:187
+#: deploymentconfig.cpp:188
 #, kde-format
 msgid "deployment exclude must be a list of strings"
 msgstr "החרגה של הטמעה חייבת להיות רשימת מחרוזות"

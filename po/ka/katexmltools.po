@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2023-09-13 06:08+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -18,32 +18,32 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.3.2\n"
 
-#: plugin_katexmltools.cpp:117
+#: plugin_katexmltools.cpp:119
 #, kde-format
 msgid "XML Tools"
 msgstr "XML ხელსაწყოები"
 
-#: plugin_katexmltools.cpp:120
+#: plugin_katexmltools.cpp:122
 #, kde-format
 msgid "&Insert Element..."
 msgstr "&ელემენტის ჩასმა..."
 
-#: plugin_katexmltools.cpp:124
+#: plugin_katexmltools.cpp:126
 #, kde-format
 msgid "&Close Element"
 msgstr "&ელემენტის დახურვა"
 
-#: plugin_katexmltools.cpp:128
+#: plugin_katexmltools.cpp:130
 #, kde-format
 msgid "Assign Meta &DTD..."
 msgstr "მეტა &DTD-ის მინიჭება..."
 
-#: plugin_katexmltools.cpp:440
+#: plugin_katexmltools.cpp:442
 #, kde-format
 msgid "Assign Meta DTD in XML Format"
 msgstr "მეტა DTD-ის XML ფორმატში მინიჭება"
 
-#: plugin_katexmltools.cpp:446
+#: plugin_katexmltools.cpp:448
 #, kde-format
 msgid ""
 "The current file has been identified as a document of type \"%1\". The meta "
@@ -52,47 +52,47 @@ msgstr ""
 "მიმდინარე ფაილის ტიპი იდენტიფიცირებულია, როგორც \"%1\". ახლა ამ "
 "დოკუმენტისთვის მეტა DTD ჩაიტვირთება."
 
-#: plugin_katexmltools.cpp:450
+#: plugin_katexmltools.cpp:452
 #, kde-format
 msgid "Loading XML Meta DTD"
 msgstr "XML-ის მეტა DTD-ის ჩატვირთვა"
 
-#: plugin_katexmltools.cpp:483
+#: plugin_katexmltools.cpp:485
 #, kde-format
 msgid "The file '%1' could not be opened. The server returned an error."
 msgstr "ფაილის '%1' გახსნა შეუძლებელია. სერვერმა შეცდომა დააბრუნა."
 
-#: plugin_katexmltools.cpp:486 pseudo_dtd.cpp:46 pseudo_dtd.cpp:58
+#: plugin_katexmltools.cpp:488 pseudo_dtd.cpp:48 pseudo_dtd.cpp:60
 #, kde-format
 msgid "XML Plugin Error"
 msgstr "XML დამატების შეცდომა"
 
-#: plugin_katexmltools.cpp:993
+#: plugin_katexmltools.cpp:995
 #, kde-format
 msgid "XML entities"
 msgstr "XML ჩანაწერები"
 
-#: plugin_katexmltools.cpp:995
+#: plugin_katexmltools.cpp:997
 #, kde-format
 msgid "XML attribute values"
 msgstr "XML ატრიბუტის მნიშვნელობები"
 
-#: plugin_katexmltools.cpp:997
+#: plugin_katexmltools.cpp:999
 #, kde-format
 msgid "XML attributes"
 msgstr "XML ატრიბუტები"
 
-#: plugin_katexmltools.cpp:1000
+#: plugin_katexmltools.cpp:1002
 #, kde-format
 msgid "XML elements"
 msgstr "XML ელემენტები"
 
-#: plugin_katexmltools.cpp:1039
+#: plugin_katexmltools.cpp:1041
 #, kde-format
 msgid "Insert XML Element"
 msgstr "XML ელემენტის ჩასმა"
 
-#: plugin_katexmltools.cpp:1044
+#: plugin_katexmltools.cpp:1046
 #, kde-format
 msgid ""
 "Enter XML tag name and attributes (\"<\", \">\" and closing tag will be "
@@ -101,7 +101,7 @@ msgstr ""
 "შეიყვანეთ XML ჭდე და ატრიბუტები (\"<\", \">\" და დამხურავი ჭდე ავტომატურად "
 "ჩაისმება):"
 
-#: pseudo_dtd.cpp:43
+#: pseudo_dtd.cpp:45
 #, kde-format
 msgid ""
 "The file '%1' could not be parsed. Please check that the file is well-formed "
@@ -110,7 +110,7 @@ msgstr ""
 "ფაილის '%1' დამუშავება შეუძლებელია. შეამოწმეთ ფაილი და დარწმუნდით, რომ მისი "
 "XML ფორმატი სწორია."
 
-#: pseudo_dtd.cpp:52
+#: pseudo_dtd.cpp:54
 #, kde-format
 msgid ""
 "The file '%1' is not in the expected format. Please check that the file is "
@@ -125,12 +125,12 @@ msgstr ""
 "ასეთი ფაილების შექმნა dtdparse-ს შეუძლია. მეტი ინფორმაციისთვის მიმართეთ Kate-"
 "ის დამატებების დოკუმენტაციას."
 
-#: pseudo_dtd.cpp:68
+#: pseudo_dtd.cpp:70
 #, kde-format
 msgid "Analyzing meta DTD..."
 msgstr "მეტა DTD-ის ანალიზი..."
 
-#: pseudo_dtd.cpp:68
+#: pseudo_dtd.cpp:70
 #, kde-format
 msgid "Cancel"
 msgstr "შეწყვეტა"

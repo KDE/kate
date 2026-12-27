@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-20 00:56+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2022-08-24 21:22+0200\n"
 "Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>\n"
 "Language-Team: Vietnamese <kde-l10n-vi@kde.org>\n"
@@ -17,20 +17,20 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 22.04.1\n"
 
-#: keyboardmacrosplugin.cpp:66 keyboardmacrosplugin.cpp:102
+#: keyboardmacrosplugin.cpp:70 keyboardmacrosplugin.cpp:106
 #, fuzzy, kde-format
 #| msgid "Could not open file '%1'."
 msgid "Could not open file ‘%1’."
 msgstr "Không mở được tệp '%1'."
 
-#: keyboardmacrosplugin.cpp:72
+#: keyboardmacrosplugin.cpp:76
 #, fuzzy, kde-format
 #| msgid "Malformed JSON file '%1': %2"
 msgctxt "%2 is an error message"
 msgid "Malformed JSON file ‘%1’: %2"
 msgstr "Tệp JSON '%1' sai dạng: %2"
 
-#: keyboardmacrosplugin.cpp:80
+#: keyboardmacrosplugin.cpp:84
 #, fuzzy, kde-format
 #| msgid "Could not load '%1': malformed macro; wiping it."
 msgctxt "%1 is the name of a keyboard macro"
@@ -38,79 +38,79 @@ msgid "Could not load ‘%1’: malformed macro; wiping it."
 msgstr "Không tải được '%1': vĩ lệnh sai dạng; đang xoá."
 
 #. i18n: ectx: ToolBar (keyboardmacros)
-#: keyboardmacrosplugin.cpp:120 keyboardmacrospluginview.cpp:30
+#: keyboardmacrosplugin.cpp:124 keyboardmacrospluginview.cpp:30
 #: keyboardmacrospluginview.cpp:289 keyboardmacrospluginview.cpp:323 ui.rc:12
 #, kde-format
 msgid "Keyboard Macros"
 msgstr "Vĩ lệnh bàn phím"
 
-#: keyboardmacrosplugin.cpp:129
+#: keyboardmacrosplugin.cpp:133
 #, kde-format
 msgid "<b>Keyboard Macros:</b> %1"
 msgstr "<b>Vĩ lệnh bàn phím:</b> %1"
 
-#: keyboardmacrosplugin.cpp:170
+#: keyboardmacrosplugin.cpp:174
 #, kde-format
 msgid "Can’t save macro during recording. Please end recording first"
 msgstr ""
 
-#: keyboardmacrosplugin.cpp:241
+#: keyboardmacrosplugin.cpp:245
 #, fuzzy, kde-format
 #| msgid "Recording…"
 msgctxt "@info:progress Macro is being recorded right now"
 msgid "Recording…"
 msgstr "Đang ghi…"
 
-#: keyboardmacrosplugin.cpp:277
+#: keyboardmacrosplugin.cpp:281
 #, fuzzy, kde-format
 #| msgid "Recording %1"
 msgid "Recording ended"
 msgstr "Đang ghi %1"
 
-#: keyboardmacrosplugin.cpp:277
+#: keyboardmacrosplugin.cpp:281
 #, fuzzy, kde-format
 #| msgid "Recording %1"
 msgid "Recording canceled"
 msgstr "Đang ghi %1"
 
-#: keyboardmacrosplugin.cpp:327
+#: keyboardmacrosplugin.cpp:331
 #, fuzzy, kde-format
 #| msgid "Saved '%1'"
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Saved ‘%1’"
 msgstr "Đã lưu '%1'"
 
-#: keyboardmacrosplugin.cpp:347
+#: keyboardmacrosplugin.cpp:351
 #, fuzzy, kde-format
 #| msgid "Loaded '%1'"
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Loaded ‘%1’"
 msgstr "Đã tải '%1'"
 
-#: keyboardmacrosplugin.cpp:365
+#: keyboardmacrosplugin.cpp:369
 #, fuzzy, kde-format
 #| msgid "Wiped '%1'"
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Wiped ‘%1’"
 msgstr "Đã xoá '%1'"
 
-#: keyboardmacrosplugincommands.cpp:27
+#: keyboardmacrosplugincommands.cpp:35
 #, kde-format
 msgid "Usage: %1 <name>."
 msgstr "Cách dùng: %1 <tên>."
 
-#: keyboardmacrosplugincommands.cpp:41 keyboardmacrosplugincommands.cpp:56
-#: keyboardmacrosplugincommands.cpp:62
+#: keyboardmacrosplugincommands.cpp:49 keyboardmacrosplugincommands.cpp:64
+#: keyboardmacrosplugincommands.cpp:70
 #, kde-format
 msgid "No keyboard macro named '%1' found."
 msgstr "Không tìm thấy vĩ lệnh bàn phím nào có tên '%1'."
 
-#: keyboardmacrosplugincommands.cpp:50
+#: keyboardmacrosplugincommands.cpp:58
 #, kde-format
 msgid "Cannot save empty keyboard macro."
 msgstr "Không thể lưu vĩ lệnh bàn phím rỗng."
 
-#: keyboardmacrosplugincommands.cpp:82
+#: keyboardmacrosplugincommands.cpp:90
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmsave &lt;name&gt;</code></p><p>Save current keyboard "
@@ -119,7 +119,7 @@ msgstr ""
 "<qt><p>Cách dùng: <code>kmsave &lt;tên&gt;</code></p><p>Lưu vĩ lệnh bàn phím "
 "hiện tại thành <code>&lt;tên&gt;</code>.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:85
+#: keyboardmacrosplugincommands.cpp:93
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmload &lt;name&gt;</code></p><p>Load saved keyboard "
@@ -128,7 +128,7 @@ msgstr ""
 "<qt><p>Cách dùng: <code>kmload &lt;tên&gt;</code></p><p>Tải vĩ lệnh bàn phím "
 "đã lưu với tên <code>&lt;tên&gt;</code> làm vĩ lệnh hiện tại.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:89
+#: keyboardmacrosplugincommands.cpp:97
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmplay &lt;name&gt;</code></p><p>Play saved keyboard "
@@ -137,7 +137,7 @@ msgstr ""
 "<qt><p>Cách dùng: <code>kmplay &lt;tên&gt;</code></p><p>Chạy vĩ lệnh bàn "
 "phím đã lưu với tên <code>&lt;tên&gt;</code> mà không tải nó.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:93
+#: keyboardmacrosplugincommands.cpp:101
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmwipe &lt;name&gt;</code></p><p>Wipe saved keyboard "

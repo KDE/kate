@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katesql\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 01:00+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-06-04 14:28+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -118,7 +118,7 @@ msgstr ""
 msgid "Database files"
 msgstr "файли баз даних"
 
-#: connectionwizard.cpp:178 exportwizard.cpp:54
+#: connectionwizard.cpp:178 exportwizard.cpp:52
 #, kde-format
 msgid "All files"
 msgstr "всі файли"
@@ -153,102 +153,102 @@ msgctxt "@label:textbox"
 msgid "Connection name:"
 msgstr "Назва з’єднання:"
 
-#: dataoutputwidget.cpp:93 katesqlview.cpp:47
+#: dataoutputwidget.cpp:87 katesqlview.cpp:45
 #, kde-format
 msgid "SQL"
 msgstr "SQL"
 
-#: dataoutputwidget.cpp:117
+#: dataoutputwidget.cpp:111
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Refresh"
 msgstr "Освіжити"
 
-#: dataoutputwidget.cpp:128
+#: dataoutputwidget.cpp:122
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Resize columns to contents"
 msgstr "Ширина стовпчиків за вмістом"
 
-#: dataoutputwidget.cpp:134
+#: dataoutputwidget.cpp:128
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Resize rows to contents"
 msgstr "Висота рядків за вмістом"
 
-#: dataoutputwidget.cpp:140
+#: dataoutputwidget.cpp:134
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Export..."
 msgstr "Експортувати..."
 
-#: dataoutputwidget.cpp:147
+#: dataoutputwidget.cpp:141
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Copy"
 msgstr "Копіювати"
 
-#: dataoutputwidget.cpp:157 textoutputwidget.cpp:47
+#: dataoutputwidget.cpp:151 textoutputwidget.cpp:47
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Clear"
 msgstr "Спорожнити"
 
-#: dataoutputwidget.cpp:165
+#: dataoutputwidget.cpp:159
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Use system locale"
 msgstr "Використовувати локаль системи"
 
-#: dataoutputwidget.cpp:181
+#: dataoutputwidget.cpp:175
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Paste"
 msgstr "Вставити"
 
-#: dataoutputwidget.cpp:191
+#: dataoutputwidget.cpp:185
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Set Null"
 msgstr "Встановити нуль"
 
-#: dataoutputwidget.cpp:201
+#: dataoutputwidget.cpp:195
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Insert Row"
 msgstr "Вставити рядок"
 
-#: dataoutputwidget.cpp:211
+#: dataoutputwidget.cpp:205
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Remove Selected Rows"
 msgstr "Вилучити позначені рядки"
 
-#: dataoutputwidget.cpp:221
+#: dataoutputwidget.cpp:215
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Duplicate Selected Rows"
 msgstr "Дублювати позначені рядки"
 
-#: dataoutputwidget.cpp:231
+#: dataoutputwidget.cpp:225
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Undo"
 msgstr "Скасувати"
 
-#: dataoutputwidget.cpp:241
+#: dataoutputwidget.cpp:235
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Save"
 msgstr "Зберегти"
 
-#: dataoutputwidget.cpp:251
+#: dataoutputwidget.cpp:245
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Make this column presentable for related tables"
 msgstr "Зробити цей стовпчик представленим у пов'язаних таблицях"
 
-#: dataoutputwidget.cpp:254
+#: dataoutputwidget.cpp:248
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid ""
@@ -259,84 +259,84 @@ msgstr ""
 "правильного копіювання зі вставленням (кори замість стороннього ключа буде "
 "показано стовпчик)"
 
-#: dataoutputwidget.cpp:265
+#: dataoutputwidget.cpp:259
 #, kde-format
 msgctxt "@label"
 msgid "Where:"
 msgstr "Де:"
 
-#: dataoutputwidget.cpp:273
+#: dataoutputwidget.cpp:267
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "id > 0"
 msgstr "id > 0"
 
-#: dataoutputwidget.cpp:274
+#: dataoutputwidget.cpp:268
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enter SQL WHERE clause to filter data"
 msgstr "Введіть інструкцію WHERE SQL для фільтрування даних"
 
-#: dataoutputwidget.cpp:730
+#: dataoutputwidget.cpp:724
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to open file <filename>%1</filename>"
 msgstr "Не вдалося відкрити файл <filename>%1</filename>."
 
-#: dataoutputwidget.cpp:750
+#: dataoutputwidget.cpp:744
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to save changes: <message>%1</message>"
 msgstr "Не вдалося зберегти зміни: <message>%1</message>"
 
-#: exportwizard.cpp:27
+#: exportwizard.cpp:25
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Wizard"
 msgstr "Майстер експортування"
 
-#: exportwizard.cpp:40
+#: exportwizard.cpp:38
 #, kde-format
 msgctxt "@title Wizard page title"
 msgid "Output Target"
 msgstr "Призначення даних"
 
-#: exportwizard.cpp:41
+#: exportwizard.cpp:39
 #, kde-format
 msgctxt "@title Wizard page subtitle"
 msgid "Select the output target."
 msgstr "Вкажіть призначення даних"
 
-#: exportwizard.cpp:45
+#: exportwizard.cpp:43
 #, kde-format
 msgctxt "@option:radio Output target"
 msgid "Current document"
 msgstr "Поточний документ"
 
-#: exportwizard.cpp:46
+#: exportwizard.cpp:44
 #, kde-format
 msgctxt "@option:radio Output target"
 msgid "Clipboard"
 msgstr "Буфер"
 
-#: exportwizard.cpp:47
+#: exportwizard.cpp:45
 #, kde-format
 msgctxt "@option:radio Output target"
 msgid "File"
 msgstr "Файл"
 
-#: exportwizard.cpp:54
+#: exportwizard.cpp:52
 #, kde-format
 msgid "Comma Separated Values"
 msgstr "Відокремлені комами значення"
 
-#: exportwizard.cpp:96
+#: exportwizard.cpp:94
 #, kde-format
 msgctxt "@title Wizard page title"
 msgid "Fields Format"
 msgstr "Формат полів"
 
-#: exportwizard.cpp:97
+#: exportwizard.cpp:95
 #, kde-format
 msgctxt "@title Wizard page subtitle"
 msgid ""
@@ -346,55 +346,55 @@ msgstr ""
 "Вкажіть формат полів.\n"
 "Натисніть кнопку «Завершити», щоб експортувати дані."
 
-#: exportwizard.cpp:101
+#: exportwizard.cpp:99
 #, kde-format
 msgctxt "@title:group"
 msgid "Headers"
 msgstr "Заголовки"
 
-#: exportwizard.cpp:104
+#: exportwizard.cpp:102
 #, kde-format
 msgctxt "@option:check"
 msgid "Export column names"
 msgstr "Експортувати назви стовпчиків"
 
-#: exportwizard.cpp:105
+#: exportwizard.cpp:103
 #, kde-format
 msgctxt "@option:check"
 msgid "Export line numbers"
 msgstr "Експортувати номери рядків"
 
-#: exportwizard.cpp:112
+#: exportwizard.cpp:110
 #, kde-format
 msgctxt "@title:group"
 msgid "Quotes"
 msgstr "Лапки"
 
-#: exportwizard.cpp:115
+#: exportwizard.cpp:113
 #, kde-format
 msgctxt "@option:check"
 msgid "Quote strings"
 msgstr "Лапки навколо рядків"
 
-#: exportwizard.cpp:116
+#: exportwizard.cpp:114
 #, kde-format
 msgctxt "@option:check"
 msgid "Quote numbers"
 msgstr "Лапки навколо чисел"
 
-#: exportwizard.cpp:124 exportwizard.cpp:127
+#: exportwizard.cpp:122 exportwizard.cpp:125
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Character:"
 msgstr "Символ:"
 
-#: exportwizard.cpp:133
+#: exportwizard.cpp:131
 #, kde-format
 msgctxt "@title:group"
 msgid "Delimiters"
 msgstr "Роздільники"
 
-#: exportwizard.cpp:139
+#: exportwizard.cpp:137
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Field delimiter:"
@@ -460,115 +460,115 @@ msgctxt "@title:window"
 msgid "SQL ConfigPage Settings"
 msgstr "Параметри сторінки налаштовування SQL"
 
-#: katesqlview.cpp:54
+#: katesqlview.cpp:52
 #, kde-format
 msgctxt "@title:window"
 msgid "SQL"
 msgstr "SQL"
 
-#: katesqlview.cpp:60
+#: katesqlview.cpp:58
 #, kde-format
 msgctxt "@title:window"
 msgid "SQL Schema"
 msgstr "Схема SQL"
 
-#: katesqlview.cpp:145
+#: katesqlview.cpp:143
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Connection..."
 msgstr "Додати з’єднання…"
 
-#: katesqlview.cpp:150
+#: katesqlview.cpp:148
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove Connection"
 msgstr "Вилучити з'єднання"
 
-#: katesqlview.cpp:155
+#: katesqlview.cpp:153
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Edit Connection..."
 msgstr "Змінити параметри з’єднання…"
 
-#: katesqlview.cpp:160
+#: katesqlview.cpp:158
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reconnect"
 msgstr "З’єднати знову"
 
-#: katesqlview.cpp:166
+#: katesqlview.cpp:164
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Connection"
 msgstr "З'єднання"
 
-#: katesqlview.cpp:170
+#: katesqlview.cpp:168
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Run Query"
 msgstr "Виконати запит"
 
-#: outputstylewidget.cpp:38
+#: outputstylewidget.cpp:35
 #, kde-format
 msgctxt "@title:column"
 msgid "Context"
 msgstr "Контекст"
 
-#: outputstylewidget.cpp:38
+#: outputstylewidget.cpp:35
 #, kde-format
 msgctxt "@title:column"
 msgid "Text Color"
 msgstr "Колір тексту"
 
-#: outputstylewidget.cpp:39
+#: outputstylewidget.cpp:36
 #, kde-format
 msgctxt "@title:column"
 msgid "Background Color"
 msgstr "Колір тла"
 
-#: outputstylewidget.cpp:39
+#: outputstylewidget.cpp:36
 #, kde-format
 msgctxt "@title:column"
 msgid "Changed Text Color"
 msgstr "Змінений колір тексту"
 
-#: outputstylewidget.cpp:40
+#: outputstylewidget.cpp:37
 #, kde-format
 msgctxt "@title:column"
 msgid "Changed Background Color"
 msgstr "Змінений колір тла"
 
-#: outputstylewidget.cpp:49
+#: outputstylewidget.cpp:46
 #, kde-format
 msgctxt "@item:intable"
 msgid "Text"
 msgstr "Текст"
 
-#: outputstylewidget.cpp:50
+#: outputstylewidget.cpp:47
 #, kde-format
 msgctxt "@item:intable"
 msgid "Number"
 msgstr "Число"
 
-#: outputstylewidget.cpp:51
+#: outputstylewidget.cpp:48
 #, kde-format
 msgctxt "@item:intable"
 msgid "Bool"
 msgstr "Булеве"
 
-#: outputstylewidget.cpp:52
+#: outputstylewidget.cpp:49
 #, kde-format
 msgctxt "@item:intable"
 msgid "Date & Time"
 msgstr "Дата і час"
 
-#: outputstylewidget.cpp:53
+#: outputstylewidget.cpp:50
 #, kde-format
 msgctxt "@item:intable"
 msgid "NULL"
 msgstr "NULL"
 
-#: outputstylewidget.cpp:54
+#: outputstylewidget.cpp:51
 #, kde-format
 msgctxt "@item:intable"
 msgid "BLOB"
@@ -586,79 +586,79 @@ msgctxt "@title:window"
 msgid "SQL Data Output"
 msgstr "Вивід даних SQL"
 
-#: schemabrowserwidget.cpp:26
+#: schemabrowserwidget.cpp:25
 #, kde-format
 msgid "Filter tables and views..."
 msgstr "Фільтрувати таблиці і перегляди…"
 
-#: schemawidget.cpp:45
+#: schemawidget.cpp:42
 #, kde-format
 msgctxt "@title:column"
 msgid "Database schema"
 msgstr "Схема бази даних"
 
-#: schemawidget.cpp:144
+#: schemawidget.cpp:141
 #, kde-format
 msgctxt "@title Folder name"
 msgid "Tables"
 msgstr "Таблиці"
 
-#: schemawidget.cpp:149
+#: schemawidget.cpp:146
 #, kde-format
 msgctxt "@title Folder name"
 msgid "Views"
 msgstr "Перегляди"
 
-#: schemawidget.cpp:163
+#: schemawidget.cpp:160
 #, kde-format
 msgctxt "@title Folder name"
 msgid "System Tables"
 msgstr "Системні таблиці"
 
-#: schemawidget.cpp:363
+#: schemawidget.cpp:360
 #, kde-format
 msgctxt "@action:inmenu Context menu"
 msgid "Select Data"
 msgstr "Вибрати дані"
 
-#: schemawidget.cpp:367
+#: schemawidget.cpp:364
 #, kde-format
 msgctxt "@action:inmenu Submenu title"
 msgid "Generate"
 msgstr "Створити"
 
-#: schemawidget.cpp:368
+#: schemawidget.cpp:365
 #, kde-format
 msgid "SELECT"
 msgstr "SELECT"
 
-#: schemawidget.cpp:369
+#: schemawidget.cpp:366
 #, kde-format
 msgid "UPDATE"
 msgstr "UPDATE"
 
-#: schemawidget.cpp:370
+#: schemawidget.cpp:367
 #, kde-format
 msgid "INSERT"
 msgstr "INSERT"
 
-#: schemawidget.cpp:371
+#: schemawidget.cpp:368
 #, kde-format
 msgid "DELETE"
 msgstr "DELETE"
 
-#: schemawidget.cpp:375
+#: schemawidget.cpp:372
 #, kde-format
 msgctxt "@action:inmenu Context menu"
 msgid "Refresh"
 msgstr "Оновити"
 
-#: sqlmanager.cpp:335
+#: sqlmanager.cpp:336
 #, kde-format
 msgid "Prepare Statement Failure"
 msgstr "Помилка під час приготування інструкції"
 
-#: sqlmanager.cpp:336
+#: sqlmanager.cpp:337
 #, kde-format
 msgid ""
 "<p>Preparing the query failed with the following error: %1</p><p>Do you want "
@@ -667,13 +667,13 @@ msgstr ""
 "<p>Спроба приготувати запит завершилася помилкою: %1</p><p>Хочете продовжити "
 "без приготування запиту?</p>"
 
-#: sqlmanager.cpp:366
+#: sqlmanager.cpp:367
 #, kde-format
 msgctxt "@info"
 msgid "Query completed successfully"
 msgstr "Запит успішно виконано"
 
-#: sqlmanager.cpp:369 sqlmanager.cpp:407 sqlmanager.cpp:468
+#: sqlmanager.cpp:370 sqlmanager.cpp:408 sqlmanager.cpp:469
 #, kde-format
 msgctxt "@info"
 msgid "%1 record selected"
@@ -683,7 +683,7 @@ msgstr[1] "Позначено %1 записи"
 msgstr[2] "Позначено %1 записів"
 msgstr[3] "Позначено запис"
 
-#: sqlmanager.cpp:373
+#: sqlmanager.cpp:374
 #, kde-format
 msgctxt "@info"
 msgid "%1 row affected"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katekonsoleplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-13 00:48+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2010-01-31 12:21+0530\n"
 "Last-Translator: A S Alam <aalam@users.sf.net>\n"
 "Language-Team: ਪੰਜਾਬੀ <punjabi-users@lists.sf.net>\n"
@@ -18,30 +18,30 @@ msgstr ""
 "X-Generator: Lokalize 1.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: kateconsole.cpp:123 kateconsole.cpp:155 kateconsole.cpp:796
+#: kateconsole.cpp:124 kateconsole.cpp:156 kateconsole.cpp:797
 #, kde-format
 msgid "Terminal"
 msgstr "ਟਰਮੀਨਲ"
 
-#: kateconsole.cpp:164
+#: kateconsole.cpp:165
 #, kde-format
 msgctxt "@action"
 msgid "&Pipe to Terminal"
 msgstr "ਟਰਮੀਨਲ ਲਈ ਪਾਇਪ(&P)"
 
-#: kateconsole.cpp:168
+#: kateconsole.cpp:169
 #, kde-format
 msgctxt "@action"
 msgid "S&ynchronize Terminal with Current Document"
 msgstr "ਮੌਜੂਦਾ ਡੌਕੂਮੈਂਟ ਨਾਲ ਟਰਮੀਨਲ ਸੈਕਰੋਨਾਇਜ਼ ਕਰੋ(&y)"
 
-#: kateconsole.cpp:172
+#: kateconsole.cpp:173
 #, kde-format
 msgctxt "@action"
 msgid "Run Current Document"
 msgstr ""
 
-#: kateconsole.cpp:177 kateconsole.cpp:580
+#: kateconsole.cpp:178 kateconsole.cpp:581
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Focus Terminal"
@@ -49,7 +49,7 @@ msgctxt "@action"
 msgid "S&how Terminal Panel"
 msgstr "ਟਰਮੀਨਲ ਫੋਕਸ(&F)"
 
-#: kateconsole.cpp:183
+#: kateconsole.cpp:184
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Focus Terminal"
@@ -57,7 +57,7 @@ msgctxt "@action"
 msgid "&Focus Terminal Panel"
 msgstr "ਟਰਮੀਨਲ ਫੋਕਸ(&F)"
 
-#: kateconsole.cpp:189
+#: kateconsole.cpp:190
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Pipe to Terminal"
@@ -65,13 +65,13 @@ msgctxt "@action"
 msgid "&Split Terminal Vertically"
 msgstr "ਟਰਮੀਨਲ ਲਈ ਪਾਇਪ(&P)"
 
-#: kateconsole.cpp:194
+#: kateconsole.cpp:195
 #, kde-format
 msgctxt "@action"
 msgid "&Split Terminal Horizontally"
 msgstr ""
 
-#: kateconsole.cpp:199
+#: kateconsole.cpp:200
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Focus Terminal"
@@ -79,35 +79,35 @@ msgctxt "@action"
 msgid "&New Terminal Tab"
 msgstr "ਟਰਮੀਨਲ ਫੋਕਸ(&F)"
 
-#: kateconsole.cpp:363
+#: kateconsole.cpp:364
 #, kde-format
 msgid ""
 "Konsole not installed. Please install konsole to be able to use the terminal."
 msgstr ""
 
-#: kateconsole.cpp:439
+#: kateconsole.cpp:440
 #, kde-format
 msgid ""
 "Do you really want to pipe the text to the console? This will execute any "
 "contained commands with your user rights."
 msgstr ""
 
-#: kateconsole.cpp:440
+#: kateconsole.cpp:441
 #, kde-format
 msgid "Pipe to Terminal?"
 msgstr "ਟਰਮੀਨਲ ਲਈ ਪਾਇਪ?"
 
-#: kateconsole.cpp:441
+#: kateconsole.cpp:442
 #, kde-format
 msgid "Pipe to Terminal"
 msgstr "ਟਰਮੀਨਲ ਲਈ ਪਾਇਪ"
 
-#: kateconsole.cpp:509
+#: kateconsole.cpp:510
 #, kde-format
 msgid "Not a local file: '%1'"
 msgstr ""
 
-#: kateconsole.cpp:542
+#: kateconsole.cpp:543
 #, kde-format
 msgid ""
 "Do you really want to Run the document ?\n"
@@ -116,18 +116,18 @@ msgid ""
 "'%1'"
 msgstr ""
 
-#: kateconsole.cpp:549
+#: kateconsole.cpp:550
 #, fuzzy, kde-format
 #| msgid "Pipe to Terminal?"
 msgid "Run in Terminal?"
 msgstr "ਟਰਮੀਨਲ ਲਈ ਪਾਇਪ?"
 
-#: kateconsole.cpp:550
+#: kateconsole.cpp:551
 #, kde-format
 msgid "Run"
 msgstr ""
 
-#: kateconsole.cpp:582
+#: kateconsole.cpp:583
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Pipe to Terminal"
@@ -135,31 +135,31 @@ msgctxt "@action"
 msgid "&Hide Terminal Panel"
 msgstr "ਟਰਮੀਨਲ ਲਈ ਪਾਇਪ(&P)"
 
-#: kateconsole.cpp:590
+#: kateconsole.cpp:591
 #, fuzzy, kde-format
 #| msgid "Defocus Terminal"
 msgid "Defocus Terminal Panel"
 msgstr "ਟਰਮੀਨਲ ਡਿ-ਫੋਕਸ"
 
-#: kateconsole.cpp:591 kateconsole.cpp:592
+#: kateconsole.cpp:592 kateconsole.cpp:593
 #, fuzzy, kde-format
 #| msgid "Focus Terminal"
 msgid "Focus Terminal Panel"
 msgstr "ਟਰਮੀਨਲ ਫੋਕਸ"
 
-#: kateconsole.cpp:704
+#: kateconsole.cpp:705
 #, kde-format
 msgid "Terminal Synchronization Mode"
 msgstr ""
 
-#: kateconsole.cpp:707
+#: kateconsole.cpp:708
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "S&ynchronize Terminal with Current Document"
 msgid "&Don't synchronize terminal tab with current document"
 msgstr "ਮੌਜੂਦਾ ਡੌਕੂਮੈਂਟ ਨਾਲ ਟਰਮੀਨਲ ਸੈਕਰੋਨਾਇਜ਼ ਕਰੋ(&y)"
 
-#: kateconsole.cpp:710
+#: kateconsole.cpp:711
 #, fuzzy, kde-format
 #| msgid ""
 #| "&Automatically synchronize the terminal with the current document when "
@@ -169,7 +169,7 @@ msgid ""
 "document when possible"
 msgstr "ਜਦੋਂ ਵੀ ਸੰਭਵ ਹੋਵੇ ਤਾਂ ਮੌਜੂਦਾ ਡੌਕੂਮੈਂਟ ਨਾਲ ਟਰਮੀਨਲ ਆਟੋਮੈਟਿਕ ਹੀ ਸੈਕਰੋਨਾਇਜ਼ ਕਰੋ(&A)"
 
-#: kateconsole.cpp:713
+#: kateconsole.cpp:714
 #, fuzzy, kde-format
 #| msgid ""
 #| "&Automatically synchronize the terminal with the current document when "
@@ -179,59 +179,59 @@ msgid ""
 "document and switch to it"
 msgstr "ਜਦੋਂ ਵੀ ਸੰਭਵ ਹੋਵੇ ਤਾਂ ਮੌਜੂਦਾ ਡੌਕੂਮੈਂਟ ਨਾਲ ਟਰਮੀਨਲ ਆਟੋਮੈਟਿਕ ਹੀ ਸੈਕਰੋਨਾਇਜ਼ ਕਰੋ(&A)"
 
-#: kateconsole.cpp:720 kateconsole.cpp:741
+#: kateconsole.cpp:721 kateconsole.cpp:742
 #, fuzzy, kde-format
 #| msgid "Pipe to Terminal"
 msgid "Run in terminal"
 msgstr "ਟਰਮੀਨਲ ਲਈ ਪਾਇਪ"
 
-#: kateconsole.cpp:722
+#: kateconsole.cpp:723
 #, kde-format
 msgid "&Remove extension"
 msgstr ""
 
-#: kateconsole.cpp:727
+#: kateconsole.cpp:728
 #, kde-format
 msgid "Prefix:"
 msgstr ""
 
-#: kateconsole.cpp:735
+#: kateconsole.cpp:736
 #, kde-format
 msgid "&Show warning next time"
 msgstr ""
 
-#: kateconsole.cpp:737
+#: kateconsole.cpp:738
 #, kde-format
 msgid ""
 "The next time '%1' is executed, make sure a warning window will pop up, "
 "displaying the command to be sent to terminal, for review."
 msgstr ""
 
-#: kateconsole.cpp:748
+#: kateconsole.cpp:749
 #, kde-format
 msgid "Set &EDITOR environment variable to 'kate -b'"
 msgstr ""
 
-#: kateconsole.cpp:751
+#: kateconsole.cpp:752
 #, kde-format
 msgid ""
 "Important: The document has to be closed to make the console application "
 "continue"
 msgstr ""
 
-#: kateconsole.cpp:754
+#: kateconsole.cpp:755
 #, kde-format
 msgid "Hide Konsole on pressing 'Esc'"
 msgstr ""
 
-#: kateconsole.cpp:757
+#: kateconsole.cpp:758
 #, kde-format
 msgid ""
 "This may cause issues with terminal apps that use Esc key, for e.g., vim. "
 "Add these apps in the input below (Comma separated list)"
 msgstr ""
 
-#: kateconsole.cpp:801
+#: kateconsole.cpp:802
 #, kde-format
 msgid "Terminal Settings"
 msgstr "ਟਰਮੀਨਲ ਸੈਟਿੰਗ"

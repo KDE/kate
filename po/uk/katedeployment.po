@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-20 00:56+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2026-10-05 21:50+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -18,43 +18,43 @@ msgstr ""
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Lokalize 25.12.1\n"
 
-#: deploymentconfig.cpp:108
+#: deploymentconfig.cpp:109
 #, kde-format
 msgid "deployment must be an object"
 msgstr "розгортання має бути об'єктом"
 
-#: deploymentconfig.cpp:123
+#: deploymentconfig.cpp:124
 #, kde-format
 msgid "deployment host must not be empty"
 msgstr "вузол розгортання має бути непорожнім"
 
-#: deploymentconfig.cpp:126 deploymentconfig.cpp:130 deploymentconfig.cpp:193
+#: deploymentconfig.cpp:127 deploymentconfig.cpp:131 deploymentconfig.cpp:194
 #, kde-format
 msgid "deployment host is invalid"
 msgstr "некоректний вузол розгортання"
 
-#: deploymentconfig.cpp:139
+#: deploymentconfig.cpp:140
 #, kde-format
 msgid "deployment port must be between 1 and 65535"
 msgstr "порт розгортання має бути числом від 1 до 65535"
 
-#: deploymentconfig.cpp:145
+#: deploymentconfig.cpp:146
 #, kde-format
 msgid "project base must not be empty"
 msgstr "основа проєкту має бути непорожньою"
 
-#: deploymentconfig.cpp:150
+#: deploymentconfig.cpp:151
 #, kde-format
 msgid "project base must be an existing directory"
 msgstr "основа проєкту має бути наявним каталогом"
 
-#: deploymentconfig.cpp:157
+#: deploymentconfig.cpp:158
 #, kde-format
 msgid "deployment localRoot must not contain traversal"
 msgstr ""
 "localRoot розгортання не повинна містити шляхи з переходом на вищі рівні"
 
-#: deploymentconfig.cpp:165
+#: deploymentconfig.cpp:166
 #, kde-format
 msgid ""
 "deployment localRoot must be an existing directory inside the project base"
@@ -62,18 +62,18 @@ msgstr ""
 "параметр розгортання localRoot має вказувати на наявний каталог у межах "
 "основи проєкту"
 
-#: deploymentconfig.cpp:170
+#: deploymentconfig.cpp:171
 #, kde-format
 msgid "deployment remoteRoot must be an absolute path without traversal"
 msgstr ""
 "remoteRoot розгортання має бути абсолютним шляхом без переходу на вищі рівні"
 
-#: deploymentconfig.cpp:182
+#: deploymentconfig.cpp:183
 #, kde-format
 msgid "deployment exclude entries must be strings"
 msgstr "записи виключення розгортання мають бути рядками"
 
-#: deploymentconfig.cpp:187
+#: deploymentconfig.cpp:188
 #, kde-format
 msgid "deployment exclude must be a list of strings"
 msgstr "виключення розгортання має бути списком рядків"

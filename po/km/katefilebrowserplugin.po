@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katefilebrowserplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 12:31+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2010-02-03 11:09+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros.info>\n"
@@ -101,7 +101,7 @@ msgstr "កម្មវិធី​រុករក​ប្រព័ន្ធ​
 msgid "Filesystem Browser Settings"
 msgstr "ការ​កំណត់​​កម្មវិធីរុករក​ប្រព័ន្ធ​ឯកសារ"
 
-#: katefilebrowserplugin.cpp:66
+#: katefilebrowserplugin.cpp:67
 #, fuzzy, kde-format
 #| msgid "Filesystem Browser"
 msgid "Filesystem"

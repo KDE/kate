@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-20 00:56+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-03-01 19:36+0100\n"
 "Last-Translator: Kjetil Sorlund <translate@sorlund.no>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -19,20 +19,20 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 
-#: keyboardmacrosplugin.cpp:66 keyboardmacrosplugin.cpp:102
+#: keyboardmacrosplugin.cpp:70 keyboardmacrosplugin.cpp:106
 #, fuzzy, kde-format
 #| msgid "Could not open file '%1'."
 msgid "Could not open file ‘%1’."
 msgstr "Klarte ikke åpne fila «%1»."
 
-#: keyboardmacrosplugin.cpp:72
+#: keyboardmacrosplugin.cpp:76
 #, fuzzy, kde-format
 #| msgid "Malformed JSON file '%1': %2"
 msgctxt "%2 is an error message"
 msgid "Malformed JSON file ‘%1’: %2"
 msgstr "JSON-fila «%1» er feilformatert: %2"
 
-#: keyboardmacrosplugin.cpp:80
+#: keyboardmacrosplugin.cpp:84
 #, fuzzy, kde-format
 #| msgid "Could not load '%1': malformed macro; wiping it."
 msgctxt "%1 is the name of a keyboard macro"
@@ -40,80 +40,80 @@ msgid "Could not load ‘%1’: malformed macro; wiping it."
 msgstr "Kunne ikke laste «%1»: ugyldig makro som blir slettet."
 
 #. i18n: ectx: ToolBar (keyboardmacros)
-#: keyboardmacrosplugin.cpp:120 keyboardmacrospluginview.cpp:30
+#: keyboardmacrosplugin.cpp:124 keyboardmacrospluginview.cpp:30
 #: keyboardmacrospluginview.cpp:289 keyboardmacrospluginview.cpp:323 ui.rc:12
 #, kde-format
 msgid "Keyboard Macros"
 msgstr "Tastetrykkmakroer"
 
-#: keyboardmacrosplugin.cpp:129
+#: keyboardmacrosplugin.cpp:133
 #, kde-format
 msgid "<b>Keyboard Macros:</b> %1"
 msgstr "<b>Tastetrykkmakroer:</b> %1"
 
-#: keyboardmacrosplugin.cpp:170
+#: keyboardmacrosplugin.cpp:174
 #, fuzzy, kde-format
 #| msgid "Can't save macro during recording. Please end recoding first"
 msgid "Can’t save macro during recording. Please end recording first"
 msgstr "Kan ikke lagre makroer under innspilling. Stopp innspillingen først"
 
-#: keyboardmacrosplugin.cpp:241
+#: keyboardmacrosplugin.cpp:245
 #, fuzzy, kde-format
 #| msgid "Recording…"
 msgctxt "@info:progress Macro is being recorded right now"
 msgid "Recording…"
 msgstr "Spiller inn …"
 
-#: keyboardmacrosplugin.cpp:277
+#: keyboardmacrosplugin.cpp:281
 #, fuzzy, kde-format
 #| msgid "Recording %1"
 msgid "Recording ended"
 msgstr "Tar opp %1"
 
-#: keyboardmacrosplugin.cpp:277
+#: keyboardmacrosplugin.cpp:281
 #, fuzzy, kde-format
 #| msgid "Recording %1"
 msgid "Recording canceled"
 msgstr "Tar opp %1"
 
-#: keyboardmacrosplugin.cpp:327
+#: keyboardmacrosplugin.cpp:331
 #, fuzzy, kde-format
 #| msgid "Saved '%1'"
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Saved ‘%1’"
 msgstr "Lagret «%1»"
 
-#: keyboardmacrosplugin.cpp:347
+#: keyboardmacrosplugin.cpp:351
 #, fuzzy, kde-format
 #| msgid "Loaded '%1'"
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Loaded ‘%1’"
 msgstr "Lastet «%1»"
 
-#: keyboardmacrosplugin.cpp:365
+#: keyboardmacrosplugin.cpp:369
 #, fuzzy, kde-format
 #| msgid "Wiped '%1'"
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Wiped ‘%1’"
 msgstr "Slettet «%1»"
 
-#: keyboardmacrosplugincommands.cpp:27
+#: keyboardmacrosplugincommands.cpp:35
 #, kde-format
 msgid "Usage: %1 <name>."
 msgstr "Bruk: %1 <name>."
 
-#: keyboardmacrosplugincommands.cpp:41 keyboardmacrosplugincommands.cpp:56
-#: keyboardmacrosplugincommands.cpp:62
+#: keyboardmacrosplugincommands.cpp:49 keyboardmacrosplugincommands.cpp:64
+#: keyboardmacrosplugincommands.cpp:70
 #, kde-format
 msgid "No keyboard macro named '%1' found."
 msgstr "Fant ingen tastetrykkmakro med navnet «%1»."
 
-#: keyboardmacrosplugincommands.cpp:50
+#: keyboardmacrosplugincommands.cpp:58
 #, kde-format
 msgid "Cannot save empty keyboard macro."
 msgstr "Kan ikke lagre tom tastetrykkmakro."
 
-#: keyboardmacrosplugincommands.cpp:82
+#: keyboardmacrosplugincommands.cpp:90
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmsave &lt;name&gt;</code></p><p>Save current keyboard "
@@ -122,7 +122,7 @@ msgstr ""
 "<qt><p>Bruk: <code>kmsave &lt;navn&gt;</code></p><p>Lagre gjeldende "
 "tastetrykkmakro som <code>&lt;navn&gt;</code>.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:85
+#: keyboardmacrosplugincommands.cpp:93
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmload &lt;name&gt;</code></p><p>Load saved keyboard "
@@ -131,7 +131,7 @@ msgstr ""
 "<qt><p>Bruk: <code>kmload &lt;navn&gt;</code></p><p>Last lagret "
 "tastetrykkmakro <code>&lt;navn&gt;</code> som gjeldende makro.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:89
+#: keyboardmacrosplugincommands.cpp:97
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmplay &lt;name&gt;</code></p><p>Play saved keyboard "
@@ -140,7 +140,7 @@ msgstr ""
 "<qt><p>Bruk: <code>kmplay &lt;navn&gt;</code></p><p>Spill av lagret "
 "tastetrykkmakro <code>&lt;navn&gt;</code> uten å laste den først.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:93
+#: keyboardmacrosplugincommands.cpp:101
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmwipe &lt;name&gt;</code></p><p>Wipe saved keyboard "

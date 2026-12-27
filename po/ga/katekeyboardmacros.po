@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-20 00:56+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-02-13 13:08+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>\n"
 "Language-Team: Irish Gaelic <kde-i18n-doc@kde.org>\n"
@@ -14,20 +14,20 @@ msgstr ""
 "Plural-Forms: nplurals=5; plural=n==1 ? 0 : n==2 ? 1 : n<7 ? 2 : n < 11 ? "
 "3 : 4\n"
 
-#: keyboardmacrosplugin.cpp:66 keyboardmacrosplugin.cpp:102
+#: keyboardmacrosplugin.cpp:70 keyboardmacrosplugin.cpp:106
 #, fuzzy, kde-format
 #| msgid "Could not open file '%1'."
 msgid "Could not open file ‘%1’."
 msgstr "Níorbh fhéidir comhad '%1' a oscailt."
 
-#: keyboardmacrosplugin.cpp:72
+#: keyboardmacrosplugin.cpp:76
 #, fuzzy, kde-format
 #| msgid "Malformed JSON file '%1': %2"
 msgctxt "%2 is an error message"
 msgid "Malformed JSON file ‘%1’: %2"
 msgstr "Comhad JSON mífhoirmithe '%1': %2"
 
-#: keyboardmacrosplugin.cpp:80
+#: keyboardmacrosplugin.cpp:84
 #, fuzzy, kde-format
 #| msgid "Could not load '%1': malformed macro; wiping it."
 msgctxt "%1 is the name of a keyboard macro"
@@ -35,18 +35,18 @@ msgid "Could not load ‘%1’: malformed macro; wiping it."
 msgstr "Níorbh fhéidir '%1' a luchtú: macra mífhoirmithe; á scriosadh."
 
 #. i18n: ectx: ToolBar (keyboardmacros)
-#: keyboardmacrosplugin.cpp:120 keyboardmacrospluginview.cpp:30
+#: keyboardmacrosplugin.cpp:124 keyboardmacrospluginview.cpp:30
 #: keyboardmacrospluginview.cpp:289 keyboardmacrospluginview.cpp:323 ui.rc:12
 #, kde-format
 msgid "Keyboard Macros"
 msgstr "Macraí Méarchláir"
 
-#: keyboardmacrosplugin.cpp:129
+#: keyboardmacrosplugin.cpp:133
 #, kde-format
 msgid "<b>Keyboard Macros:</b> %1"
 msgstr "<b>Macra Méarchláir:</b> %1"
 
-#: keyboardmacrosplugin.cpp:170
+#: keyboardmacrosplugin.cpp:174
 #, fuzzy, kde-format
 #| msgid "Can't save macro during recording. Please end recoding first"
 msgid "Can’t save macro during recording. Please end recording first"
@@ -54,63 +54,63 @@ msgstr ""
 "Ní féidir macra a shábháil le linn taifeadta. Cuir deireadh leis an athchódú "
 "ar dtús, le do thoil."
 
-#: keyboardmacrosplugin.cpp:241
+#: keyboardmacrosplugin.cpp:245
 #, fuzzy, kde-format
 #| msgid "Recording…"
 msgctxt "@info:progress Macro is being recorded right now"
 msgid "Recording…"
 msgstr "Taifeadadh…"
 
-#: keyboardmacrosplugin.cpp:277
+#: keyboardmacrosplugin.cpp:281
 #, fuzzy, kde-format
 #| msgid "Recording %1"
 msgid "Recording ended"
 msgstr "Taifeadadh %1"
 
-#: keyboardmacrosplugin.cpp:277
+#: keyboardmacrosplugin.cpp:281
 #, fuzzy, kde-format
 #| msgid "Recording %1"
 msgid "Recording canceled"
 msgstr "Taifeadadh %1"
 
-#: keyboardmacrosplugin.cpp:327
+#: keyboardmacrosplugin.cpp:331
 #, fuzzy, kde-format
 #| msgid "Saved '%1'"
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Saved ‘%1’"
 msgstr "Sábháilte '%1'"
 
-#: keyboardmacrosplugin.cpp:347
+#: keyboardmacrosplugin.cpp:351
 #, fuzzy, kde-format
 #| msgid "Loaded '%1'"
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Loaded ‘%1’"
 msgstr "Luchtaithe '%1'"
 
-#: keyboardmacrosplugin.cpp:365
+#: keyboardmacrosplugin.cpp:369
 #, fuzzy, kde-format
 #| msgid "Wiped '%1'"
 msgctxt "%1 is the name of a keyboard macro"
 msgid "Wiped ‘%1’"
 msgstr "Scriosadh '%1'"
 
-#: keyboardmacrosplugincommands.cpp:27
+#: keyboardmacrosplugincommands.cpp:35
 #, kde-format
 msgid "Usage: %1 <name>."
 msgstr "Úsáid: %1 <ainm>."
 
-#: keyboardmacrosplugincommands.cpp:41 keyboardmacrosplugincommands.cpp:56
-#: keyboardmacrosplugincommands.cpp:62
+#: keyboardmacrosplugincommands.cpp:49 keyboardmacrosplugincommands.cpp:64
+#: keyboardmacrosplugincommands.cpp:70
 #, kde-format
 msgid "No keyboard macro named '%1' found."
 msgstr "Níor aimsíodh macra méarchláir darb ainm '%1'."
 
-#: keyboardmacrosplugincommands.cpp:50
+#: keyboardmacrosplugincommands.cpp:58
 #, kde-format
 msgid "Cannot save empty keyboard macro."
 msgstr "Ní féidir macra méarchláir folamh a shábháil."
 
-#: keyboardmacrosplugincommands.cpp:82
+#: keyboardmacrosplugincommands.cpp:90
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmsave &lt;name&gt;</code></p><p>Save current keyboard "
@@ -119,7 +119,7 @@ msgstr ""
 "<qt><p>Úsáid: <code>kmsave &lt;name&gt;</code></p><p>Sábháil an macra "
 "méarchláir reatha mar <code>&lt;name&gt;</code>.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:85
+#: keyboardmacrosplugincommands.cpp:93
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmload &lt;name&gt;</code></p><p>Load saved keyboard "
@@ -128,7 +128,7 @@ msgstr ""
 "<qt><p>Úsáid: <code>kmload &lt;name&gt;</code></p><p>Lódáil macra méarchláir "
 "sábháilte <code>&lt;name&gt;</code> mar mhacra reatha.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:89
+#: keyboardmacrosplugincommands.cpp:97
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmplay &lt;name&gt;</code></p><p>Play saved keyboard "
@@ -137,7 +137,7 @@ msgstr ""
 "<qt><p>Úsáid: <code>kmplay &lt;name&gt;</code></p><p>Seinm macra méarchláir "
 "shábháilte <code>&lt;name&gt;</code> gan é a luchtú.</p>%1</qt>"
 
-#: keyboardmacrosplugincommands.cpp:93
+#: keyboardmacrosplugincommands.cpp:101
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>kmwipe &lt;name&gt;</code></p><p>Wipe saved keyboard "

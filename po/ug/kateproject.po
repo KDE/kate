@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kateproject\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:14+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -68,7 +68,7 @@ msgstr "ئاخىرقى پائالىيەت"
 msgid "Last Commit"
 msgstr "ئاخىرقى تاپشۇرۇلما"
 
-#: branchdeletedialog.cpp:137 kateprojecttreeviewcontextmenu.cpp:323
+#: branchdeletedialog.cpp:137 kateprojecttreeviewcontextmenu.cpp:318
 #, kde-format
 msgid "Delete"
 msgstr "ئۆچۈر"
@@ -79,13 +79,13 @@ msgid "Are you sure you want to delete the selected branch?"
 msgid_plural "Are you sure you want to delete the selected branches?"
 msgstr[0] "تاللىغان شاخنى راستتىنلا ئۆچۈرەمسىز؟"
 
-#: branchesdialog.cpp:96
+#: branchesdialog.cpp:93
 #, kde-format
 msgid "Select Branch..."
 msgstr "شاخ تاللا…"
 
-#: branchesdialog.cpp:108 gitwidget.cpp:552 kateprojectconfigpage.cpp:32
-#: kateprojectpluginview.cpp:80
+#: branchesdialog.cpp:105 gitwidget.cpp:550 kateprojectconfigpage.cpp:32
+#: kateprojectpluginview.cpp:79
 #, kde-format
 msgid "Git"
 msgstr ""
@@ -100,7 +100,7 @@ msgstr "يېڭى شاخ قۇر"
 msgid "Create New Branch From..."
 msgstr "يېڭى شاق قۇرۇش ئورنى…"
 
-#: comparebranchesview.cpp:131
+#: comparebranchesview.cpp:132
 #, kde-format
 msgid "Back"
 msgstr "قايت"
@@ -281,8 +281,8 @@ msgstr ""
 msgid "Commit Changes"
 msgstr "ئۆزگىرىشنى تاپشۇر"
 
-#: gitcommitdialog.cpp:74 gitcommitdialog.cpp:120 gitwidget.cpp:266
-#: gitwidget.cpp:1098
+#: gitcommitdialog.cpp:74 gitcommitdialog.cpp:120 gitwidget.cpp:264
+#: gitwidget.cpp:1096
 #, kde-format
 msgid "Commit"
 msgstr "تاپشۇر(_C)"
@@ -312,7 +312,7 @@ msgstr "ئىمزا قوي"
 msgid "Amend"
 msgstr "تۈزىتىش"
 
-#: gitcommitdialog.cpp:113 gitwidget.cpp:1051
+#: gitcommitdialog.cpp:113 gitwidget.cpp:1049
 #, kde-format
 msgid "Amend Last Commit"
 msgstr "ئاخىرقى تاپشۇرۇلمىنى تۈزىتىدۇ"
@@ -334,343 +334,343 @@ msgctxt "Number of characters"
 msgid "<span style=\"color:%1;\">%2</span> / 52"
 msgstr ""
 
-#: gitstatusmodel.cpp:97
+#: gitstatusmodel.cpp:98
 #, kde-format
 msgid "Staged"
 msgstr "ۋاقىتلىق ساقلاندى"
 
-#: gitstatusmodel.cpp:99
+#: gitstatusmodel.cpp:100
 #, kde-format
 msgid "Untracked"
 msgstr "ئىزلانمىغان"
 
-#: gitstatusmodel.cpp:101
+#: gitstatusmodel.cpp:102
 #, kde-format
 msgid "Conflict"
 msgstr "توقۇنۇش"
 
-#: gitstatusmodel.cpp:103
+#: gitstatusmodel.cpp:104
 #, kde-format
 msgid "Modified"
 msgstr "ئۆزگەرتىلگەن ۋاقتى"
 
-#: gitwidget.cpp:274
+#: gitwidget.cpp:272
 #, kde-format
 msgid "Git Push"
 msgstr "Git ئىتتەر"
 
-#: gitwidget.cpp:287
+#: gitwidget.cpp:285
 #, kde-format
 msgid "Git Pull"
 msgstr "Git تارت"
 
-#: gitwidget.cpp:300
+#: gitwidget.cpp:298
 #, kde-format
 msgid "Cancel Operation"
 msgstr "مەشغۇلاتتىن ۋاز كەچ"
 
-#: gitwidget.cpp:308
+#: gitwidget.cpp:306
 #, kde-format
 msgid " canceled."
 msgstr " ۋاز كەچتى."
 
-#: gitwidget.cpp:316
+#: gitwidget.cpp:314
 #, kde-format
 msgid "Refresh git status"
 msgstr "git ھالىتىنى يېڭىلا"
 
-#: gitwidget.cpp:338 kateprojectview.cpp:61
+#: gitwidget.cpp:336 kateprojectview.cpp:52
 #, kde-format
 msgid "Filter…"
 msgstr "سۈزگۈچ…"
 
-#: gitwidget.cpp:429
+#: gitwidget.cpp:427
 #, kde-format
 msgid "Failed to find .git directory for '%1', things may not work correctly"
 msgstr "«%1» نىڭ  .git مۇندەرىجىسىنى تاپالمىدى، نورمال ئىشلىمەسلىكى مۇمكىن"
 
-#: gitwidget.cpp:649
+#: gitwidget.cpp:647
 #, kde-format
 msgid " error: %1"
 msgstr " خاتالىق: %1"
 
-#: gitwidget.cpp:655
+#: gitwidget.cpp:653
 #, kde-format
 msgid "\"%1\" executed successfully: %2"
 msgstr "«%1» مۇۋەپپەقىيەتلىك ئىجرا قىلىندى: %2"
 
-#: gitwidget.cpp:675
+#: gitwidget.cpp:673
 #, kde-format
 msgid "Failed to stage file. Error:"
 msgstr "Failed to stage file. خاتالىق:"
 
-#: gitwidget.cpp:688
+#: gitwidget.cpp:686
 #, kde-format
 msgid "Failed to unstage file. Error:"
 msgstr "Failed to unstage file. خاتالىق:"
 
-#: gitwidget.cpp:699
+#: gitwidget.cpp:697
 #, kde-format
 msgid "Failed to discard changes. Error:"
 msgstr "Failed to discard changes. خاتالىق:"
 
-#: gitwidget.cpp:710
+#: gitwidget.cpp:708
 #, kde-format
 msgid "Failed to remove. Error:"
 msgstr "Failed to remove. خاتالىق:"
 
-#: gitwidget.cpp:725
+#: gitwidget.cpp:723
 #, kde-format
 msgid "Failed to open file at HEAD: %1"
 msgstr "HEAD دىكى ھۆججەتنى ئاچالمىدى: %1"
 
-#: gitwidget.cpp:758
+#: gitwidget.cpp:756
 #, kde-format
 msgid "Failed to get Diff of file: %1"
 msgstr "ھۆججەت پەرقىگە ئېرىشەلمىدى: %1"
 
-#: gitwidget.cpp:828
+#: gitwidget.cpp:826
 #, kde-format
 msgid "Failed to commit: %1"
 msgstr "تاپشۇرالمىدى: %1"
 
-#: gitwidget.cpp:832
+#: gitwidget.cpp:830
 #, kde-format
 msgid "Changes committed successfully."
 msgstr "ئۆزگىرىش مۇۋەپپەقىيەتلىك تاپشۇرۇلدى."
 
-#: gitwidget.cpp:842
+#: gitwidget.cpp:840
 #, kde-format
 msgid "Nothing to commit. Please stage your changes first."
 msgstr ""
 
-#: gitwidget.cpp:856
+#: gitwidget.cpp:854
 #, kde-format
 msgid "Commit message cannot be empty."
 msgstr "تاپشۇرۇش ئۇچۇرى بوش قالدۇرۇلمايدۇ."
 
-#: gitwidget.cpp:987
+#: gitwidget.cpp:985
 #, kde-format
 msgid "No diff for %1...%2"
 msgstr "%1...%2 ئارىسىدا پەرق يوق"
 
-#: gitwidget.cpp:993
+#: gitwidget.cpp:991
 #, kde-format
 msgid "Failed to compare %1...%2"
 msgstr "%1...%2 نى سېلىشتۇرالمىدى"
 
-#: gitwidget.cpp:1008
+#: gitwidget.cpp:1006
 #, kde-format
 msgid "Failed to get numstat when diffing %1...%2"
 msgstr "%1...%2 پەرقىنى سېلىشتۇرغاندا numstat غا ئېرىشەلمىدى"
 
-#: gitwidget.cpp:1043
+#: gitwidget.cpp:1041
 #, kde-format
 msgid "Refresh"
 msgstr "يېڭىلا"
 
-#: gitwidget.cpp:1060
+#: gitwidget.cpp:1058
 #, kde-format
 msgid "Checkout Branch"
 msgstr "شاخ تەكشۈرۈپ چىقار"
 
-#: gitwidget.cpp:1072
+#: gitwidget.cpp:1070
 #, kde-format
 msgid "Delete Branch"
 msgstr "شاخ ئۆچۈر"
 
-#: gitwidget.cpp:1086
+#: gitwidget.cpp:1084
 #, kde-format
 msgid "Compare Branch with..."
 msgstr "شاخ سېلىشتۇر…"
 
-#: gitwidget.cpp:1092
+#: gitwidget.cpp:1090
 #, kde-format
 msgid "Show Commit"
 msgstr "تاپشۇرمىنى كۆرسەت"
 
-#: gitwidget.cpp:1110
+#: gitwidget.cpp:1108
 #, kde-format
 msgid "Show Last Commit"
 msgstr "ئاخىرقى تاپشۇرمىنى كۆرسەت"
 
-#: gitwidget.cpp:1128
+#: gitwidget.cpp:1126
 #, kde-format
 msgid "Open Commit..."
 msgstr "تاپشۇرمىنى ئاچ…"
 
-#: gitwidget.cpp:1131 gitwidget.cpp:1165
+#: gitwidget.cpp:1129 gitwidget.cpp:1163
 #, kde-format
 msgid "Stash"
 msgstr "ۋاقىتلىق ساقلا"
 
-#: gitwidget.cpp:1135
+#: gitwidget.cpp:1133
 #, kde-format
 msgid "Show history"
 msgstr "تارىخنى كۆرسەت"
 
-#: gitwidget.cpp:1169
+#: gitwidget.cpp:1167
 #, kde-format
 msgid "Pop Last Stash"
 msgstr "ئاخىرقى ۋاقىتلىق ساقلاشنى قاڭقىت"
 
-#: gitwidget.cpp:1173
+#: gitwidget.cpp:1171
 #, kde-format
 msgid "Pop Stash"
 msgstr "ۋاقىتلىق ساقلاشنى قاڭقىت"
 
-#: gitwidget.cpp:1177
+#: gitwidget.cpp:1175
 #, kde-format
 msgid "Apply Last Stash"
 msgstr "ئاخىرقى ۋاقىتلىق ساقلاشنى قوللان"
 
-#: gitwidget.cpp:1179
+#: gitwidget.cpp:1177
 #, kde-format
 msgid "Stash (Keep Staged)"
 msgstr "ۋاقىتلىق ساقلا (ۋاقىتلىق ساقلاشنى ساقلاپ قال)"
 
-#: gitwidget.cpp:1183
+#: gitwidget.cpp:1181
 #, kde-format
 msgid "Stash (Include Untracked)"
 msgstr "ۋاقىتلىق ساقلا (ئىزلانمىغانمۇ ئىچىدە)"
 
-#: gitwidget.cpp:1187
+#: gitwidget.cpp:1185
 #, kde-format
 msgid "Apply Stash"
 msgstr "ۋاقىتلىق ساقلاشنى قوللان"
 
-#: gitwidget.cpp:1188
+#: gitwidget.cpp:1186
 #, kde-format
 msgid "Drop Stash"
 msgstr "ۋاقىتلىق ساقلاشنى تاشلىۋەت"
 
-#: gitwidget.cpp:1192
+#: gitwidget.cpp:1190
 #, kde-format
 msgid "Show Stash"
 msgstr "ۋاقىتلىق ساقلاشنى كۆرسەت"
 
-#: gitwidget.cpp:1196
+#: gitwidget.cpp:1194
 #, kde-format
 msgid "Show Stash Diff"
 msgstr "ۋاقىتلىق ساقلاشنىڭ پەرقىنى كۆرسەت"
 
-#: gitwidget.cpp:1234
+#: gitwidget.cpp:1232
 #, kde-format
 msgid "Stage All"
 msgstr "ھەممىنى ۋاقىتلىق ساقلا"
 
-#: gitwidget.cpp:1236
+#: gitwidget.cpp:1234
 #, kde-format
 msgid "Remove All"
 msgstr "ھەممىنى چىقىرىۋەت"
 
-#: gitwidget.cpp:1236
+#: gitwidget.cpp:1234
 #, kde-format
 msgid "Discard All"
 msgstr "ھەممىنى تاشلىۋەت"
 
-#: gitwidget.cpp:1239
+#: gitwidget.cpp:1237
 #, kde-format
 msgid "Open .gitignore"
 msgstr ".gitignore نى ئاچ"
 
-#: gitwidget.cpp:1240 gitwidget.cpp:1289 gitwidget.cpp:1340
+#: gitwidget.cpp:1238 gitwidget.cpp:1287 gitwidget.cpp:1338
 #: kateprojectconfigpage.cpp:137 kateprojectconfigpage.cpp:149
 #, kde-format
 msgid "Show Diff"
 msgstr "پەرقنى كۆرسەت"
 
-#: gitwidget.cpp:1257
+#: gitwidget.cpp:1255
 #, kde-format
 msgid "Are you sure you want to discard all changes?"
 msgstr "ھەممە ئۆزگەرتىشنى راستتىنلا تاشلىۋېتەمسىز؟"
 
-#: gitwidget.cpp:1262
+#: gitwidget.cpp:1260
 #, kde-format
 msgid "Are you sure you want to remove these files?"
 msgstr "بۇ ھۆججەتنى راستتىنلا چىقىرىۋېتەمسىز؟"
 
-#: gitwidget.cpp:1280
+#: gitwidget.cpp:1278
 #, kde-format
 msgid "Open File"
 msgstr "ھۆججەت ئاچ"
 
-#: gitwidget.cpp:1281
+#: gitwidget.cpp:1279
 #, kde-format
 msgid "Unstage File"
 msgstr "تېخى ۋاقىتلىق ساقلانمىغان ھۆججەت"
 
-#: gitwidget.cpp:1281
+#: gitwidget.cpp:1279
 #, kde-format
 msgid "Stage File"
 msgstr "باسقۇچلۇق ھۆججەت"
 
-#: gitwidget.cpp:1282
+#: gitwidget.cpp:1280
 #, kde-format
 msgid "Remove"
 msgstr "چىقىرىۋەت"
 
-#: gitwidget.cpp:1282
+#: gitwidget.cpp:1280
 #, kde-format
 msgid "Discard"
 msgstr "تاشلىۋەت"
 
-#: gitwidget.cpp:1290
+#: gitwidget.cpp:1288
 #, kde-format
 msgid "Show in External Git Diff Tool"
 msgstr "سىرتقى Git پەرق قورالىدا كۆرسەت"
 
-#: gitwidget.cpp:1291
+#: gitwidget.cpp:1289
 #, kde-format
 msgid "Open at HEAD"
 msgstr "HEAD دا ئاچ"
 
-#: gitwidget.cpp:1295
+#: gitwidget.cpp:1293
 #, kde-format
 msgid "Show History"
 msgstr "تارىخنى كۆرسەت"
 
-#: gitwidget.cpp:1311
+#: gitwidget.cpp:1309
 #, kde-format
 msgid "Are you sure you want to discard the changes in this file?"
 msgstr "بۇ ھۆججەتنى ئۆزگىرىشىنى راستتىنلا تاشلىۋېتەمسىز؟"
 
-#: gitwidget.cpp:1322
+#: gitwidget.cpp:1320
 #, kde-format
 msgid "Are you sure you want to remove this file?"
 msgstr "بۇ ھۆججەتنى راستتىنلا چىقىرىۋېتەمسىز؟"
 
-#: gitwidget.cpp:1339
+#: gitwidget.cpp:1337
 #, kde-format
 msgid "Unstage All"
 msgstr "ھەممىسىنى ۋاقىتلىق ساقلىما"
 
-#: gitwidget.cpp:1406
+#: gitwidget.cpp:1404
 #, kde-format
 msgid "Unstage Selected Files"
 msgstr "تاللانغان ھۆججەتنى ۋاقىتلىق ساقلىما"
 
-#: gitwidget.cpp:1406
+#: gitwidget.cpp:1404
 #, kde-format
 msgid "Stage Selected Files"
 msgstr "تاللانغان ھۆججەتنى ۋاقىتلىق ساقلا"
 
-#: gitwidget.cpp:1407
+#: gitwidget.cpp:1405
 #, kde-format
 msgid "Discard Selected Files"
 msgstr "تاللانغان ھۆججەتنى تاشلىۋەت"
 
-#: gitwidget.cpp:1411
+#: gitwidget.cpp:1409
 #, kde-format
 msgid "Remove Selected Files"
 msgstr "تاللانغان ھۆججەتنى چىقىرىۋەت"
 
-#: gitwidget.cpp:1424
+#: gitwidget.cpp:1422
 #, kde-format
 msgid "Are you sure you want to discard the changes?"
 msgstr "ئۆزگەرتىشنى راستتىنلا تاشلىۋېتەمسىز؟"
 
-#: gitwidget.cpp:1429
+#: gitwidget.cpp:1427
 #, kde-format
 msgid "Are you sure you want to remove these untracked changes?"
 msgstr "ئىزلانمىغان ئۆزگىرىشنى راستتىنلا چىقىرىۋېتەمسىز؟"
@@ -712,10 +712,10 @@ msgstr "ھۆججەت قۇرالمىدى: %1، خاتالىق: %2"
 msgid "Malformed JSON file '%1': %2"
 msgstr "پىچىمى خاتا JSON ھۆججەت «%1»: %2"
 
-#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:85
-#: kateprojectpluginview.cpp:241 kateprojectviewtree.cpp:384
-#: kateprojectviewtree.cpp:395 kateprojectviewtree.cpp:425
-#: kateprojectviewtree.cpp:432
+#: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:84
+#: kateprojectpluginview.cpp:240 kateprojectviewtree.cpp:382
+#: kateprojectviewtree.cpp:393 kateprojectviewtree.cpp:423
+#: kateprojectviewtree.cpp:430
 #, kde-format
 msgid "Project"
 msgstr "قۇرۇلۇش"
@@ -934,8 +934,8 @@ msgctxt "Groupbox title"
 msgid "Git Hosting"
 msgstr "Git قورالى"
 
-#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:79
-#: kateprojecttreeviewcontextmenu.cpp:315
+#: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:78
+#: kateprojecttreeviewcontextmenu.cpp:310
 #, kde-format
 msgid "Projects"
 msgstr "قۇرۇلۇش"
@@ -946,78 +946,78 @@ msgctxt "Groupbox title"
 msgid "Projects Properties"
 msgstr "قۇرۇلۇش خاسلىقى"
 
-#: kateprojectinfoview.cpp:84
+#: kateprojectinfoview.cpp:83
 #, kde-format
 msgctxt "@title:tab"
 msgid "Terminal"
 msgstr "تېرمىنال"
 
-#: kateprojectinfoview.cpp:93
+#: kateprojectinfoview.cpp:92
 #, kde-format
 msgctxt "@title:tab"
 msgid "Terminal (Project)"
 msgstr "تېرمىنال (قۇرۇلۇش)"
 
-#: kateprojectinfoview.cpp:102
+#: kateprojectinfoview.cpp:101
 #, kde-format
 msgctxt "@title:tab"
 msgid "Terminal (Base)"
 msgstr "تېرمىنال (ئاساس)"
 
-#: kateprojectinfoview.cpp:111
+#: kateprojectinfoview.cpp:110
 #, kde-format
 msgctxt "@title:tab"
 msgid "Terminal (Build)"
 msgstr "تېرمىنال (قۇرۇش)"
 
-#: kateprojectinfoview.cpp:118
+#: kateprojectinfoview.cpp:117
 #, kde-format
 msgid "Code Index"
 msgstr "كود ئىندېكسى"
 
-#: kateprojectinfoview.cpp:123
+#: kateprojectinfoview.cpp:122
 #, kde-format
 msgid "Code Analysis"
 msgstr "كود تەھلىلى"
 
-#: kateprojectinfoview.cpp:128
+#: kateprojectinfoview.cpp:127
 #, kde-format
 msgid "Notes"
 msgstr "ئىزاھ"
 
-#: kateprojectinfoviewcodeanalysis.cpp:34
+#: kateprojectinfoviewcodeanalysis.cpp:30
 #, kde-format
 msgid "Start Analysis..."
 msgstr "تەھلىلنى باشلا…"
 
-#: kateprojectinfoviewcodeanalysis.cpp:42
+#: kateprojectinfoviewcodeanalysis.cpp:38
 #, kde-format
 msgctxt "'%1' refers to project name, e.g,. Code Analysis - MyProject"
 msgid "Code Analysis - %1"
 msgstr "كود تەھلىلى - %1"
 
-#: kateprojectinfoviewcodeanalysis.cpp:96
+#: kateprojectinfoviewcodeanalysis.cpp:92
 #, kde-format
 msgid ""
 "'%1' is not installed on your system, %2.<br/><br/>%3. The tool will be run "
 "on all project files which match this list of file extensions:<br/><b>%4</b>"
 msgstr ""
 
-#: kateprojectinfoviewcodeanalysis.cpp:106
+#: kateprojectinfoviewcodeanalysis.cpp:102
 #, kde-format
 msgid ""
 "Using %1 installed at: %2.<br/><br/>%3. The tool will be run on all project "
 "files which match this list of file extensions:<br/><b>%4</b>"
 msgstr ""
 
-#: kateprojectinfoviewcodeanalysis.cpp:148
+#: kateprojectinfoviewcodeanalysis.cpp:144
+#: kateprojectinfoviewcodeanalysis.cpp:204
 #: kateprojectinfoviewcodeanalysis.cpp:208
-#: kateprojectinfoviewcodeanalysis.cpp:212
 #, kde-format
 msgid "CodeAnalysis"
 msgstr "كود تەھلىلى"
 
-#: kateprojectinfoviewcodeanalysis.cpp:203
+#: kateprojectinfoviewcodeanalysis.cpp:199
 #, kde-format
 msgctxt ""
 "Message to the user that analysis finished. %1 is the name of the program "
@@ -1027,7 +1027,7 @@ msgid "[%1]Analysis on %2 file finished."
 msgid_plural "[%1]Analysis on %2 files finished."
 msgstr[0] "[%1] %2 دىكى ھۆججەت نى تەھلىل قىلىش تامام."
 
-#: kateprojectinfoviewcodeanalysis.cpp:211
+#: kateprojectinfoviewcodeanalysis.cpp:207
 #, kde-format
 msgid "Analysis failed with exit code %1, Error: %2"
 msgstr "تەھلىل قىلىش مەغلۇپ بولدى، چېكىنىش كودى %1، خاتالىق: %2"
@@ -1096,240 +1096,240 @@ msgstr ""
 msgid "File path relative to the project directory"
 msgstr ""
 
-#: kateprojectpluginview.cpp:69
+#: kateprojectpluginview.cpp:68
 #, kde-format
 msgid "Project Manager"
 msgstr "قۇرۇلۇش باشقۇرغۇچ"
 
-#: kateprojectpluginview.cpp:90
+#: kateprojectpluginview.cpp:89
 #, kde-format
 msgid "Current Project"
 msgstr "نۆۋەتتىكى قۇرۇلۇش"
 
-#: kateprojectpluginview.cpp:92
+#: kateprojectpluginview.cpp:91
 #, kde-format
 msgid "Open projects list"
 msgstr "قۇرۇلۇش تىزىمىنى ئاچ"
 
-#: kateprojectpluginview.cpp:100
+#: kateprojectpluginview.cpp:99
 #, kde-format
 msgid "Reload project"
 msgstr "قۇرۇلۇشنى قايتا يۈكلە"
 
-#: kateprojectpluginview.cpp:103
+#: kateprojectpluginview.cpp:102
 #, kde-format
 msgid "Close project"
 msgstr "قۇرۇلۇشنى ياپ"
 
-#: kateprojectpluginview.cpp:179
+#: kateprojectpluginview.cpp:178
 #, kde-format
 msgid "Open &Folder..."
 msgstr "قىسقۇچ ئاچ(&F)…"
 
-#: kateprojectpluginview.cpp:185
+#: kateprojectpluginview.cpp:184
 #, kde-format
 msgid "Project TODOs"
 msgstr "قۇرۇلۇش ۋەزىپە تىزىمى"
 
-#: kateprojectpluginview.cpp:190
+#: kateprojectpluginview.cpp:189
 #, kde-format
 msgid "Activate Previous Project"
 msgstr "ئالدىنقى قۇرۇلۇشنى ئاكتىپلا"
 
-#: kateprojectpluginview.cpp:196
+#: kateprojectpluginview.cpp:195
 #, kde-format
 msgid "Activate Next Project"
 msgstr "كېيىنكى قۇرۇلۇشنى ئاكتىپلا"
 
-#: kateprojectpluginview.cpp:202
+#: kateprojectpluginview.cpp:201
 #, kde-format
 msgid "Lookup"
 msgstr "ئىزدە"
 
-#: kateprojectpluginview.cpp:207
+#: kateprojectpluginview.cpp:206
 #, kde-format
 msgid "Close Project"
 msgstr "قۇرۇلۇشنى ياپ"
 
-#: kateprojectpluginview.cpp:212
+#: kateprojectpluginview.cpp:211
 #, kde-format
 msgid "Close All Projects"
 msgstr "ھەممە قۇرۇلۇشنى ياپ"
 
-#: kateprojectpluginview.cpp:217
+#: kateprojectpluginview.cpp:216
 #, kde-format
 msgid "Close Orphaned Projects"
 msgstr "يېتىم قۇرۇلۇشنى ياپ"
 
-#: kateprojectpluginview.cpp:222
+#: kateprojectpluginview.cpp:221
 #, kde-format
 msgid "Reload Project"
 msgstr "قۇرۇلۇشنى قايتا يۈكلە"
 
-#: kateprojectpluginview.cpp:227
+#: kateprojectpluginview.cpp:226
 #, kde-format
 msgid "Reload All Projects"
 msgstr ""
 
-#: kateprojectpluginview.cpp:238
+#: kateprojectpluginview.cpp:237
 #, kde-format
 msgid "Checkout Git Branch"
 msgstr "Git شاخ تەكشۈرۈپ چىقار"
 
-#: kateprojectpluginview.cpp:244 kateprojectpluginview.cpp:900
+#: kateprojectpluginview.cpp:243 kateprojectpluginview.cpp:899
 #, kde-format
 msgid "Lookup: %1"
 msgstr "ئىزدە: %1"
 
-#: kateprojectpluginview.cpp:245 kateprojectpluginview.cpp:901
+#: kateprojectpluginview.cpp:244 kateprojectpluginview.cpp:900
 #, kde-format
 msgid "Goto: %1"
 msgstr "يۆتكەل: %1"
 
-#: kateprojectpluginview.cpp:247 kateprojecttreeviewcontextmenu.cpp:330
+#: kateprojectpluginview.cpp:246 kateprojecttreeviewcontextmenu.cpp:325
 #, fuzzy, kde-format
 #| msgid "Git Tools"
 msgid "Git Hosting"
 msgstr "Git قورالى"
 
-#: kateprojectpluginview.cpp:251 kateprojectpluginview.cpp:915
-#: kateprojectpluginview.cpp:945
+#: kateprojectpluginview.cpp:250 kateprojectpluginview.cpp:914
+#: kateprojectpluginview.cpp:944
 #, kde-format
 msgid "Open on Git Hosting Service"
 msgstr ""
 
-#: kateprojectpluginview.cpp:252 kateprojectpluginview.cpp:911
+#: kateprojectpluginview.cpp:251 kateprojectpluginview.cpp:910
 #, kde-format
 msgid "Copy Git Hosting Link"
 msgstr ""
 
-#: kateprojectpluginview.cpp:339
+#: kateprojectpluginview.cpp:338
 #, kde-format
 msgid "Projects Index"
 msgstr "قۇرۇلۇش ئىندېكسى"
 
-#: kateprojectpluginview.cpp:910 kateprojecttreeviewcontextmenu.cpp:204
+#: kateprojectpluginview.cpp:909 kateprojecttreeviewcontextmenu.cpp:199
 #, kde-format
 msgid "Detecting Git hosting service…"
 msgstr ""
 
-#: kateprojectpluginview.cpp:942 kateprojecttreeviewcontextmenu.cpp:217
+#: kateprojectpluginview.cpp:941 kateprojecttreeviewcontextmenu.cpp:212
 #, kde-format
 msgid "Open on %1"
 msgstr ""
 
-#: kateprojectpluginview.cpp:943 kateprojecttreeviewcontextmenu.cpp:220
+#: kateprojectpluginview.cpp:942 kateprojecttreeviewcontextmenu.cpp:215
 #, fuzzy, kde-format
 #| msgid "Copy Location"
 msgid "Copy %1 Link"
 msgstr "ئورنىنى كۆچۈر"
 
-#: kateprojectpluginview.cpp:1008
+#: kateprojectpluginview.cpp:1007
 #, kde-format
 msgid "Choose a directory"
 msgstr "مۇندەرىجە تاللىنىدۇ"
 
-#: kateprojecttreeviewcontextmenu.cpp:55
+#: kateprojecttreeviewcontextmenu.cpp:50
 #, kde-format
 msgid "Enter name:"
 msgstr "ئات كىرگۈزۈلىدۇ:"
 
-#: kateprojecttreeviewcontextmenu.cpp:296
+#: kateprojecttreeviewcontextmenu.cpp:291
 #, kde-format
 msgid "New File"
 msgstr "يېڭى ھۆججەت"
 
-#: kateprojecttreeviewcontextmenu.cpp:301
+#: kateprojecttreeviewcontextmenu.cpp:296
 #, kde-format
 msgid "New Folder"
 msgstr "يېڭى قىسقۇچ"
 
-#: kateprojecttreeviewcontextmenu.cpp:319
+#: kateprojecttreeviewcontextmenu.cpp:314
 #, kde-format
 msgid "Copy Location"
 msgstr "ئورنىنى كۆچۈر"
 
-#: kateprojecttreeviewcontextmenu.cpp:320
+#: kateprojecttreeviewcontextmenu.cpp:315
 #, kde-format
 msgid "New File…"
 msgstr "يېڭى ھۆججەت…"
 
-#: kateprojecttreeviewcontextmenu.cpp:321
+#: kateprojecttreeviewcontextmenu.cpp:316
 #, kde-format
 msgid "New Folder…"
 msgstr "يېڭى قىسقۇچ…"
 
-#: kateprojecttreeviewcontextmenu.cpp:322
+#: kateprojecttreeviewcontextmenu.cpp:317
 #, kde-format
 msgid "&Rename"
 msgstr "ئات ئۆزگەرت(&R)"
 
-#: kateprojecttreeviewcontextmenu.cpp:324
+#: kateprojecttreeviewcontextmenu.cpp:319
 #, kde-format
 msgid "Properties"
 msgstr "خاسلىق"
 
-#: kateprojecttreeviewcontextmenu.cpp:325
+#: kateprojecttreeviewcontextmenu.cpp:320
 #, kde-format
 msgid "Open With"
 msgstr "ئاچقۇز"
 
-#: kateprojecttreeviewcontextmenu.cpp:326
+#: kateprojecttreeviewcontextmenu.cpp:321
 #, kde-format
 msgid "Open Internal Terminal Here"
 msgstr "بۇ يەردە ئىچكى تېرمىنالنى ئاچ"
 
-#: kateprojecttreeviewcontextmenu.cpp:327
+#: kateprojecttreeviewcontextmenu.cpp:322
 #, kde-format
 msgid "Open External Terminal Here"
 msgstr "بۇ يەردە سىرتقى تېرمىنالنى ئاچ"
 
-#: kateprojecttreeviewcontextmenu.cpp:328
+#: kateprojecttreeviewcontextmenu.cpp:323
 #, kde-format
 msgid "&Open Containing Folder"
 msgstr "ئىچىدىكى قىسقۇچنى ئاچ(&O)"
 
-#: kateprojecttreeviewcontextmenu.cpp:329
+#: kateprojecttreeviewcontextmenu.cpp:324
 #, kde-format
 msgid "Show Git History"
 msgstr "Git تارىخ خاتىرىسىنى كۆرسەت"
 
-#: kateprojecttreeviewcontextmenu.cpp:331
+#: kateprojecttreeviewcontextmenu.cpp:326
 #, kde-format
 msgid "External Tools"
 msgstr ""
 
-#: kateprojectviewtree.cpp:384
+#: kateprojectviewtree.cpp:382
 #, kde-format
 msgid "The file already exists"
 msgstr "ھۆججەت مەۋجۇد"
 
-#: kateprojectviewtree.cpp:395
+#: kateprojectviewtree.cpp:393
 #, kde-format
 msgid "Failed to create file: %1, Error: %2"
 msgstr "ھۆججەت قۇرالمىدى: %1، خاتالىق: %2"
 
-#: kateprojectviewtree.cpp:425
+#: kateprojectviewtree.cpp:423
 #, kde-format
 msgid "The directory already exists"
 msgstr "مۇندەرىجە مەۋجۇت"
 
-#: kateprojectviewtree.cpp:432
+#: kateprojectviewtree.cpp:430
 #, kde-format
 msgid "Failed to create dir: %1"
 msgstr "مۇندەرىجە قۇرالمىدى: %1"
 
-#: kateprojectworker.cpp:215
+#: kateprojectworker.cpp:211
 #, kde-format
 msgid "Unable to find directory: %1"
 msgstr "مۇندەرىجە تاپالمىدى: %1"
 
-#: kateprojectworker.cpp:318
+#: kateprojectworker.cpp:314
 #, kde-format
 msgid "Invalid regex pattern in exclude_patterns %1"
 msgstr ""
 
-#: kateprojectworker.cpp:804
+#: kateprojectworker.cpp:800
 #, kde-format
 msgid ""
 "Unable to load %1 based project because either %1 is not installed or it "
@@ -1353,80 +1353,80 @@ msgstr "URI تەمىنلەنمىگەن"
 msgid "Project Command"
 msgstr "قۇرۇلۇش بۇيرۇقى"
 
-#: stashdialog.cpp:40
+#: stashdialog.cpp:35
 #, kde-format
 msgid "Stash message (optional). Enter to confirm, Esc to leave."
 msgstr ""
 
-#: stashdialog.cpp:48
+#: stashdialog.cpp:43
 #, kde-format
 msgid "Type to filter, Enter to pop stash, Esc to leave."
 msgstr ""
 "كىرگۈزۈلسە سۈزىدۇ، Enter كۇنۇپكىسىدا يوشۇرۇپ ساقلاشنى قاڭقىتىدۇ، Esc "
 "كۇنۇپكىسىدا ئايرىلىدۇ."
 
-#: stashdialog.cpp:142 stashdialog.cpp:204
+#: stashdialog.cpp:137 stashdialog.cpp:199
 #, fuzzy, kde-format
 #| msgid "Failed to commit: %1"
 msgid "Failed to run git: %1"
 msgstr "تاپشۇرالمىدى: %1"
 
-#: stashdialog.cpp:168
+#: stashdialog.cpp:163
 #, kde-format
 msgid "Failed to stash changes %1"
 msgstr "%1 ئۆزگىرىشنى يوشۇرۇپ ساقلىيالمىدى"
 
-#: stashdialog.cpp:170
+#: stashdialog.cpp:165
 #, kde-format
 msgid "Changes stashed successfully."
 msgstr "ئۆزگىرىش مۇۋەپپەقىيەتلىك ھالدا يوشۇرۇپ ساقلاندى."
 
-#: stashdialog.cpp:189
+#: stashdialog.cpp:184
 #, kde-format
 msgid "Loading..."
 msgstr ""
 
-#: stashdialog.cpp:198
+#: stashdialog.cpp:193
 #, kde-format
 msgid "Failed to get stash list. Error: "
 msgstr "Failed to get stash list. خاتالىق: "
 
-#: stashdialog.cpp:224
+#: stashdialog.cpp:219
 #, kde-format
 msgid "Failed to apply stash. Error: "
 msgstr "Failed to apply stash. خاتالىق: "
 
-#: stashdialog.cpp:226
+#: stashdialog.cpp:221
 #, kde-format
 msgid "Failed to drop stash. Error: "
 msgstr "Failed to drop stash. خاتالىق: "
 
-#: stashdialog.cpp:228
+#: stashdialog.cpp:223
 #, kde-format
 msgid "Failed to pop stash. Error: "
 msgstr "Failed to pop stash. خاتالىق: "
 
-#: stashdialog.cpp:232
+#: stashdialog.cpp:227
 #, kde-format
 msgid "Stash applied successfully."
 msgstr "يوشۇرۇن ساقلاشنى مۇۋەپپەقىيەتلىك قوللاندى."
 
-#: stashdialog.cpp:234
+#: stashdialog.cpp:229
 #, kde-format
 msgid "Stash dropped successfully."
 msgstr "يوشۇرۇن ساقلاشنى مۇۋەپپەقىيەتلىك تاشلىۋەتتى."
 
-#: stashdialog.cpp:236
+#: stashdialog.cpp:231
 #, kde-format
 msgid "Stash popped successfully."
 msgstr "يوشۇرۇن ساقلاشنى مۇۋەپپەقىيەتلىك قاڭقىتتى."
 
-#: stashdialog.cpp:266
+#: stashdialog.cpp:261
 #, kde-format
 msgid "Show stash failed. Error: "
 msgstr "Show stash failed. خاتالىق: "
 
-#: stashdialog.cpp:269
+#: stashdialog.cpp:264
 #, kde-format
 msgid "Diff - stash"
 msgstr "پەرق - ۋاقىتلىق ساقلا"
@@ -1518,17 +1518,17 @@ msgstr ""
 msgid "Please install 'flake8'"
 msgstr ""
 
-#: tools/ruff.h:28
+#: tools/ruff.h:24
 #, kde-format
 msgid "Ruff (Python)"
 msgstr ""
 
-#: tools/ruff.h:33
+#: tools/ruff.h:29
 #, kde-format
 msgid "An extremely fast Python linter"
 msgstr ""
 
-#: tools/ruff.h:64
+#: tools/ruff.h:60
 #, kde-format
 msgid ""
 "Ruff is not installed. Please use your package manager to install it. See "

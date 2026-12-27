@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katetextfilter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-22 16:04+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2024-10-20 09:01+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 
-#: plugin_katetextfilter.cpp:89
+#: plugin_katetextfilter.cpp:94
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -32,12 +32,12 @@ msgstr ""
 "<title>Результат:</title><nl /><pre><code>$ %1\n"
 "<nl />%2</code></pre>"
 
-#: plugin_katetextfilter.cpp:142
+#: plugin_katetextfilter.cpp:147
 #, kde-format
 msgid "Failed to start process"
 msgstr "Не вдалося запустити процес"
 
-#: plugin_katetextfilter.cpp:156
+#: plugin_katetextfilter.cpp:161
 #, kde-format
 msgid ""
 "You are not allowed to execute arbitrary external applications. If you want "
@@ -46,22 +46,22 @@ msgstr ""
 "Ви не маєте прав на виконання будь-яких зовнішніх програм. Якщо ви хочете це "
 "робити, зверніться до свого системного адміністратора."
 
-#: plugin_katetextfilter.cpp:158
+#: plugin_katetextfilter.cpp:163
 #, kde-format
 msgid "Access Restrictions"
 msgstr "Обмеження доступу"
 
-#: plugin_katetextfilter.cpp:176 plugin_katetextfilter.cpp:261
+#: plugin_katetextfilter.cpp:181 plugin_katetextfilter.cpp:266
 #, kde-format
 msgid "Text Filter"
 msgstr "Фільтр тексту"
 
-#: plugin_katetextfilter.cpp:239
+#: plugin_katetextfilter.cpp:244
 #, kde-format
 msgid "Usage: textfilter COMMAND"
 msgstr "Використання: текстовий фільтр КОМАНДА"
 
-#: plugin_katetextfilter.cpp:250
+#: plugin_katetextfilter.cpp:255
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>textfilter COMMAND</code></p><p>Replace the selection "
@@ -70,7 +70,7 @@ msgstr ""
 "<qt><p>Використання: <code>текстовий фільтр КОМАНДА</code></p><p>Замінити "
 "вибір виводом з вказаної команди оболонки.</p></qt>"
 
-#: plugin_katetextfilter.cpp:266
+#: plugin_katetextfilter.cpp:271
 #, kde-format
 msgid "&Filter Through Command..."
 msgstr "&Фільтрувати за допомогою команди…"

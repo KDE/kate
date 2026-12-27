@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:14+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-09-09 19:13+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -43,41 +43,41 @@ msgstr ""
 "shinobo@leo.bekkoame.ne.jp,tom340@kde.gr.jp,tsuno@ngy.1st.ne.jp,"
 "ryuichi_ya220@outlook.jp,5602mint@gmail.com"
 
-#: kate/main.cpp:120
+#: kate/main.cpp:119
 #, kde-format
 msgid "Kate"
 msgstr "Kate"
 
-#: kate/main.cpp:122
+#: kate/main.cpp:121
 #, kde-format
 msgid "Kate - Advanced Text Editor"
 msgstr "Kate - 高機能なテキストエディタ"
 
-#: kate/main.cpp:124 kwrite/main.cpp:51
+#: kate/main.cpp:123 kwrite/main.cpp:51
 #, kde-format
 msgid "(c) 2000-2024 The Kate Authors"
 msgstr "(c) 2000-2024 The Kate Authors"
 
-#: kate/main.cpp:170 lib/autotests/kate_view_mgmt_test2.cpp:300
-#: lib/autotests/kate_view_mgmt_test2.cpp:602
-#: lib/autotests/kate_view_mgmt_test2.cpp:638
+#: kate/main.cpp:169 lib/autotests/kate_view_mgmt_test2.cpp:298
+#: lib/autotests/kate_view_mgmt_test2.cpp:600
+#: lib/autotests/kate_view_mgmt_test2.cpp:636
 #, kde-format
 msgid "Start Kate with a given session."
 msgstr "指定されたセッションで Kate を起動します。"
 
-#: kate/main.cpp:171 lib/autotests/kate_view_mgmt_test2.cpp:301
-#: lib/autotests/kate_view_mgmt_test2.cpp:603
-#: lib/autotests/kate_view_mgmt_test2.cpp:639
+#: kate/main.cpp:170 lib/autotests/kate_view_mgmt_test2.cpp:299
+#: lib/autotests/kate_view_mgmt_test2.cpp:601
+#: lib/autotests/kate_view_mgmt_test2.cpp:637
 #, kde-format
 msgid "session"
 msgstr "セッション"
 
-#: kate/main.cpp:176
+#: kate/main.cpp:175
 #, kde-format
 msgid "Start Kate with a new anonymous session, implies '-n'."
 msgstr "新しい匿名セッションで Kate を起動します。('-n' を指定します)"
 
-#: kate/main.cpp:181
+#: kate/main.cpp:180
 #, kde-format
 msgid ""
 "Force start of a new kate instance (is ignored if start is used and another "
@@ -88,7 +88,7 @@ msgstr ""
 "ンスタンスが既に指定されたセッションを開いている場合は無視されます)。パラメー"
 "タおよび URL がまったく指定されていない場合は強制されます。"
 
-#: kate/main.cpp:187
+#: kate/main.cpp:186
 #, kde-format
 msgid ""
 "If using an already running kate instance, block until it exits, if URLs "
@@ -97,7 +97,7 @@ msgstr ""
 "既に実行中の Kate インスタンスを使用する場合、開く URL が指定されていれば終了"
 "するまでブロックします。"
 
-#: kate/main.cpp:193
+#: kate/main.cpp:192
 #, kde-format
 msgid ""
 "Only try to reuse kate instance with this pid (is ignored if start is used "
@@ -106,53 +106,53 @@ msgstr ""
 "この pid の Kate インスタンスのみ再利用を試みます。(start が使用され、別の "
 "Kate インスタンスが既に指定されたセッションを開いている場合は無視されます)"
 
-#: kate/main.cpp:194
+#: kate/main.cpp:193
 #, kde-format
 msgid "pid"
 msgstr "pid"
 
-#: kate/main.cpp:199 kwrite/main.cpp:102
+#: kate/main.cpp:198 kwrite/main.cpp:102
 #, kde-format
 msgid "Set encoding for the file to open."
 msgstr "開くファイルのエンコーディングを設定します。"
 
-#: kate/main.cpp:200 kwrite/main.cpp:103
+#: kate/main.cpp:199 kwrite/main.cpp:103
 #, kde-format
 msgid "encoding"
 msgstr "エンコーディング"
 
-#: kate/main.cpp:204 kwrite/main.cpp:107
+#: kate/main.cpp:203 kwrite/main.cpp:107
 #, kde-format
 msgid "Navigate to this line."
 msgstr "この行に移動します。"
 
-#: kate/main.cpp:204 kwrite/main.cpp:107
+#: kate/main.cpp:203 kwrite/main.cpp:107
 #, kde-format
 msgid "line"
 msgstr "行"
 
-#: kate/main.cpp:208 kwrite/main.cpp:111
+#: kate/main.cpp:207 kwrite/main.cpp:111
 #, kde-format
 msgid "Navigate to this column."
 msgstr "この列に移動します。"
 
-#: kate/main.cpp:208 kwrite/main.cpp:111
+#: kate/main.cpp:207 kwrite/main.cpp:111
 #, kde-format
 msgid "column"
 msgstr "列"
 
-#: kate/main.cpp:212 kwrite/main.cpp:115
+#: kate/main.cpp:211 kwrite/main.cpp:115
 #, kde-format
 msgid "Read the contents of stdin."
 msgstr "標準入力の内容を読み込みます。"
 
-#: kate/main.cpp:217 kwrite/main.cpp:119
+#: kate/main.cpp:216 kwrite/main.cpp:119
 #, kde-format
 msgid "The files/URLs opened by the application will be deleted after use"
 msgstr ""
 "このアプリケーションによって開かれたファイル/URL は使用後に削除されます。"
 
-#: kate/main.cpp:221 kwrite/main.cpp:123
+#: kate/main.cpp:220 kwrite/main.cpp:123
 #, kde-format
 msgid ""
 "Starts the application in self-test mode for some basic functions checks and "
@@ -161,12 +161,12 @@ msgstr ""
 "基本的な機能チェックを行うセルフテストモードでアプリケーションを起動し、その"
 "後に終了します。"
 
-#: kate/main.cpp:225 kwrite/main.cpp:127
+#: kate/main.cpp:224 kwrite/main.cpp:127
 #, kde-format
 msgid "Documents to open."
 msgstr "開くドキュメントです。"
 
-#: kate/main.cpp:225 kwrite/main.cpp:127
+#: kate/main.cpp:224 kwrite/main.cpp:127
 #, kde-format
 msgid "[urls...]"
 msgstr "[urls...]"
@@ -181,13 +181,13 @@ msgstr "KWrite"
 msgid "KWrite - Text Editor"
 msgstr "Kwrite - テキストエディタ"
 
-#: lib/autotests/basic_ui_tests.cpp:111 lib/katemainwindow.cpp:1401
+#: lib/autotests/basic_ui_tests.cpp:110 lib/katemainwindow.cpp:1394
 #, kde-format
 msgid " [read only]"
 msgstr "[読み取り専用]"
 
 #: lib/commitfilesview.cpp:475 lib/diagnostics/diagnosticview.cpp:553
-#: lib/filehistorywidget.cpp:645 lib/kateconfigdialog.cpp:525
+#: lib/filehistorywidget.cpp:644 lib/kateconfigdialog.cpp:520
 #: lib/kateconfigplugindialogpage.cpp:109
 #, kde-format
 msgid "Filter…"
@@ -199,14 +199,14 @@ msgstr "フィルタ…"
 msgid "Open File"
 msgstr "ファイルを開く"
 
-#: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:465
-#: lib/kateviewspace.cpp:1363
+#: lib/commitfilesview.cpp:506 lib/katemainwindow.cpp:458
+#: lib/kateviewspace.cpp:1361
 #, kde-format
 msgid "Copy Location"
 msgstr "場所をコピー"
 
 #: lib/commitfilesview.cpp:529 lib/commitfilesview.cpp:646
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:907
 #, kde-format
 msgid "Git"
 msgstr "Git"
@@ -221,7 +221,7 @@ msgstr "名前変更: %1 => %2"
 msgid "Invalid hash"
 msgstr "無効なハッシュ"
 
-#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:908
+#: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:907
 #, kde-format
 msgid "%1 doesn't exist in a git repo."
 msgstr "%1 は Git リポジトリに存在しません。"
@@ -275,7 +275,7 @@ msgid "&View"
 msgstr "表示(&V)"
 
 #. i18n: ectx: Menu (view-split)
-#: lib/data/kateui.rc:77 lib/kateviewspace.cpp:155
+#: lib/data/kateui.rc:77 lib/kateviewspace.cpp:153
 #, kde-format
 msgid "Split View"
 msgstr "ビューを分割"
@@ -324,7 +324,7 @@ msgstr "ハンバーガーメニューバー"
 msgid "&Status Bar Items"
 msgstr "ステータスバーのアイテム(&S)"
 
-#: lib/diagnostics/diagnostic_suppression.h:38
+#: lib/diagnostics/diagnostic_suppression.h:37
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -379,7 +379,7 @@ msgstr "診断フィルタをクリア"
 msgid "Show Hover Info"
 msgstr "ホバー時の情報を表示"
 
-#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:408
+#: lib/diagnostics/diagnosticview.cpp:477 lib/kateconfigdialog.cpp:403
 #, kde-format
 msgid "Diagnostics"
 msgstr "診断"
@@ -400,13 +400,13 @@ msgctxt "@info:tooltip"
 msgid "Clear diagnostics"
 msgstr "診断をクリア"
 
-#: lib/diagnostics/diagnosticview.cpp:1238 lib/kateconfigdialog.cpp:181
+#: lib/diagnostics/diagnosticview.cpp:1238 lib/kateconfigdialog.cpp:176
 #, kde-format
 msgid "Error"
 msgstr "エラー"
 
-#: lib/diagnostics/diagnosticview.cpp:1242 lib/kateconfigdialog.cpp:181
-#: lib/kateconfigdialog.cpp:958
+#: lib/diagnostics/diagnosticview.cpp:1242 lib/kateconfigdialog.cpp:176
+#: lib/kateconfigdialog.cpp:953
 #, kde-format
 msgid "Warning"
 msgstr "警告"
@@ -477,17 +477,17 @@ msgstr "修正案を表示"
 msgid "Change Style"
 msgstr "スタイルを変更"
 
-#: lib/diff/diffeditor.cpp:206 lib/kateconfigdialog.cpp:388
+#: lib/diff/diffeditor.cpp:206 lib/kateconfigdialog.cpp:383
 #, kde-format
 msgid "Side By Side"
 msgstr "並べて表示"
 
-#: lib/diff/diffeditor.cpp:209 lib/kateconfigdialog.cpp:389
+#: lib/diff/diffeditor.cpp:209 lib/kateconfigdialog.cpp:384
 #, kde-format
 msgid "Unified"
 msgstr "統合して表示"
 
-#: lib/diff/diffeditor.cpp:212 lib/kateconfigdialog.cpp:390
+#: lib/diff/diffeditor.cpp:212 lib/kateconfigdialog.cpp:385
 #, kde-format
 msgid "Raw"
 msgstr "Raw"
@@ -530,17 +530,17 @@ msgstr[0] "行のステージを解除"
 msgid "Unstage Hunk"
 msgstr "ハンクのステージを解除"
 
-#: lib/diff/diffwidget.cpp:53
+#: lib/diff/diffwidget.cpp:47
 #, kde-format
 msgid "Diff - %1"
 msgstr "Diff - %1"
 
-#: lib/diff/diffwidget.cpp:56
+#: lib/diff/diffwidget.cpp:50
 #, kde-format
 msgid "Diff - %1..%2"
 msgstr "Diff - %1..%2"
 
-#: lib/diff/diffwidget.cpp:62
+#: lib/diff/diffwidget.cpp:56
 #, kde-format
 msgid ""
 "<b>git</b> not found. Git is needed to diff the documents. If git is already "
@@ -551,76 +551,76 @@ msgstr ""
 "す。Git が既にインストールされている場合は、PATH 環境変数に含まれていることを"
 "確認してください。詳しくは https://git-scm.com/downloads をご覧ください。"
 
-#: lib/diff/diffwidget.cpp:65 lib/diff/diffwidget.cpp:1307
-#: lib/kateconfigdialog.cpp:382
+#: lib/diff/diffwidget.cpp:59 lib/diff/diffwidget.cpp:1301
+#: lib/kateconfigdialog.cpp:377
 #, kde-format
 msgid "Diff"
 msgstr "Diff"
 
-#: lib/diff/diffwidget.cpp:132
+#: lib/diff/diffwidget.cpp:126
 #, kde-format
 msgid "Diff %1 .. %2"
 msgstr "Diff %1 .. %2"
 
-#: lib/diff/diffwidget.cpp:162
+#: lib/diff/diffwidget.cpp:156
 #, kde-format
 msgid "Show/Hide Commit Info"
 msgstr "コミット情報の表示/非表示"
 
-#: lib/diff/diffwidget.cpp:167
+#: lib/diff/diffwidget.cpp:161
 #, kde-format
 msgid "Jump to Next File"
 msgstr "次のファイルへ移動"
 
-#: lib/diff/diffwidget.cpp:171
+#: lib/diff/diffwidget.cpp:165
 #, kde-format
 msgid "Jump to Previous File"
 msgstr "前のファイルへ移動"
 
-#: lib/diff/diffwidget.cpp:175
+#: lib/diff/diffwidget.cpp:169
 #, kde-format
 msgid "Jump to Next Hunk"
 msgstr "次のハンクへ移動"
 
-#: lib/diff/diffwidget.cpp:179
+#: lib/diff/diffwidget.cpp:173
 #, kde-format
 msgid "Jump to Previous Hunk"
 msgstr "前のハンクへ移動"
 
-#: lib/diff/diffwidget.cpp:183
+#: lib/diff/diffwidget.cpp:177
 #, kde-format
 msgctxt "Tooltip for a button, clicking the button reloads the diff"
 msgid "Reload Diff"
 msgstr "差分を再読み込み"
 
-#: lib/diff/diffwidget.cpp:187
+#: lib/diff/diffwidget.cpp:181
 #, kde-format
 msgctxt "Tooltip for a button"
 msgid "Show diff with full context, not just the changed lines"
 msgstr "変更された行だけでなく、完全なコンテキストを含めて差分を表示します"
 
-#: lib/diff/diffwidget.cpp:913 lib/diff/diffwidget.cpp:1119
+#: lib/diff/diffwidget.cpp:907 lib/diff/diffwidget.cpp:1113
 #, kde-format
 msgid "New file %1"
 msgstr "新しいファイル %1"
 
-#: lib/diff/diffwidget.cpp:915 lib/diff/diffwidget.cpp:1121
+#: lib/diff/diffwidget.cpp:909 lib/diff/diffwidget.cpp:1115
 #, kde-format
 msgid "Deleted file %1"
 msgstr "削除されたファイル %1"
 
-#: lib/diff/diffwidget.cpp:1290 lib/diff/diffwidget.cpp:1291
+#: lib/diff/diffwidget.cpp:1284 lib/diff/diffwidget.cpp:1285
 #, kde-format
 msgid "No differences found"
 msgstr "差分は見つかりませんでした"
 
-#: lib/filehistorywidget.cpp:318
+#: lib/filehistorywidget.cpp:317
 #, kde-format
 msgctxt "error message"
 msgid "Invalid date: %1"
 msgstr "無効な日付: %1"
 
-#: lib/filehistorywidget.cpp:653
+#: lib/filehistorywidget.cpp:652
 #, kde-format
 msgctxt "Help text"
 msgid ""
@@ -649,30 +649,30 @@ msgstr ""
 "合は、すべての検索語に一致するメッセージが表示されます。</li></ul>フィルタを"
 "適用するには <b>Enter</b> キーを押してください。"
 
-#: lib/filehistorywidget.cpp:727
+#: lib/filehistorywidget.cpp:726
 #, kde-format
 msgid "Failed to get file history: %1"
 msgstr "ファイルの履歴の取得に失敗しました: %1"
 
-#: lib/filehistorywidget.cpp:770
+#: lib/filehistorywidget.cpp:769
 #, kde-format
 msgid "Failed to get file history: git executable not found in PATH"
 msgstr ""
 "ファイルの履歴の取得に失敗しました: PATH に git 実行ファイルが見つかりません"
 
-#: lib/filehistorywidget.cpp:783
+#: lib/filehistorywidget.cpp:782
 #, kde-format
 msgctxt "@menu:action"
 msgid "Copy Commit Hash"
 msgstr "コミットハッシュをコピー"
 
-#: lib/filehistorywidget.cpp:791
+#: lib/filehistorywidget.cpp:790
 #, kde-format
 msgctxt "@menu:action"
 msgid "Show Full Commit"
 msgstr "コミット全体を表示"
 
-#: lib/filehistorywidget.cpp:927
+#: lib/filehistorywidget.cpp:926
 #, kde-format
 msgctxt "@title:tab"
 msgid "History - %1"
@@ -713,7 +713,7 @@ msgstr "JSON データが無効です: JSON オブジェクトではありませ
 msgid "JSON data is invalid: %1"
 msgstr "JSON データが無効です: %1"
 
-#: lib/kateapp.cpp:148
+#: lib/kateapp.cpp:143
 msgid ""
 "Running this editor with sudo can cause bugs and expose you to security "
 "vulnerabilities. Instead use this editor normally and you will be prompted "
@@ -723,7 +723,7 @@ msgstr ""
 "にさらされるおそれがあります。代わりに、通常どおりこのエディタを使用してくだ"
 "さい。必要に応じて、ドキュメントの保存時に管理権限の認証が求められます。"
 
-#: lib/kateapp.cpp:155
+#: lib/kateapp.cpp:150
 msgid ""
 "Running this editor with kdesu can cause bugs and expose you to security "
 "vulnerabilities. Instead use this editor normally and you will be prompted "
@@ -733,355 +733,355 @@ msgstr ""
 "性にさらされるおそれがあります。代わりに、通常どおりこのエディタを使用してく"
 "ださい。必要に応じて、ドキュメントの保存時に管理権限の認証が求められます。"
 
-#: lib/kateapp.cpp:393
+#: lib/kateapp.cpp:388
 #, kde-format
 msgid "Christoph Cullmann"
 msgstr "Christoph Cullmann"
 
-#: lib/kateapp.cpp:393
+#: lib/kateapp.cpp:388
 #, kde-format
 msgid "Maintainer"
 msgstr "メンテナ"
 
-#: lib/kateapp.cpp:394
+#: lib/kateapp.cpp:389
 #, kde-format
 msgid "Dominik Haumann"
 msgstr "Dominik Haumann"
 
-#: lib/kateapp.cpp:394 lib/kateapp.cpp:397 lib/kateapp.cpp:398
-#: lib/kateapp.cpp:399 lib/kateapp.cpp:400 lib/kateapp.cpp:406
+#: lib/kateapp.cpp:389 lib/kateapp.cpp:392 lib/kateapp.cpp:393
+#: lib/kateapp.cpp:394 lib/kateapp.cpp:395 lib/kateapp.cpp:401
 #, kde-format
 msgid "Core Developer"
 msgstr "コア開発者"
 
-#: lib/kateapp.cpp:395
+#: lib/kateapp.cpp:390
 #, kde-format
 msgid "Sven Brauch"
 msgstr "Sven Brauch"
 
-#: lib/kateapp.cpp:395 lib/kateapp.cpp:396 lib/kateapp.cpp:401
+#: lib/kateapp.cpp:390 lib/kateapp.cpp:391 lib/kateapp.cpp:396
 #, kde-format
 msgid "Developer"
 msgstr "開発者"
 
-#: lib/kateapp.cpp:396
+#: lib/kateapp.cpp:391
 #, kde-format
 msgid "Kåre Särs"
 msgstr "Kåre Särs"
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:392
 #, kde-format
 msgid "Waqar Ahmed"
 msgstr "Waqar Ahmed"
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:393
 #, kde-format
 msgid "Anders Lund"
 msgstr "Anders Lund"
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:394
 #, kde-format
 msgid "Joseph Wenninger"
 msgstr "Joseph Wenninger"
 
-#: lib/kateapp.cpp:400
+#: lib/kateapp.cpp:395
 #, kde-format
 msgid "Hamish Rodda"
 msgstr "Hamish Rodda"
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:396
 #, kde-format
 msgid "Alexander Neundorf"
 msgstr "Alexander Neundorf"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:397
 #, kde-format
 msgid "Waldo Bastian"
 msgstr "Waldo Bastian"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:397
 #, kde-format
 msgid "The cool buffersystem"
 msgstr "優れたバッファシステム"
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:398
 #, kde-format
 msgid "Charles Samuels"
 msgstr "Charles Samuels"
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:398
 #, kde-format
 msgid "The Editing Commands"
 msgstr "編集コマンド"
 
-#: lib/kateapp.cpp:404
+#: lib/kateapp.cpp:399
 #, kde-format
 msgid "Matt Newell"
 msgstr "Matt Newell"
 
-#: lib/kateapp.cpp:404
+#: lib/kateapp.cpp:399
 #, kde-format
 msgid "Testing, ..."
 msgstr "テスト..."
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:400
 #, kde-format
 msgid "Michael Bartl"
 msgstr "Michael Bartl"
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:400
 #, kde-format
 msgid "Former Core Developer"
 msgstr "元コア開発者"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "Michael McCallum"
 msgstr "Michael McCallum"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "Jochen Wilhemly"
 msgstr "Jochen Wilhemly"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "KWrite Author"
 msgstr "KWrite 作者"
 
-#: lib/kateapp.cpp:408
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "Michael Koch"
 msgstr "Michael Koch"
 
-#: lib/kateapp.cpp:408
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "KWrite port to KParts"
 msgstr "KWrite の KParts 向け移植"
 
-#: lib/kateapp.cpp:409
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Christian Gebauer"
 msgstr "Christian Gebauer"
 
-#: lib/kateapp.cpp:410
+#: lib/kateapp.cpp:405
 #, kde-format
 msgid "Simon Hausmann"
 msgstr "Simon Hausmann"
 
-#: lib/kateapp.cpp:411
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "Glen Parker"
 msgstr "Glen Parker"
 
-#: lib/kateapp.cpp:411
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "KWrite Undo History, Kspell integration"
 msgstr "KWrite の「元に戻す」履歴、Kspell 統合"
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "Scott Manson"
 msgstr "Scott Manson"
 
-#: lib/kateapp.cpp:412
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "KWrite XML Syntax highlighting support"
 msgstr "XML の構文強調表示"
 
-#: lib/kateapp.cpp:413
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "John Firebaugh"
 msgstr "John Firebaugh"
 
-#: lib/kateapp.cpp:413
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "Patches and more"
 msgstr "パッチ、その他"
 
-#: lib/kateapp.cpp:414
+#: lib/kateapp.cpp:409
 #, kde-format
 msgid "Pablo Martín"
 msgstr "Pablo Martín"
 
-#: lib/kateapp.cpp:415
+#: lib/kateapp.cpp:410
 #, kde-format
 msgid "Python Plugin Developer"
 msgstr "Python プラグイン開発者"
 
-#: lib/kateapp.cpp:418
+#: lib/kateapp.cpp:413
 #, kde-format
 msgid "Gerald Senarclens de Grancy"
 msgstr "Gerald Senarclens de Grancy"
 
-#: lib/kateapp.cpp:418
+#: lib/kateapp.cpp:413
 #, kde-format
 msgid "QA and Scripting"
 msgstr "QA とスクリプト"
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:416
 #, kde-format
 msgid "Tyson Tan"
 msgstr "Tyson Tan"
 
-#: lib/kateapp.cpp:422
+#: lib/kateapp.cpp:417
 #, kde-format
 msgid "Designer of Kate's mascot 'Kate the Cyber Woodpecker'"
 msgstr "Kate のマスコット \"Kate the Cyber Woodpecker\" のデザイナー"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:420
 #, kde-format
 msgid "Matteo Merli"
 msgstr "Matteo Merli"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:420
 #, kde-format
 msgid "Highlighting for RPM Spec-Files, Perl, Diff and more"
 msgstr "RPM Spec ファイル、Perl、Diff の構文強調表示"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:421
 #, kde-format
 msgid "Rocky Scaletta"
 msgstr "Rocky Scaletta"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:421
 #, kde-format
 msgid "Highlighting for VHDL"
 msgstr "VHDL の構文強調表示"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:422
 #, kde-format
 msgid "Yury Lebedev"
 msgstr "Yury Lebedev"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:422
 #, kde-format
 msgid "Highlighting for SQL"
 msgstr "SQL の構文強調表示"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:423
 #, kde-format
 msgid "Chris Ross"
 msgstr "Chris Ross"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:423
 #, kde-format
 msgid "Highlighting for Ferite"
 msgstr "Ferite の構文強調表示"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Nick Roux"
 msgstr "Nick Roux"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Highlighting for ILERPG"
 msgstr "ILERPG の構文強調表示"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Carsten Niehaus"
 msgstr "Carsten Niehaus"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Highlighting for LaTeX"
 msgstr "LaTeX の構文強調表示"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Per Wigren"
 msgstr "Per Wigren"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Highlighting for Makefiles, Python"
 msgstr "Makefiles と Python の構文強調表示"
 
-#: lib/kateapp.cpp:432
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Jan Fritz"
 msgstr "Jan Fritz"
 
-#: lib/kateapp.cpp:432
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Highlighting for Python"
 msgstr "Python の構文強調表示"
 
-#: lib/kateapp.cpp:433
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Daniel Naber"
 msgstr "Daniel Naber"
 
-#: lib/kateapp.cpp:434
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Roland Pabel"
 msgstr "Roland Pabel"
 
-#: lib/kateapp.cpp:434
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Highlighting for Scheme"
 msgstr "Scheme の構文強調表示"
 
-#: lib/kateapp.cpp:435
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Cristi Dumitrescu"
 msgstr "Cristi Dumitrescu"
 
-#: lib/kateapp.cpp:435
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "PHP Keyword/Datatype list"
 msgstr "PHP キーワード/データ型リスト"
 
-#: lib/kateapp.cpp:436
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Carsten Pfeiffer"
 msgstr "Carsten Pfeiffer"
 
-#: lib/kateapp.cpp:436
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Very nice help"
 msgstr "素晴らしいヘルプ"
 
-#: lib/kateapp.cpp:437
+#: lib/kateapp.cpp:432
 #, kde-format
 msgid "All people who have contributed and I have forgotten to mention"
 msgstr "ここに書き忘れた人も含めて、貢献していただいたすべての人々"
 
-#: lib/kateapp.cpp:608
+#: lib/kateapp.cpp:603
 #, kde-format
 msgid "Folders can only be opened when the projects plugin is enabled"
 msgstr "フォルダはプロジェクトプラグインが有効なときのみ開けます"
 
-#: lib/kateapp.cpp:701
+#: lib/kateapp.cpp:696
 #, kde-format
 msgid ""
 "The file '%1' could not be opened: it is not a normal file, it is a folder."
 msgstr ""
 "ファイル ‘%1’ を開けませんでした。通常のファイルではなく、フォルダです。"
 
-#: lib/kateconfigdialog.cpp:70
+#: lib/kateconfigdialog.cpp:65
 #, kde-format
 msgid "Configure"
 msgstr "設定"
 
-#: lib/kateconfigdialog.cpp:127
+#: lib/kateconfigdialog.cpp:122
 #, kde-format
 msgid "Behavior"
 msgstr "挙動"
 
-#: lib/kateconfigdialog.cpp:129
+#: lib/kateconfigdialog.cpp:124
 #, kde-format
 msgid "Behavior Options"
 msgstr "挙動のオプション"
 
-#: lib/kateconfigdialog.cpp:136
+#: lib/kateconfigdialog.cpp:131
 #, kde-format
 msgid "PATH"
 msgstr "PATH"
 
-#: lib/kateconfigdialog.cpp:142
+#: lib/kateconfigdialog.cpp:137
 #, kde-format
 msgid ""
 "List of %1 separated directories where Kate will look for programs to run. "
@@ -1093,17 +1093,17 @@ msgstr ""
 "bin/:/home/USER/.local/bin')"
 
 # ACCELERATOR removed by translator
-#: lib/kateconfigdialog.cpp:158
+#: lib/kateconfigdialog.cpp:153
 #, kde-format
 msgid "&Behavior"
 msgstr "挙動"
 
-#: lib/kateconfigdialog.cpp:163
+#: lib/kateconfigdialog.cpp:158
 #, kde-format
 msgid "Open each document in its own window"
 msgstr "それぞれのドキュメントを一つのウィンドウで開く"
 
-#: lib/kateconfigdialog.cpp:166
+#: lib/kateconfigdialog.cpp:161
 #, kde-format
 msgid ""
 "If enabled, each document will be opened in its own window. If not enabled, "
@@ -1112,43 +1112,43 @@ msgstr ""
 "有効にすると、各ドキュメントが個別のウィンドウで開かれます。無効の場合は、現"
 "在のウィンドウ内の新しいタブで開かれます。"
 
-#: lib/kateconfigdialog.cpp:176
+#: lib/kateconfigdialog.cpp:171
 #, kde-format
 msgid "&Switch to output view upon message type:"
 msgstr "次の種類のメッセージを受け取ったら出力ビューに切り替え(&S):"
 
-#: lib/kateconfigdialog.cpp:181
+#: lib/kateconfigdialog.cpp:176
 #, kde-format
 msgid "Never"
 msgstr "しない"
 
-#: lib/kateconfigdialog.cpp:181
+#: lib/kateconfigdialog.cpp:176
 #, kde-format
 msgid "Info"
 msgstr "情報"
 
-#: lib/kateconfigdialog.cpp:181
+#: lib/kateconfigdialog.cpp:176
 #, kde-format
 msgid "Log"
 msgstr "ログ"
 
-#: lib/kateconfigdialog.cpp:187
+#: lib/kateconfigdialog.cpp:182
 #, kde-format
 msgid "&Limit output view history:"
 msgstr "出力ビューの履歴を制限(&L):"
 
-#: lib/kateconfigdialog.cpp:193 lib/kateconfigdialog.cpp:264
-#: lib/kateconfigdialog.cpp:416
+#: lib/kateconfigdialog.cpp:188 lib/kateconfigdialog.cpp:259
+#: lib/kateconfigdialog.cpp:411
 #, kde-format
 msgid "Unlimited"
 msgstr "無制限"
 
-#: lib/kateconfigdialog.cpp:200
+#: lib/kateconfigdialog.cpp:195
 #, kde-format
 msgid "Use a separate &dialog for handling externally modified files"
 msgstr "外部で変更されたファイルの操作で専用ダイアログを使用する(&D)"
 
-#: lib/kateconfigdialog.cpp:203
+#: lib/kateconfigdialog.cpp:198
 #, kde-format
 msgid ""
 "If enabled, a modal dialog will be used to show all of the modified files. "
@@ -1159,28 +1159,28 @@ msgstr ""
 "れます。無効の場合は、該当するファイルのビューがフォーカスを受け取ったときに"
 "のみ、ファイルごとにどうするか個別に確認されます。"
 
-#: lib/kateconfigdialog.cpp:208
+#: lib/kateconfigdialog.cpp:203
 #, kde-format
 msgid "Output timestamps with date"
 msgstr "タイムスタンプに日付を付加して出力"
 
-#: lib/kateconfigdialog.cpp:210
+#: lib/kateconfigdialog.cpp:205
 #, kde-format
 msgid ""
 "When enabled, the output line timestamp headers will be prefixed with date."
 msgstr "有効にすると、出力行のタイムスタンプヘッダーに日付が付加されます。"
 
-#: lib/kateconfigdialog.cpp:218
+#: lib/kateconfigdialog.cpp:213
 #, kde-format
 msgid "&Sidebars"
 msgstr "サイドバー(&S)"
 
-#: lib/kateconfigdialog.cpp:221
+#: lib/kateconfigdialog.cpp:216
 #, kde-format
 msgid "Sync section size with tab positions"
 msgstr "セクションのサイズをタブの位置と同期"
 
-#: lib/kateconfigdialog.cpp:224
+#: lib/kateconfigdialog.cpp:219
 #, kde-format
 msgid ""
 "When enabled the section size will be determined by the position of the "
@@ -1190,27 +1190,27 @@ msgstr ""
 "有効にすると、タブの位置によってセクションのサイズが決定されます。\n"
 "このオプションは下部サイドバーには影響しません。"
 
-#: lib/kateconfigdialog.cpp:229
+#: lib/kateconfigdialog.cpp:224
 #, kde-format
 msgid "Show text for left and right sidebar buttons"
 msgstr "左右のサイドバーボタンのテキストを表示"
 
-#: lib/kateconfigdialog.cpp:234
+#: lib/kateconfigdialog.cpp:229
 #, kde-format
 msgid "Icon size for left and right sidebar buttons:"
 msgstr "左右のサイドバーボタンのアイコンサイズ:"
 
-#: lib/kateconfigdialog.cpp:254
+#: lib/kateconfigdialog.cpp:249
 #, kde-format
 msgid "&Tabs"
 msgstr "タブ(&T)"
 
-#: lib/kateconfigdialog.cpp:258
+#: lib/kateconfigdialog.cpp:253
 #, kde-format
 msgid "&Limit number of tabs:"
 msgstr "タブ数の上限(&L):"
 
-#: lib/kateconfigdialog.cpp:269
+#: lib/kateconfigdialog.cpp:264
 #, kde-format
 msgid ""
 "A high limit can increase the window size, please enable 'Allow tab "
@@ -1220,65 +1220,65 @@ msgstr ""
 "は「タブのスクロールを許可」を有効にしてください。無制限のタブは常にスクロー"
 "ルできます。"
 
-#: lib/kateconfigdialog.cpp:273
+#: lib/kateconfigdialog.cpp:268
 #, kde-format
 msgid "&Auto hide tabs"
 msgstr "タブを自動的に非表示にする(&A)"
 
-#: lib/kateconfigdialog.cpp:275
+#: lib/kateconfigdialog.cpp:270
 #, kde-format
 msgid "When checked tabs will be hidden if only one document is open."
 msgstr ""
 "チェックを入れると、開いているドキュメントが 1 つだけの場合にタブが非表示にな"
 "ります。"
 
-#: lib/kateconfigdialog.cpp:279
+#: lib/kateconfigdialog.cpp:274
 #, kde-format
 msgid "&Show close button"
 msgstr "閉じるボタンを表示(&S)"
 
-#: lib/kateconfigdialog.cpp:281
+#: lib/kateconfigdialog.cpp:276
 #, kde-format
 msgid "When checked each tab will display a close button."
 msgstr "チェックを入れると、各タブに閉じるボタンが表示されるようになります。"
 
-#: lib/kateconfigdialog.cpp:285
+#: lib/kateconfigdialog.cpp:280
 #, kde-format
 msgid "&Expand tabs"
 msgstr "タブを展開(&E)"
 
-#: lib/kateconfigdialog.cpp:287
+#: lib/kateconfigdialog.cpp:282
 #, kde-format
 msgid "When checked tabs take as much size as possible."
 msgstr "チェックを入れると、タブが可能な限り幅を広く取るようになります。"
 
-#: lib/kateconfigdialog.cpp:291
+#: lib/kateconfigdialog.cpp:286
 #, kde-format
 msgid "&Double click opens a new document"
 msgstr "ダブルクリックで新しいドキュメントを開く(&D)"
 
-#: lib/kateconfigdialog.cpp:293
+#: lib/kateconfigdialog.cpp:288
 #, kde-format
 msgid "When checked double click opens a new document."
 msgstr ""
 "チェックを入れると、ダブルクリックで新しいドキュメントを開くようになります。"
 
-#: lib/kateconfigdialog.cpp:297
+#: lib/kateconfigdialog.cpp:292
 #, kde-format
 msgid "&Middle click closes a document"
 msgstr "中クリックでドキュメントを閉じる(&M)"
 
-#: lib/kateconfigdialog.cpp:299
+#: lib/kateconfigdialog.cpp:294
 #, kde-format
 msgid "When checked middle click closes a document."
 msgstr "チェックを入れると、中クリックでドキュメントを閉じるようになります。"
 
-#: lib/kateconfigdialog.cpp:303
+#: lib/kateconfigdialog.cpp:298
 #, kde-format
 msgid "Allow tab scrolling"
 msgstr "タブのスクロールを許可"
 
-#: lib/kateconfigdialog.cpp:305
+#: lib/kateconfigdialog.cpp:300
 #, kde-format
 msgid ""
 "When checked this will allow scrolling in tab bar when number of tabs is "
@@ -1287,34 +1287,34 @@ msgstr ""
 "チェックを入れると、タブの数が多いときにタブバー内でスクロールできるようにな"
 "ります。"
 
-#: lib/kateconfigdialog.cpp:309
+#: lib/kateconfigdialog.cpp:304
 #, kde-format
 msgid "Elide tab text"
 msgstr "タブのテキストを省略"
 
-#: lib/kateconfigdialog.cpp:311
+#: lib/kateconfigdialog.cpp:306
 #, kde-format
 msgid "When checked tab text might be elided if it is too long."
 msgstr ""
 "チェックを入れると、タブのテキストが長すぎる場合に省略表記されることがありま"
 "す。"
 
-#: lib/kateconfigdialog.cpp:315
+#: lib/kateconfigdialog.cpp:310
 #, kde-format
 msgid "Open new tabs to the right of the current tab"
 msgstr "現在のタブの右側に新しいタブを開く"
 
-#: lib/kateconfigdialog.cpp:317
+#: lib/kateconfigdialog.cpp:312
 #, kde-format
 msgid "If unchecked the new tab will open at the end."
 msgstr "チェックを外すと、新しいタブは末尾に開かれます。"
 
-#: lib/kateconfigdialog.cpp:328
+#: lib/kateconfigdialog.cpp:323
 #, kde-format
 msgid "Allow cycling through tabs"
 msgstr "タブの巡回を許可"
 
-#: lib/kateconfigdialog.cpp:330
+#: lib/kateconfigdialog.cpp:325
 #, kde-format
 msgctxt "If 'Allow cycling through tabs' is disabled."
 msgid ""
@@ -1324,88 +1324,88 @@ msgstr ""
 "チェックを外すと、端に達した後にアクション '%1'/'%2' で最初/最後のタブに移動"
 "しなくなります。"
 
-#: lib/kateconfigdialog.cpp:353
+#: lib/kateconfigdialog.cpp:348
 #, kde-format
 msgid "&Mouse"
 msgstr "マウス(&M)"
 
-#: lib/kateconfigdialog.cpp:358
+#: lib/kateconfigdialog.cpp:353
 #, kde-format
 msgid "&Backward button pressed:"
 msgstr "「戻る」ボタン押下時(&B):"
 
-#: lib/kateconfigdialog.cpp:363
+#: lib/kateconfigdialog.cpp:358
 #, kde-format
 msgid "Previous tab"
 msgstr "前のタブ"
 
-#: lib/kateconfigdialog.cpp:363
+#: lib/kateconfigdialog.cpp:358
 #, kde-format
 msgid "History back"
 msgstr "履歴を戻る"
 
-#: lib/kateconfigdialog.cpp:369
+#: lib/kateconfigdialog.cpp:364
 #, kde-format
 msgid "&Forward button pressed:"
 msgstr "「進む」ボタン押下時(&F):"
 
-#: lib/kateconfigdialog.cpp:374
+#: lib/kateconfigdialog.cpp:369
 #, kde-format
 msgid "Next tab"
 msgstr "次のタブ"
 
-#: lib/kateconfigdialog.cpp:374
+#: lib/kateconfigdialog.cpp:369
 #, kde-format
 msgid "History forward"
 msgstr "履歴を進む"
 
-#: lib/kateconfigdialog.cpp:391
+#: lib/kateconfigdialog.cpp:386
 #, kde-format
 msgid "Diff Style:"
 msgstr "Diff のスタイル:"
 
-#: lib/kateconfigdialog.cpp:398
+#: lib/kateconfigdialog.cpp:393
 #, kde-format
 msgid "Navigation Bar"
 msgstr "ナビゲーションバー"
 
-#: lib/kateconfigdialog.cpp:403
+#: lib/kateconfigdialog.cpp:398
 #, kde-format
 msgid "Show current symbol in navigation bar"
 msgstr "ナビゲーションバーに現在のシンボルを表示"
 
-#: lib/kateconfigdialog.cpp:413
+#: lib/kateconfigdialog.cpp:408
 #, kde-format
 msgid "Diagnostics limit:"
 msgstr "診断の上限:"
 
-#: lib/kateconfigdialog.cpp:418
+#: lib/kateconfigdialog.cpp:413
 #, kde-format
 msgid "Max number of diagnostics allowed in the Diagnostics toolview."
 msgstr "診断ツールビューで許可される診断の最大数を指定できます。"
 
-#: lib/kateconfigdialog.cpp:423
+#: lib/kateconfigdialog.cpp:418
 #, kde-format
 msgid "Show diagnostic messages at the end of the line"
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:425
+#: lib/kateconfigdialog.cpp:420
 #, kde-format
 msgid ""
 "Show the message of the most severe diagnostic of a line after its text."
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:429 lib/texthint/hintview.cpp:25
+#: lib/kateconfigdialog.cpp:424 lib/texthint/hintview.cpp:24
 #, kde-format
 msgid "Context"
 msgstr "コンテキスト"
 
-#: lib/kateconfigdialog.cpp:434
+#: lib/kateconfigdialog.cpp:429
 #, kde-format
 msgid "Enable tool view"
 msgstr "ツールビューを有効化"
 
-#: lib/kateconfigdialog.cpp:436
+#: lib/kateconfigdialog.cpp:431
 #, kde-format
 msgid ""
 "A tool view to display context associated with the current cursor position "
@@ -1414,52 +1414,52 @@ msgstr ""
 "現在のカーソル位置に関連するコンテキスト (LSP のヒント、診断など) を表示する"
 "ツールビュー"
 
-#: lib/kateconfigdialog.cpp:448 lib/kateconfigdialog.cpp:450
+#: lib/kateconfigdialog.cpp:443 lib/kateconfigdialog.cpp:445
 #, fuzzy, kde-format
 #| msgid "Context"
 msgid "Context Menus"
 msgstr "コンテキスト"
 
-#: lib/kateconfigdialog.cpp:458
+#: lib/kateconfigdialog.cpp:453
 #, kde-format
 msgid "Select which entries should be shown in the context menus:"
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:491
+#: lib/kateconfigdialog.cpp:486
 #, fuzzy, kde-format
 #| msgid "&Edit"
 msgid "Editor"
 msgstr "編集(&E)"
 
-#: lib/kateconfigdialog.cpp:505
+#: lib/kateconfigdialog.cpp:500
 #, kde-format
 msgid "Open a document to configure the entries of this menu."
 msgstr ""
 
-#: lib/kateconfigdialog.cpp:553
+#: lib/kateconfigdialog.cpp:548
 #, kde-format
 msgid "Session"
 msgstr "セッション"
 
-#: lib/kateconfigdialog.cpp:555
+#: lib/kateconfigdialog.cpp:550
 #, kde-format
 msgid "Session Management"
 msgstr "セッション管理"
 
-#: lib/kateconfigdialog.cpp:567
+#: lib/kateconfigdialog.cpp:562
 #, kde-format
 msgctxt "The special case of 'Delete unused meta-information after'"
 msgid "(never)"
 msgstr "(しない)"
 
-#: lib/kateconfigdialog.cpp:569
+#: lib/kateconfigdialog.cpp:564
 #, kde-format
 msgctxt "The suffix of 'Delete unused meta-information after'"
 msgid "%v day"
 msgid_plural "%v days"
 msgstr[0] " %v 日"
 
-#: lib/kateconfigdialog.cpp:599
+#: lib/kateconfigdialog.cpp:594
 #, kde-format
 msgid ""
 "When a window is closed the documents opened only in this window are closed "
@@ -1468,32 +1468,32 @@ msgstr ""
 "ウィンドウを閉じると、そのウィンドウでのみ開かれていたドキュメントも閉じられ"
 "ます。"
 
-#: lib/kateconfigdialog.cpp:634
+#: lib/kateconfigdialog.cpp:629
 #, kde-format
 msgid "Plugins"
 msgstr "プラグイン"
 
-#: lib/kateconfigdialog.cpp:636
+#: lib/kateconfigdialog.cpp:631
 #, kde-format
 msgid "Plugin Manager"
 msgstr "プラグインマネージャ"
 
-#: lib/kateconfigdialog.cpp:654 lib/kateconfigdialog.cpp:656
+#: lib/kateconfigdialog.cpp:649 lib/kateconfigdialog.cpp:651
 #, kde-format
 msgid "User Feedback"
 msgstr "ユーザフィードバック"
 
-#: lib/kateconfigdialog.cpp:881
+#: lib/kateconfigdialog.cpp:876
 #, kde-format
 msgid "Bad PATH value"
 msgstr "無効な PATH の値"
 
-#: lib/kateconfigdialog.cpp:881
+#: lib/kateconfigdialog.cpp:876
 #, kde-format
 msgid "The path '%1' doesn't exist"
 msgstr "パス '%1' は存在しません"
 
-#: lib/kateconfigdialog.cpp:957
+#: lib/kateconfigdialog.cpp:952
 #, kde-format
 msgid ""
 "You have unsaved changes. Do you want to apply the changes or discard them?"
@@ -1519,155 +1519,155 @@ msgstr "名前"
 msgid "Description"
 msgstr "説明"
 
-#: lib/katedocmanager.cpp:362
+#: lib/katedocmanager.cpp:360
 #, kde-format
 msgid "Starting Up"
 msgstr "起動時"
 
-#: lib/katedocmanager.cpp:363
+#: lib/katedocmanager.cpp:361
 #, kde-format
 msgid "Reopening files from the last session..."
 msgstr "最後のセッションのファイルを再読み込み中..."
 
-#: lib/katedocmanager.cpp:538
+#: lib/katedocmanager.cpp:536
 #, kde-format
 msgid "Cannot pin untitled documents."
 msgstr "無題のドキュメントは固定できません。"
 
-#: lib/katedocmanager.cpp:543
+#: lib/katedocmanager.cpp:541
 #, kde-format
 msgid "Cannot pin non local documents."
 msgstr "ローカル以外のドキュメントは固定できません。"
 
-#: lib/katefileactions.cpp:81
+#: lib/katefileactions.cpp:79
 #, kde-format
 msgid "Rename file"
 msgstr "ファイル名を変更"
 
-#: lib/katefileactions.cpp:81
+#: lib/katefileactions.cpp:79
 #, kde-format
 msgid "New file name"
 msgstr "新しいファイル名"
 
-#: lib/katefileactions.cpp:97
+#: lib/katefileactions.cpp:95
 #, kde-format
 msgid ""
 "File \"%1\" is already open in another document. Please close that document "
 "first if you want to overwrite it or choose a different name."
 msgstr ""
 
-#: lib/katefileactions.cpp:130
+#: lib/katefileactions.cpp:128
 #, kde-format
 msgid "File \"%1\" could not be moved to \"%2\""
 msgstr "ファイル \"%1\" を \"%2\" に移動できませんでした。"
 
-#: lib/katefileactions.cpp:151
+#: lib/katefileactions.cpp:149
 #, kde-format
 msgid "Do you really want to delete file \"%1\"?"
 msgstr "本当にファイル \"%1\" を削除しますか？"
 
-#: lib/katefileactions.cpp:152
+#: lib/katefileactions.cpp:150
 #, kde-format
 msgid "Delete file"
 msgstr "ファイルを削除"
 
-#: lib/katefileactions.cpp:175
+#: lib/katefileactions.cpp:173
 #, kde-format
 msgid "File \"%1\" could not be deleted."
 msgstr "ファイル \"%1\" を削除できませんでした。"
 
-#: lib/katefileactions.cpp:234
+#: lib/katefileactions.cpp:232
 #, kde-format
 msgid "&Other Application..."
 msgstr "その他のアプリケーション(&O)..."
 
-#: lib/katemainwindow.cpp:308
+#: lib/katemainwindow.cpp:301
 #, kde-format
 msgid "Use this command to show or hide the view's statusbar"
 msgstr "ビューのステータスバーの表示/非表示を切り替えます"
 
-#: lib/katemainwindow.cpp:314
+#: lib/katemainwindow.cpp:307
 #, kde-format
 msgid "Show &Tabs"
 msgstr "タブを表示(&T)"
 
-#: lib/katemainwindow.cpp:317
+#: lib/katemainwindow.cpp:310
 #, kde-format
 msgid "Use this command to show or hide the tabs for the views"
 msgstr "ビューのタブの表示/非表示を切り替えます"
 
-#: lib/katemainwindow.cpp:319
+#: lib/katemainwindow.cpp:312
 #, kde-format
 msgid "Sho&w Path in Titlebar"
 msgstr "パスをタイトルバーに表示(&W)"
 
-#: lib/katemainwindow.cpp:324
+#: lib/katemainwindow.cpp:317
 #, kde-format
 msgid "Show the complete document path in the window caption"
 msgstr "ウィンドウのタイトルバーにドキュメントのフルパスを表示します"
 
-#: lib/katemainwindow.cpp:326
+#: lib/katemainwindow.cpp:319
 #, kde-format
 msgid "Show Navigation Bar"
 msgstr "ナビゲーションバーを表示"
 
-#: lib/katemainwindow.cpp:344
+#: lib/katemainwindow.cpp:337
 #, kde-format
 msgid "&Window Color Scheme"
 msgstr "ウィンドウのカラースキーム(&W)"
 
-#: lib/katemainwindow.cpp:348
+#: lib/katemainwindow.cpp:341
 #, kde-format
 msgid "&Previous Tab"
 msgstr "前のタブ(&P)"
 
-#: lib/katemainwindow.cpp:349
+#: lib/katemainwindow.cpp:342
 #, kde-format
 msgid "Focus the previous tab."
 msgstr "前のタブをフォーカスします。"
 
-#: lib/katemainwindow.cpp:356
+#: lib/katemainwindow.cpp:349
 #, kde-format
 msgid "&Next Tab"
 msgstr "次のタブ(&N)"
 
-#: lib/katemainwindow.cpp:357
+#: lib/katemainwindow.cpp:350
 #, kde-format
 msgid "Focus the next tab."
 msgstr "次のタブをフォーカスします。"
 
-#: lib/katemainwindow.cpp:366
+#: lib/katemainwindow.cpp:359
 #, kde-format
 msgctxt "@action Shortcut entry"
 msgid "Switch to Tab %1"
 msgstr "タブ %1 に切り替え"
 
-#: lib/katemainwindow.cpp:386
+#: lib/katemainwindow.cpp:379
 #, kde-format
 msgid "&Quick Open"
 msgstr "素早く開く(&Q)"
 
-#: lib/katemainwindow.cpp:389
+#: lib/katemainwindow.cpp:382
 #, kde-format
 msgid "Open a form to quick open documents."
 msgstr "ドキュメントを素早く開くためのフォームを開きます。"
 
-#: lib/katemainwindow.cpp:426
+#: lib/katemainwindow.cpp:419
 #, kde-format
 msgid "Output"
 msgstr "出力"
 
-#: lib/katemainwindow.cpp:437
+#: lib/katemainwindow.cpp:430
 #, kde-format
 msgid "Create a new document"
 msgstr "新しいドキュメントを作成します"
 
-#: lib/katemainwindow.cpp:439
+#: lib/katemainwindow.cpp:432
 #, kde-format
 msgid "Open an existing document for editing"
 msgstr "既存のドキュメントを編集のために開きます"
 
-#: lib/katemainwindow.cpp:449
+#: lib/katemainwindow.cpp:442
 #, kde-format
 msgid ""
 "This lists files which you have opened recently, and allows you to easily "
@@ -1676,103 +1676,103 @@ msgstr ""
 "最近開いたファイルのリストを表示します。ここから簡単にそれらを開くことができ"
 "ます。"
 
-#: lib/katemainwindow.cpp:453
+#: lib/katemainwindow.cpp:446
 #, kde-format
 msgid "Sa&ve All"
 msgstr "すべて保存(&V)"
 
-#: lib/katemainwindow.cpp:456
+#: lib/katemainwindow.cpp:449
 #, kde-format
 msgid "Save all open, modified documents to disk."
 msgstr "開いている変更されたすべてのドキュメントを保存します。"
 
-#: lib/katemainwindow.cpp:459
+#: lib/katemainwindow.cpp:452
 #, kde-format
 msgid "Reload A&ll"
 msgstr "すべて再読み込み(&L)"
 
-#: lib/katemainwindow.cpp:461
+#: lib/katemainwindow.cpp:454
 #, kde-format
 msgid "Reload all open documents."
 msgstr "開いているすべてのドキュメントを再読み込みします。"
 
-#: lib/katemainwindow.cpp:470
+#: lib/katemainwindow.cpp:463
 #, kde-format
 msgid "Copies the file path of the current file to clipboard."
 msgstr "現在のファイルのパスをクリップボードにコピーします。"
 
-#: lib/katemainwindow.cpp:474
+#: lib/katemainwindow.cpp:467
 #, kde-format
 msgid "Copy Filename"
 msgstr "ファイル名をコピー"
 
-#: lib/katemainwindow.cpp:480
+#: lib/katemainwindow.cpp:473
 #, fuzzy, kde-format
 #| msgid "Copies the file path of the current file to clipboard."
 msgid "Copies the file name of the current file to clipboard."
 msgstr "現在のファイルのパスをクリップボードにコピーします。"
 
-#: lib/katemainwindow.cpp:484 lib/welcomeview/welcomeview.cpp:275
+#: lib/katemainwindow.cpp:477 lib/welcomeview/welcomeview.cpp:274
 #, kde-format
 msgid "&Open Containing Folder"
 msgstr "保存フォルダを開く(&O)"
 
-#: lib/katemainwindow.cpp:489
+#: lib/katemainwindow.cpp:482
 #, fuzzy, kde-format
 #| msgid "Open new tabs to the right of the current tab"
 msgid "Opens containing folder of the current file."
 msgstr "現在のタブの右側に新しいタブを開く"
 
-#: lib/katemainwindow.cpp:493
+#: lib/katemainwindow.cpp:486
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Rename..."
 msgstr "名前変更..."
 
-#: lib/katemainwindow.cpp:498
+#: lib/katemainwindow.cpp:491
 #, kde-format
 msgid "Renames the file belonging to the current document."
 msgstr "現在のドキュメントに属するファイルの名前を変更します。"
 
-#: lib/katemainwindow.cpp:502
+#: lib/katemainwindow.cpp:495
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete"
 msgstr "削除"
 
-#: lib/katemainwindow.cpp:507 lib/katemainwindow.cpp:516
+#: lib/katemainwindow.cpp:500 lib/katemainwindow.cpp:509
 #, kde-format
 msgid "Deletes the file belonging to the current document."
 msgstr "現在のドキュメントに属するファイルを削除します。"
 
-#: lib/katemainwindow.cpp:511 lib/kateviewspace.cpp:1366
+#: lib/katemainwindow.cpp:504 lib/kateviewspace.cpp:1364
 #, kde-format
 msgid "Properties"
 msgstr "プロパティ"
 
-#: lib/katemainwindow.cpp:519 lib/katemainwindow.cpp:521
+#: lib/katemainwindow.cpp:512 lib/katemainwindow.cpp:514
 #, kde-format
 msgid "Compare"
 msgstr "比較"
 
-#: lib/katemainwindow.cpp:521
+#: lib/katemainwindow.cpp:514
 #, kde-format
 msgid "Use the Tabbar context menu to compare two documents"
 msgstr ""
 "2 つのドキュメントを比較するには、タブバーのコンテキストメニューを使用してく"
 "ださい。"
 
-#: lib/katemainwindow.cpp:523
+#: lib/katemainwindow.cpp:516
 #, kde-format
 msgid "Shows a hint how to compare documents."
 msgstr "ドキュメントを比較する方法のヒントを表示します。"
 
-#: lib/katemainwindow.cpp:526
+#: lib/katemainwindow.cpp:519
 #, kde-format
 msgid "Close Orp&haned"
 msgstr "孤立したドキュメントを閉じる(&H)"
 
-#: lib/katemainwindow.cpp:528
+#: lib/katemainwindow.cpp:521
 #, kde-format
 msgid ""
 "Close all documents in the file list that could not be reopened, because "
@@ -1781,74 +1781,74 @@ msgstr ""
 "アクセスできなくなったため再度開くことができないファイルリスト内のすべてのド"
 "キュメントを閉じます。"
 
-#: lib/katemainwindow.cpp:532
+#: lib/katemainwindow.cpp:525
 #, kde-format
 msgid "Close the current document."
 msgstr "現在のドキュメントを閉じます。"
 
 # ACCELERATOR added by translator
-#: lib/katemainwindow.cpp:535
+#: lib/katemainwindow.cpp:528
 #, kde-format
 msgid "Close O&ther"
 msgstr "他を閉じる(&T)"
 
-#: lib/katemainwindow.cpp:539
+#: lib/katemainwindow.cpp:532
 #, kde-format
 msgid "Close other open documents."
 msgstr "開いている他のドキュメントを閉じます。"
 
-#: lib/katemainwindow.cpp:542
+#: lib/katemainwindow.cpp:535
 #, kde-format
 msgid "Clos&e All"
 msgstr "すべて閉じる(&E)"
 
-#: lib/katemainwindow.cpp:544
+#: lib/katemainwindow.cpp:537
 #, kde-format
 msgid "Close all open documents."
 msgstr "すべてのドキュメントを閉じます。"
 
-#: lib/katemainwindow.cpp:547
+#: lib/katemainwindow.cpp:540
 #, kde-format
 msgid "&Reopen Latest Closed Document(s)"
 msgstr "最後に閉じたドキュメントを再度開く(&R)"
 
-#: lib/katemainwindow.cpp:549
+#: lib/katemainwindow.cpp:542
 #, kde-format
 msgid "Reopen the document or documents that were most recently closed"
 msgstr "直前に閉じた 1 つまたは複数のドキュメントを再度開きます"
 
-#: lib/katemainwindow.cpp:552
+#: lib/katemainwindow.cpp:545
 #, kde-format
 msgid "Close &Window"
 msgstr "ウィンドウを閉じる(&W)"
 
 # @info:whatsthis
-#: lib/katemainwindow.cpp:556
+#: lib/katemainwindow.cpp:549
 #, kde-format
 msgid "Close this window"
 msgstr "このウィンドウを閉じます。"
 
-#: lib/katemainwindow.cpp:561
+#: lib/katemainwindow.cpp:554
 #, kde-format
 msgid "Quit the application"
 msgstr "アプリケーションを終了します"
 
-#: lib/katemainwindow.cpp:565
+#: lib/katemainwindow.cpp:558
 #, kde-format
 msgid "New &Window"
 msgstr "新しいウィンドウ(&W)"
 
-#: lib/katemainwindow.cpp:568
+#: lib/katemainwindow.cpp:561
 #, kde-format
 msgid "Create a new window."
 msgstr "新しいウィンドウを作成します。"
 
-#: lib/katemainwindow.cpp:579
+#: lib/katemainwindow.cpp:572
 #, kde-format
 msgid "Open W&ith"
 msgstr "アプリケーションで開く(&I)"
 
-#: lib/katemainwindow.cpp:581
+#: lib/katemainwindow.cpp:574
 #, kde-format
 msgid ""
 "Open the current document using another application registered for its file "
@@ -1857,115 +1857,115 @@ msgstr ""
 "現在のドキュメントをそのファイルタイプ用に登録されている他のアプリケーション"
 "を使って開きます。あるいは開くアプリケーションを選択することもできます。"
 
-#: lib/katemainwindow.cpp:589
+#: lib/katemainwindow.cpp:582
 #, kde-format
 msgid "Configure the application's keyboard shortcut assignments."
 msgstr "このアプリケーションのキーボードショートカットの割り当てを設定します。"
 
-#: lib/katemainwindow.cpp:592
+#: lib/katemainwindow.cpp:585
 #, kde-format
 msgid "Configure which items should appear in the toolbar(s)."
 msgstr "ツールバーに表示する項目を設定します。"
 
-#: lib/katemainwindow.cpp:595
+#: lib/katemainwindow.cpp:588
 #, kde-format
 msgid ""
 "Configure various aspects of this application and the editing component."
 msgstr "このアプリケーションや編集コンポーネントのさまざまな特性を設定します。"
 
-#: lib/katemainwindow.cpp:599
+#: lib/katemainwindow.cpp:592
 #, kde-format
 msgid "&Plugins Handbook"
 msgstr "プラグインハンドブック(&P)"
 
-#: lib/katemainwindow.cpp:601
+#: lib/katemainwindow.cpp:594
 #, kde-format
 msgid "This shows help files for various available plugins."
 msgstr "利用可能なさまざまなプラグインのヘルプファイルを表示します。"
 
-#: lib/katemainwindow.cpp:622
+#: lib/katemainwindow.cpp:615
 #, kde-format
 msgid "Sess&ions"
 msgstr "セッション(&I)"
 
-#: lib/katemainwindow.cpp:628
+#: lib/katemainwindow.cpp:621
 #, kde-format
 msgctxt "Menu entry Session->New Session"
 msgid "&New Session"
 msgstr "新しいセッション(&N)"
 
-#: lib/katemainwindow.cpp:633
+#: lib/katemainwindow.cpp:626
 #, kde-format
 msgid "&Recent Sessions"
 msgstr "最近のセッション(&R)"
 
-#: lib/katemainwindow.cpp:638
+#: lib/katemainwindow.cpp:631
 #, kde-format
 msgid "&All Sessions"
 msgstr "すべてのセッション(&A)"
 
-#: lib/katemainwindow.cpp:645
+#: lib/katemainwindow.cpp:638
 #, kde-format
 msgid "&Manage Sessions..."
 msgstr "セッション管理(&M)..."
 
 # ACCELERATOR changed by translator
-#: lib/katemainwindow.cpp:654
+#: lib/katemainwindow.cpp:647
 #, kde-format
 msgid "&Save Session"
 msgstr "セッションを保存する(&V)"
 
-#: lib/katemainwindow.cpp:660
+#: lib/katemainwindow.cpp:653
 #, kde-format
 msgid "Save Session &As..."
 msgstr "セッションに名前を付けて保存(&A)..."
 
-#: lib/katemainwindow.cpp:668
+#: lib/katemainwindow.cpp:661
 #, kde-format
 msgid "Pin/Unpin Active Document"
 msgstr "アクティブなドキュメントの固定/固定解除"
 
-#: lib/katemainwindow.cpp:677
+#: lib/katemainwindow.cpp:670
 #, kde-format
 msgid "Open Next Pinned Document"
 msgstr "次の固定されたドキュメントを開く"
 
-#: lib/katemainwindow.cpp:684 lib/kateviewspace.cpp:73
+#: lib/katemainwindow.cpp:677 lib/kateviewspace.cpp:71
 #, kde-format
 msgid "Go to Previous Location"
 msgstr "前の位置に移動"
 
-#: lib/katemainwindow.cpp:693 lib/kateviewspace.cpp:85
+#: lib/katemainwindow.cpp:686 lib/kateviewspace.cpp:83
 #, kde-format
 msgid "Go to Next Location"
 msgstr "次の位置に移動"
 
-#: lib/katemainwindow.cpp:701
+#: lib/katemainwindow.cpp:694
 #, kde-format
 msgid "Show File Git History"
 msgstr "ファイルの Git 履歴を表示"
 
-#: lib/katemainwindow.cpp:712
+#: lib/katemainwindow.cpp:705
 #, kde-format
 msgid "&Windows"
 msgstr "ウィンドウ(&W)"
 
-#: lib/katemainwindow.cpp:751
+#: lib/katemainwindow.cpp:744
 #, kde-format
 msgid "This will close all open documents. Are you sure you want to continue?"
 msgstr "開いているすべてのドキュメントを閉じます。続行してもよろしいですか？"
 
-#: lib/katemainwindow.cpp:752
+#: lib/katemainwindow.cpp:745
 #, kde-format
 msgid "Close all documents?"
 msgstr "すべてのドキュメントを閉じますか？"
 
-#: lib/katemainwindow.cpp:753
+#: lib/katemainwindow.cpp:746
 #, kde-format
 msgid "Close All"
 msgstr "すべて閉じる"
 
-#: lib/katemainwindow.cpp:767
+#: lib/katemainwindow.cpp:760
 #, kde-format
 msgid ""
 "This will close all open documents beside the current one. Are you sure you "
@@ -1974,40 +1974,40 @@ msgstr ""
 "現在のドキュメント以外のすべてのドキュメントを閉じます。続行してもよろしいで"
 "すか？"
 
-#: lib/katemainwindow.cpp:768
+#: lib/katemainwindow.cpp:761
 #, kde-format
 msgid "Close all documents beside current one?"
 msgstr "現在のドキュメント以外をすべて閉じますか？"
 
 # ACCELERATOR added by translator
-#: lib/katemainwindow.cpp:769
+#: lib/katemainwindow.cpp:762
 #, kde-format
 msgid "Close Others"
 msgstr "他を閉じる"
 
-#: lib/katemainwindow.cpp:844
+#: lib/katemainwindow.cpp:837
 #, kde-format
 msgid "New file opened while trying to close Kate, closing aborted."
 msgstr "Kate を終了中に新しいファイルが開かれました。終了を中止しました。"
 
-#: lib/katemainwindow.cpp:844
+#: lib/katemainwindow.cpp:837
 #, kde-format
 msgid "Closing Aborted"
 msgstr "終了中止"
 
-#: lib/katemainwindow.cpp:999
+#: lib/katemainwindow.cpp:992
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
 msgstr ""
 "メニューバーが完全に非表示になります。%1 を入力すると再度表示できます。"
 
-#: lib/katemainwindow.cpp:1002
+#: lib/katemainwindow.cpp:995
 #, kde-format
 msgid "Hide menu bar"
 msgstr "メニューバーを非表示にする"
 
-#: lib/katemainwindow.cpp:1183
+#: lib/katemainwindow.cpp:1176
 #, kde-format
 msgid ""
 "You dropped the directory %1 into Kate. Do you want to open all files "
@@ -2016,124 +2016,124 @@ msgstr ""
 "ディレクトリ %1 が Kate にドロップされました。含まれるすべてのファイルを開き"
 "ますか？"
 
-#: lib/katemainwindow.cpp:1186
+#: lib/katemainwindow.cpp:1179
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Files Recursively"
 msgstr "再帰的にファイルを開く"
 
-#: lib/katemainwindow.cpp:1187
+#: lib/katemainwindow.cpp:1180
 #, kde-format
 msgctxt "@action:button"
 msgid "Open All Files"
 msgstr "すべてのファイルを開く"
 
-#: lib/katemdi.cpp:84
+#: lib/katemdi.cpp:83
 #, kde-format
 msgid "Toolview Manager"
 msgstr "ツールビューマネージャ"
 
-#: lib/katemdi.cpp:102
+#: lib/katemdi.cpp:101
 #, kde-format
 msgid "Sidebar Buttons"
 msgstr "サイドバーのボタン"
 
-#: lib/katemdi.cpp:105
+#: lib/katemdi.cpp:104
 #, kde-format
 msgid "Focus Toolview"
 msgstr "ツールビューをフォーカス"
 
-#: lib/katemdi.cpp:108
+#: lib/katemdi.cpp:107
 #, kde-format
 msgid "Tool &Views"
 msgstr "ツールビュー(&V)"
 
-#: lib/katemdi.cpp:110
+#: lib/katemdi.cpp:109
 #, kde-format
 msgid "Show Side&bars"
 msgstr "サイドバーを表示(&B)"
 
-#: lib/katemdi.cpp:118
+#: lib/katemdi.cpp:117
 #, kde-format
 msgid "Hide All Tool Views"
 msgstr "すべてのツールビューを非表示にする"
 
-#: lib/katemdi.cpp:166
+#: lib/katemdi.cpp:165
 #, kde-format
 msgid "Show %1"
 msgstr "%1を表示"
 
-#: lib/katemdi.cpp:188
+#: lib/katemdi.cpp:187
 #, kde-format
 msgid "Show %1 Button"
 msgstr "%1ボタンを表示"
 
-#: lib/katemdi.cpp:207
+#: lib/katemdi.cpp:206
 #, kde-format
 msgid "Focus %1"
 msgstr "%1をフォーカス"
 
-#: lib/katemdi.cpp:1128
+#: lib/katemdi.cpp:1127
 #, kde-format
 msgid "Configure..."
 msgstr "設定..."
 
-#: lib/katemdi.cpp:1132
+#: lib/katemdi.cpp:1131
 #, kde-format
 msgid "Hide Button"
 msgstr "ボタンを非表示にする"
 
-#: lib/katemdi.cpp:1134
+#: lib/katemdi.cpp:1133
 #, kde-format
 msgid "Move To"
 msgstr "移動先"
 
-#: lib/katemdi.cpp:1139
+#: lib/katemdi.cpp:1138
 #, kde-format
 msgid "Own Section"
 msgstr "専用セクション"
 
-#: lib/katemdi.cpp:1145 lib/katemdi.cpp:1153
+#: lib/katemdi.cpp:1144 lib/katemdi.cpp:1152
 #, kde-format
 msgid "One Down"
 msgstr "一つ下へ"
 
-#: lib/katemdi.cpp:1147 lib/katemdi.cpp:1158
+#: lib/katemdi.cpp:1146 lib/katemdi.cpp:1157
 #, kde-format
 msgid "One Right"
 msgstr "一つ右へ"
 
-#: lib/katemdi.cpp:1151
+#: lib/katemdi.cpp:1150
 #, kde-format
 msgid "One Up"
 msgstr "一つ上へ"
 
-#: lib/katemdi.cpp:1156
+#: lib/katemdi.cpp:1155
 #, kde-format
 msgid "One Left"
 msgstr "一つ左へ"
 
-#: lib/katemdi.cpp:1165
+#: lib/katemdi.cpp:1164
 #, kde-format
 msgid "Left Sidebar"
 msgstr "左サイドバー"
 
-#: lib/katemdi.cpp:1169
+#: lib/katemdi.cpp:1168
 #, kde-format
 msgid "Right Sidebar"
 msgstr "右サイドバー"
 
-#: lib/katemdi.cpp:1173
+#: lib/katemdi.cpp:1172
 #, kde-format
 msgid "Top Sidebar"
 msgstr "上サイドバー"
 
-#: lib/katemdi.cpp:1177
+#: lib/katemdi.cpp:1176
 #, kde-format
 msgid "Bottom Sidebar"
 msgstr "下サイドバー"
 
-#: lib/katemdi.cpp:1794
+#: lib/katemdi.cpp:1793
 #, kde-format
 msgid ""
 "<qt>You are about to hide the sidebars. With hidden sidebars it is not "
@@ -2148,12 +2148,12 @@ msgstr ""
 "さい。割り当てられているショートカットを使ってツールビューの表示/非表示を切り"
 "替えることも可能です。</p></qt>"
 
-#: lib/katemwmodonhddialog.cpp:54
+#: lib/katemwmodonhddialog.cpp:52
 #, kde-format
 msgid "Documents Modified on Disk"
 msgstr "ディスク上で変更されたドキュメント"
 
-#: lib/katemwmodonhddialog.cpp:69
+#: lib/katemwmodonhddialog.cpp:67
 #, kde-format
 msgid ""
 "<qt>The documents listed below have changed on disk.<p>Select one or more at "
@@ -2163,37 +2163,37 @@ msgstr ""
 "るまで、ドキュメントを一つまたは複数選択して、適用するアクションのボタンを押"
 "してください。</p></qt>"
 
-#: lib/katemwmodonhddialog.cpp:79
+#: lib/katemwmodonhddialog.cpp:77
 #, kde-format
 msgid "Filename"
 msgstr "ファイル名"
 
-#: lib/katemwmodonhddialog.cpp:79
+#: lib/katemwmodonhddialog.cpp:77
 #, kde-format
 msgid "Status on Disk"
 msgstr "ディスク上の状態"
 
-#: lib/katemwmodonhddialog.cpp:84
+#: lib/katemwmodonhddialog.cpp:82
 #, kde-format
 msgid "Modified"
 msgstr "変更済"
 
-#: lib/katemwmodonhddialog.cpp:84
+#: lib/katemwmodonhddialog.cpp:82
 #, kde-format
 msgid "Created"
 msgstr "作成済"
 
-#: lib/katemwmodonhddialog.cpp:84
+#: lib/katemwmodonhddialog.cpp:82
 #, kde-format
 msgid "Deleted"
 msgstr "削除済"
 
-#: lib/katemwmodonhddialog.cpp:107
+#: lib/katemwmodonhddialog.cpp:105
 #, kde-format
 msgid "&View Difference"
 msgstr "差分を表示(&V)"
 
-#: lib/katemwmodonhddialog.cpp:108
+#: lib/katemwmodonhddialog.cpp:106
 #, kde-format
 msgid ""
 "Calculates the difference between the editor contents and the disk file for "
@@ -2202,32 +2202,32 @@ msgstr ""
 "選択したドキュメントについて、エディタの内容とディスク上のファイルの差分を計"
 "算"
 
-#: lib/katemwmodonhddialog.cpp:116
+#: lib/katemwmodonhddialog.cpp:114
 #, kde-format
 msgid "&Ignore Changes"
 msgstr "変更を無視(&I)"
 
-#: lib/katemwmodonhddialog.cpp:117
+#: lib/katemwmodonhddialog.cpp:115
 #, kde-format
 msgid "Remove modified flag from selected documents"
 msgstr "選択したドキュメントから変更済マークを削除"
 
-#: lib/katemwmodonhddialog.cpp:123
+#: lib/katemwmodonhddialog.cpp:121
 #, kde-format
 msgid "Overwrite selected documents, discarding disk changes"
 msgstr "選択したドキュメントを上書きし、ディスク上の変更を破棄"
 
-#: lib/katemwmodonhddialog.cpp:127
+#: lib/katemwmodonhddialog.cpp:125
 #, kde-format
 msgid "&Reload"
 msgstr "再読み込み(&R)"
 
-#: lib/katemwmodonhddialog.cpp:129
+#: lib/katemwmodonhddialog.cpp:127
 #, kde-format
 msgid "Reload selected documents from disk"
 msgstr "選択したドキュメントをディスクから再読み込み"
 
-#: lib/katemwmodonhddialog.cpp:191
+#: lib/katemwmodonhddialog.cpp:189
 #, kde-format
 msgid ""
 "Could not save the document \n"
@@ -2236,17 +2236,17 @@ msgstr ""
 "ドキュメントを保存できませんでした\n"
 "“%1”"
 
-#: lib/katemwmodonhddialog.cpp:281
+#: lib/katemwmodonhddialog.cpp:279
 #, kde-format
 msgid "Failed to create a temporary file"
 msgstr "一時ファイルの作成に失敗しました"
 
-#: lib/katemwmodonhddialog.cpp:292
+#: lib/katemwmodonhddialog.cpp:290
 #, kde-format
 msgid "Please install git to view diffs"
 msgstr "差分を表示するには Git をインストールしてください"
 
-#: lib/katemwmodonhddialog.cpp:316
+#: lib/katemwmodonhddialog.cpp:314
 #, kde-format
 msgid ""
 "The diff command failed. Please make sure that git is installed and in your "
@@ -2255,76 +2255,76 @@ msgstr ""
 "diff コマンドに失敗しました。Git がインストールされており、PATH に含まれてい"
 "ることを確認してください。"
 
-#: lib/katemwmodonhddialog.cpp:318
+#: lib/katemwmodonhddialog.cpp:316
 #, kde-format
 msgid "Error Creating Diff"
 msgstr "差分の作成エラー"
 
-#: lib/katemwmodonhddialog.cpp:325
+#: lib/katemwmodonhddialog.cpp:323
 #, kde-format
 msgid "[OLD]"
 msgstr "[旧]"
 
-#: lib/katemwmodonhddialog.cpp:326
+#: lib/katemwmodonhddialog.cpp:324
 #, kde-format
 msgid "[NEW]"
 msgstr "[新]"
 
-#: lib/kateoutputview.cpp:176
+#: lib/kateoutputview.cpp:175
 #, kde-format
 msgid "Search..."
 msgstr "検索..."
 
-#: lib/kateoutputview.cpp:192
+#: lib/kateoutputview.cpp:191
 #, kde-format
 msgid "Copy all text to clipboard"
 msgstr "すべてのテキストをクリップボードにコピー"
 
-#: lib/kateoutputview.cpp:197
+#: lib/kateoutputview.cpp:196
 #, kde-format
 msgid "Clear all messages"
 msgstr "すべてのメッセージをクリア"
 
-#: lib/kateoutputview.cpp:411
+#: lib/kateoutputview.cpp:410
 #, kde-format
 msgctxt "@info"
 msgid "Error"
 msgstr "エラー"
 
-#: lib/kateoutputview.cpp:415
+#: lib/kateoutputview.cpp:414
 #, kde-format
 msgctxt "@info"
 msgid "Warning"
 msgstr "警告"
 
-#: lib/kateoutputview.cpp:419
+#: lib/kateoutputview.cpp:418
 #, kde-format
 msgctxt "@info"
 msgid "Info"
 msgstr "情報"
 
-#: lib/kateoutputview.cpp:424
+#: lib/kateoutputview.cpp:423
 #, kde-format
 msgctxt "@info"
 msgid "Log"
 msgstr "ログ"
 
-#: lib/katesavemodifieddialog.cpp:80
+#: lib/katesavemodifieddialog.cpp:82
 #, kde-format
 msgid "Save As (%1)"
 msgstr "名前を付けて保存 (%1)"
 
-#: lib/katesavemodifieddialog.cpp:132
+#: lib/katesavemodifieddialog.cpp:134
 #, kde-format
 msgid "Save Documents"
 msgstr "ドキュメントを保存"
 
-#: lib/katesavemodifieddialog.cpp:132
+#: lib/katesavemodifieddialog.cpp:134
 #, kde-format
 msgid "Close Document"
 msgstr "ドキュメントを閉じる"
 
-#: lib/katesavemodifieddialog.cpp:156
+#: lib/katesavemodifieddialog.cpp:158
 #, kde-format
 msgid ""
 "The document \"%1\" has been modified. Do you want to save your changes or "
@@ -2333,7 +2333,7 @@ msgstr ""
 "ドキュメント “%1” は変更されています。変更を保存しますか？それとも破棄します"
 "か？"
 
-#: lib/katesavemodifieddialog.cpp:160
+#: lib/katesavemodifieddialog.cpp:162
 #, kde-format
 msgid ""
 "<qt>The following documents have been modified. Do you want to save them "
@@ -2341,41 +2341,41 @@ msgid ""
 msgstr ""
 "<qt>以下のドキュメントは変更されています。閉じる前に保存しますか？</qt>"
 
-#: lib/katesavemodifieddialog.cpp:169
+#: lib/katesavemodifieddialog.cpp:171
 #, kde-format
 msgid "Documents"
 msgstr "ドキュメント"
 
-#: lib/katesavemodifieddialog.cpp:169
+#: lib/katesavemodifieddialog.cpp:171
 #, kde-format
 msgid "Location"
 msgstr "場所"
 
-#: lib/katesavemodifieddialog.cpp:179
+#: lib/katesavemodifieddialog.cpp:181
 #, kde-format
 msgid "Se&lect All"
 msgstr "すべて選択(&L)"
 
-#: lib/katesavemodifieddialog.cpp:257
+#: lib/katesavemodifieddialog.cpp:259
 #, kde-format
 msgid ""
 "Data you requested to be saved could not be written. Please choose how you "
 "want to proceed."
 msgstr "保存しようとしたデータを書き出すことができませんでした。どうしますか？"
 
-#: lib/kateurlbar.cpp:915
+#: lib/kateurlbar.cpp:916
 #, kde-format
 msgctxt "@menu:action"
 msgid "Copy Location"
 msgstr "場所をコピー"
 
-#: lib/kateurlbar.cpp:920
+#: lib/kateurlbar.cpp:921
 #, kde-format
 msgctxt "@menu:action"
 msgid "Copy Filename"
 msgstr "ファイル名をコピー"
 
-#: lib/kateurlbar.cpp:926
+#: lib/kateurlbar.cpp:927
 #, kde-format
 msgctxt "@menu:action"
 msgid "Copy Item"
@@ -2668,34 +2668,34 @@ msgstr "<b>%1</b> プラグインの有効化に失敗しました"
 msgid "The file '%1' does not exist"
 msgstr "ファイル '%1' は存在しません"
 
-#: lib/kateviewspace.cpp:110
+#: lib/kateviewspace.cpp:108
 #, kde-format
 msgid "Synchronize Scrolling"
 msgstr "スクロールを同期"
 
-#: lib/kateviewspace.cpp:112
+#: lib/kateviewspace.cpp:110
 #, kde-format
 msgid ""
 "Synchronize scrolling of this split-view with other synchronized split-views"
 msgstr "この分割ビューのスクロールを他の同期された分割ビューと同期します"
 
-#: lib/kateviewspace.cpp:134
+#: lib/kateviewspace.cpp:132
 #, kde-format
 msgctxt "indicator for more documents"
 msgid "+%1"
 msgstr "+%1"
 
-#: lib/kateviewspace.cpp:139 lib/kateviewspace.cpp:272
+#: lib/kateviewspace.cpp:137 lib/kateviewspace.cpp:270
 #, kde-format
 msgid "Click here to switch to the Quick Open view."
 msgstr "ここをクリックしてクイックオープンビューに切り替えます。"
 
-#: lib/kateviewspace.cpp:156
+#: lib/kateviewspace.cpp:154
 #, kde-format
 msgid "Control view space splitting"
 msgstr "ビュースペースの分割を制御"
 
-#: lib/kateviewspace.cpp:273
+#: lib/kateviewspace.cpp:271
 #, kde-format
 msgid ""
 "Currently, there is one more document open. To see all open documents, "
@@ -2708,101 +2708,101 @@ msgstr[0] ""
 "を表示するには、ここをクリックしてクイックオープンビューに切り替えてくださ"
 "い。"
 
-#: lib/kateviewspace.cpp:1240
+#: lib/kateviewspace.cpp:1238
 #, kde-format
 msgid "Opens the document in a new window and closes it in the current window"
 msgstr "ドキュメントを新しいウィンドウで開き、現在のウィンドウでは閉じます"
 
-#: lib/kateviewspace.cpp:1294
+#: lib/kateviewspace.cpp:1292
 #, kde-format
 msgid "Unpin Document"
 msgstr "ドキュメントの固定を解除"
 
-#: lib/kateviewspace.cpp:1296
+#: lib/kateviewspace.cpp:1294
 #, kde-format
 msgid "Pin Document"
 msgstr "ドキュメントを固定"
 
-#: lib/kateviewspace.cpp:1351
+#: lib/kateviewspace.cpp:1349
 #, fuzzy, kde-format
 #| msgid "&Tabs"
 msgid "Tab"
 msgstr "タブ(&T)"
 
-#: lib/kateviewspace.cpp:1357
+#: lib/kateviewspace.cpp:1355
 #, kde-format
 msgid "&Close Tab"
 msgstr "タブを閉じる(&C)"
 
 # ACCELERATOR added by translator
-#: lib/kateviewspace.cpp:1358
+#: lib/kateviewspace.cpp:1356
 #, kde-format
 msgid "Close &Other Tabs"
 msgstr "他のタブを閉じる(&O)"
 
-#: lib/kateviewspace.cpp:1359
+#: lib/kateviewspace.cpp:1357
 #, kde-format
 msgid "Close All &Tabs"
 msgstr "すべてのタブを閉じる(&T)"
 
-#: lib/kateviewspace.cpp:1360
+#: lib/kateviewspace.cpp:1358
 #, fuzzy, kde-format
 #| msgid "&Reopen Latest Closed Document(s)"
 msgid "Reopen Latest Closed Document"
 msgstr "最後に閉じたドキュメントを再度開く(&R)"
 
-#: lib/kateviewspace.cpp:1361
+#: lib/kateviewspace.cpp:1359
 #, fuzzy, kde-format
 #| msgid "&Open"
 msgid "Open…"
 msgstr "開く(&O)"
 
-#: lib/kateviewspace.cpp:1362
+#: lib/kateviewspace.cpp:1360
 #, kde-format
 msgid "D&etach Document"
 msgstr "ドキュメントを分離(&E)"
 
-#: lib/kateviewspace.cpp:1364
+#: lib/kateviewspace.cpp:1362
 #, fuzzy, kde-format
 #| msgid "Copy Filename"
 msgid "Copy File Name"
 msgstr "ファイル名をコピー"
 
-#: lib/kateviewspace.cpp:1365
+#: lib/kateviewspace.cpp:1363
 #, fuzzy, kde-format
 #| msgid "&Open Containing Folder"
 msgid "Open Containing Folder"
 msgstr "保存フォルダを開く(&O)"
 
-#: lib/kateviewspace.cpp:1367
+#: lib/kateviewspace.cpp:1365
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Rename..."
 msgid "Rename…"
 msgstr "名前変更..."
 
-#: lib/kateviewspace.cpp:1368
+#: lib/kateviewspace.cpp:1366
 #, kde-format
 msgid "Delete"
 msgstr "削除"
 
-#: lib/kateviewspace.cpp:1369
+#: lib/kateviewspace.cpp:1367
 #, kde-format
 msgid "Compare with Active Document"
 msgstr "アクティブなドキュメントと比較"
 
-#: lib/kateviewspace.cpp:1370
+#: lib/kateviewspace.cpp:1368
 #, kde-format
 msgid "Compare with Active Document Using"
 msgstr "アクティブなドキュメントと比較"
 
-#: lib/kateviewspace.cpp:1372
+#: lib/kateviewspace.cpp:1370
 #, fuzzy, kde-format
 #| msgid "Unpin Document"
 msgid "Pin/Unpin Document"
 msgstr "ドキュメントの固定を解除"
 
-#: lib/ktexteditor_utils.cpp:254
+#: lib/ktexteditor_utils.cpp:253
 #, kde-format
 msgid "Can not open %1"
 msgstr "%1 を開けません"
@@ -3197,47 +3197,47 @@ msgstr "過去のセッションのメタ情報を保持する(&M)"
 msgid "Delete unused meta-information after:"
 msgstr "指定日数後に利用されなかったメタ情報を削除:"
 
-#: lib/welcomeview/welcomeview.cpp:57
+#: lib/welcomeview/welcomeview.cpp:56
 #, kde-format
 msgid "Welcome to %1"
 msgstr "%1 へようこそ"
 
-#: lib/welcomeview/welcomeview.cpp:61
+#: lib/welcomeview/welcomeview.cpp:60
 #, kde-format
 msgid "Recent Documents and Projects"
 msgstr "最近のドキュメントとプロジェクト"
 
-#: lib/welcomeview/welcomeview.cpp:61
+#: lib/welcomeview/welcomeview.cpp:60
 #, kde-format
 msgid "Recent Documents"
 msgstr "最近のドキュメント"
 
-#: lib/welcomeview/welcomeview.cpp:64
+#: lib/welcomeview/welcomeview.cpp:63
 #, kde-format
 msgid "No recent documents or projects"
 msgstr "最近のドキュメントやプロジェクトはありません"
 
-#: lib/welcomeview/welcomeview.cpp:64
+#: lib/welcomeview/welcomeview.cpp:63
 #, kde-format
 msgid "No recent documents"
 msgstr "最近のドキュメントはありません"
 
-#: lib/welcomeview/welcomeview.cpp:118
+#: lib/welcomeview/welcomeview.cpp:117
 #, kde-format
 msgid "No saved sessions"
 msgstr "保存されたセッションはありません"
 
-#: lib/welcomeview/welcomeview.cpp:255
+#: lib/welcomeview/welcomeview.cpp:254
 #, kde-format
 msgid "Open Selected Files..."
 msgstr "選択したファイルを開く..."
 
-#: lib/welcomeview/welcomeview.cpp:268
+#: lib/welcomeview/welcomeview.cpp:267
 #, kde-format
 msgid "Copy &Location"
 msgstr "場所をコピー(&L)"
 
-#: lib/welcomeview/welcomeview.cpp:283
+#: lib/welcomeview/welcomeview.cpp:282
 #, kde-format
 msgid "&Remove"
 msgstr "削除(&R)"

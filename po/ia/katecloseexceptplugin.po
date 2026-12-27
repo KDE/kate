@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:08+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2016-02-04 17:45+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-it@kde.org>\n"
@@ -17,41 +17,31 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 2.0\n"
 
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "Giovanni Sora"
-
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "g.sora@tiscali.it"
-
-#: close_confirm_dialog.cpp:67
+#: close_confirm_dialog.cpp:68
 #, kde-format
 msgctxt "@title:window"
 msgid "Close files confirmation"
 msgstr "Claude confirmation de files"
 
-#: close_confirm_dialog.cpp:73
+#: close_confirm_dialog.cpp:74
 #, kde-format
 msgctxt "@label:listbox"
 msgid "You are about to close the following documents:"
 msgstr "Tu es per clauder le documentos sequente"
 
-#: close_confirm_dialog.cpp:76
+#: close_confirm_dialog.cpp:77
 #, kde-format
 msgctxt "@title:column"
 msgid "Document"
 msgstr "Documento"
 
-#: close_confirm_dialog.cpp:76
+#: close_confirm_dialog.cpp:77
 #, kde-format
 msgctxt "@title:column"
 msgid "Location"
 msgstr "Location"
 
-#: close_confirm_dialog.cpp:88
+#: close_confirm_dialog.cpp:89
 #, kde-format
 msgctxt "option:check"
 msgid "Do not ask again"
@@ -76,59 +66,67 @@ msgstr ""
 msgid "CheckBox"
 msgstr ""
 
-#: close_except_plugin.cpp:74
+#: close_except_plugin.cpp:78
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Confirmation"
 msgstr "Monstra confirmation"
 
-#: close_except_plugin.cpp:75
+#: close_except_plugin.cpp:79
 #, kde-format
 msgctxt "@action:inmenu close docs except the following..."
 msgid "Close Except"
 msgstr "Claude Excepte"
 
-#: close_except_plugin.cpp:76
+#: close_except_plugin.cpp:80
 #, kde-format
 msgctxt "@action:inmenu close docs like the following..."
 msgid "Close Like"
 msgstr "Claude Simile"
 
-#: close_except_plugin.cpp:79
+#: close_except_plugin.cpp:83
 #, kde-format
 msgid "Close Except/Like Plugin"
 msgstr "Claude Plugin de Excepte/Simile"
 
-#: close_except_plugin.cpp:248 close_except_plugin.cpp:256
+#: close_except_plugin.cpp:252 close_except_plugin.cpp:260
 #, kde-format
 msgctxt "@title:window"
 msgid "Error"
 msgstr "Error"
 
-#: close_except_plugin.cpp:248 close_except_plugin.cpp:256
+#: close_except_plugin.cpp:252 close_except_plugin.cpp:260
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "No files to close ..."
 msgstr "Necun files de clauder ..."
 
-#: close_except_plugin.cpp:261
+#: close_except_plugin.cpp:265
 #, kde-format
 msgctxt "@title:window"
 msgid "Done"
 msgstr "Facite"
 
-#: close_except_plugin.cpp:261
+#: close_except_plugin.cpp:265
 #, kde-format
 msgid "%1 file closed"
 msgid_plural "%1 files closed"
 msgstr[0] "%1 file claudite"
 msgstr[1] "%1 files claudite"
 
-#: close_except_plugin.cpp:274
+#: close_except_plugin.cpp:278
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>%1</title><nl/>%2"
 msgstr "<title>%1</title><nl/>%2"
+
+#~ msgctxt "NAME OF TRANSLATORS"
+#~ msgid "Your names"
+#~ msgstr "Giovanni Sora"
+
+#~ msgctxt "EMAIL OF TRANSLATORS"
+#~ msgid "Your emails"
+#~ msgstr "g.sora@tiscali.it"
 
 #~ msgid "Close all documents started from specified path"
 #~ msgstr "Claude omne documentos que initiava ab un percurso specific"

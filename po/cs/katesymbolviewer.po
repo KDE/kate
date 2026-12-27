@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katecppsymbolviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-04-07 00:47+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-06-12 12:31+0200\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -19,35 +19,35 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 
 #: bash_parser.cpp:25 cpp_parser.cpp:31 fortran_parser.cpp:37
-#: julia_parser.cpp:34 plugin_katesymbolviewer.cpp:86 python_parser.cpp:25
+#: julia_parser.cpp:37 plugin_katesymbolviewer.cpp:91 python_parser.cpp:25
 #: ruby_parser.cpp:21
 #, kde-format
 msgid "Show Functions"
 msgstr "Ukázat funkce"
 
 #: bash_parser.cpp:28 cpp_parser.cpp:43 fortran_parser.cpp:40
-#: julia_parser.cpp:57 php_parser.cpp:34 python_parser.cpp:45
+#: julia_parser.cpp:60 php_parser.cpp:37 python_parser.cpp:45
 #: ruby_parser.cpp:33 tcl_parser.cpp:35
 #, kde-format
 msgid "Functions"
 msgstr "Funkce"
 
-#: cpp_parser.cpp:29 julia_parser.cpp:32 plugin_katesymbolviewer.cpp:82
+#: cpp_parser.cpp:29 julia_parser.cpp:35 plugin_katesymbolviewer.cpp:87
 #, kde-format
 msgid "Show Macros"
 msgstr "Ukázat makra"
 
-#: cpp_parser.cpp:30 julia_parser.cpp:33 plugin_katesymbolviewer.cpp:84
+#: cpp_parser.cpp:30 julia_parser.cpp:36 plugin_katesymbolviewer.cpp:89
 #, kde-format
 msgid "Show Structures"
 msgstr "Ukázat struktury"
 
-#: cpp_parser.cpp:41 julia_parser.cpp:58
+#: cpp_parser.cpp:41 julia_parser.cpp:61
 #, kde-format
 msgid "Macros"
 msgstr "Makra"
 
-#: cpp_parser.cpp:42 julia_parser.cpp:56
+#: cpp_parser.cpp:42 julia_parser.cpp:59
 #, kde-format
 msgid "Structures"
 msgstr "Struktury"
@@ -92,109 +92,109 @@ msgstr "Použití"
 msgid "Pragmas"
 msgstr "Pragma"
 
-#: php_parser.cpp:31
+#: php_parser.cpp:34
 #, kde-format
 msgid "Namespaces"
 msgstr "Prostory jmen"
 
-#: php_parser.cpp:32
+#: php_parser.cpp:35
 #, kde-format
 msgid "Defines"
 msgstr "Definice"
 
-#: php_parser.cpp:33 python_parser.cpp:44 ruby_parser.cpp:32
+#: php_parser.cpp:36 python_parser.cpp:44 ruby_parser.cpp:32
 #, kde-format
 msgid "Classes"
 msgstr "Třídy"
 
-#: plugin_katesymbolviewer.cpp:66
+#: plugin_katesymbolviewer.cpp:71
 #, kde-format
 msgid "SymbolViewer"
 msgstr "Prohlížeč symbolů"
 
-#: plugin_katesymbolviewer.cpp:75
+#: plugin_katesymbolviewer.cpp:80
 #, kde-format
 msgid "Tree Mode"
 msgstr "Stromový pohled"
 
-#: plugin_katesymbolviewer.cpp:77
+#: plugin_katesymbolviewer.cpp:82
 #, kde-format
 msgid "Expand Tree"
 msgstr "Rozbalit strom"
 
-#: plugin_katesymbolviewer.cpp:79
+#: plugin_katesymbolviewer.cpp:84
 #, kde-format
 msgid "Show Sorted"
 msgstr "Zobrazit seřazené"
 
-#: plugin_katesymbolviewer.cpp:88
+#: plugin_katesymbolviewer.cpp:93
 #, kde-format
 msgid "Show Parameters"
 msgstr "Zobrazit parametry"
 
-#: plugin_katesymbolviewer.cpp:114
+#: plugin_katesymbolviewer.cpp:119
 #, kde-format
 msgid "Symbol List"
 msgstr "Seznam symbolů"
 
-#: plugin_katesymbolviewer.cpp:133
+#: plugin_katesymbolviewer.cpp:138
 #, kde-format
 msgid "Filter…"
 msgstr "Filtrovat…"
 
-#: plugin_katesymbolviewer.cpp:143
+#: plugin_katesymbolviewer.cpp:148
 #, kde-format
 msgctxt "@title:column"
 msgid "Symbols"
 msgstr "Symboly"
 
-#: plugin_katesymbolviewer.cpp:143
+#: plugin_katesymbolviewer.cpp:148
 #, kde-format
 msgctxt "@title:column"
 msgid "Position"
 msgstr "Umístění"
 
-#: plugin_katesymbolviewer.cpp:361
+#: plugin_katesymbolviewer.cpp:366
 #, kde-format
 msgid "Sorry, not supported yet!"
 msgstr "Bohužel, zatím není podporováno!"
 
-#: plugin_katesymbolviewer.cpp:365
+#: plugin_katesymbolviewer.cpp:370
 #, kde-format
 msgid "File type: %1"
 msgstr "Typ souboru: %1"
 
-#: plugin_katesymbolviewer.cpp:476
+#: plugin_katesymbolviewer.cpp:481
 #, kde-format
 msgid "Display functions parameters"
 msgstr "Zobrazit parametry funkcí"
 
-#: plugin_katesymbolviewer.cpp:477
+#: plugin_katesymbolviewer.cpp:482
 #, kde-format
 msgid "Automatically expand nodes in tree mode"
 msgstr "Automaticky rozvinout uzly ve stromovém pohledu"
 
-#: plugin_katesymbolviewer.cpp:478
+#: plugin_katesymbolviewer.cpp:483
 #, kde-format
 msgid "Always display symbols in tree mode"
 msgstr "Vždy zobrazit symboly v režimu stromu"
 
-#: plugin_katesymbolviewer.cpp:479
+#: plugin_katesymbolviewer.cpp:484
 #, kde-format
 msgid "Always sort symbols"
 msgstr "Vždy seřadit symboly"
 
-#: plugin_katesymbolviewer.cpp:481
+#: plugin_katesymbolviewer.cpp:486
 #, kde-format
 msgid "Parser Options"
 msgstr "Volby analyzátoru"
 
-#: plugin_katesymbolviewer.cpp:507
+#: plugin_katesymbolviewer.cpp:512
 #, kde-format
 msgid "Symbol Viewer"
 msgstr "Prohlížeč symbolů"
 
-#: plugin_katesymbolviewer.cpp:512
+#: plugin_katesymbolviewer.cpp:517
 #, kde-format
 msgid "Symbol Viewer Configuration Page"
 msgstr "Konfigurační stránka prohlížeče symbolů"

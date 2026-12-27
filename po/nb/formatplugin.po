@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 12:31+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2026-02-12 13:50+0100\n"
 "Last-Translator: Kjetil Sorlund <translate@sorlund.no>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -20,8 +20,8 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 
 #: FormatApply.h:22 FormatApply.h:40 FormatApply.h:45 FormatPlugin.cpp:88
-#: FormatPlugin.cpp:234 Formatters.cpp:287 Formatters.cpp:307
-#: Formatters.cpp:330 Formatters.cpp:364
+#: FormatPlugin.cpp:234 Formatters.cpp:283 Formatters.cpp:303
+#: Formatters.cpp:326 Formatters.cpp:360
 #, kde-format
 msgid "Format"
 msgstr "Format"
@@ -71,12 +71,12 @@ msgstr "Formater ved lagring"
 msgid "Disable formatting on save without persisting it in settings"
 msgstr "Deaktiver formatering ved lagring uten å endre i innstillinger"
 
-#: Formatters.cpp:131
+#: Formatters.cpp:127
 #, kde-format
 msgid "%1: Unexpected empty command!"
 msgstr "%1: Uventet tom kommando!"
 
-#: Formatters.cpp:138
+#: Formatters.cpp:134
 #, kde-format
 msgid ""
 "%1 is not installed, please install it to be able to format this document!"
@@ -84,32 +84,32 @@ msgstr ""
 "%1 er ikke installert. Installer pakken for å kunne formatere dette "
 "dokumentet!"
 
-#: Formatters.cpp:155
+#: Formatters.cpp:151
 #, kde-format
 msgid "%1 crashed"
 msgstr ""
 
-#: Formatters.cpp:155
+#: Formatters.cpp:151
 #, kde-format
 msgid "%1 failed with exit code %2"
 msgstr ""
 
-#: Formatters.cpp:287
+#: Formatters.cpp:283
 #, kde-format
 msgid "Unknown formatterForJson: %1"
 msgstr "Ukjent formatterForJson: %1"
 
-#: Formatters.cpp:307
+#: Formatters.cpp:303
 #, kde-format
 msgid "Unknown formatterForPython: %1"
 msgstr "Ukjent formatterForPython: %1"
 
-#: Formatters.cpp:330
+#: Formatters.cpp:326
 #, kde-format
 msgid "Unknown formatterForYaml: %1, falling back to yamlfmt"
 msgstr "Ukjent formatterForYaml: %1, faller tilbake til yamlfmt"
 
-#: Formatters.cpp:364
+#: Formatters.cpp:360
 #, kde-format
 msgid "Failed to run formatter. Unsupported language %1"
 msgstr "Klarte ikke kjøre formaterer: Språket %1 er ikke støttet"

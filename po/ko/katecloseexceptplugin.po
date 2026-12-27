@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:08+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2015-11-10 23:22+0100\n"
 "Last-Translator: Shinjo Park <peremen@gmail.com>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -17,41 +17,31 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 2.0\n"
 
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "박신조"
-
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "kde@peremen.name"
-
-#: close_confirm_dialog.cpp:67
+#: close_confirm_dialog.cpp:68
 #, kde-format
 msgctxt "@title:window"
 msgid "Close files confirmation"
 msgstr "파일 닫기 확인"
 
-#: close_confirm_dialog.cpp:73
+#: close_confirm_dialog.cpp:74
 #, kde-format
 msgctxt "@label:listbox"
 msgid "You are about to close the following documents:"
 msgstr "다음 문서를 닫으려고 하고 있습니다:"
 
-#: close_confirm_dialog.cpp:76
+#: close_confirm_dialog.cpp:77
 #, kde-format
 msgctxt "@title:column"
 msgid "Document"
 msgstr "문서"
 
-#: close_confirm_dialog.cpp:76
+#: close_confirm_dialog.cpp:77
 #, kde-format
 msgctxt "@title:column"
 msgid "Location"
 msgstr "위치"
 
-#: close_confirm_dialog.cpp:88
+#: close_confirm_dialog.cpp:89
 #, kde-format
 msgctxt "option:check"
 msgid "Do not ask again"
@@ -76,58 +66,66 @@ msgstr ""
 msgid "CheckBox"
 msgstr ""
 
-#: close_except_plugin.cpp:74
+#: close_except_plugin.cpp:78
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Confirmation"
 msgstr "확인 표시"
 
-#: close_except_plugin.cpp:75
+#: close_except_plugin.cpp:79
 #, kde-format
 msgctxt "@action:inmenu close docs except the following..."
 msgid "Close Except"
 msgstr "다음을 제외함"
 
-#: close_except_plugin.cpp:76
+#: close_except_plugin.cpp:80
 #, kde-format
 msgctxt "@action:inmenu close docs like the following..."
 msgid "Close Like"
 msgstr "다음과 같음"
 
-#: close_except_plugin.cpp:79
+#: close_except_plugin.cpp:83
 #, kde-format
 msgid "Close Except/Like Plugin"
 msgstr "다음을 제외한/다음과 같은 것 닫기 플러그인"
 
-#: close_except_plugin.cpp:248 close_except_plugin.cpp:256
+#: close_except_plugin.cpp:252 close_except_plugin.cpp:260
 #, kde-format
 msgctxt "@title:window"
 msgid "Error"
 msgstr "오류"
 
-#: close_except_plugin.cpp:248 close_except_plugin.cpp:256
+#: close_except_plugin.cpp:252 close_except_plugin.cpp:260
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "No files to close ..."
 msgstr "닫을 파일 없음..."
 
-#: close_except_plugin.cpp:261
+#: close_except_plugin.cpp:265
 #, kde-format
 msgctxt "@title:window"
 msgid "Done"
 msgstr "완료"
 
-#: close_except_plugin.cpp:261
+#: close_except_plugin.cpp:265
 #, kde-format
 msgid "%1 file closed"
 msgid_plural "%1 files closed"
 msgstr[0] "파일 %1개 닫힘"
 
-#: close_except_plugin.cpp:274
+#: close_except_plugin.cpp:278
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<title>%1</title><nl/>%2"
 msgstr "<title>%1</title><nl/>%2"
+
+#~ msgctxt "NAME OF TRANSLATORS"
+#~ msgid "Your names"
+#~ msgstr "박신조"
+
+#~ msgctxt "EMAIL OF TRANSLATORS"
+#~ msgid "Your emails"
+#~ msgstr "kde@peremen.name"
 
 #~ msgid "Close all documents started from specified path"
 #~ msgstr "지정한 경로에서 열린 모든 문서 닫기"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 12:31+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2011-07-25 13:23+0530\n"
 "Last-Translator: Danishka Navin <danishka@gmail.com>\n"
 "Language-Team: Sinhala <info@hanthana.org>\n"
@@ -101,7 +101,7 @@ msgstr "ගොනුපද්ධති ගවේෂකය"
 msgid "Filesystem Browser Settings"
 msgstr "ගොනුපද්ධති ගවේෂක සැකසුම්"
 
-#: katefilebrowserplugin.cpp:66
+#: katefilebrowserplugin.cpp:67
 #, fuzzy, kde-format
 #| msgid "Filesystem Browser"
 msgid "Filesystem"

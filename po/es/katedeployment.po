@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katedeployment\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-20 00:56+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2026-10-05 12:09+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -19,42 +19,42 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 26.08.1\n"
 
-#: deploymentconfig.cpp:108
+#: deploymentconfig.cpp:109
 #, kde-format
 msgid "deployment must be an object"
 msgstr "«deployment» debe ser un objeto"
 
-#: deploymentconfig.cpp:123
+#: deploymentconfig.cpp:124
 #, kde-format
 msgid "deployment host must not be empty"
 msgstr "«deployment host» no puede estar vacío"
 
-#: deploymentconfig.cpp:126 deploymentconfig.cpp:130 deploymentconfig.cpp:193
+#: deploymentconfig.cpp:127 deploymentconfig.cpp:131 deploymentconfig.cpp:194
 #, kde-format
 msgid "deployment host is invalid"
 msgstr "«deployment host» no es válido"
 
-#: deploymentconfig.cpp:139
+#: deploymentconfig.cpp:140
 #, kde-format
 msgid "deployment port must be between 1 and 65535"
 msgstr "«deployment port» debe estar entre 1 y 65535"
 
-#: deploymentconfig.cpp:145
+#: deploymentconfig.cpp:146
 #, kde-format
 msgid "project base must not be empty"
 msgstr "«project base» no puede estar vacío"
 
-#: deploymentconfig.cpp:150
+#: deploymentconfig.cpp:151
 #, kde-format
 msgid "project base must be an existing directory"
 msgstr "«project base» debe ser un directorio existente"
 
-#: deploymentconfig.cpp:157
+#: deploymentconfig.cpp:158
 #, kde-format
 msgid "deployment localRoot must not contain traversal"
 msgstr "«deployment localRoot» no debe contener secuencias de directorios"
 
-#: deploymentconfig.cpp:165
+#: deploymentconfig.cpp:166
 #, kde-format
 msgid ""
 "deployment localRoot must be an existing directory inside the project base"
@@ -62,19 +62,19 @@ msgstr ""
 "«deployment localRoot» debe ser un directorio existente dentro de la base "
 "del proyecto"
 
-#: deploymentconfig.cpp:170
+#: deploymentconfig.cpp:171
 #, kde-format
 msgid "deployment remoteRoot must be an absolute path without traversal"
 msgstr ""
 "«deployment remoteRoot» debe ser una ruta absoluta sin secuencias de "
 "directorios"
 
-#: deploymentconfig.cpp:182
+#: deploymentconfig.cpp:183
 #, kde-format
 msgid "deployment exclude entries must be strings"
 msgstr "Las entradas de «deployment exclude» deben ser cadenas"
 
-#: deploymentconfig.cpp:187
+#: deploymentconfig.cpp:188
 #, kde-format
 msgid "deployment exclude must be a list of strings"
 msgstr "«deployment exclude» debe ser una lista de cadenas"

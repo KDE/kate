@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-14 00:51+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -18,39 +18,39 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: kategitblameplugin.cpp:89
+#: kategitblameplugin.cpp:88
 #, kde-format
 msgid "Not Committed Yet"
 msgstr "تېخى تاپشۇرۇلمىدى"
 
-#: kategitblameplugin.cpp:98
+#: kategitblameplugin.cpp:97
 #, kde-format
 msgctxt "git-blame information \"author: date \""
 msgid " %1: %2 "
 msgstr ""
 
-#: kategitblameplugin.cpp:99
+#: kategitblameplugin.cpp:98
 #, kde-format
 msgctxt "git-blame information \"author: date: commit title \""
 msgid " %1: %2: %3 "
 msgstr ""
 
-#: kategitblameplugin.cpp:188 kategitblameplugin.cpp:341
+#: kategitblameplugin.cpp:187 kategitblameplugin.cpp:340
 #, kde-format
 msgid "Git Blame"
 msgstr ""
 
-#: kategitblameplugin.cpp:191
+#: kategitblameplugin.cpp:190
 #, kde-format
 msgid "Show Git Blame Details"
 msgstr ""
 
-#: kategitblameplugin.cpp:194
+#: kategitblameplugin.cpp:193
 #, kde-format
 msgid "Toggle Git Blame Details"
 msgstr ""
 
-#: kategitblameplugin.cpp:405
+#: kategitblameplugin.cpp:404
 #, kde-format
 msgid "Git blame, show commit failed."
 msgstr ""

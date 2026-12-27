@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-22 16:04+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2021-03-11 22:02+0400\n"
 "Last-Translator: Kheyyam Gojayev <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 20.12.3\n"
 
-#: plugin_katetextfilter.cpp:89
+#: plugin_katetextfilter.cpp:94
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -27,12 +27,12 @@ msgstr ""
 "<title>Aşağıdakıların nəticələri:</title><nl /><pre><code>$ %1\n"
 "<nl />%2</code></pre>"
 
-#: plugin_katetextfilter.cpp:142
+#: plugin_katetextfilter.cpp:147
 #, kde-format
 msgid "Failed to start process"
 msgstr ""
 
-#: plugin_katetextfilter.cpp:156
+#: plugin_katetextfilter.cpp:161
 #, kde-format
 msgid ""
 "You are not allowed to execute arbitrary external applications. If you want "
@@ -41,22 +41,22 @@ msgstr ""
 "Xarici proqramları başlatmanıza iczəniz yoxdur. Bu imkanı əldə etmək üçün "
 "sistem inzibatçınıza müraciət edin."
 
-#: plugin_katetextfilter.cpp:158
+#: plugin_katetextfilter.cpp:163
 #, kde-format
 msgid "Access Restrictions"
 msgstr "Başlatmağa icazə verilmir"
 
-#: plugin_katetextfilter.cpp:176 plugin_katetextfilter.cpp:261
+#: plugin_katetextfilter.cpp:181 plugin_katetextfilter.cpp:266
 #, kde-format
 msgid "Text Filter"
 msgstr "Mətn süzgəci"
 
-#: plugin_katetextfilter.cpp:239
+#: plugin_katetextfilter.cpp:244
 #, kde-format
 msgid "Usage: textfilter COMMAND"
 msgstr "İstifadə olunur: textfilter ƏMRi"
 
-#: plugin_katetextfilter.cpp:250
+#: plugin_katetextfilter.cpp:255
 #, kde-format
 msgid ""
 "<qt><p>Usage: <code>textfilter COMMAND</code></p><p>Replace the selection "
@@ -65,7 +65,7 @@ msgstr ""
 "<qt><p>İstifadə olunur:<code>textfilter ƏMRİ</code></p>Seçilmişi verilmiş "
 "əmr üzlüyü çıxışı ilə əvəz edir.<p></p>"
 
-#: plugin_katetextfilter.cpp:266
+#: plugin_katetextfilter.cpp:271
 #, kde-format
 msgid "&Filter Through Command..."
 msgstr "Əmr vasitəsi ilə &süzgəcləyin..."

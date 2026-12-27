@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katekonsoleplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-13 00:48+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-02-23 17:41+0100\n"
 "Last-Translator: Kjetil Sorlund <translate@sorlund.no>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -20,67 +20,67 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 
-#: kateconsole.cpp:123 kateconsole.cpp:155 kateconsole.cpp:796
+#: kateconsole.cpp:124 kateconsole.cpp:156 kateconsole.cpp:797
 #, kde-format
 msgid "Terminal"
 msgstr "Terminal"
 
-#: kateconsole.cpp:164
+#: kateconsole.cpp:165
 #, kde-format
 msgctxt "@action"
 msgid "&Pipe to Terminal"
 msgstr "&Send i rør til terminalen"
 
-#: kateconsole.cpp:168
+#: kateconsole.cpp:169
 #, kde-format
 msgctxt "@action"
 msgid "S&ynchronize Terminal with Current Document"
 msgstr "S&ynkroniser terminalen med gjeldende dokument"
 
-#: kateconsole.cpp:172
+#: kateconsole.cpp:173
 #, kde-format
 msgctxt "@action"
 msgid "Run Current Document"
 msgstr "Kjør gjeldende dokument"
 
-#: kateconsole.cpp:177 kateconsole.cpp:580
+#: kateconsole.cpp:178 kateconsole.cpp:581
 #, kde-format
 msgctxt "@action"
 msgid "S&how Terminal Panel"
 msgstr "Vis &terminalpanel"
 
-#: kateconsole.cpp:183
+#: kateconsole.cpp:184
 #, kde-format
 msgctxt "@action"
 msgid "&Focus Terminal Panel"
 msgstr "&Fokuser terminalpanelet"
 
-#: kateconsole.cpp:189
+#: kateconsole.cpp:190
 #, kde-format
 msgctxt "@action"
 msgid "&Split Terminal Vertically"
 msgstr "&Splitt terminalvinduet loddrett"
 
-#: kateconsole.cpp:194
+#: kateconsole.cpp:195
 #, kde-format
 msgctxt "@action"
 msgid "&Split Terminal Horizontally"
 msgstr "&Splitt terminalvinduet vannrett"
 
-#: kateconsole.cpp:199
+#: kateconsole.cpp:200
 #, kde-format
 msgctxt "@action"
 msgid "&New Terminal Tab"
 msgstr "&Ny terminalfane"
 
-#: kateconsole.cpp:363
+#: kateconsole.cpp:364
 #, kde-format
 msgid ""
 "Konsole not installed. Please install konsole to be able to use the terminal."
 msgstr ""
 "Konsole er ikke installert. Installer Konsole dersom du vil bruke terminalen."
 
-#: kateconsole.cpp:439
+#: kateconsole.cpp:440
 #, kde-format
 msgid ""
 "Do you really want to pipe the text to the console? This will execute any "
@@ -90,22 +90,22 @@ msgstr ""
 "til at eventuelle kommandoer som ligger i teksten blir kjørt med dine "
 "brukerrettigheter."
 
-#: kateconsole.cpp:440
+#: kateconsole.cpp:441
 #, kde-format
 msgid "Pipe to Terminal?"
 msgstr "Send i rør til terminalen?"
 
-#: kateconsole.cpp:441
+#: kateconsole.cpp:442
 #, kde-format
 msgid "Pipe to Terminal"
 msgstr "Send i rør til terminalen"
 
-#: kateconsole.cpp:509
+#: kateconsole.cpp:510
 #, kde-format
 msgid "Not a local file: '%1'"
 msgstr "Ikke en lokal fil: «%1»"
 
-#: kateconsole.cpp:542
+#: kateconsole.cpp:543
 #, kde-format
 msgid ""
 "Do you really want to Run the document ?\n"
@@ -118,43 +118,43 @@ msgstr ""
 "dine brukerrettigheter i terminalvinduet:\n"
 "«%1»"
 
-#: kateconsole.cpp:549
+#: kateconsole.cpp:550
 #, kde-format
 msgid "Run in Terminal?"
 msgstr "Kjøre i terminal?"
 
-#: kateconsole.cpp:550
+#: kateconsole.cpp:551
 #, kde-format
 msgid "Run"
 msgstr "Kjør"
 
-#: kateconsole.cpp:582
+#: kateconsole.cpp:583
 #, kde-format
 msgctxt "@action"
 msgid "&Hide Terminal Panel"
 msgstr "&Gjem terminalpanelet"
 
-#: kateconsole.cpp:590
+#: kateconsole.cpp:591
 #, kde-format
 msgid "Defocus Terminal Panel"
 msgstr "Ta fokus vekk fra terminalpanelet"
 
-#: kateconsole.cpp:591 kateconsole.cpp:592
+#: kateconsole.cpp:592 kateconsole.cpp:593
 #, kde-format
 msgid "Focus Terminal Panel"
 msgstr "Fokuser på terminalpanelet"
 
-#: kateconsole.cpp:704
+#: kateconsole.cpp:705
 #, kde-format
 msgid "Terminal Synchronization Mode"
 msgstr "Modus for terminalsynkronisering"
 
-#: kateconsole.cpp:707
+#: kateconsole.cpp:708
 #, kde-format
 msgid "&Don't synchronize terminal tab with current document"
 msgstr "&Ikke synkroniser terminalfanen med gjeldende dokument"
 
-#: kateconsole.cpp:710
+#: kateconsole.cpp:711
 #, kde-format
 msgid ""
 "&Automatically synchronize the current terminal tab with the current "
@@ -163,7 +163,7 @@ msgstr ""
 "Synkroniser &automatisk den gjeldende terminalfanen med gjeldende dokument "
 "når mulig"
 
-#: kateconsole.cpp:713
+#: kateconsole.cpp:714
 #, kde-format
 msgid ""
 "&Automatically create a terminal tab for the directory of the current "
@@ -172,27 +172,27 @@ msgstr ""
 "Opprett en terminalfane &automatisk for mappa til det gjeldende dokumentet "
 "og bytt til den"
 
-#: kateconsole.cpp:720 kateconsole.cpp:741
+#: kateconsole.cpp:721 kateconsole.cpp:742
 #, kde-format
 msgid "Run in terminal"
 msgstr "Kjør i terminal"
 
-#: kateconsole.cpp:722
+#: kateconsole.cpp:723
 #, kde-format
 msgid "&Remove extension"
 msgstr "Fje&rn etternavn"
 
-#: kateconsole.cpp:727
+#: kateconsole.cpp:728
 #, kde-format
 msgid "Prefix:"
 msgstr "Prefiks:"
 
-#: kateconsole.cpp:735
+#: kateconsole.cpp:736
 #, kde-format
 msgid "&Show warning next time"
 msgstr "Vi&s advarsel neste gang"
 
-#: kateconsole.cpp:737
+#: kateconsole.cpp:738
 #, kde-format
 msgid ""
 "The next time '%1' is executed, make sure a warning window will pop up, "
@@ -201,12 +201,12 @@ msgstr ""
 "Sikre at en advarsel spretter opp, som viser kommandoen som er i ferd med å "
 "sendes til terminalen slik at den kan kontrolleres før «%1» kjøres."
 
-#: kateconsole.cpp:748
+#: kateconsole.cpp:749
 #, kde-format
 msgid "Set &EDITOR environment variable to 'kate -b'"
 msgstr "Sett miljøvariabelen &EDITOR til «kate -b»"
 
-#: kateconsole.cpp:751
+#: kateconsole.cpp:752
 #, kde-format
 msgid ""
 "Important: The document has to be closed to make the console application "
@@ -214,12 +214,12 @@ msgid ""
 msgstr ""
 "Viktig: Dokumentet må være lukket for at konsollprogrammet skal fortsette"
 
-#: kateconsole.cpp:754
+#: kateconsole.cpp:755
 #, kde-format
 msgid "Hide Konsole on pressing 'Esc'"
 msgstr "Gjem Konsole ved å trykke på «Escape»"
 
-#: kateconsole.cpp:757
+#: kateconsole.cpp:758
 #, kde-format
 msgid ""
 "This may cause issues with terminal apps that use Esc key, for e.g., vim. "
@@ -229,7 +229,7 @@ msgstr ""
 "f.eks. Vim. Legg til disse programmene nedenfor (skill programnavnene med "
 "komma)"
 
-#: kateconsole.cpp:801
+#: kateconsole.cpp:802
 #, kde-format
 msgid "Terminal Settings"
 msgstr "Terminalinnstillinger"

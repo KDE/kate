@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 12:31+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2026-10-15 16:19+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -18,8 +18,8 @@ msgstr ""
 "X-Generator: Lokalize 26.08.2\n"
 
 #: FormatApply.h:22 FormatApply.h:40 FormatApply.h:45 FormatPlugin.cpp:88
-#: FormatPlugin.cpp:234 Formatters.cpp:287 Formatters.cpp:307
-#: Formatters.cpp:330 Formatters.cpp:364
+#: FormatPlugin.cpp:234 Formatters.cpp:283 Formatters.cpp:303
+#: Formatters.cpp:326 Formatters.cpp:360
 #, kde-format
 msgid "Format"
 msgstr "Opmaak"
@@ -71,12 +71,12 @@ msgstr ""
 "Formattering uitschakelen bij opslaan zonder er in te volharden in "
 "instellingen"
 
-#: Formatters.cpp:131
+#: Formatters.cpp:127
 #, kde-format
 msgid "%1: Unexpected empty command!"
 msgstr "%1: onverwacht leeg commando!"
 
-#: Formatters.cpp:138
+#: Formatters.cpp:134
 #, kde-format
 msgid ""
 "%1 is not installed, please install it to be able to format this document!"
@@ -84,32 +84,32 @@ msgstr ""
 "%1 is niet geïnstalleerd, installeer het om in staat te zijn dit document te "
 "formatteren!"
 
-#: Formatters.cpp:155
+#: Formatters.cpp:151
 #, kde-format
 msgid "%1 crashed"
 msgstr "%1 gecrasht"
 
-#: Formatters.cpp:155
+#: Formatters.cpp:151
 #, kde-format
 msgid "%1 failed with exit code %2"
 msgstr "%1 is mislukt met exitcode %2"
 
-#: Formatters.cpp:287
+#: Formatters.cpp:283
 #, kde-format
 msgid "Unknown formatterForJson: %1"
 msgstr "Onbekende formatterForJson: %1"
 
-#: Formatters.cpp:307
+#: Formatters.cpp:303
 #, kde-format
 msgid "Unknown formatterForPython: %1"
 msgstr "Onbekende formatterForPython: %1"
 
-#: Formatters.cpp:330
+#: Formatters.cpp:326
 #, kde-format
 msgid "Unknown formatterForYaml: %1, falling back to yamlfmt"
 msgstr "Onbekende formatterForYaml: %1, valt terug op yamlfmt"
 
-#: Formatters.cpp:364
+#: Formatters.cpp:360
 #, kde-format
 msgid "Failed to run formatter. Unsupported language %1"
 msgstr "Uitvoeren van formatter is mislukt. Niet ondersteunde taal %1"

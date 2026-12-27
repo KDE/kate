@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-04-07 00:47+0000\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
 "PO-Revision-Date: 2026-11-16 09:41+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -17,39 +17,39 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
 
-#: RBQLPlugin.cpp:32
+#: RBQLPlugin.cpp:33
 #, kde-format
 msgid "RBQL"
 msgstr "RBQL"
 
-#: RBQLWidget.cpp:53
+#: RBQLWidget.cpp:55
 #, kde-format
 msgid "Enter RBQL query"
 msgstr "Unesite RBQL upit"
 
-#: RBQLWidget.cpp:55
+#: RBQLWidget.cpp:57
 #, kde-format
 msgid "Add new tab"
 msgstr "Dodaj novi jezičak"
 
-#: RBQLWidget.cpp:57
+#: RBQLWidget.cpp:59
 #, kde-format
 msgid "Execute query"
 msgstr "Izvrši upit"
 
-#: RBQLWidget.cpp:72
+#: RBQLWidget.cpp:74
 #, kde-format
 msgid "File has header"
 msgstr "Fajl ima zaglavlje"
 
-#: RBQLWidget.cpp:112
+#: RBQLWidget.cpp:114
 #, kde-format
 msgid "Failed to get separator for current document. Not a CSV/TSV doc?"
 msgstr ""
 "Ne mogu da odredim razdvajač za tekući dokument. Možda nije CSV ili TSV "
 "dokument?"
 
-#: RBQLWidget.cpp:121
+#: RBQLWidget.cpp:123
 #, kde-format
 msgid "Document is empty"
 msgstr "Dokument je prazan"

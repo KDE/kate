@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katesearch\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:11+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2017-06-25 15:08+0200\n"
 "Last-Translator: Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -78,13 +78,13 @@ msgstr ""
 msgid "Result"
 msgstr ""
 
-#: MatchModel.cpp:562 MatchModel.cpp:564
+#: MatchModel.cpp:563 MatchModel.cpp:565
 #, fuzzy, kde-format
 #| msgid "<b>Searching: ...%1</b>"
 msgid "<b><i>Generating file list: ...%1</i></b>"
 msgstr "<b>Ieškoma: ...%1</b>"
 
-#: MatchModel.cpp:572
+#: MatchModel.cpp:573
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in folder %2</i></b>"
 #| msgid_plural "<b><i>%1 matches found in folder %2</i></b>"
@@ -95,7 +95,7 @@ msgstr[1] "<b><i>%1 atitikmenys rasti aplanke %2</i></b>"
 msgstr[2] "<b><i>%1 atitikmenų rasti aplanke %2</i></b>"
 msgstr[3] "<b><i>%1 atitikmuo rastas aplanke %2</i></b>"
 
-#: MatchModel.cpp:577
+#: MatchModel.cpp:578
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in folder %2</i></b>"
 #| msgid_plural "<b><i>%1 matches found in folder %2</i></b>"
@@ -106,7 +106,7 @@ msgstr[1] "<b><i>%1 atitikmenys rasti aplanke %2</i></b>"
 msgstr[2] "<b><i>%1 atitikmenų rasti aplanke %2</i></b>"
 msgstr[3] "<b><i>%1 atitikmuo rastas aplanke %2</i></b>"
 
-#: MatchModel.cpp:584 MatchModel.cpp:739
+#: MatchModel.cpp:585 MatchModel.cpp:740
 #, fuzzy, kde-format
 #| msgid "Replace checked"
 msgid "One checked"
@@ -116,7 +116,7 @@ msgstr[1] "Pakeisti pažymėtus"
 msgstr[2] "Pakeisti pažymėtus"
 msgstr[3] "Pakeisti pažymėtus"
 
-#: MatchModel.cpp:588
+#: MatchModel.cpp:589
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found</i></b>"
 #| msgid_plural "<b><i>%1 matches found</i></b>"
@@ -127,7 +127,7 @@ msgstr[1] "<b><i>%1 atitikmenys rasti</i></b>"
 msgstr[2] "<b><i>%1 atitikmenų rasta</i></b>"
 msgstr[3] "<b><i>%1 atitikmuo rastas</i></b>"
 
-#: MatchModel.cpp:590
+#: MatchModel.cpp:591
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in open files</i></b>"
 #| msgid_plural "<b><i>%1 matches found in open files</i></b>"
@@ -138,7 +138,7 @@ msgstr[1] "<b><i>%1 atitikmenys rasti atvertuose failuose</i></b>"
 msgstr[2] "<b><i>%1 atitikmenų rasti atvertuose failuose</i></b>"
 msgstr[3] "<b><i>%1 atitikmuo rastas atvertuose failuose</i></b>"
 
-#: MatchModel.cpp:593
+#: MatchModel.cpp:594
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in folder %2</i></b>"
 #| msgid_plural "<b><i>%1 matches found in folder %2</i></b>"
@@ -149,7 +149,7 @@ msgstr[1] "<b><i>%1 atitikmenys rasti aplanke %2</i></b>"
 msgstr[2] "<b><i>%1 atitikmenų rasti aplanke %2</i></b>"
 msgstr[3] "<b><i>%1 atitikmuo rastas aplanke %2</i></b>"
 
-#: MatchModel.cpp:600
+#: MatchModel.cpp:601
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in project %2 (%3)</i></b>"
 #| msgid_plural "<b><i>%1 matches found in project %2 (%3)</i></b>"
@@ -160,7 +160,7 @@ msgstr[1] "<b><i>%1 atitikmenys rasti projekte %2 (%3)</i></b>"
 msgstr[2] "<b><i>%1 atitikmenų rasti projekte %2 (%3)</i></b>"
 msgstr[3] "<b><i>%1 atitikmuo rastas projekte %2 (%3)</i></b>"
 
-#: MatchModel.cpp:609
+#: MatchModel.cpp:610
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in project %2 (%3)</i></b>"
 #| msgid_plural "<b><i>%1 matches found in project %2 (%3)</i></b>"
@@ -173,12 +173,12 @@ msgstr[1] "<b><i>%1 atitikmenys rasti projekte %2 (%3)</i></b>"
 msgstr[2] "<b><i>%1 atitikmenų rasti projekte %2 (%3)</i></b>"
 msgstr[3] "<b><i>%1 atitikmuo rastas projekte %2 (%3)</i></b>"
 
-#: MatchModel.cpp:723 MatchModel.cpp:725
+#: MatchModel.cpp:724 MatchModel.cpp:726
 #, kde-format
 msgid "Generating file list: ...%1"
 msgstr ""
 
-#: MatchModel.cpp:733
+#: MatchModel.cpp:734
 #, kde-format
 msgid "One match found, searching: ...%2"
 msgid_plural "%1 matches found, searching: ...%2"
@@ -187,7 +187,7 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: MatchModel.cpp:735
+#: MatchModel.cpp:736
 #, kde-format
 msgid "One match found, searching: %2"
 msgid_plural "%1 matches found, searching: %2"
@@ -196,7 +196,7 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: MatchModel.cpp:743
+#: MatchModel.cpp:744
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found</i></b>"
 #| msgid_plural "<b><i>%1 matches found</i></b>"
@@ -207,7 +207,7 @@ msgstr[1] "<b><i>%1 atitikmenys rasti</i></b>"
 msgstr[2] "<b><i>%1 atitikmenų rasta</i></b>"
 msgstr[3] "<b><i>%1 atitikmuo rastas</i></b>"
 
-#: MatchModel.cpp:745
+#: MatchModel.cpp:746
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in open files</i></b>"
 #| msgid_plural "<b><i>%1 matches found in open files</i></b>"
@@ -218,7 +218,7 @@ msgstr[1] "<b><i>%1 atitikmenys rasti atvertuose failuose</i></b>"
 msgstr[2] "<b><i>%1 atitikmenų rasti atvertuose failuose</i></b>"
 msgstr[3] "<b><i>%1 atitikmuo rastas atvertuose failuose</i></b>"
 
-#: MatchModel.cpp:748
+#: MatchModel.cpp:749
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in folder %2</i></b>"
 #| msgid_plural "<b><i>%1 matches found in folder %2</i></b>"
@@ -229,7 +229,7 @@ msgstr[1] "<b><i>%1 atitikmenys rasti aplanke %2</i></b>"
 msgstr[2] "<b><i>%1 atitikmenų rasti aplanke %2</i></b>"
 msgstr[3] "<b><i>%1 atitikmuo rastas aplanke %2</i></b>"
 
-#: MatchModel.cpp:751
+#: MatchModel.cpp:752
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in project %2 (%3)</i></b>"
 #| msgid_plural "<b><i>%1 matches found in project %2 (%3)</i></b>"
@@ -240,7 +240,7 @@ msgstr[1] "<b><i>%1 atitikmenys rasti projekte %2 (%3)</i></b>"
 msgstr[2] "<b><i>%1 atitikmenų rasti projekte %2 (%3)</i></b>"
 msgstr[3] "<b><i>%1 atitikmuo rastas projekte %2 (%3)</i></b>"
 
-#: MatchModel.cpp:760
+#: MatchModel.cpp:761
 #, fuzzy, kde-format
 #| msgid "<b><i>One match found in project %2 (%3)</i></b>"
 #| msgid_plural "<b><i>%1 matches found in project %2 (%3)</i></b>"
@@ -279,7 +279,7 @@ msgid "Search in current tab; press and hold Ctrl to search in a new tab."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:295 SearchPlugin.cpp:1192
+#: search.ui:40 SearchPlugin.cpp:302 SearchPlugin.cpp:1199
 #, kde-format
 msgid "Search"
 msgstr "Ieškoti"
@@ -333,7 +333,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, replaceButton)
-#: search.ui:185 SearchPlugin.cpp:508
+#: search.ui:185 SearchPlugin.cpp:515
 #, kde-format
 msgid "Replace"
 msgstr "Pakeisti"
@@ -454,228 +454,228 @@ msgstr ""
 msgid "Size limit"
 msgstr ""
 
-#: SearchPlugin.cpp:82 SearchPlugin.cpp:115
+#: SearchPlugin.cpp:89 SearchPlugin.cpp:122
 #, kde-format
 msgid "Line break"
 msgstr "Eilutės pabaiga"
 
-#: SearchPlugin.cpp:83 SearchPlugin.cpp:116
+#: SearchPlugin.cpp:90 SearchPlugin.cpp:123
 #, kde-format
 msgid "Tab"
 msgstr "Tabuliacija"
 
-#: SearchPlugin.cpp:94
+#: SearchPlugin.cpp:101
 #, kde-format
 msgid "Beginning of line"
 msgstr "Eilutės pradžia"
 
-#: SearchPlugin.cpp:95
+#: SearchPlugin.cpp:102
 #, kde-format
 msgid "End of line"
 msgstr "Eilutės pabaiga"
 
-#: SearchPlugin.cpp:97
+#: SearchPlugin.cpp:104
 #, kde-format
 msgid "Any single character (excluding line breaks)"
 msgstr "Bet koks vienas simbolis (neskaitant eilučių pabaigos simbolių)"
 
-#: SearchPlugin.cpp:98
+#: SearchPlugin.cpp:105
 #, kde-format
 msgid "Literal dot"
 msgstr ""
 
-#: SearchPlugin.cpp:100
+#: SearchPlugin.cpp:107
 #, kde-format
 msgid "One or more occurrences"
 msgstr "Vienas ar daugiau pasikartojimų"
 
-#: SearchPlugin.cpp:101
+#: SearchPlugin.cpp:108
 #, kde-format
 msgid "Zero or more occurrences"
 msgstr "Nei vieno ar daugiau pasikartojimų"
 
-#: SearchPlugin.cpp:102
+#: SearchPlugin.cpp:109
 #, kde-format
 msgid "Zero or one occurrences"
 msgstr "Nei vieno ar vienas pasikartojimas"
 
-#: SearchPlugin.cpp:104
+#: SearchPlugin.cpp:111
 #, kde-format
 msgid "<a> through <b> occurrences"
 msgstr "<a> per <b> pasikartojimus"
 
-#: SearchPlugin.cpp:106
+#: SearchPlugin.cpp:113
 #, kde-format
 msgid "Group, capturing"
 msgstr "Grupė, nuskaitymas"
 
-#: SearchPlugin.cpp:107
+#: SearchPlugin.cpp:114
 #, kde-format
 msgid "Or"
 msgstr "Arba"
 
-#: SearchPlugin.cpp:108
+#: SearchPlugin.cpp:115
 #, kde-format
 msgid "Set of characters"
 msgstr "Simbolių rinkinys"
 
-#: SearchPlugin.cpp:109
+#: SearchPlugin.cpp:116
 #, kde-format
 msgid "Negative set of characters"
 msgstr "Negatyvus simbolių rinkinys"
 
-#: SearchPlugin.cpp:110
+#: SearchPlugin.cpp:117
 #, kde-format
 msgid "Group, non-capturing"
 msgstr "Grupė, nenuskaitymas"
 
-#: SearchPlugin.cpp:111
+#: SearchPlugin.cpp:118
 #, kde-format
 msgid "Lookahead"
 msgstr "Žiūrėti į priekį"
 
-#: SearchPlugin.cpp:112
+#: SearchPlugin.cpp:119
 #, kde-format
 msgid "Negative lookahead"
 msgstr "Negatyvus žiūrėjimas į priekį"
 
-#: SearchPlugin.cpp:117
+#: SearchPlugin.cpp:124
 #, kde-format
 msgid "Word boundary"
 msgstr "Žodžio riba"
 
-#: SearchPlugin.cpp:118
+#: SearchPlugin.cpp:125
 #, kde-format
 msgid "Not word boundary"
 msgstr "Ne žodžio riba"
 
-#: SearchPlugin.cpp:119
+#: SearchPlugin.cpp:126
 #, kde-format
 msgid "Digit"
 msgstr "Skaitmuo"
 
-#: SearchPlugin.cpp:120
+#: SearchPlugin.cpp:127
 #, kde-format
 msgid "Non-digit"
 msgstr "Ne skaitmuo"
 
-#: SearchPlugin.cpp:121
+#: SearchPlugin.cpp:128
 #, kde-format
 msgid "Whitespace (excluding line breaks)"
 msgstr "Tarpas (neskaitant eilutės pabaigų)"
 
-#: SearchPlugin.cpp:122
+#: SearchPlugin.cpp:129
 #, kde-format
 msgid "Non-whitespace (excluding line breaks)"
 msgstr "Ne tarpas (neskaitant eilutės pabaigų)"
 
-#: SearchPlugin.cpp:123
+#: SearchPlugin.cpp:130
 #, kde-format
 msgid "Word character (alphanumerics plus '_')"
 msgstr "Žodžio simbolis (alfanumeriniai plius „_“)"
 
-#: SearchPlugin.cpp:124
+#: SearchPlugin.cpp:131
 #, kde-format
 msgid "Non-word character"
 msgstr "Ne žodžio simbolis"
 
-#: SearchPlugin.cpp:136
+#: SearchPlugin.cpp:143
 #, kde-format
 msgid "Regular expression capture 0 (whole match)"
 msgstr ""
 
-#: SearchPlugin.cpp:137
+#: SearchPlugin.cpp:144
 #, fuzzy, kde-format
 #| msgid "Regular e&xpressions"
 msgid "Regular expression capture 1-9"
 msgstr "Reguliariosios išraiškos"
 
-#: SearchPlugin.cpp:138
+#: SearchPlugin.cpp:145
 #, fuzzy, kde-format
 #| msgid "Regular e&xpressions"
 msgid "Regular expression capture 0-999"
 msgstr "Reguliariosios išraiškos"
 
-#: SearchPlugin.cpp:140
+#: SearchPlugin.cpp:147
 #, kde-format
 msgid "Upper-cased capture 0-9"
 msgstr ""
 
-#: SearchPlugin.cpp:141
+#: SearchPlugin.cpp:148
 #, kde-format
 msgid "Upper-cased capture 0-999"
 msgstr ""
 
-#: SearchPlugin.cpp:142
+#: SearchPlugin.cpp:149
 #, kde-format
 msgid "Lower-cased capture 0-9"
 msgstr ""
 
-#: SearchPlugin.cpp:143
+#: SearchPlugin.cpp:150
 #, kde-format
 msgid "Lower-cased capture 0-999"
 msgstr ""
 
-#: SearchPlugin.cpp:288
+#: SearchPlugin.cpp:295
 #, fuzzy, kde-format
 #| msgid "Search and Replace"
 msgid "Search & Replace"
 msgstr "Ieškoti ir pakeisti"
 
-#: SearchPlugin.cpp:329
+#: SearchPlugin.cpp:336
 #, fuzzy, kde-format
 #| msgid "in Open files"
 msgid "Find in Files"
 msgstr "atvertuose failuose"
 
-#: SearchPlugin.cpp:335
+#: SearchPlugin.cpp:342
 #, fuzzy, kde-format
 #| msgid "Search in Files (in new tab)"
 msgid "Find in Files (in a New Tab)"
 msgstr "Ieškoti failuose"
 
-#: SearchPlugin.cpp:341
+#: SearchPlugin.cpp:348
 #, kde-format
 msgid "Go to Next Match"
 msgstr "Eiti prie kito sutapimo"
 
-#: SearchPlugin.cpp:347
+#: SearchPlugin.cpp:354
 #, kde-format
 msgid "Go to Previous Match"
 msgstr "Eina prie ankstesnio sutapimo"
 
-#: SearchPlugin.cpp:353
+#: SearchPlugin.cpp:360
 #, kde-format
 msgid "Cut Matching Lines"
 msgstr ""
 
-#: SearchPlugin.cpp:355
+#: SearchPlugin.cpp:362
 #, kde-format
 msgid ""
 "This will cut all highlighted search match lines from the current document "
 "to the clipboard"
 msgstr ""
 
-#: SearchPlugin.cpp:360
+#: SearchPlugin.cpp:367
 #, kde-format
 msgid "Copy Matching Lines"
 msgstr ""
 
-#: SearchPlugin.cpp:362
+#: SearchPlugin.cpp:369
 #, kde-format
 msgid ""
 "This will copy all highlighted search match lines in the current document to "
 "the clipboard"
 msgstr ""
 
-#: SearchPlugin.cpp:394
+#: SearchPlugin.cpp:401
 #, fuzzy, kde-format
 #| msgid ""
 #| "Comma separated list of file types to search in. Example: \"*.cpp,*.h\"\n"
 msgid "Comma separated list of file types to search in. Example: \"*.cpp,*.h\""
 msgstr "Kableliais atskirtas ieškotinų failų tipų sąrašas. Pvz.: „*.cpp,*.h“\n"
 
-#: SearchPlugin.cpp:396
+#: SearchPlugin.cpp:403
 #, fuzzy, kde-format
 #| msgid ""
 #| "Comma separated list of files and directories to exclude from the search. "
@@ -689,75 +689,75 @@ msgstr ""
 "Kableliais atskirtas, išskirtinų iš paieškos failų ir direktorijų sąrašas. "
 "Pvz.: „build*“"
 
-#: SearchPlugin.cpp:488
+#: SearchPlugin.cpp:495
 #, fuzzy, kde-format
 #| msgid "Find:"
 msgid "Find"
 msgstr "Ieškoti:"
 
-#: SearchPlugin.cpp:1185
+#: SearchPlugin.cpp:1192
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr ""
 
-#: SearchPlugin.cpp:1368
+#: SearchPlugin.cpp:1375
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr ""
 
-#: SearchPlugin.cpp:1712
+#: SearchPlugin.cpp:1719
 #, fuzzy, kde-format
 #| msgid "Search"
 msgid "Search Match"
 msgstr "Ieškoti"
 
-#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
+#: SearchPlugin.cpp:1883 SearchPlugin.cpp:1959
 #, kde-format
 msgid "Next from cursor"
 msgstr ""
 
-#: SearchPlugin.cpp:1893
+#: SearchPlugin.cpp:1900
 #, kde-format
 msgid "Starting from first match"
 msgstr ""
 
-#: SearchPlugin.cpp:1913
+#: SearchPlugin.cpp:1920
 #, kde-format
 msgid "Continuing from first match"
 msgstr ""
 
-#: SearchPlugin.cpp:1969
+#: SearchPlugin.cpp:1976
 #, kde-format
 msgid "Starting from last match"
 msgstr ""
 
-#: SearchPlugin.cpp:1989
+#: SearchPlugin.cpp:1996
 #, kde-format
 msgid "Continuing from last match"
 msgstr ""
 
-#: SearchPlugin.cpp:2166
+#: SearchPlugin.cpp:2173
 #, fuzzy, kde-format
 #| msgid "Search"
 msgid "Search: %1"
 msgstr "Ieškoti"
 
-#: SearchPlugin.cpp:2313
+#: SearchPlugin.cpp:2320
 #, kde-format
 msgid "Copy all"
 msgstr ""
 
-#: SearchPlugin.cpp:2318
+#: SearchPlugin.cpp:2325
 #, kde-format
 msgid "Copy expanded"
 msgstr ""
 
-#: SearchPlugin.cpp:2321
+#: SearchPlugin.cpp:2328
 #, kde-format
 msgid "Export matches"
 msgstr ""
 
-#: SearchPlugin.cpp:2323
+#: SearchPlugin.cpp:2330
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
@@ -765,39 +765,39 @@ msgid ""
 "\\2,... The other text in the pattern is returned in the export results."
 msgstr ""
 
-#: SearchPlugin.cpp:2329
+#: SearchPlugin.cpp:2336
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr ""
 
-#: SearchPlugin.cpp:2337
+#: SearchPlugin.cpp:2344
 #, kde-format
 msgid "Clear"
 msgstr ""
 
-#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
+#: SearchPlugin.cpp:2453 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Clear history"
 msgstr ""
 
-#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
+#: SearchPlugin.cpp:2461 SearchPlugin.cpp:2502
 #, kde-format
 msgid "Add..."
 msgstr "Pridėti..."
 
-#: SearchPlugin.cpp:2466
+#: SearchPlugin.cpp:2473
 #, fuzzy, kde-format
 #| msgid "Search"
 msgid "Search As You Type"
 msgstr "Ieškoti"
 
-#: SearchPlugin.cpp:2544
+#: SearchPlugin.cpp:2551
 #, fuzzy, kde-format
 #| msgid "in Project"
 msgid "In Current Project"
 msgstr "Projekte"
 
-#: SearchPlugin.cpp:2546
+#: SearchPlugin.cpp:2553
 #, fuzzy, kde-format
 #| msgid "in Project"
 msgid "In All Open Projects"

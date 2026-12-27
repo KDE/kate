@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:05+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2026-11-16 09:41+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -37,118 +37,118 @@ msgstr "Kopiraj"
 msgid "Select All"
 msgstr "Izaberi sve"
 
-#: ce_plugin.cpp:35
+#: ce_plugin.cpp:37
 #, kde-format
 msgid "Compiler Explorer"
 msgstr "Istraživač kompilatora"
 
-#: ce_plugin.cpp:38
+#: ce_plugin.cpp:40
 #, kde-format
 msgid "&Open Current File in Compiler Explorer"
 msgstr "&Otvori tekući fajl u istraživaču kompilatora"
 
-#: ce_plugin.cpp:54
+#: ce_plugin.cpp:56
 #, kde-format
 msgid "No file open"
 msgstr "Nema otvorenog fajla"
 
-#: ce_plugin.cpp:54
+#: ce_plugin.cpp:56
 #, kde-format
 msgctxt "error category title"
 msgid "CompilerExplorer"
 msgstr "Istraživač kompilatora"
 
-#: ce_widget.cpp:150
+#: ce_widget.cpp:151
 #, kde-format
 msgid "Do you really want to close %1?"
 msgstr "Želite li zaista da zatvorite %1?"
 
-#: ce_widget.cpp:201
+#: ce_widget.cpp:202
 #, kde-format
 msgctxt "@info:tooltip Languages like C, C++, Rust"
 msgid "Languages"
 msgstr "Jezici"
 
-#: ce_widget.cpp:202
+#: ce_widget.cpp:203
 #, kde-format
 msgctxt "@info:tooltip Compilers like GCC, Clang"
 msgid "Compilers"
 msgstr "Kompilatori"
 
-#: ce_widget.cpp:203
+#: ce_widget.cpp:204
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Compiler options…"
 msgstr "Opcije kompilatora…"
 
-#: ce_widget.cpp:220
+#: ce_widget.cpp:221
 #, kde-format
 msgid "Compile"
 msgstr "Kompiluj"
 
-#: ce_widget.cpp:317
+#: ce_widget.cpp:318
 #, kde-format
 msgid "Options"
 msgstr "Opcije"
 
-#: ce_widget.cpp:334
+#: ce_widget.cpp:335
 #, kde-format
 msgid "Demangle Identifiers"
 msgstr "Razmrsi identifikatore"
 
-#: ce_widget.cpp:335
+#: ce_widget.cpp:336
 #, kde-format
 msgid "Filter Library Functions"
 msgstr "Filtriraj bibliotečke funkcije"
 
-#: ce_widget.cpp:336
+#: ce_widget.cpp:337
 #, kde-format
 msgid "Filter Unused Labels"
 msgstr "Filtriraj nekorišćene etikete"
 
-#: ce_widget.cpp:337
+#: ce_widget.cpp:338
 #, kde-format
 msgid "Filter Comments"
 msgstr "Filtriraj komentare"
 
-#: ce_widget.cpp:338
+#: ce_widget.cpp:339
 #, kde-format
 msgid "Intel Syntax"
 msgstr "Intelova sintaksa"
 
-#: ce_widget.cpp:342
+#: ce_widget.cpp:343
 #, kde-format
 msgid "Change URL…"
 msgstr "Promijeni URL…"
 
-#: ce_widget.cpp:348
+#: ce_widget.cpp:349
 #, kde-format
 msgid "Enter URL"
 msgstr "Unos URL‑a"
 
-#: ce_widget.cpp:349
+#: ce_widget.cpp:350
 #, kde-format
 msgid ""
 "Enter URL for the CompilerExplorer instance, e.g. “http://localhost:10240”"
 msgstr ""
 "Unesite URL primjerka istraživača kompilatora, npr. „http://localhost:10240“"
 
-#: ce_widget.cpp:409
+#: ce_widget.cpp:410
 #, kde-format
 msgid "Compiler returned: %1"
 msgstr "Kompilator je vratio: %1"
 
-#: ce_widget.cpp:559
+#: ce_widget.cpp:560
 #, kde-format
 msgid "Reveal linked code"
 msgstr "Otkrij povezani kod"
 
-#: ce_widget.cpp:581
+#: ce_widget.cpp:582
 #, kde-format
 msgid "CompilerExplorer"
 msgstr "Istraživač kompilatora"
 
-#: ce_widget.cpp:597
+#: ce_widget.cpp:598
 #, kde-format
 msgid "'%1' compiler flags were found. Output may not be useful."
 msgstr ""

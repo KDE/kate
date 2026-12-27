@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katekonsoleplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-13 00:48+0000\n"
+"POT-Creation-Date: 2026-12-27 01:07+0000\n"
 "PO-Revision-Date: 2014-01-31 19:35+0100\n"
 "Last-Translator: Samir Ribić <megaribi@epn.ba>\n"
 "Language-Team: Bosnian <bs@li.org>\n"
@@ -20,30 +20,30 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 
-#: kateconsole.cpp:123 kateconsole.cpp:155 kateconsole.cpp:796
+#: kateconsole.cpp:124 kateconsole.cpp:156 kateconsole.cpp:797
 #, kde-format
 msgid "Terminal"
 msgstr "Terminal"
 
-#: kateconsole.cpp:164
+#: kateconsole.cpp:165
 #, kde-format
 msgctxt "@action"
 msgid "&Pipe to Terminal"
 msgstr "&Proslijedi u terminal"
 
-#: kateconsole.cpp:168
+#: kateconsole.cpp:169
 #, kde-format
 msgctxt "@action"
 msgid "S&ynchronize Terminal with Current Document"
 msgstr "&Sinhronizuj terminal sa dokumentom"
 
-#: kateconsole.cpp:172
+#: kateconsole.cpp:173
 #, kde-format
 msgctxt "@action"
 msgid "Run Current Document"
 msgstr ""
 
-#: kateconsole.cpp:177 kateconsole.cpp:580
+#: kateconsole.cpp:178 kateconsole.cpp:581
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Focus Terminal"
@@ -51,7 +51,7 @@ msgctxt "@action"
 msgid "S&how Terminal Panel"
 msgstr "&Fokusiraj terminal"
 
-#: kateconsole.cpp:183
+#: kateconsole.cpp:184
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Focus Terminal"
@@ -59,7 +59,7 @@ msgctxt "@action"
 msgid "&Focus Terminal Panel"
 msgstr "&Fokusiraj terminal"
 
-#: kateconsole.cpp:189
+#: kateconsole.cpp:190
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Pipe to Terminal"
@@ -67,13 +67,13 @@ msgctxt "@action"
 msgid "&Split Terminal Vertically"
 msgstr "&Proslijedi u terminal"
 
-#: kateconsole.cpp:194
+#: kateconsole.cpp:195
 #, kde-format
 msgctxt "@action"
 msgid "&Split Terminal Horizontally"
 msgstr ""
 
-#: kateconsole.cpp:199
+#: kateconsole.cpp:200
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Focus Terminal"
@@ -81,13 +81,13 @@ msgctxt "@action"
 msgid "&New Terminal Tab"
 msgstr "&Fokusiraj terminal"
 
-#: kateconsole.cpp:363
+#: kateconsole.cpp:364
 #, kde-format
 msgid ""
 "Konsole not installed. Please install konsole to be able to use the terminal."
 msgstr ""
 
-#: kateconsole.cpp:439
+#: kateconsole.cpp:440
 #, kde-format
 msgid ""
 "Do you really want to pipe the text to the console? This will execute any "
@@ -96,22 +96,22 @@ msgstr ""
 "Želite li zaista da proslijedite tekst u konzolu? Time će se izvršiti svaka "
 "sadržana naredba, uz vaše korisničke dozvole."
 
-#: kateconsole.cpp:440
+#: kateconsole.cpp:441
 #, kde-format
 msgid "Pipe to Terminal?"
 msgstr "Proslijediti u terminal?"
 
-#: kateconsole.cpp:441
+#: kateconsole.cpp:442
 #, kde-format
 msgid "Pipe to Terminal"
 msgstr "Proslijedi u terminal"
 
-#: kateconsole.cpp:509
+#: kateconsole.cpp:510
 #, kde-format
 msgid "Not a local file: '%1'"
 msgstr ""
 
-#: kateconsole.cpp:542
+#: kateconsole.cpp:543
 #, fuzzy, kde-format
 #| msgid ""
 #| "Do you really want to pipe the text to the console? This will execute any "
@@ -125,18 +125,18 @@ msgstr ""
 "Želite li zaista da proslijedite tekst u konzolu? Time će se izvršiti svaka "
 "sadržana naredba, uz vaše korisničke dozvole."
 
-#: kateconsole.cpp:549
+#: kateconsole.cpp:550
 #, fuzzy, kde-format
 #| msgid "Pipe to Terminal?"
 msgid "Run in Terminal?"
 msgstr "Proslijediti u terminal?"
 
-#: kateconsole.cpp:550
+#: kateconsole.cpp:551
 #, kde-format
 msgid "Run"
 msgstr ""
 
-#: kateconsole.cpp:582
+#: kateconsole.cpp:583
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "&Pipe to Terminal"
@@ -144,31 +144,31 @@ msgctxt "@action"
 msgid "&Hide Terminal Panel"
 msgstr "&Proslijedi u terminal"
 
-#: kateconsole.cpp:590
+#: kateconsole.cpp:591
 #, fuzzy, kde-format
 #| msgid "Defocus Terminal"
 msgid "Defocus Terminal Panel"
 msgstr "&Defokusiraj terminal"
 
-#: kateconsole.cpp:591 kateconsole.cpp:592
+#: kateconsole.cpp:592 kateconsole.cpp:593
 #, fuzzy, kde-format
 #| msgid "Focus Terminal"
 msgid "Focus Terminal Panel"
 msgstr "Fokusiraj terminal"
 
-#: kateconsole.cpp:704
+#: kateconsole.cpp:705
 #, kde-format
 msgid "Terminal Synchronization Mode"
 msgstr ""
 
-#: kateconsole.cpp:707
+#: kateconsole.cpp:708
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "S&ynchronize Terminal with Current Document"
 msgid "&Don't synchronize terminal tab with current document"
 msgstr "&Sinhronizuj terminal sa dokumentom"
 
-#: kateconsole.cpp:710
+#: kateconsole.cpp:711
 #, fuzzy, kde-format
 #| msgid ""
 #| "&Automatically synchronize the terminal with the current document when "
@@ -178,7 +178,7 @@ msgid ""
 "document when possible"
 msgstr "&Automatski sinhronizuj terminal sa tekućim dokumentom kada je moguće"
 
-#: kateconsole.cpp:713
+#: kateconsole.cpp:714
 #, fuzzy, kde-format
 #| msgid ""
 #| "&Automatically synchronize the terminal with the current document when "
@@ -188,28 +188,28 @@ msgid ""
 "document and switch to it"
 msgstr "&Automatski sinhronizuj terminal sa tekućim dokumentom kada je moguće"
 
-#: kateconsole.cpp:720 kateconsole.cpp:741
+#: kateconsole.cpp:721 kateconsole.cpp:742
 #, fuzzy, kde-format
 #| msgid "Pipe to Terminal"
 msgid "Run in terminal"
 msgstr "Proslijedi u terminal"
 
-#: kateconsole.cpp:722
+#: kateconsole.cpp:723
 #, kde-format
 msgid "&Remove extension"
 msgstr ""
 
-#: kateconsole.cpp:727
+#: kateconsole.cpp:728
 #, kde-format
 msgid "Prefix:"
 msgstr ""
 
-#: kateconsole.cpp:735
+#: kateconsole.cpp:736
 #, kde-format
 msgid "&Show warning next time"
 msgstr ""
 
-#: kateconsole.cpp:737
+#: kateconsole.cpp:738
 #, kde-format
 msgid ""
 "The next time '%1' is executed, make sure a warning window will pop up, "
@@ -217,33 +217,33 @@ msgid ""
 msgstr ""
 
 # literal-segment: EDITOR
-#: kateconsole.cpp:748
+#: kateconsole.cpp:749
 #, kde-format
 msgid "Set &EDITOR environment variable to 'kate -b'"
 msgstr ""
 "Postavi promjenljivu &okruženja <envar>EDITOR</envar> na <icode>kate -b</"
 "icode>"
 
-#: kateconsole.cpp:751
+#: kateconsole.cpp:752
 #, kde-format
 msgid ""
 "Important: The document has to be closed to make the console application "
 "continue"
 msgstr "Važno: dokument mora biti zatvoren da bi se konzolni program nastavio."
 
-#: kateconsole.cpp:754
+#: kateconsole.cpp:755
 #, kde-format
 msgid "Hide Konsole on pressing 'Esc'"
 msgstr ""
 
-#: kateconsole.cpp:757
+#: kateconsole.cpp:758
 #, kde-format
 msgid ""
 "This may cause issues with terminal apps that use Esc key, for e.g., vim. "
 "Add these apps in the input below (Comma separated list)"
 msgstr ""
 
-#: kateconsole.cpp:801
+#: kateconsole.cpp:802
 #, kde-format
 msgid "Terminal Settings"
 msgstr "Postavke terminala"

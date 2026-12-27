@@ -68,7 +68,8 @@ static void resolveVSCodeVars(QString &in, const QDir &baseDir)
 {
     if (in.contains(QLatin1String("${workspaceFolder}"))) {
         in.replace(QLatin1String("${workspaceFolder}"), baseDir.absolutePath());
-    } else if (in.contains(QLatin1String("${workspaceFolderBasename}"))) {
+    }
+    if (in.contains(QLatin1String("${workspaceFolderBasename}"))) {
         in.replace(QLatin1String("${workspaceFolderBasename}"), baseDir.dirName());
     }
 }
@@ -95,6 +96,7 @@ static QJsonObject toKateTarget(const QJsonObject &in, const QDir &baseDir)
         for (const auto &a : argsArray) {
             QString arg = a.toString();
             if (!arg.isEmpty()) {
+                resolveVSCodeVars(arg, baseDir);
                 args += arg;
                 args += QLatin1String(" ");
             }

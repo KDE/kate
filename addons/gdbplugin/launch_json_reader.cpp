@@ -130,7 +130,7 @@ static QJsonObject toKateTarget(const QJsonObject &in, const QDir &baseDir)
 
     QString program = in.value(KEY_PROGRAM).toString();
     if (!program.isEmpty()) {
-        resolveVSCodeVars(cwd, baseDir);
+        resolveVSCodeVars(program, baseDir);
         ret[F_FILE] = program;
     }
     ret[F_IS_LAUNCH_JSON] = true;

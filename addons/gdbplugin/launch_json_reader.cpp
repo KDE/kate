@@ -140,15 +140,33 @@ static QJsonObject toKateTarget(const QJsonObject &in, const QDir &baseDir)
     return ret;
 }
 
+static bool hasFlutterDependency(const QDir &cwdDir)
+{
+    QFile pubspec(cwdDir.filePath(QStringLiteral("pubspec.yaml")));
+    if (!pubspec.open(QIODevice::ReadOnly | QIODevice::Text)) {
+        return false;
+    }
+    char buf[1024];
+    qint64 len = 0;
+    while ((len = pubspec.readLine(buf, sizeof(buf))) > 0) {
+        const QByteArrayView trimmed = QByteArrayView(buf, len).trimmed();
+        if (trimmed.startsWith('#')) {
+            continue;
+        }
+        if (trimmed == "sdk: flutter" || trimmed == "flutter:") {
+            return true;
+        }
+    }
+    return false;
+}
+
 static QJsonObject processDartFlutterTarget(const QJsonObject &in)
 {
     using namespace TargetKeys;
     QJsonObject ret = in;
     const QDir cwdDir(in.value(F_WORKDIR).toString());
-    // TODO add better detection, this only detects standard config
     const bool hasLibMain = cwdDir.exists(QStringLiteral("lib/main.dart"));
-    bool isFlutter = hasLibMain;
-    if (isFlutter) {
+    if (hasFlutterDependency(cwdDir)) {
         ret[F_DEBUGGER] = QStringLiteral("flutter");
     } else {
         ret[F_DEBUGGER] = QStringLiteral("dart");

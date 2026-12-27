@@ -35,7 +35,7 @@ static QJsonArray readVsCodeLaunchJson(const QString &filePath, QString &errorSt
     const auto data = f.readAll();
     // need to use rapidjson because QJson doesn't support comments'
     rapidjson::Document doc;
-    constexpr auto flags = rapidjson::kParseCommentsFlag;
+    constexpr auto flags = rapidjson::kParseCommentsFlag | rapidjson::kParseTrailingCommasFlag;
     doc.Parse<flags>(data.constData());
     if (doc.HasParseError()) {
         errorString = i18nc("%1 refers to filepath", "Failed to parse .vscode/launch.json at %1. ", filePath);

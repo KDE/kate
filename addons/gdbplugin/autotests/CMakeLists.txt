@@ -53,3 +53,9 @@ target_sources(
 
 add_test(NAME kateapp-test_localsview COMMAND test_localsview ${OFFSCREEN_QPA})
 ecm_mark_as_test(test_localsview)
+
+kate_add_app_test(test_configview
+  SOURCES test_configview.cpp
+  PLUGINS kategdbplugin kateprojectplugin
+  LIBRARIES KF6::TextEditor
+)

@@ -266,18 +266,11 @@ void SearchPluginTest::testGoToNextMatch()
 
 void SearchPluginTest::testSearchInFolder()
 {
-    // Exercise the indexed search with open documents outside the folder.
-    for (int i = 0; i < 8; ++i) {
-        QVERIFY(openText(u"needle\n"_s, u"other/open%1.txt"_s.arg(i)));
-    }
-    for (int i = 0; i < 32; ++i) {
-        QVERIFY(!m_app->writeFile(u"folder/extra%1.txt"_s.arg(i), u"hay\n"_s).isEmpty());
-    }
+    QVERIFY(openText(u"needle\n"_s, u"other/z.txt"_s));
     auto *view = openText(u"disk needle\n"_s, u"folder/x.txt"_s);
     QVERIFY(view);
     QVERIFY(view->document()->setText(u"edited needle\n"_s));
     QVERIFY(!m_app->writeFile(u"folder/sub/y.txt"_s, u"hay\nhay needle\n"_s).isEmpty());
-    QVERIFY(!m_app->writeFile(u"other/z.txt"_s, u"needle\n"_s).isEmpty());
 
     // the folder to search in
     auto folderRequester = m_toolView->findChild<QWidget *>(u"folderRequester"_s);

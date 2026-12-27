@@ -37,7 +37,6 @@
 #include <QComboBox>
 #include <QCompleter>
 #include <QFileInfo>
-#include <QHash>
 #include <QKeyEvent>
 #include <QMenu>
 #include <QPoint>
@@ -853,45 +852,8 @@ QStringList KatePluginSearchView::filterFiles(const QStringList &files) const
 static QList<KTextEditor::Document *> takeOpenDocuments(QStringList &files, const QList<KTextEditor::Document *> &documents)
 {
     QList<KTextEditor::Document *> open;
-    if (files.isEmpty() || documents.isEmpty()) {
-        return open;
-    }
-
-    // Avoid building a hash when either list is small.
-    if (files.size() <= 32 || documents.size() <= 8) {
-        for (auto *doc : documents) {
-            if (files.removeOne(doc->url().toLocalFile())) {
-                open.append(doc);
-            }
-        }
-        return open;
-    }
-
-    struct Counts {
-        qsizetype available = 0;
-        qsizetype matched = 0;
-    };
-    QHash<QString, Counts> counts;
-    counts.reserve(documents.size());
     for (auto *doc : documents) {
-        ++counts[doc->url().toLocalFile()].available;
-    }
-
-    // Consume one file per open document, even when paths occur more than once.
-    files.removeIf([&counts](const QString &file) {
-        auto it = counts.find(file);
-        if (it == counts.end() || it->matched == it->available) {
-            return false;
-        }
-        ++it->matched;
-        return true;
-    });
-
-    // Search open documents in application order, independent of file order.
-    for (auto *doc : documents) {
-        auto &count = counts[doc->url().toLocalFile()];
-        if (count.matched > 0) {
-            --count.matched;
+        if (files.removeOne(doc->url().toLocalFile())) {
             open.append(doc);
         }
     }

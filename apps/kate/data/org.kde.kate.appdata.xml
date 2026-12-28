@@ -130,7 +130,7 @@
     <p xml:lang="ja">Kate は同時に複数のドキュメントを開ける、プログラマー向けの高速な KDE 製テキストエディタです。LSP (言語サーバープロトコル)、プロジェクト機能、マルチカーソルや複数選択、git との連携、フォルダ間検索、水平/垂直分割、vi モード、構文ハイライト (300 以上の言語に対応)、内蔵ターミナル、ダイナミックな折り返しをはじめとした多くの機能をそなえています。Linux や BSD, Windows, MacOS に対応しています。</p>
     <p xml:lang="ka">Kate სწრაფი მრავალდოკუმენტიანი, მრავალხედიანი ტექსტური რედაქტორია პროგრამისტებისთვის, KDE-სგან. მაქვს აქვს LSP-ის (ენის სერვერის პროტოკოლი) მხარდაჭერა, პროექტები, ერთზე მეტი კურსორი და მონიშვნა, git-თან ინტეგრაცია, საქაღლდეში ძებნა, ჰორიზონტალური და ვერტიკალური დაყოფა, vi-ის რეჟიმი, 300+ ენის სინტაქსის გამოკვეთის მხარდაჭერა, ჩაშენებული ტერმინალი, დინამიკური სიტყვის გადატანა და მრავალი სხვა. ხელმისაწვდომია Linux-ზე, BSD-ზე, Windows-ზე და MacOS-ზე.</p>
     <p xml:lang="ko">Kate는 KDE에서 개발한 프로그래머를 위한 빠른 다문서, 다화면 텍스트 편집기입니다. LSP(언어 서버 프로토콜) 지원, 프로젝트, 다중 커서와 선택, git 통합, 폴더별 검색, 수직 및 수평 분할, VI 모드, 300여개 언어의 구문 강조, 내장 터미널, 동적 워드랩 등 다양한 기능을 제공합니다. 리눅스, BSD, Windows, macOS에서 사용할 수 있습니다.</p>
-    <p xml:lang="lv">„Kate“ ir KDE izstrādāta ātra vairāku dokumentu un vairāku skatu teksta rediģēšanas programma programmētājiem. Starp programmas iespējām ir LSP (valodas servera protokola) atbalsts, projekti, vairāki kursori un atlases, git integrāciju, meklēšana mapēs, horizontāls un vertikāls skata dalījums, „Vi“ režīms, sintakses izcelšana 300+ valodām, iebūvēts terminālis, dinamiska vārdu aplaušana un daudzas citas funkcijas. Tā ir pieejama „Linux“, BSD, „Windows“ un „MacOS“.</p>
+    <p xml:lang="lv">„Kate“ ir KDE izstrādāta ātra vairāku dokumentu un vairāku skatu teksta rediģēšanas lietotne programmētājiem. Starp lietotnes iespējām ir LSP (valodas servera protokola) atbalsts, projekti, vairāki kursori un atlases, „git“ integrācija, meklēšana mapēs, horizontāls un vertikāls skata dalījums, „Vi“ režīms, sintakses izcelšana 300+ valodām, iebūvēts terminālis, dinamiska vārdu aplaušana un daudzas citas funkcijas. Tā ir pieejama „Linux“, BSD, „Windows“ un „MacOS“.</p>
     <p xml:lang="nb">Kate er et raskt skriveprogram for programmerer fra KDE, med støtte for flere dokumenter og visninger samtidig. Det støtter funksjoner som LSP (Language Server Protocol), prosjekter, flere markører og utvalg, integrasjon i git, mappevise søk, horisontal og vertikal deling av skjerm, vi-modus, utheving av syntaks, innebygget terminal, dynamisk tekstbryting og mye mer. Det er tilgjengelig på Linux, BSD, Windows og MacOS.</p>
     <p xml:lang="nl">Kate is een snelle multi-document, multi-view tekstbewerker voor programmeurs door KDE. Het heeft mogelijkheden zoals ondersteuning voor LSP (Language Server Protocol), projecten, meerdere cursors en selecties, git-integratie, map-breed zoeken, horizontaal en verticaal splitsen, vi-modus, syntaxis accentuering voor 300+ talen, ingebouwde terminal, dynamisch afbreken van woorden en veel meer. Het is beschikbaar op Linux, BSD, Windows en MacOS.</p>
     <p xml:lang="pl">Kate to szybki edytor tekstu od KDE dla programistów umożliwiający otwieranie wielu dokumentów i widoków. Obsługuje rzeczy takie jak LSP (Language Server Protocol, z ang. Protokół Serwerów Językowych), projekty, wiele kursorów i zaznaczeń, Git, szukanie w katalogach, podział widoku w poziome i pionie, tryb vi, podświetlanie składni dla ponad 300 języków, wbudowany terminal, dynamiczne zawijanie słów i więcej. Jest dostępny na Linuksie, BSD, Windowsie oraz MacOSie.</p>
@@ -554,7 +554,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ja">構文ハイライト (300 以上の言語に対応)</li>
       <li xml:lang="ka">სინტაქსის გამოკვეთა 300+ ენისთვის</li>
       <li xml:lang="ko">300개 이상 언어의 구문 강조</li>
-      <li xml:lang="lv">Sintakses izcelšanas 300+ valodām</li>
+      <li xml:lang="lv">Sintakses izcelšana 300+ valodām</li>
       <li xml:lang="nb">Syntaksfremheving for over 300 språk</li>
       <li xml:lang="nl">Syntaxis accentuering voor 300+ talen</li>
       <li xml:lang="pl">Podświetlanie składni dla ponad 300 języków</li>
@@ -651,7 +651,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ja">マルチカーソルや複数選択</li>
       <li xml:lang="ka">ერთზე მეტი კურსორი და მონიშნული</li>
       <li xml:lang="ko">다중 커서와 다중 선택</li>
-      <li xml:lang="lv">Dažādi kursori un vairākas atlases</li>
+      <li xml:lang="lv">Vairāki kursori un vairākas atlases</li>
       <li xml:lang="nb">Flere merkører og utvalg</li>
       <li xml:lang="nl">Meerdere cursors en meerdere selecties</li>
       <li xml:lang="pl">Wiele kursorów oraz wiele zaznaczeń</li>
@@ -1183,7 +1183,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
       <li xml:lang="ja">DAP (デバッグアダプタープロトコル) 対応</li>
       <li xml:lang="ka">DAP-ის (გამართვის ადაპტერის პროტოკოლის) მხარდაჭერა</li>
       <li xml:lang="ko">DAP(디버그 어댑터 프로토콜) 지원</li>
-      <li xml:lang="lv">DAP (atkļūdošanas adaptācijas protokola) atbalsts</li>
+      <li xml:lang="lv">DAP (atkļūdošanas adaptera protokola) atbalsts</li>
       <li xml:lang="nb">DAP-støtte (Debug Adapter Protocol)</li>
       <li xml:lang="nl">DAP (Debug Adapter Protocol) ondersteuning</li>
       <li xml:lang="pl">Obsługa DAP (Debug Adapter Protocol)</li>
@@ -1801,6 +1801,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="it">Visualizza le righe aggiunte, modificate e rimosse nei margini dell'editor con la nuova estensione Git Decorations.</li>
           <li xml:lang="ja">新しい「Git インジケーター表示」プラグインで追加/変更/削除された行を確認できるように</li>
           <li xml:lang="ka">იხილეთ დამატებული, შეცვლილი და წაშლილი ხაზები რედაქტორის მინდვრებში ახალი დამატებით Git Decorations.</li>
+          <li xml:lang="lv">Ar jauno spraudni „Git dekorācijas“ redaktora malās redzamas pievienotās, mainītās un noņemtās rindas.</li>
           <li xml:lang="nl">Bekijk toegevoegde, gewijzigde en verwijderde regels in de kantlijnen van de bewerker met de nieuwe Git decoraties-plugin.</li>
           <li xml:lang="pt-BR">Visualize linhas adicionadas, modificadas e removidas nas margens do editor com o novo plugin Git Decorations.</li>
           <li xml:lang="ru">Новый модуль «Отметки Git» показывает на полях редактора добавленные, изменённые и удалённые строки.</li>
@@ -1830,6 +1831,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="it">Carica file, cartelle o interi progetti tramite SFTP con la nuova estensione Deployment, che include un indicatore di avanzamento del trasferimento e una barra laterale per esplorare e modificare i file remoti.</li>
           <li xml:lang="ja">新しい「デプロイ」プラグインにより、SFTP を介したファイル/フォルダやプロジェクト全体のアップロード (進捗バー対応) に加え、リモートのファイルの閲覧や編集をサイドバーから行えるように</li>
           <li xml:lang="ka">ატვირთეთ ფაილები, საქაღალდეები, ან მთელი პროექტები SFTP-ით ახალ გაშლის დამატებასთან ერთად, გადაცემის მიმდინარეობასთან და გვერდით პანელთან ერთად, რომლებიც დაშორებული ფაილების დასათვალიერებლად და ჩასასწორებლად გამოიყენება.</li>
+          <li xml:lang="lv">Ar jauno spraudni „Izvietošana“ augšupielādējiet datnes, mapes vai veselus projektus ar SFTP, redzot pārsūtīšanas gaitu, un pārlūkojiet un rediģējiet attālās datnes sānu joslā.</li>
           <li xml:lang="nl">Upload bestanden, mappen of volledige projecten via SFTP met de nieuwe Deployment-plugin; inclusief voortgangsindicatie voor overdrachten en een zijbalk voor het doorbladeren en bewerken van bestanden op de externe server.</li>
           <li xml:lang="pt-BR">Envie arquivos, pastas ou projetos inteiros via SFTP com o novo plugin de implantação, que conta com indicador de progresso de transferência e uma barra lateral para navegar e editar arquivos remotos.</li>
           <li xml:lang="ru">Новый модуль «Развёртывание» загружает файлы, папки и целые проекты по SFTP, показывает ход передачи и предоставляет боковую панель для просмотра и редактирования удалённых файлов.</li>
@@ -1859,6 +1861,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="it">Apri file e righe selezionate su GitHub, GitLab o Forgejo, oppure copiane i collegamenti; il sistema supporta le associazioni personalizzate degli host Git, configurabili a livello globale o per singolo progetto.</li>
           <li xml:lang="ja">グローバル＆プロジェクト毎カスタム Git ホストファイルマッピングに対応＆ファイルや選択行を GitHub, GitLab, Forgejo 内で開いたりリンクをコピーできるように</li>
           <li xml:lang="ka">გახსენით ფაილები და მონიშნული ხაზები GitHub-ზე, GitLab-ზე, ან Forgejo-ზე, ან დააკოპირეთ მათი ბმულები მორგებული Git ჰოსტის ასახვების მხარდაჭერით გლობალურად, ან თითოეული პროექტისთვის.</li>
+          <li xml:lang="lv">Atveriet datnes un atlasītās rindas GitHub, GitLab vai Forgejo vai kopējiet to saites; atbalstīti pielāgoti „Git“ resursdatoru piesaistes iestatījumi gan globāli, gan katram projektam.</li>
           <li xml:lang="nl">Open bestanden en geselecteerde regels op GitHub, GitLab of Forgejo of kopieer de bijbehorende koppelingen; ondersteuning voor aangepaste Git-hostkoppelingen is beschikbaar, zowel globaal als per project.</li>
           <li xml:lang="pt-BR">Abra arquivos e linhas selecionadas no GitHub, GitLab ou Forgejo — ou copie seus respectivos links — com suporte para mapeamentos personalizados de hosts Git, tanto de forma global quanto por projeto.</li>
           <li xml:lang="ru">Файлы и выделенные строки можно открыть на GitHub, GitLab или Forgejo либо скопировать ссылки на них; поддерживаются собственные сопоставления узлов Git — общие и для отдельных проектов.</li>
@@ -1888,6 +1891,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="it">Segui i collegamenti ai file relativi con l'estensione Open Link, ora abilitata in modo predefinito, con un migliore riconoscimento dei percorsi dei file e degli URL.</li>
           <li xml:lang="ja">相対ファイルリンクを追跡する「リンクを開く」プラグインが標準で有効になり、ファイルパスや URL の認識処理が改善</li>
           <li xml:lang="ka">მიჰყევით ფარდობით ფაილის ბმულებს ბმულის გახსნის დამატებით, რომელიც ახლა ნაგულისხმევადაა ჩართული და აქვს გაუმჯობესებული მხარდაჭერა ფაილის ბილიკებისა და URL-ების ამოსაცნობად.</li>
+          <li xml:lang="lv">Sekojiet relatīvām datņu saitēm ar spraudni „Atvērt saiti“, kas tagad ieslēgts pēc noklusējuma un labāk atpazīst datņu ceļus un URL.</li>
           <li xml:lang="nl">Volg relatieve bestandskoppelingen met de Open Link-plugin, die nu standaard is ingeschakeld en beschikt over een verbeterde herkenning van bestandspaden en URL's.</li>
           <li xml:lang="pt-BR">Siga links de arquivos relativos com o plugin Open Link — agora habilitado por padrão —, que conta com um reconhecimento aprimorado de caminhos de arquivo e URLs.</li>
           <li xml:lang="ru">Модуль «Открытие ссылок», теперь включённый по умолчанию, позволяет переходить по относительным ссылкам на файлы и лучше распознаёт пути к файлам и URL-адреса.</li>
@@ -1917,6 +1921,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="it">Mantieni l'editor reattivo durante il completamento del codice del progetto, eseguendo la ricerca delle corrispondenze in background.</li>
           <li xml:lang="ja">キーワード検索をバックグラウンド処理で行うことでスムーズなコード補完を実現</li>
           <li xml:lang="ka">რედაქტორის ცოცხლად დატოვება პროექტის კოდის დასრულებისას დამთხვევების ფონურად ძებნით.</li>
+          <li xml:lang="lv">Projekta koda pabeigšanas laikā redaktors paliek atsaucīgs, jo atbilsmes tiek meklētas fonā.</li>
           <li xml:lang="nl">Zorg dat de bewerker responsief blijft tijdens het aanvullen van projectcode door overeenkomsten op de achtergrond op te zoeken.</li>
           <li xml:lang="pt-BR">Mantenha o editor responsivo durante a conclusão de código do projeto, realizando a busca por correspondências em segundo plano.</li>
           <li xml:lang="ru">Редактор не задерживается при автодополнении кода по проекту: совпадения ищутся в фоновом режиме.</li>
@@ -1946,6 +1951,7 @@ kimi görüntüdə bir çox sənədlərlə eyni vaxtda işləmək</li>
           <li xml:lang="it">Formatta i file Perl con perltidy e i file CMake con gersemi.</li>
           <li xml:lang="ja">perltidy で Perl ファイル、gersemi で CMake ファイルをフォーマットできるように</li>
           <li xml:lang="ka">დააფორმატეთ Perl-ის ფაილები perltidy-ით და CMake-ის ფაილები gersemi-ით.</li>
+          <li xml:lang="lv">Perl datņu formatēšana ar perltidy un CMake datņu formatēšana ar gersemi.</li>
           <li xml:lang="nl">Formatteer Perl-bestanden met perltidy en CMake-bestanden met gersemi.</li>
           <li xml:lang="pl">Formatuj pliki Perla przy użyciu perltidy oraz pliki CMake przy użyciu gersemi.</li>
           <li xml:lang="pt-BR">Formate arquivos Perl com o perltidy e arquivos CMake com o gersemi.</li>

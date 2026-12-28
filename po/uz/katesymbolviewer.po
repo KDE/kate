@@ -83,7 +83,7 @@ msgstr "Pragmalarni körsatiş"
 #: perl_parser.cpp:33
 #, kde-format
 msgid "Uses"
-msgstr "Foydalanadi"
+msgstr "Foydalanişlar (Uses)"
 
 #: perl_parser.cpp:34
 #, kde-format

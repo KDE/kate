@@ -19,12 +19,12 @@ msgstr ""
 #: bookmarksmodel.cpp:59
 #, kde-format
 msgid "Line Number"
-msgstr "Son"
+msgstr "Satr raqami"
 
 #: bookmarksmodel.cpp:61
 #, kde-format
 msgid "File Path"
-msgstr "Fayl"
+msgstr "Fayl yöli"
 
 #: bookmarksplugin.cpp:147
 #, kde-format

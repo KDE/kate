@@ -6,21 +6,22 @@
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # Maris Nartiss <maris.kde@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: katesearch\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:07+0000\n"
-"PO-Revision-Date: 2025-11-07 18:26+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: 2026-12-28 01:10+0000\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: KateSearchCommand.cpp:88
 #, kde-format
@@ -51,7 +52,8 @@ msgstr "Lietošana: newPGrep [paraugs, pēc kura meklēt pašreizējā projektā
 #, kde-format
 msgid "Usage: preg [regex pattern to search for in current project]"
 msgstr ""
-"Lietošana: pgrep [„regex“ paraugs, pēc kura meklēt pašreizējā projektā]"
+"Lietošana: preg [regulārās izteiksmes paraugs, pēc kura meklēt pašreizējā "
+"projektā]"
 
 #: MatchExportDialog.cpp:20
 #, kde-format
@@ -64,6 +66,8 @@ msgid ""
 "Export pattern: \\0 for full match, \\1,\\2,.. for regular expression "
 "captures"
 msgstr ""
+"Eksporta paraugs: \\0 — pilnai atbilsmei, \\1,\\2,.. — regulārās izteiksmes "
+"notvērumiem"
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton)
 #: MatchExportDialog.ui:35
@@ -102,17 +106,17 @@ msgstr[2] "<b><i>Atrasts %1 atbilsmju, meklē: %2</i></b>"
 #, kde-format
 msgid "One checked"
 msgid_plural "%1 checked"
-msgstr[0] "%1 pārbaudīta"
-msgstr[1] "%1 pārbaudītas"
-msgstr[2] "%1 pārbaudītas"
+msgstr[0] "%1 atzīmēts"
+msgstr[1] "%1 atzīmēti"
+msgstr[2] "%1 atzīmētu"
 
 #: MatchModel.cpp:589
 #, kde-format
 msgid "<b><i>One match (%2) found in file</i></b>"
 msgid_plural "<b><i>%1 matches (%2) found in current file</i></b>"
-msgstr[0] "<b><i>Datnē ir atrasta %1 atbilstība (%2)</i></b>"
-msgstr[1] "<b><i>Datnē ir atrastas %1 atbilstības (%2)</i></b>"
-msgstr[2] "<b><i>Datnē ir atrasts %1 atbilstību (%2)</i></b>"
+msgstr[0] "<b><i>Datnē ir atrasta %1 atbilsme (%2)</i></b>"
+msgstr[1] "<b><i>Datnē ir atrastas %1 atbilsmes (%2)</i></b>"
+msgstr[2] "<b><i>Datnē ir atrasts %1 atbilsmju (%2)</i></b>"
 
 #: MatchModel.cpp:591
 #, kde-format
@@ -226,12 +230,12 @@ msgstr "Filtrēt…"
 #: ResultsTreeView.cpp:45
 #, kde-format
 msgid "Detach"
-msgstr ""
+msgstr "Atdalīt"
 
 #: ResultsTreeView.cpp:57
 #, kde-format
 msgid "Filter results"
-msgstr ""
+msgstr "Filtrēt rezultātus"
 
 #: ResultsTreeView.cpp:63
 #, kde-format
@@ -247,7 +251,7 @@ msgstr ""
 "jaunā cilnē."
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:302 SearchPlugin.cpp:1199
+#: search.ui:40 SearchPlugin.cpp:302 SearchPlugin.cpp:1201
 #, kde-format
 msgid "Search"
 msgstr "Meklēt"
@@ -260,7 +264,7 @@ msgctxt ""
 "checkmark or not. It's not about any verification or similar, plainly about "
 "user interface"
 msgid "Replace Checked"
-msgstr "Aizvietot atzīmētos"
+msgstr "Aizstāt atzīmētos"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, nextButton)
 #. i18n: ectx: property (text), widget (QPushButton, nextButton)
@@ -289,6 +293,8 @@ msgid ""
 "Smart case: Case-sensitive only when search pattern contains uppercase "
 "characters"
 msgstr ""
+"Gudrā reģistrjutība: reģistrjutīgs tikai tad, ja meklēšanas paraugā ir "
+"lielie burti"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, useRegExp)
 #: search.ui:150
@@ -329,7 +335,7 @@ msgstr "Mapē"
 #: search.ui:226
 #, kde-format
 msgid "Use the current document's path."
-msgstr "Lietot pašreizējo dokumenta ceļu."
+msgstr "Lietot pašreizējā dokumenta ceļu."
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, displayOptions)
 #: search.ui:236
@@ -342,7 +348,7 @@ msgstr "Rādīt vairāk meklēšanas opciju"
 #: search.ui:239 search.ui:252
 #, kde-format
 msgid "..."
-msgstr "..."
+msgstr "…"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, newTabButton)
 #: search.ui:249
@@ -494,12 +500,12 @@ msgstr "Grupa, bez notveršanas"
 #: SearchPlugin.cpp:118
 #, kde-format
 msgid "Lookahead"
-msgstr "Salīdzināšana pēc virknes"
+msgstr "Pozitīvā skatīšanās uz priekšu"
 
 #: SearchPlugin.cpp:119
 #, kde-format
 msgid "Negative lookahead"
-msgstr "Salīdzināšana pirms virknes"
+msgstr "Negatīvā skatīšanās uz priekšu"
 
 #: SearchPlugin.cpp:124
 #, kde-format
@@ -569,27 +575,27 @@ msgstr "Lielo burtu notvērums 0–999"
 #: SearchPlugin.cpp:149
 #, kde-format
 msgid "Lower-cased capture 0-9"
-msgstr "Mazo burto notvērums 0–9"
+msgstr "Mazo burtu notvērums 0–9"
 
 #: SearchPlugin.cpp:150
 #, kde-format
 msgid "Lower-cased capture 0-999"
-msgstr "Mazo burto notvērums 0–999"
+msgstr "Mazo burtu notvērums 0–999"
 
 #: SearchPlugin.cpp:295
 #, kde-format
 msgid "Search & Replace"
-msgstr "Meklēt un aizvietot"
+msgstr "Meklēt un aizstāt"
 
 #: SearchPlugin.cpp:336
 #, kde-format
 msgid "Find in Files"
-msgstr "Atrast datnēs"
+msgstr "Meklēt datnēs"
 
 #: SearchPlugin.cpp:342
 #, kde-format
 msgid "Find in Files (in a New Tab)"
-msgstr "Atrast datnēs (jaunā cilnē)"
+msgstr "Meklēt datnēs (jaunā cilnē)"
 
 #: SearchPlugin.cpp:348
 #, kde-format
@@ -613,7 +619,7 @@ msgid ""
 "to the clipboard"
 msgstr ""
 "Šī darbība izgriezīs un starpliktuvē ievietos visas pašreizējā dokumentā "
-"izceltās meklēšanas atrastās rindas."
+"izceltās meklēšanas atrastās rindas"
 
 #: SearchPlugin.cpp:367
 #, kde-format
@@ -626,13 +632,14 @@ msgid ""
 "This will copy all highlighted search match lines in the current document to "
 "the clipboard"
 msgstr ""
-"Šī darbība izgriezīs un starpliktuvē ievietos visas pašreizējā dokumentā "
-"izceltās meklēšanas atrastās rindas."
+"Šī darbība kopēs starpliktuvē visas pašreizējā dokumentā izceltās meklēšanas "
+"atrastās rindas"
 
 #: SearchPlugin.cpp:401
 #, kde-format
 msgid "Comma separated list of file types to search in. Example: \"*.cpp,*.h\""
-msgstr "Ar komatu atdalīts datņu saraksts, kurās meklēt. Piemēram: „*.cpp,*.h“"
+msgstr ""
+"Ar komatu atdalīts datņu tipu saraksts, kurās meklēt. Piemēram: „*.cpp,*.h“"
 
 #: SearchPlugin.cpp:403
 #, kde-format
@@ -642,116 +649,120 @@ msgid ""
 "Example: \"build*\"\n"
 "If the pattern contains a '/', the whole path is checked for a match."
 msgstr ""
-"Ar komatu atdalīts aizstājējzīmju paraugu saraksts, meklējot datnes un "
-"mapes, ko izlaist no meklēšanas.\n"
+"Ar komatu atdalīts aizstājējzīmju paraugu saraksts datņu un mapju "
+"nosaukumiem, ko izlaist no meklēšanas.\n"
 "Piemēram: „build*“\n"
-"Ja modelis satur a „/“, atbilsmei tiek pārbaudīts pilns ceļš."
+"Ja paraugs satur „/“, atbilsmei tiek pārbaudīts pilns ceļš."
 
 #: SearchPlugin.cpp:495
 #, kde-format
 msgid "Find"
 msgstr "Meklēt"
 
-#: SearchPlugin.cpp:1192
+#: SearchPlugin.cpp:1194
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr "Meklēšana nav sākta, jo mape „%1“ nepastāv."
 
-#: SearchPlugin.cpp:1375
+#: SearchPlugin.cpp:1368
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr ""
 "Meklēšana rakstīšanas laikā ir pārtraukta. Tā aizņemtu pārāk ilgu laiku."
 
-#: SearchPlugin.cpp:1719
+#: SearchPlugin.cpp:1712
 #, kde-format
 msgid "Search Match"
-msgstr "Meklēt atbilsmi"
+msgstr "Meklēšanas atbilsme"
 
-#: SearchPlugin.cpp:1883 SearchPlugin.cpp:1959
+#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
 #, kde-format
 msgid "Next from cursor"
 msgstr "Nākamā no kursora"
 
-#: SearchPlugin.cpp:1900
+#: SearchPlugin.cpp:1893
 #, kde-format
 msgid "Starting from first match"
 msgstr "Sākot no pirmās atbilsmes"
 
-#: SearchPlugin.cpp:1920
+#: SearchPlugin.cpp:1913
 #, kde-format
 msgid "Continuing from first match"
 msgstr "Turpina no pirmās atbilsmes"
 
-#: SearchPlugin.cpp:1976
+#: SearchPlugin.cpp:1969
 #, kde-format
 msgid "Starting from last match"
 msgstr "Sākot no pēdējās atbilsmes"
 
-#: SearchPlugin.cpp:1996
+#: SearchPlugin.cpp:1989
 #, kde-format
 msgid "Continuing from last match"
-msgstr "Turpinot no pēdējās atbilsmes"
+msgstr "Turpina no pēdējās atbilsmes"
 
-#: SearchPlugin.cpp:2173
+#: SearchPlugin.cpp:2166
 #, kde-format
 msgid "Search: %1"
 msgstr "Meklēt: %1"
 
-#: SearchPlugin.cpp:2320
+#: SearchPlugin.cpp:2313
 #, kde-format
 msgid "Copy all"
 msgstr "Kopēt visu"
 
-#: SearchPlugin.cpp:2325
+#: SearchPlugin.cpp:2318
 #, kde-format
 msgid "Copy expanded"
 msgstr "Kopēt izvērsto"
 
-#: SearchPlugin.cpp:2328
+#: SearchPlugin.cpp:2321
 #, kde-format
 msgid "Export matches"
 msgstr "Eksportēt atbilsmes"
 
-#: SearchPlugin.cpp:2330
+#: SearchPlugin.cpp:2323
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
 "the whole matches, use \\0. To export regular expression captures, use \\1,"
 "\\2,... The other text in the pattern is returned in the export results."
 msgstr ""
+"Pārveidot un eksportēt meklēšanas atbilsmes, izmantojot aizstāšanas paraugu. "
+"Lai eksportētu visas atbilsmes, lietojiet \\0. Lai eksportētu regulārās "
+"izteiksmes notvērumus, lietojiet \\1,\\2,… Pārējais parauga teksts tiek "
+"atgriezts eksporta rezultātos."
 
-#: SearchPlugin.cpp:2336
+#: SearchPlugin.cpp:2329
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr "Atvērt kā redaktora cilni"
 
-#: SearchPlugin.cpp:2344
+#: SearchPlugin.cpp:2337
 #, kde-format
 msgid "Clear"
 msgstr "Notīrīt"
 
-#: SearchPlugin.cpp:2453 SearchPlugin.cpp:2495
+#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
 #, kde-format
 msgid "Clear history"
-msgstr ""
+msgstr "Notīrīt vēsturi"
 
-#: SearchPlugin.cpp:2461 SearchPlugin.cpp:2502
+#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Add..."
-msgstr "Pievienot..."
+msgstr "Pievienot…"
 
-#: SearchPlugin.cpp:2473
+#: SearchPlugin.cpp:2466
 #, kde-format
 msgid "Search As You Type"
 msgstr "Meklēt rakstīšanas laikā"
 
-#: SearchPlugin.cpp:2551
+#: SearchPlugin.cpp:2544
 #, kde-format
 msgid "In Current Project"
 msgstr "Pašreizējā projektā"
 
-#: SearchPlugin.cpp:2553
+#: SearchPlugin.cpp:2546
 #, kde-format
 msgid "In All Open Projects"
 msgstr "Visos atvērtajos projektos"
@@ -766,7 +777,7 @@ msgstr "R&ediģēt"
 #: ui.rc:9
 #, kde-format
 msgid "Find in Files Variants"
-msgstr "Meklēt datņu variantos"
+msgstr "Meklēšanas datnēs varianti"
 
 #~ msgid "Click to filter through results"
 #~ msgstr "Klikšķiniet, lai filtrētu rezultātus"
@@ -778,7 +789,6 @@ msgstr "Meklēt datņu variantos"
 #~ msgstr "Filtrēt..."
 
 #, fuzzy
-#~| msgid "Search & Replace"
 #~ msgid "Kate Search & Replace"
 #~ msgstr "Meklēt un aizvietot"
 
@@ -786,7 +796,6 @@ msgstr "Meklēt datņu variantos"
 #~ msgstr "Meklēt datnēs"
 
 #, fuzzy
-#~| msgid "Search"
 #~ msgid "Search More"
 #~ msgstr "Meklēt"
 
@@ -799,7 +808,6 @@ msgstr "Meklēt datņu variantos"
 #~ msgstr "einars8@gmail.com"
 
 #, fuzzy
-#~| msgid "Line: <b>%1</b>: %2"
 #~ msgid "\tLine: %1 column: %2: %3\n"
 #~ msgstr "Rinda: <b>%1</b>: %2"
 
@@ -810,27 +818,22 @@ msgstr "Meklēt datņu variantos"
 #~ msgstr "Rinda: <b>%1</b>: %2"
 
 #, fuzzy
-#~| msgid "Line: <b>%1</b>: %2"
 #~ msgid "Line: <b>%1</b> Column: <b>%2</b>: %3"
 #~ msgstr "Rinda: <b>%1</b>: %2"
 
 #, fuzzy
-#~| msgid "Replace checked"
 #~ msgid "Replace:"
 #~ msgstr "Aizvietot atzīmēto"
 
 #, fuzzy
-#~| msgid "Regular Expressions"
 #~ msgid "Use regular expressions"
 #~ msgstr "Regulārā izteiksme"
 
 #, fuzzy
-#~| msgid "Folder"
 #~ msgid "Folder"
 #~ msgstr "Mape"
 
 #, fuzzy
-#~| msgid "Folder"
 #~ msgid "F&older"
 #~ msgstr "Mape"
 
@@ -853,10 +856,6 @@ msgstr "Meklēt datņu variantos"
 #~ msgstr[2] "Izvēlēties %1 atbilsmes"
 
 #, fuzzy
-#~| msgid ""
-#~| "Comma separated list of file types to search in. example: \"*.cpp,*.h\"\n"
-#~| "NOTE: Put a minus sign ('-') in front of the list to make it into an "
-#~| "exclude list. example: \"-*.o,*.obj\""
 #~ msgid ""
 #~ "Comma separated list of file types to search in. example: \"*.cpp,*.h\"\n"
 #~ "NOTE: Put a minus sign ('-') in front of an element to exclude those "

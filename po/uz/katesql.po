@@ -251,8 +251,8 @@ msgid ""
 "Warning! For columns without a unique constraint we cannot guarantee a "
 "correct copy-pasting (when the column is shown instead of the foreign key)"
 msgstr ""
-"Ogohlantiriş! Yagona çeklovga ega bölmagan ustunlar uçun töğri nusxalaş "
-"kafolatlanmaydi."
+"Ogohlantiriş! Noyoblik çekloviga ega bölmagan ustunlar uçun töğri nusxalaş "
+"va qöyiş kafolatlanmaydi (ustun taşqi kalit örniga körsatilganda)"
 
 #: dataoutputwidget.cpp:259
 #, kde-format
@@ -519,19 +519,19 @@ msgstr "Matnning rangi"
 #, kde-format
 msgctxt "@title:column"
 msgid "Background Color"
-msgstr "Qöşimça orqa fon rangi"
+msgstr "Orqa fon rangi"
 
 #: outputstylewidget.cpp:36
 #, kde-format
 msgctxt "@title:column"
 msgid "Changed Text Color"
-msgstr "Matn rangi özgartirildi"
+msgstr "Özgartirilgan matn rangi"
 
 #: outputstylewidget.cpp:37
 #, kde-format
 msgctxt "@title:column"
 msgid "Changed Background Color"
-msgstr "Fon rangi özgartirildi"
+msgstr "Özgartirilgan fon rangi"
 
 #: outputstylewidget.cpp:46
 #, kde-format
@@ -614,7 +614,7 @@ msgstr "Tizim jadvallari"
 #, kde-format
 msgctxt "@action:inmenu Context menu"
 msgid "Select Data"
-msgstr "Maʼlumotlarni tanlang"
+msgstr "Maʼlumotlarni tanlaş"
 
 #: schemawidget.cpp:364
 #, kde-format

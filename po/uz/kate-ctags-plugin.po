@@ -144,7 +144,7 @@ msgstr "birlaşma (union)"
 #: ctagskinds.cpp:50 ctagskinds.cpp:74
 msgctxt "Tag Type"
 msgid "variable"
-msgstr "Karib orollari"
+msgstr "özgaruvçi"
 
 #: ctagskinds.cpp:51
 msgctxt "Tag Type"
@@ -234,7 +234,7 @@ msgstr "paket"
 #: ctagskinds.cpp:88 ctagskinds.cpp:109
 msgctxt "Tag Type"
 msgid "procedure"
-msgstr "Davom etiş"
+msgstr "protsedura"
 
 #: ctagskinds.cpp:100
 msgctxt "Tag Type"

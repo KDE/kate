@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kate package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:07+0000\n"
-"PO-Revision-Date: 2024-10-10 14:20+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.08.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: file: 7
 #, kde-format
@@ -34,7 +35,7 @@ msgstr "Rīki"
 #, kde-format
 msgctxt "External tool name"
 msgid "Clang Format Selected Text"
-msgstr "„Clang“ formatēt atlasīto datni"
+msgstr "„Clang“ formatēt atlasīto tekstu"
 
 #. i18n: file: 7
 #, kde-format
@@ -101,21 +102,19 @@ msgstr "Ievietot UUID"
 #, kde-format
 msgctxt "External tool name"
 msgid "JSON Format Full File"
-msgstr "JSON formāta pilna datne"
+msgstr "JSON formatēt visu datni"
 
 #. i18n: file: 7
 #, kde-format
 msgctxt "External tool name"
 msgid "Prettier Format Current File"
-msgstr "Skaistāku formātu pašreizējai datnei"
+msgstr "„Prettier“ formatēt pašreizējo datni"
 
 #. i18n: file: 8
-#, fuzzy, kde-format
-#| msgctxt "External tool name"
-#| msgid "Qt Quick 2 Preview (qmlscene)"
+#, kde-format
 msgctxt "External tool name"
 msgid "Qt Quick 2 Preview"
-msgstr "„Qt Quick 2“ priekšskatījums („qmlscene“)"
+msgstr "„Qt Quick 2“ priekšskatījums"
 
 #. i18n: file: 4
 #, kde-format
@@ -139,13 +138,13 @@ msgstr "„Rust Fmt“ visai datnei"
 #, kde-format
 msgctxt "External tool name"
 msgid "Search KDE API"
-msgstr "Meklēšanas KDE API"
+msgstr "Meklēt KDE API"
 
 #. i18n: file: 10
 #, kde-format
 msgctxt "External tool name"
 msgid "Search Qt API"
-msgstr "Meklēšanas Qt API"
+msgstr "Meklēt Qt API"
 
 #. i18n: file: 8
 #, kde-format
@@ -171,7 +170,7 @@ msgstr "&Pievienot"
 #: configwidget.ui:36
 #, kde-format
 msgid "&Edit..."
-msgstr "&Rediģēt..."
+msgstr "&Rediģēt…"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRemove)
 #: configwidget.ui:43
@@ -265,7 +264,7 @@ msgstr "Atlasiet MIME tipus"
 #: kateexternaltoolsconfigwidget.cpp:239
 #, kde-format
 msgid "Add Tool..."
-msgstr "Pievienot rīku..."
+msgstr "Pievienot rīku…"
 
 #: kateexternaltoolsconfigwidget.cpp:240
 #, kde-format
@@ -296,12 +295,12 @@ msgstr "Jauna kategorija „%1“"
 #: kateexternaltoolsview.cpp:97
 #, kde-format
 msgid "Configure..."
-msgstr "Konfigurēt..."
+msgstr "Konfigurēt…"
 
 #: kateexternaltoolsview.cpp:159
 #, kde-format
 msgid "Launch external helper applications"
-msgstr "Palaist ārējas palīdzības programmas"
+msgstr "Palaist ārējas palīgprogrammas"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, ToolDialog)
 #: tooldialog.ui:14
@@ -319,7 +318,7 @@ msgstr "Nosauku&ms:"
 #: tooldialog.ui:32
 #, kde-format
 msgid "The name will be displayed in the 'Tools->External Tools' menu."
-msgstr "Nosaukums būs redzams izvēlnē „Rīki—>Ārējie rīki“."
+msgstr "Nosaukums būs redzams izvēlnē „Rīki->Ārējie rīki“."
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, edtName)
 #: tooldialog.ui:35
@@ -337,7 +336,7 @@ msgstr "Izpilddatne:"
 #: tooldialog.ui:57
 #, kde-format
 msgid "Application or interpreter"
-msgstr "Programma vai interpretators"
+msgstr "Lietotne vai interpretators"
 
 #. i18n: ectx: property (text), widget (QLabel, lblArgs)
 #: tooldialog.ui:64
@@ -355,7 +354,7 @@ msgstr "Komandrindas parametri"
 #: tooldialog.ui:81
 #, kde-format
 msgid "&Input:"
-msgstr "&Ievade"
+msgstr "&Ievade:"
 
 #. i18n: ectx: property (placeholderText), widget (QTextEdit, edtInput)
 #: tooldialog.ui:91
@@ -401,7 +400,7 @@ msgstr "Rīku rādīt tikai dotajiem MIME tipiem"
 #: tooldialog.ui:137
 #, kde-format
 msgid "Opens a dialog that helps in creating a list of mimetypes."
-msgstr "Atver lodziņu, kas palīdz veidot MIME tipu sarakstu."
+msgstr "Atver dialoglodziņu, kas palīdz veidot MIME tipu sarakstu."
 
 #. i18n: ectx: property (text), widget (QLabel, lblSave)
 #: tooldialog.ui:149
@@ -418,7 +417,7 @@ msgid ""
 "for example, an FTP client."
 msgstr ""
 "Ja vēlaties, varat saglabāt pašreizējo vai visus izmainītos dokumentus pirms "
-"komandas palaišanas. Tas ir noderīgi, ja vēlaties padot URL programmai, "
+"komandas palaišanas. Tas ir noderīgi, ja vēlaties padot URL lietotnei, "
 "piemēram, FTP klientam."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbSave)
@@ -486,13 +485,13 @@ msgstr "Ievietot kursora pozīcijā"
 #: tooldialog.ui:235
 #, kde-format
 msgid "Replace Selected Text"
-msgstr "Aizvietot atlasīto tekstu"
+msgstr "Aizstāt atlasīto tekstu"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbOutput)
 #: tooldialog.ui:240
 #, kde-format
 msgid "Replace Current Document"
-msgstr "Aizvietot pašreizējo dokumentu"
+msgstr "Aizstāt pašreizējo dokumentu"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbOutput)
 #: tooldialog.ui:245
@@ -563,4 +562,4 @@ msgstr "&Rīki"
 #: ui.rc:9
 #, kde-format
 msgid "Main Toolbar"
-msgstr "Pamata rīkjosla"
+msgstr "Galvenā rīkjosla"

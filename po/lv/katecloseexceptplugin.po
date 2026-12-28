@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kate package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:07+0000\n"
-"PO-Revision-Date: 2024-10-07 16:56+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,13 +17,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.08.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #: close_confirm_dialog.cpp:68
 #, kde-format
 msgctxt "@title:window"
 msgid "Close files confirmation"
-msgstr "Aizvērt datņu apstiprinājumu"
+msgstr "Datņu aizvēršanas apstiprinājums"
 
 #: close_confirm_dialog.cpp:74
 #, kde-format
@@ -52,20 +53,20 @@ msgstr "Turpmāk nevaicāt"
 #: close_confirm_dialog.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr ""
+msgstr "Dialoglodziņš"
 
 #. i18n: ectx: property (text), widget (QLabel, icon)
 #. i18n: ectx: property (text), widget (QLabel, text)
 #: close_confirm_dialog.ui:25 close_confirm_dialog.ui:38
 #, kde-format
 msgid "TextLabel"
-msgstr ""
+msgstr "Teksta etiķete"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_dont_ask_again)
 #: close_confirm_dialog.ui:56
 #, kde-format
 msgid "CheckBox"
-msgstr ""
+msgstr "Izvēles rūtiņa"
 
 #: close_except_plugin.cpp:78
 #, kde-format
@@ -100,7 +101,7 @@ msgstr "Kļūda"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "No files to close ..."
-msgstr "Nav datņu, ko aizvērt..."
+msgstr "Nav datņu, ko aizvērt…"
 
 #: close_except_plugin.cpp:265
 #, kde-format

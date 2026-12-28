@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:07+0000\n"
+"POT-Creation-Date: 2026-12-28 01:10+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -82,7 +82,7 @@ msgid ""
 "given to open."
 msgstr ""
 "Agar allaqaçon işlab turgan Kate nusxasidan foydalanilsa va oçiş uçun URL "
-"manzillar berilgan bölsa, u çiqiygunga qadar bloklaş."
+"manzillar berilgan bölsa, u çiqquniga qadar bloklaş."
 
 #: kate/main.cpp:192
 #, kde-format
@@ -140,7 +140,12 @@ msgid "The files/URLs opened by the application will be deleted after use"
 msgstr ""
 "Ilova tomonidan oçilgan fayllar/URL manzillar foydalanilgandan söng öçiriladi"
 
-#: kate/main.cpp:220 kwrite/main.cpp:123
+#: kate/main.cpp:221
+#, kde-format
+msgid "Open the specified diff/patch files in the diff viewer"
+msgstr ""
+
+#: kate/main.cpp:225 kwrite/main.cpp:123
 #, kde-format
 msgid ""
 "Starts the application in self-test mode for some basic functions checks and "
@@ -149,12 +154,12 @@ msgstr ""
 "Baʼzi asosiy funksiyalarni tekşiriş uçun ilovani öz-özini sinaş rejimida "
 "işga tuşiradi va keyin çiqadi"
 
-#: kate/main.cpp:224 kwrite/main.cpp:127
+#: kate/main.cpp:229 kwrite/main.cpp:127
 #, kde-format
 msgid "Documents to open."
 msgstr "Oçiladigan hujjatlar."
 
-#: kate/main.cpp:224 kwrite/main.cpp:127
+#: kate/main.cpp:229 kwrite/main.cpp:127
 #, kde-format
 msgid "[urls...]"
 msgstr "[urls...]"
@@ -418,7 +423,7 @@ msgstr "Barçasini yoyiş"
 #: lib/diagnostics/diagnosticview.cpp:1508
 #, kde-format
 msgid "Collapse All"
-msgstr "Hammasini yopiş"
+msgstr "Barçasini yiğiş"
 
 #: lib/diagnostics/diagnosticview.cpp:1514
 #, kde-format
@@ -521,17 +526,23 @@ msgstr[1] "Satrlarni tayyorlaşdan oliş"
 msgid "Unstage Hunk"
 msgstr "Blokni indeksdan çiqariş (unstage)"
 
-#: lib/diff/diffwidget.cpp:47
+#: lib/diff/diffwidget.cpp:55 lib/diff/diffwidget.cpp:71
+#: lib/diff/diffwidget.cpp:1307 lib/kateconfigdialog.cpp:377
+#, kde-format
+msgid "Diff"
+msgstr "Farq"
+
+#: lib/diff/diffwidget.cpp:59
 #, kde-format
 msgid "Diff - %1"
 msgstr "Farq - %1"
 
-#: lib/diff/diffwidget.cpp:50
+#: lib/diff/diffwidget.cpp:62
 #, kde-format
 msgid "Diff - %1..%2"
 msgstr "Farq - %1..%2"
 
-#: lib/diff/diffwidget.cpp:56
+#: lib/diff/diffwidget.cpp:68
 #, kde-format
 msgid ""
 "<b>git</b> not found. Git is needed to diff the documents. If git is already "
@@ -542,49 +553,43 @@ msgstr ""
 "allaqaçon örnatilgan bölsa, u PATH özgaruvçisida ekanligiga işonç hosil "
 "qiling. Qarang: https://git-scm.com/downloads"
 
-#: lib/diff/diffwidget.cpp:59 lib/diff/diffwidget.cpp:1301
-#: lib/kateconfigdialog.cpp:377
-#, kde-format
-msgid "Diff"
-msgstr "Farq"
-
-#: lib/diff/diffwidget.cpp:126
+#: lib/diff/diffwidget.cpp:138
 #, kde-format
 msgid "Diff %1 .. %2"
 msgstr "Farqlar %1 .. %2"
 
-#: lib/diff/diffwidget.cpp:156
+#: lib/diff/diffwidget.cpp:168
 #, kde-format
 msgid "Show/Hide Commit Info"
 msgstr "Kommit maʼlumotlarini körsatiş/yaşiriş"
 
-#: lib/diff/diffwidget.cpp:161
+#: lib/diff/diffwidget.cpp:173
 #, kde-format
 msgid "Jump to Next File"
 msgstr "Keyingi faylga ötiş"
 
-#: lib/diff/diffwidget.cpp:165
+#: lib/diff/diffwidget.cpp:177
 #, kde-format
 msgid "Jump to Previous File"
 msgstr "Oldingi faylga ötiş"
 
-#: lib/diff/diffwidget.cpp:169
+#: lib/diff/diffwidget.cpp:181
 #, kde-format
 msgid "Jump to Next Hunk"
 msgstr "Keyingi blokka ötiş"
 
-#: lib/diff/diffwidget.cpp:173
+#: lib/diff/diffwidget.cpp:185
 #, kde-format
 msgid "Jump to Previous Hunk"
 msgstr "Oldingi blokka ötiş"
 
-#: lib/diff/diffwidget.cpp:177
+#: lib/diff/diffwidget.cpp:189
 #, kde-format
 msgctxt "Tooltip for a button, clicking the button reloads the diff"
 msgid "Reload Diff"
 msgstr "Farqlarni qayta yuklaş"
 
-#: lib/diff/diffwidget.cpp:181
+#: lib/diff/diffwidget.cpp:193
 #, kde-format
 msgctxt "Tooltip for a button"
 msgid "Show diff with full context, not just the changed lines"
@@ -592,17 +597,17 @@ msgstr ""
 "Faqat özgartirilgan satrlarni emas, balki töliq kontekst bilan farqlarni "
 "körsatiş"
 
-#: lib/diff/diffwidget.cpp:907 lib/diff/diffwidget.cpp:1113
+#: lib/diff/diffwidget.cpp:916 lib/diff/diffwidget.cpp:1119
 #, kde-format
 msgid "New file %1"
 msgstr "Yangi fayl %1"
 
-#: lib/diff/diffwidget.cpp:909 lib/diff/diffwidget.cpp:1115
+#: lib/diff/diffwidget.cpp:918 lib/diff/diffwidget.cpp:1121
 #, kde-format
 msgid "Deleted file %1"
 msgstr "Öçirilgan fayl %1"
 
-#: lib/diff/diffwidget.cpp:1284 lib/diff/diffwidget.cpp:1285
+#: lib/diff/diffwidget.cpp:1290 lib/diff/diffwidget.cpp:1291
 #, kde-format
 msgid "No differences found"
 msgstr "Farqlar topilmadi"
@@ -699,14 +704,14 @@ msgstr "JSON maʼlumotlari töğri."
 #: lib/jsonsettings.cpp:136
 #, kde-format
 msgid "JSON data is invalid: no JSON object"
-msgstr "JSON maʼlumotlari notöğri: JSON obʼekti yöq"
+msgstr "JSON maʼlumotlari notöğri: JSON obyekti yöq"
 
 #: lib/jsonsettings.cpp:139
 #, kde-format
 msgid "JSON data is invalid: %1"
 msgstr "JSON maʼlumotlari notöğri: %1"
 
-#: lib/kateapp.cpp:143
+#: lib/kateapp.cpp:144
 msgid ""
 "Running this editor with sudo can cause bugs and expose you to security "
 "vulnerabilities. Instead use this editor normally and you will be prompted "
@@ -717,7 +722,7 @@ msgstr ""
 "odatdagidek foydalaning; zarurat bölganda hujjatlarni saqlaşda sizdan yuqori "
 "huquqlar söraladi."
 
-#: lib/kateapp.cpp:150
+#: lib/kateapp.cpp:151
 msgid ""
 "Running this editor with kdesu can cause bugs and expose you to security "
 "vulnerabilities. Instead use this editor normally and you will be prompted "
@@ -728,329 +733,340 @@ msgstr ""
 "odatdagidek foydalaning; zarurat bölganda hujjatlarni saqlaşda sizdan yuqori "
 "huquqlar söraladi."
 
-#: lib/kateapp.cpp:388
+#: lib/kateapp.cpp:389
 #, kde-format
 msgid "Christoph Cullmann"
 msgstr "Christoph Cullmann"
 
-#: lib/kateapp.cpp:388
+#: lib/kateapp.cpp:389
 #, kde-format
 msgid "Maintainer"
 msgstr "Taʼminotçi"
 
-#: lib/kateapp.cpp:389
+#: lib/kateapp.cpp:390
 #, kde-format
 msgid "Dominik Haumann"
 msgstr "Dominik Haumann"
 
-#: lib/kateapp.cpp:389 lib/kateapp.cpp:392 lib/kateapp.cpp:393
-#: lib/kateapp.cpp:394 lib/kateapp.cpp:395 lib/kateapp.cpp:401
+#: lib/kateapp.cpp:390 lib/kateapp.cpp:393 lib/kateapp.cpp:394
+#: lib/kateapp.cpp:395 lib/kateapp.cpp:396 lib/kateapp.cpp:402
 #, kde-format
 msgid "Core Developer"
 msgstr "Asosiy dasturçi"
 
-#: lib/kateapp.cpp:390
+#: lib/kateapp.cpp:391
 #, kde-format
 msgid "Sven Brauch"
 msgstr "Sven Brauch"
 
-#: lib/kateapp.cpp:390 lib/kateapp.cpp:391 lib/kateapp.cpp:396
+#: lib/kateapp.cpp:391 lib/kateapp.cpp:392 lib/kateapp.cpp:397
 #, kde-format
 msgid "Developer"
 msgstr "Dasturçi"
 
-#: lib/kateapp.cpp:391
+#: lib/kateapp.cpp:392
 #, kde-format
 msgid "Kåre Särs"
 msgstr "Kåre Särs"
 
-#: lib/kateapp.cpp:392
+#: lib/kateapp.cpp:393
 #, kde-format
 msgid "Waqar Ahmed"
 msgstr "Waqar Ahmed"
 
-#: lib/kateapp.cpp:393
+#: lib/kateapp.cpp:394
 #, kde-format
 msgid "Anders Lund"
 msgstr "Anders Lund"
 
-#: lib/kateapp.cpp:394
+#: lib/kateapp.cpp:395
 #, kde-format
 msgid "Joseph Wenninger"
 msgstr "Joseph Wenninger"
 
-#: lib/kateapp.cpp:395
+#: lib/kateapp.cpp:396
 #, kde-format
 msgid "Hamish Rodda"
 msgstr "Hamish Rodda"
 
-#: lib/kateapp.cpp:396
+#: lib/kateapp.cpp:397
 #, kde-format
 msgid "Alexander Neundorf"
 msgstr "Alexander Neundorf"
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:398
 #, kde-format
 msgid "Waldo Bastian"
 msgstr "Waldo Bastian"
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:398
 #, kde-format
 msgid "The cool buffersystem"
 msgstr "Ajoyib bufer tizimi"
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:399
 #, kde-format
 msgid "Charles Samuels"
 msgstr "Charles Samuels"
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:399
 #, kde-format
 msgid "The Editing Commands"
 msgstr "Tahrirlaş buyruqlari"
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:400
 #, kde-format
 msgid "Matt Newell"
 msgstr "Matt Newell"
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:400
 #, kde-format
 msgid "Testing, ..."
 msgstr "Sinaş, ..."
 
-#: lib/kateapp.cpp:400
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "Michael Bartl"
 msgstr "Michael Bartl"
 
-#: lib/kateapp.cpp:400
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "Former Core Developer"
 msgstr "Oldingi asosiy dasturçi"
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "Michael McCallum"
 msgstr "Michael McCallum"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "Jochen Wilhemly"
 msgstr "Jochen Wilhemly"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "KWrite Author"
 msgstr "KWrite muallifi"
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Michael Koch"
 msgstr "Michael Koch"
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "KWrite port to KParts"
 msgstr "KWrite dasturini KParts ga ötkaziş"
 
-#: lib/kateapp.cpp:404
+#: lib/kateapp.cpp:405
 #, kde-format
 msgid "Christian Gebauer"
 msgstr "Christian Gebauer"
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "Simon Hausmann"
 msgstr "Simon Hausmann"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "Glen Parker"
 msgstr "Glen Parker"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "KWrite Undo History, Kspell integration"
 msgstr "KWrite amallarni bekor qiliş tarixi, Kspell integratsiyasi"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "Scott Manson"
 msgstr "Scott Manson"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "KWrite XML Syntax highlighting support"
 msgstr "KWrite XML sintaksisini rang bilan ajratişni qöllab-quvvatlaş"
 
-#: lib/kateapp.cpp:408
+#: lib/kateapp.cpp:409
 #, kde-format
 msgid "John Firebaugh"
 msgstr "John Firebaugh"
 
-#: lib/kateapp.cpp:408
+#: lib/kateapp.cpp:409
 #, kde-format
 msgid "Patches and more"
 msgstr "Paçlar va boşqa narsalar"
 
-#: lib/kateapp.cpp:409
+#: lib/kateapp.cpp:410
 #, kde-format
 msgid "Pablo Martín"
 msgstr "Pablo Martín"
 
-#: lib/kateapp.cpp:410
+#: lib/kateapp.cpp:411
 #, kde-format
 msgid "Python Plugin Developer"
 msgstr "Python plagini dasturçisi"
 
-#: lib/kateapp.cpp:413
+#: lib/kateapp.cpp:414
 #, kde-format
 msgid "Gerald Senarclens de Grancy"
 msgstr "Gerald Senarclens de Grancy"
 
-#: lib/kateapp.cpp:413
+#: lib/kateapp.cpp:414
 #, kde-format
 msgid "QA and Scripting"
 msgstr "Sifat nazorati va skriptlar"
 
-#: lib/kateapp.cpp:416
+#: lib/kateapp.cpp:417
 #, kde-format
 msgid "Tyson Tan"
 msgstr "Tyson Tan"
 
-#: lib/kateapp.cpp:417
+#: lib/kateapp.cpp:418
 #, kde-format
 msgid "Designer of Kate's mascot 'Kate the Cyber Woodpecker'"
 msgstr ""
 "Kate maskoti 'Kiber qizilişton Kate' (Kate the Cyber Woodpecker) dizayneri"
 
-#: lib/kateapp.cpp:420
+#: lib/kateapp.cpp:421
 #, kde-format
 msgid "Matteo Merli"
 msgstr "Matteo Merli"
 
-#: lib/kateapp.cpp:420
+#: lib/kateapp.cpp:421
 #, kde-format
 msgid "Highlighting for RPM Spec-Files, Perl, Diff and more"
 msgstr "RPM Spec-fayllari, Perl, Diff va boşqalar uçun sintaksisni yoritiş"
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:422
 #, kde-format
 msgid "Rocky Scaletta"
 msgstr "Rocky Scaletta"
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:422
 #, kde-format
 msgid "Highlighting for VHDL"
 msgstr "VHDL uçun sintaksisni yoritiş"
 
-#: lib/kateapp.cpp:422
+#: lib/kateapp.cpp:423
 #, kde-format
 msgid "Yury Lebedev"
 msgstr "Yury Lebedev"
 
-#: lib/kateapp.cpp:422
+#: lib/kateapp.cpp:423
 #, kde-format
 msgid "Highlighting for SQL"
 msgstr "SQL uçun sintaksisni yoritiş"
 
-#: lib/kateapp.cpp:423
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Chris Ross"
 msgstr "Chris Ross"
 
-#: lib/kateapp.cpp:423
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Highlighting for Ferite"
 msgstr "Ferite uçun sintaksisni yoritiş"
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Nick Roux"
 msgstr "Nick Roux"
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Highlighting for ILERPG"
 msgstr "ILERPG uçun sintaksisni yoritiş"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Carsten Niehaus"
 msgstr "Carsten Niehaus"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Highlighting for LaTeX"
 msgstr "LaTeX uçun sintaksisni yoritiş"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Per Wigren"
 msgstr "Per Wigren"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Highlighting for Makefiles, Python"
 msgstr "Makefiles, Python uçun sintaksisni yoritiş"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Jan Fritz"
 msgstr "Jan Fritz"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Highlighting for Python"
 msgstr "Python uçun sintaksisni yoritiş"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Daniel Naber"
 msgstr "Daniel Naber"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Roland Pabel"
 msgstr "Roland Pabel"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Highlighting for Scheme"
 msgstr "Scheme uçun sintaksisni yoritiş"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Cristi Dumitrescu"
 msgstr "Cristi Dumitrescu"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "PHP Keyword/Datatype list"
 msgstr "PHP kalit sözlar/maʼlumot turlari röyxati"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:432
 #, kde-format
 msgid "Carsten Pfeiffer"
 msgstr "Carsten Pfeiffer"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:432
 #, kde-format
 msgid "Very nice help"
 msgstr "Juda katta yordam"
 
-#: lib/kateapp.cpp:432
+#: lib/kateapp.cpp:433
 #, kde-format
 msgid "All people who have contributed and I have forgotten to mention"
 msgstr "Hissa qöşgan, ammo ularni yod etiş esdan çiqqan barça insonlar"
 
-#: lib/kateapp.cpp:603
+#: lib/kateapp.cpp:609
 #, kde-format
 msgid "Folders can only be opened when the projects plugin is enabled"
 msgstr "Jildlarni faqat loyihalar plagini yoqilganda oçiş mumkin"
 
-#: lib/kateapp.cpp:696
+#: lib/kateapp.cpp:642
+#, kde-format
+msgid "Cannot open directory '%1' as a diff."
+msgstr ""
+
+#: lib/kateapp.cpp:648
+#, fuzzy, kde-format
+#| msgid "File \"%1\" could not be moved to \"%2\""
+msgid "The diff file '%1' could not be opened: %2"
+msgstr "\"%1\" faylini \"%2\" ga köçirib bölmadi"
+
+#: lib/kateapp.cpp:748
 #, kde-format
 msgid ""
 "The file '%1' could not be opened: it is not a normal file, it is a folder."
@@ -1184,7 +1200,7 @@ msgid ""
 "tabs.\n"
 "This option does not affect the bottom sidebar."
 msgstr ""
-"Yoqilganda bölim ölçami varaqlarning joylaşuvi bilan belgilanadi.\n"
+"Yoqilganda bölim ölçami varaqalarning joylaşuvi bilan belgilanadi.\n"
 "Bu parametr pastki yon panelga taʼsir qilmaydi."
 
 #: lib/kateconfigdialog.cpp:224
@@ -1478,7 +1494,7 @@ msgstr "Foydalanuvçi fikr-mulohazasi"
 #: lib/kateconfigdialog.cpp:876
 #, kde-format
 msgid "Bad PATH value"
-msgstr "Notoğri PATH qiymati"
+msgstr "Notöğri PATH qiymati"
 
 #: lib/kateconfigdialog.cpp:876
 #, kde-format

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katesearch\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:07+0000\n"
+"POT-Creation-Date: 2026-12-28 01:10+0000\n"
 "PO-Revision-Date: 2026-12-17 10:00+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -252,7 +252,7 @@ msgid "Search in current tab; press and hold Ctrl to search in a new tab."
 msgstr "חיפוש בלשונית הנוכחית, לחיצה והחזקה של Ctrl לחיפוש בלשונית חדשה."
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:302 SearchPlugin.cpp:1199
+#: search.ui:40 SearchPlugin.cpp:302 SearchPlugin.cpp:1201
 #, kde-format
 msgid "Search"
 msgstr "חיפוש"
@@ -653,67 +653,67 @@ msgstr ""
 msgid "Find"
 msgstr "איתור"
 
-#: SearchPlugin.cpp:1192
+#: SearchPlugin.cpp:1194
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr "החיפוש לא החל כיוון שהתיקייה לחיפוש ‚%1’ לא קיימת."
 
-#: SearchPlugin.cpp:1375
+#: SearchPlugin.cpp:1368
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr "חיפוש בזמן ההקלדה נקטע. הוא היה לוקח זמן רב מדי."
 
-#: SearchPlugin.cpp:1719
+#: SearchPlugin.cpp:1712
 #, kde-format
 msgid "Search Match"
 msgstr "תוצאה לחיפוש"
 
-#: SearchPlugin.cpp:1883 SearchPlugin.cpp:1959
+#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
 #, kde-format
 msgid "Next from cursor"
 msgstr "הבא מהסמן"
 
-#: SearchPlugin.cpp:1900
+#: SearchPlugin.cpp:1893
 #, kde-format
 msgid "Starting from first match"
 msgstr "מתחיל מהתוצאה הראשונה"
 
-#: SearchPlugin.cpp:1920
+#: SearchPlugin.cpp:1913
 #, kde-format
 msgid "Continuing from first match"
 msgstr "ממשיך מהתוצאה הראשונה"
 
-#: SearchPlugin.cpp:1976
+#: SearchPlugin.cpp:1969
 #, kde-format
 msgid "Starting from last match"
 msgstr "מתחיל מהתוצאה הקודמת"
 
-#: SearchPlugin.cpp:1996
+#: SearchPlugin.cpp:1989
 #, kde-format
 msgid "Continuing from last match"
 msgstr "ממשיך מהתוצאה האחרונה"
 
-#: SearchPlugin.cpp:2173
+#: SearchPlugin.cpp:2166
 #, kde-format
 msgid "Search: %1"
 msgstr "חיפוש: %1"
 
-#: SearchPlugin.cpp:2320
+#: SearchPlugin.cpp:2313
 #, kde-format
 msgid "Copy all"
 msgstr "העתקה של הכול"
 
-#: SearchPlugin.cpp:2325
+#: SearchPlugin.cpp:2318
 #, kde-format
 msgid "Copy expanded"
 msgstr "העתקה מורחבת"
 
-#: SearchPlugin.cpp:2328
+#: SearchPlugin.cpp:2321
 #, kde-format
 msgid "Export matches"
 msgstr "ייצוא התוצאות"
 
-#: SearchPlugin.cpp:2330
+#: SearchPlugin.cpp:2323
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
@@ -724,37 +724,37 @@ msgstr ""
 "להשתמש ב־‎\\0. כדי לייצא לכידות של ביטוי רגולרי יש להשתמש ב־‎\\1,‏‎\\2,… שאר "
 "הטקסט בתבנית יוחזר בתוצאות הייצוא."
 
-#: SearchPlugin.cpp:2336
+#: SearchPlugin.cpp:2329
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr "פתיחה כלשונית עורך"
 
-#: SearchPlugin.cpp:2344
+#: SearchPlugin.cpp:2337
 #, kde-format
 msgid "Clear"
 msgstr "פינוי"
 
-#: SearchPlugin.cpp:2453 SearchPlugin.cpp:2495
+#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
 #, kde-format
 msgid "Clear history"
 msgstr "פינוי ההיסטוריה"
 
-#: SearchPlugin.cpp:2461 SearchPlugin.cpp:2502
+#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Add..."
 msgstr "הוספה…"
 
-#: SearchPlugin.cpp:2473
+#: SearchPlugin.cpp:2466
 #, kde-format
 msgid "Search As You Type"
 msgstr "חיפוש תוך כדי הקלדה"
 
-#: SearchPlugin.cpp:2551
+#: SearchPlugin.cpp:2544
 #, kde-format
 msgid "In Current Project"
 msgstr "במיזם הנוכחי"
 
-#: SearchPlugin.cpp:2553
+#: SearchPlugin.cpp:2546
 #, kde-format
 msgid "In All Open Projects"
 msgstr "בכל המיזמים הפתוחים"

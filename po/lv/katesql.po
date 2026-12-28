@@ -4,13 +4,14 @@
 # Einars Sprugis <einars8@gmail.com>, 2011, 2012.
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:07+0000\n"
-"PO-Revision-Date: 2025-03-04 19:08+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.12.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: connectionwizard.cpp:30
 #, kde-format
@@ -111,7 +112,7 @@ msgid ""
 "If the file does not exist, a new database will be created."
 msgstr ""
 "Ievadiet „SQLite“ datubāzes datnes ceļu.\n"
-"Ja datne neeksistē, programma izveidos jaunu datubāzi."
+"Ja datne neeksistē, lietotne izveidos jaunu datubāzi."
 
 #: connectionwizard.cpp:178
 #, kde-format
@@ -159,12 +160,10 @@ msgid "SQL"
 msgstr "SQL"
 
 #: dataoutputwidget.cpp:111
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu Context menu"
-#| msgid "Refresh"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: dataoutputwidget.cpp:122
 #, kde-format
@@ -182,7 +181,7 @@ msgstr "Rindu izmēru pielāgot saturam"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Export..."
-msgstr "Eksportēt..."
+msgstr "Eksportēt…"
 
 #: dataoutputwidget.cpp:141
 #, kde-format
@@ -206,49 +205,49 @@ msgstr "Lietot sistēmas lokāli"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Paste"
-msgstr ""
+msgstr "Ielīmēt"
 
 #: dataoutputwidget.cpp:185
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Set Null"
-msgstr ""
+msgstr "Iestatīt Null"
 
 #: dataoutputwidget.cpp:195
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Insert Row"
-msgstr ""
+msgstr "Ievietot rindu"
 
 #: dataoutputwidget.cpp:205
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Remove Selected Rows"
-msgstr ""
+msgstr "Noņemt atlasītās rindas"
 
 #: dataoutputwidget.cpp:215
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Duplicate Selected Rows"
-msgstr ""
+msgstr "Dublēt atlasītās rindas"
 
 #: dataoutputwidget.cpp:225
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Undo"
-msgstr ""
+msgstr "Atsaukt"
 
 #: dataoutputwidget.cpp:235
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Save"
-msgstr ""
+msgstr "Saglabāt"
 
 #: dataoutputwidget.cpp:245
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Make this column presentable for related tables"
-msgstr ""
+msgstr "Padarīt šo kolonnu attēlojamu saistītajās tabulās"
 
 #: dataoutputwidget.cpp:248
 #, kde-format
@@ -257,38 +256,38 @@ msgid ""
 "Warning! For columns without a unique constraint we cannot guarantee a "
 "correct copy-pasting (when the column is shown instead of the foreign key)"
 msgstr ""
+"Brīdinājums! Kolonnām bez unikalitātes ierobežojuma nevaram garantēt pareizu "
+"kopēšanu un ielīmēšanu (ja ārējās atslēgas vietā tiek rādīta kolonna)"
 
 #: dataoutputwidget.cpp:259
 #, kde-format
 msgctxt "@label"
 msgid "Where:"
-msgstr ""
+msgstr "Where:"
 
 #: dataoutputwidget.cpp:267
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "id > 0"
-msgstr ""
+msgstr "id > 0"
 
 #: dataoutputwidget.cpp:268
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enter SQL WHERE clause to filter data"
-msgstr ""
+msgstr "Ievadiet SQL WHERE nosacījumu datu filtrēšanai"
 
 #: dataoutputwidget.cpp:724
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to open file <filename>%1</filename>"
-msgstr "Neizdevās atvērt datni <filename>%1></filename>"
+msgstr "Neizdevās atvērt datni <filename>%1</filename>"
 
 #: dataoutputwidget.cpp:744
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "Unable to connect to database.<nl/><message>%1</message>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to save changes: <message>%1</message>"
-msgstr "Neizdevās pieslēgties datubāzei.<nl/><message>%1</message>"
+msgstr "Neizdevās saglabāt izmaiņas: <message>%1</message>"
 
 #: exportwizard.cpp:25
 #, kde-format
@@ -381,7 +380,7 @@ msgstr "Pēdiņas ap virknēm"
 #, kde-format
 msgctxt "@option:check"
 msgid "Quote numbers"
-msgstr "Pēdiņas ar skaitļiem"
+msgstr "Pēdiņas ap skaitļiem"
 
 #: exportwizard.cpp:122 exportwizard.cpp:125
 #, kde-format
@@ -411,25 +410,25 @@ msgstr "Saglabāt un atjaunot savienojumus „Kate“ sesijā"
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable editable table for Browse Data"
-msgstr ""
+msgstr "Ieslēgt rediģējamu tabulu sadaļā „Pārlūkot datus“"
 
 #: katesqlconfigpage.cpp:31
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable editable relational tables"
-msgstr ""
+msgstr "Ieslēgt rediģējamas relāciju tabulas"
 
 #: katesqlconfigpage.cpp:32
 #, kde-format
 msgctxt "@option:check"
 msgid "Experimental"
-msgstr ""
+msgstr "Eksperimentāls"
 
 #: katesqlconfigpage.cpp:38
 #, kde-format
 msgctxt "@option:check"
 msgid "Treat a blank line as a statement break"
-msgstr ""
+msgstr "Uzskatīt tukšu rindu par priekšraksta beigām"
 
 #: katesqlconfigpage.cpp:40
 #, kde-format
@@ -438,18 +437,16 @@ msgid "Output Customization"
 msgstr "Izvades pielāgošana"
 
 #: katesqlconfigpage.cpp:47
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "Use system locale"
+#, kde-format
 msgctxt "@option:check"
 msgid "Use system defaults"
-msgstr "Lietot sistēmas lokāli"
+msgstr "Lietot sistēmas noklusējumus"
 
 #: katesqlconfigpage.cpp:48
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset to System Defaults"
-msgstr ""
+msgstr "Atiestatīt uz sistēmas noklusējumiem"
 
 #: katesqlconfigpage.cpp:86
 #, kde-format
@@ -479,7 +476,7 @@ msgstr "SQL shēma"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Connection..."
-msgstr "Pievienot savienojumu..."
+msgstr "Pievienot savienojumu…"
 
 #: katesqlview.cpp:148
 #, kde-format
@@ -491,7 +488,7 @@ msgstr "Noņemt savienojumu"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Edit Connection..."
-msgstr "Rediģēt savienojumu..."
+msgstr "Rediģēt savienojumu…"
 
 #: katesqlview.cpp:158
 #, kde-format
@@ -530,20 +527,16 @@ msgid "Background Color"
 msgstr "Fona krāsa"
 
 #: outputstylewidget.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@title:column"
-#| msgid "Text Color"
+#, kde-format
 msgctxt "@title:column"
 msgid "Changed Text Color"
-msgstr "Teksta krāsa"
+msgstr "Mainītā teksta krāsa"
 
 #: outputstylewidget.cpp:37
-#, fuzzy, kde-format
-#| msgctxt "@title:column"
-#| msgid "Background Color"
+#, kde-format
 msgctxt "@title:column"
 msgid "Changed Background Color"
-msgstr "Fona krāsa"
+msgstr "Mainītā fona krāsa"
 
 #: outputstylewidget.cpp:46
 #, kde-format
@@ -596,7 +589,7 @@ msgstr "SQL datu izvade"
 #: schemabrowserwidget.cpp:25
 #, kde-format
 msgid "Filter tables and views..."
-msgstr ""
+msgstr "Filtrēt tabulas un skatus…"
 
 #: schemawidget.cpp:42
 #, kde-format
@@ -658,12 +651,12 @@ msgstr "DELETE"
 #, kde-format
 msgctxt "@action:inmenu Context menu"
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: sqlmanager.cpp:336
 #, kde-format
 msgid "Prepare Statement Failure"
-msgstr "Sagatavošanas ziņojuma kļūda"
+msgstr "Priekšraksta sagatavošanas kļūme"
 
 #: sqlmanager.cpp:337
 #, kde-format
@@ -725,7 +718,6 @@ msgstr "SQL rīkjosla"
 #~ msgstr "einars8@gmail.com"
 
 #, fuzzy
-#~| msgid "KateSQLPlugin"
 #~ msgid "Kate SQL Plugin"
 #~ msgstr "KateSQLPlugin"
 

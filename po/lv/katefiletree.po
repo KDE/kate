@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:07+0000\n"
-"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: katefiletree.cpp:292 katefiletreeconfigpage.cpp:154
 #: katefiletreeplugin.cpp:141 katefiletreeplugin.cpp:148
@@ -398,7 +398,7 @@ msgstr "Atvērtie logrīki"
 msgctxt "%1 is the full path"
 msgid ""
 "<p><b>%1</b></p><p>The document has been modified by another application.</p>"
-msgstr "<p><b>%1</b></p><p>Dokumentu ir izmainījusi cita programma.</p>"
+msgstr "<p><b>%1</b></p><p>Dokumentu ir izmainījusi cita lietotne.</p>"
 
 #: katefiletreeplugin.cpp:184
 #, kde-format

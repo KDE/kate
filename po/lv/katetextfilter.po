@@ -10,16 +10,16 @@ msgstr ""
 "Project-Id-Version: katetextfilter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:07+0000\n"
-"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.08.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 24.08.3\n"
 
 #: plugin_katetextfilter.cpp:94
 #, kde-kuit-format
@@ -42,8 +42,8 @@ msgid ""
 "You are not allowed to execute arbitrary external applications. If you want "
 "to be able to do this, contact your system administrator."
 msgstr ""
-"Jums nav atļauju darbināt patvaļīgas ārējas programmas. Ja vēlaties to "
-"darīt, sazinieties ar sistēmas administratoru."
+"Jums nav atļauju darbināt patvaļīgas ārējas lietotnes. Ja vēlaties to darīt, "
+"sazinieties ar sistēmas administratoru."
 
 #: plugin_katetextfilter.cpp:163
 #, kde-format
@@ -78,7 +78,7 @@ msgstr "&Filtrēt caur komandu..."
 #: textfilterwidget.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr "Lodziņš"
+msgstr "Dialoglodziņš"
 
 #. i18n: ectx: property (text), widget (QLabel, lblFilter)
 #: textfilterwidget.ui:26

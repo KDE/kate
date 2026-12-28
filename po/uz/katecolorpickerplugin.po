@@ -27,7 +27,7 @@ msgid ""
 "Also show the color picker for known color names (e.g. skyblue).\n"
 "See https://www.w3.org/TR/css-color-4/#named-colors for the list of colors."
 msgstr ""
-"Maʼlum rang nomlari (masalan, skyblue) uçun ham rang tanlagięni körsatiş.\n"
+"Maʼlum rang nomlari (masalan, skyblue) uçun ham rang tanlagiçni körsatiş.\n"
 "Ranglar röyxati uçun https://www.w3.org/TR/css-color-4/#named-colors "
 "sahifasiga qarang."
 

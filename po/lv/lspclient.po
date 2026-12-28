@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kate package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:07+0000\n"
-"PO-Revision-Date: 2025-11-07 18:28+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: gotosymboldialog.cpp:157 lspclientsymbolview.cpp:360
 #, kde-format
@@ -70,8 +71,8 @@ msgid ""
 "User permanently blocked start of: '%1'.\n"
 "Use the config page of the plugin to undo this block."
 msgstr ""
-"Lietotājs ir bloķējis palaišanu spraudnim: „%1“.\n"
-"Atveriet spraudņa konfigurācijas lapu, lai bloķēšanu atsauktu."
+"Lietotājs ir pastāvīgi bloķējis „%1“ palaišanu.\n"
+"Lai šo bloķēšanu atsauktu, atveriet spraudņa konfigurācijas lapu."
 
 #: lspclientpluginview.cpp:414 lspclientpluginview.cpp:701
 #, kde-format
@@ -96,12 +97,12 @@ msgstr "Iet uz tipa definīciju"
 #: lspclientpluginview.cpp:523
 #, kde-format
 msgid "Find References"
-msgstr "Atrast atsauces"
+msgstr "Meklēt atsauces"
 
 #: lspclientpluginview.cpp:526
 #, kde-format
 msgid "Find Implementations"
-msgstr "Atrast implementācijas"
+msgstr "Meklēt implementācijas"
 
 #: lspclientpluginview.cpp:528
 #, kde-format
@@ -156,7 +157,7 @@ msgstr "Koda darbība"
 #: lspclientpluginview.cpp:569
 #, kde-format
 msgid "Show lsp completions"
-msgstr "Rādīt LSP pabeigšanu:"
+msgstr "Rādīt LSP pabeigšanu"
 
 #: lspclientpluginview.cpp:572
 #, kde-format
@@ -242,10 +243,9 @@ msgid "Restart All LSP Servers"
 msgstr "Pārstartēt visus LSP serverus"
 
 #: lspclientpluginview.cpp:631
-#, fuzzy, kde-format
-#| msgid "Expand All"
+#, kde-format
 msgid "Suspend All"
-msgstr "Izvērst visu"
+msgstr "Apturēt visu"
 
 #: lspclientpluginview.cpp:635
 #, kde-format
@@ -328,7 +328,7 @@ msgstr "Nav darbību"
 #: lspclientpluginview.cpp:1669
 #, kde-format
 msgid "Loading..."
-msgstr "Ielādē..."
+msgstr "Ielādē…"
 
 #: lspclientpluginview.cpp:1761
 #, kde-format
@@ -387,7 +387,7 @@ msgstr "NENOTIEK pārstartēšana"
 #: lspclientservermanager.cpp:657
 #, kde-format
 msgid "Server terminated unexpectedly ... %1 [%2] [homepage: %3] "
-msgstr "Serveris negaidīti beidza darbību... %1 [%2] [mājaslapa: %3] "
+msgstr "Serveris negaidīti beidza darbību… %1 [%2] [mājaslapa: %3] "
 
 #: lspclientservermanager.cpp:733
 #, kde-format
@@ -395,6 +395,8 @@ msgid ""
 "Found old LSP config format for language '%1', please migrate to the new "
 "format with a 'servers' sub-object."
 msgstr ""
+"Atrasts vecais LSP konfigurācijas formāts valodai „%1“; lūdzu, pārejiet uz "
+"jauno formātu ar apakšobjektu „servers“."
 
 #: lspclientservermanager.cpp:878
 #, kde-format
@@ -402,17 +404,18 @@ msgid ""
 "Found old LSP command format for '%1', please migrate to a JSON array of "
 "strings."
 msgstr ""
+"Atrasts vecais LSP komandas formāts „%1“; lūdzu, pārejiet uz virkņu JSON "
+"masīvu."
 
 #: lspclientservermanager.cpp:979
-#, fuzzy, kde-format
-#| msgid "Failed to find server binary: %1"
+#, kde-format
 msgid "Failed to find server binary '%1' for language '%2'"
-msgstr "Neizdevās atrast servera bināro: %1"
+msgstr "Neizdevās atrast servera bināro datni „%1“ valodai „%2“"
 
 #: lspclientservermanager.cpp:982 lspclientservermanager.cpp:1053
 #, kde-format
 msgid "Please check your PATH for the binary"
-msgstr "Pārbaudiet PATH vērtību binārajam"
+msgstr "Pārbaudiet, vai binārā datne ir atrodama PATH"
 
 #: lspclientservermanager.cpp:983 lspclientservermanager.cpp:1054
 #, kde-format
@@ -420,10 +423,9 @@ msgid "See also %1 for installation or details"
 msgstr "Saistībā ar instalāciju un papildinformāciju skatiet arī „%1“"
 
 #: lspclientservermanager.cpp:1050
-#, fuzzy, kde-format
-#| msgid "Failed to start server: %1"
+#, kde-format
 msgid "Failed to start server '%1' for language '%2'"
-msgstr "Neizdevās sākt serveri: %1"
+msgstr "Neizdevās palaist serveri „%1“ valodai „%2“"
 
 #: lspclientservermanager.cpp:1058
 #, kde-format
@@ -460,7 +462,7 @@ msgstr "Iet uz iepriekšējo simbola izcēlumu"
 #: lspclientsymbolview.cpp:341
 #, kde-format
 msgid "Symbol Outline"
-msgstr "Simbola vispārīgs apraksts"
+msgstr "Simbolu kopskats"
 
 #: lspclientsymbolview.cpp:387
 #, kde-format
@@ -490,7 +492,7 @@ msgstr "Simboli"
 #: lspclientsymbolview.cpp:615
 #, kde-format
 msgid "LSP server does not support symbol outline."
-msgstr "LSP serveris neatbalsta simbola vispārīgu aprakstu."
+msgstr "LSP serveris neatbalsta simbolu kopskatu."
 
 #: lspclientsymbolview.cpp:693
 #, kde-format
@@ -597,13 +599,13 @@ msgstr "Pakāpeniski sinhronizēt dokumentus ar LSP serveri"
 #: lspconfigwidget.ui:201
 #, kde-format
 msgid "Document outline:"
-msgstr "Dokumenta vispārīgs aprakst:"
+msgstr "Dokumenta kopskats:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSymbolSort)
 #: lspconfigwidget.ui:208
 #, kde-format
 msgid "Sort symbols alphabetically"
-msgstr "Simbolus kārtot automātiski"
+msgstr "Kārtot simbolus alfabētiski"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSymbolDetails)
 #: lspconfigwidget.ui:215

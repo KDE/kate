@@ -1,0 +1,377 @@
+# Latvian translation for kate.
+# This file is distributed under the same license as the kate package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: katedeployment\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: deploymentconfig.cpp:109
+#, kde-format
+msgid "deployment must be an object"
+msgstr "deployment jābūt objektam"
+
+#: deploymentconfig.cpp:124
+#, kde-format
+msgid "deployment host must not be empty"
+msgstr "deployment resursdators nedrīkst būt tukšs"
+
+#: deploymentconfig.cpp:127 deploymentconfig.cpp:131 deploymentconfig.cpp:194
+#, kde-format
+msgid "deployment host is invalid"
+msgstr "deployment resursdators nav derīgs"
+
+#: deploymentconfig.cpp:140
+#, kde-format
+msgid "deployment port must be between 1 and 65535"
+msgstr "deployment portam jābūt starp 1 un 65535"
+
+#: deploymentconfig.cpp:146
+#, kde-format
+msgid "project base must not be empty"
+msgstr "projekta bāze nedrīkst būt tukša"
+
+#: deploymentconfig.cpp:151
+#, kde-format
+msgid "project base must be an existing directory"
+msgstr "projekta bāzei jābūt esošai mapei"
+
+#: deploymentconfig.cpp:158
+#, kde-format
+msgid "deployment localRoot must not contain traversal"
+msgstr "deployment localRoot nedrīkst saturēt pāreju uz augstāku mapi"
+
+#: deploymentconfig.cpp:166
+#, kde-format
+msgid ""
+"deployment localRoot must be an existing directory inside the project base"
+msgstr "deployment localRoot jābūt esošai mapei projekta bāzē"
+
+#: deploymentconfig.cpp:171
+#, kde-format
+msgid "deployment remoteRoot must be an absolute path without traversal"
+msgstr ""
+"deployment remoteRoot jābūt absolūtam ceļam bez pārejas uz augstāku mapi"
+
+#: deploymentconfig.cpp:183
+#, kde-format
+msgid "deployment exclude entries must be strings"
+msgstr "deployment exclude ierakstiem jābūt virknēm"
+
+#: deploymentconfig.cpp:188
+#, kde-format
+msgid "deployment exclude must be a list of strings"
+msgstr "deployment exclude jābūt virkņu sarakstam"
+
+#: deploymentplugin.cpp:115
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Deployment"
+msgstr "Konfigurēt izvietošanu"
+
+#: deploymentplugin.cpp:119
+#, kde-format
+msgid ""
+"Configure the SFTP destination for <filename>%1</filename>. Authentication "
+"is handled by KIO."
+msgstr ""
+"Konfigurējiet SFTP galamērķi projektam <filename>%1</filename>. "
+"Autentifikāciju apstrādā KIO."
+
+#: deploymentplugin.cpp:136
+#, kde-format
+msgid "One project-relative glob per line"
+msgstr "Viena glob izteiksme (relatīvi pret projektu) katrā rindā"
+
+#: deploymentplugin.cpp:138
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Host:"
+msgstr "Resursdators:"
+
+#: deploymentplugin.cpp:139
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Port:"
+msgstr "Ports:"
+
+#: deploymentplugin.cpp:140
+#, kde-format
+msgctxt "@label:textbox"
+msgid "User:"
+msgstr "Lietotājs:"
+
+#: deploymentplugin.cpp:141
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Local root:"
+msgstr "Lokālā sakne:"
+
+#: deploymentplugin.cpp:142
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Remote root:"
+msgstr "Attālā sakne:"
+
+#: deploymentplugin.cpp:143
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Exclude:"
+msgstr "Izslēgt:"
+
+#: deploymentplugin.cpp:170
+#, kde-format
+msgctxt "@title:window"
+msgid "Invalid Deployment Configuration"
+msgstr "Nederīga izvietošanas konfigurācija"
+
+#: deploymentplugin.cpp:210 deploymentplugin.cpp:853
+#, kde-format
+msgid "Deployment"
+msgstr "Izvietošana"
+
+#: deploymentplugin.cpp:214
+#, kde-format
+msgctxt "@action"
+msgid "Upload Current File"
+msgstr "Augšupielādēt pašreizējo datni"
+
+#: deploymentplugin.cpp:219
+#, kde-format
+msgctxt "@action"
+msgid "Upload Project"
+msgstr "Augšupielādēt projektu"
+
+#: deploymentplugin.cpp:223 deploymentplugin.cpp:661
+#, kde-format
+msgctxt "@action"
+msgid "Cancel Deployment Transfers"
+msgstr "Atcelt izvietošanas pārsūtīšanu"
+
+#: deploymentplugin.cpp:227
+#, kde-format
+msgctxt "@action"
+msgid "Configure Deployment..."
+msgstr "Konfigurēt izvietošanu…"
+
+#: deploymentplugin.cpp:231
+#, kde-format
+msgctxt "@action"
+msgid "Browse Remote Host"
+msgstr "Pārlūkot attālo resursdatoru"
+
+#: deploymentplugin.cpp:238
+#, kde-format
+msgid "Remote Host"
+msgstr "Attālais resursdators"
+
+#: deploymentplugin.cpp:261
+#, kde-format
+msgctxt "@action"
+msgid "Deployment Root"
+msgstr "Izvietošanas sakne"
+
+#: deploymentplugin.cpp:275
+#, kde-format
+msgid "File Transfer"
+msgstr "Datņu pārsūtīšana"
+
+#: deploymentplugin.cpp:281
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: deploymentplugin.cpp:282
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear"
+msgstr "Notīrīt"
+
+#: deploymentplugin.cpp:323
+#, kde-format
+msgid "Loading %1..."
+msgstr "Ielādē %1…"
+
+#: deploymentplugin.cpp:328
+#, kde-format
+msgid "Connected to %1"
+msgstr "Savienots ar %1"
+
+#: deploymentplugin.cpp:335
+#, kde-format
+msgid "Failed to list %1 (KIO error %2): %3"
+msgstr "Neizdevās uzskaitīt %1 (KIO kļūda %2): %3"
+
+#: deploymentplugin.cpp:427
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Upload Folder to Remote Host"
+msgstr "Augšupielādēt mapi uz attālo resursdatoru"
+
+#: deploymentplugin.cpp:427
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Upload to Remote Host"
+msgstr "Augšupielādēt uz attālo resursdatoru"
+
+#: deploymentplugin.cpp:467
+#, kde-format
+msgid "Open or select a Kate project before configuring deployment."
+msgstr ""
+"Pirms izvietošanas konfigurēšanas atveriet vai atlasiet „Kate“ projektu."
+
+#: deploymentplugin.cpp:472
+#, kde-format
+msgid ""
+"Deployment configuration requires a file-backed <filename>.kateproject</"
+"filename>."
+msgstr ""
+"Izvietošanas konfigurācijai vajadzīga datnē saglabāta <filename>."
+"kateproject</filename>."
+
+#: deploymentplugin.cpp:487
+#, kde-format
+msgid "Could not read <filename>%1</filename>."
+msgstr "Neizdevās nolasīt <filename>%1</filename>."
+
+#: deploymentplugin.cpp:493
+#, kde-format
+msgid "Could not update malformed JSON in <filename>%1</filename>: %2"
+msgstr "Neizdevās atjaunināt bojāto JSON datnē <filename>%1</filename>: %2"
+
+#: deploymentplugin.cpp:502
+#, kde-format
+msgid "Could not write <filename>%1</filename>."
+msgstr "Neizdevās ierakstīt <filename>%1</filename>."
+
+#: deploymentplugin.cpp:508
+#, kde-format
+msgid "Saved deployment configuration to %1"
+msgstr "Izvietošanas konfigurācija saglabāta %1"
+
+#: deploymentplugin.cpp:520
+#, kde-format
+msgid "The current document is not a local file."
+msgstr "Pašreizējais dokuments nav lokāla datne."
+
+#: deploymentplugin.cpp:555
+#, kde-format
+msgid "The file could not be saved before upload."
+msgstr "Pirms augšupielādes datni neizdevās saglabāt."
+
+#: deploymentplugin.cpp:571
+#, kde-format
+msgid "Deployment is not configured for this project."
+msgstr "Šim projektam izvietošana nav konfigurēta."
+
+#: deploymentplugin.cpp:575
+#, kde-format
+msgid "A deployment transfer is already running."
+msgstr "Izvietošanas pārsūtīšana jau notiek."
+
+#: deploymentplugin.cpp:586
+#, kde-format
+msgid "Cannot upload %1 because its remote version is open in Kate."
+msgstr "Nevar augšupielādēt %1, jo tā attālā versija ir atvērta „Kate“."
+
+#: deploymentplugin.cpp:596
+#, kde-format
+msgid "No deployable files were selected."
+msgstr "Nav atlasīta neviena izvietojama datne."
+
+#: deploymentplugin.cpp:602
+#, kde-format
+msgid "Queued one file for upload."
+msgid_plural "Queued %1 files for upload."
+msgstr[0] "Augšupielādei rindā ievietota %1 datne."
+msgstr[1] "Augšupielādei rindā ievietotas %1 datnes."
+msgstr[2] "Augšupielādei rindā ievietots %1 datņu."
+
+#: deploymentplugin.cpp:620 deploymentplugin.cpp:674
+#, kde-format
+msgid "The remote file is open in Kate."
+msgstr "Attālā datne ir atvērta „Kate“."
+
+#: deploymentplugin.cpp:629
+#, kde-format
+msgid "Uploading %1 to %2"
+msgstr "Augšupielādē %1 uz %2"
+
+#: deploymentplugin.cpp:657
+#, kde-format
+msgctxt "@action"
+msgid "Cancel Deployment Transfers (%1%)"
+msgstr "Atcelt izvietošanas pārsūtīšanu (%1%)"
+
+#: deploymentplugin.cpp:697
+#, kde-format
+msgid "Failed to upload %1: %2"
+msgstr "Neizdevās augšupielādēt %1: %2"
+
+#: deploymentplugin.cpp:699
+#, kde-format
+msgid "Uploaded %1"
+msgstr "Augšupielādēts %1"
+
+#: deploymentplugin.cpp:720
+#, kde-format
+msgid "Cancelled deployment transfers."
+msgstr "Izvietošanas pārsūtīšana atcelta."
+
+#: deploymentplugin.cpp:754
+#, kde-format
+msgid "Not connected"
+msgstr "Nav savienots"
+
+#: deploymentplugin.cpp:772
+#, kde-format
+msgid ""
+"The SFTP KIO worker is not installed or does not support directory listing."
+msgstr "SFTP KIO apstrādātājs nav instalēts vai neatbalsta mapju uzskaitīšanu."
+
+#: deploymentplugin.cpp:801
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Remote File"
+msgstr "Atvērt attālo datni"
+
+#: deploymentplugin.cpp:809
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Mapped Local File"
+msgstr "Atvērt piesaistīto lokālo datni"
+
+#: deploymentplugin.cpp:815
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Upload Mapped Local File"
+msgstr "Augšupielādēt piesaistīto lokālo datni"
+
+#: deploymentplugin.cpp:823
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Remote URL"
+msgstr "Kopēt attālo URL"
+
+#: deploymentplugin.cpp:827
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Remote Path"
+msgstr "Kopēt attālo ceļu"
+
+#: deploymentplugin.cpp:837
+#, kde-format
+msgid "No mapped local file exists for %1."
+msgstr "%1 nav piesaistītas lokālās datnes."

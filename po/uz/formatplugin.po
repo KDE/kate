@@ -41,7 +41,7 @@ msgstr "git diff-ni bajarib bölmadi: %1"
 #: FormatConfig.h:18 FormatPlugin.cpp:118
 #, kde-format
 msgid "Formatting"
-msgstr "Sanani körinişi"
+msgstr "Formatlaş"
 
 #: FormatConfig.h:23
 #, kde-format

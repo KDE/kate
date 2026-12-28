@@ -578,7 +578,7 @@ msgstr "Barçasini indeksga qöşiş (Stage All)"
 #: gitwidget.cpp:1234
 #, kde-format
 msgid "Remove All"
-msgstr "Hammasini ajratiş"
+msgstr "Barçasini olib taşlaş"
 
 #: gitwidget.cpp:1234
 #, kde-format

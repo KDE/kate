@@ -34,7 +34,7 @@ msgstr "Nusxalaş"
 #: AsmView.cpp:351
 #, kde-format
 msgid "Select All"
-msgstr "Yangi jild"
+msgstr "Hammasini tanlaş"
 
 #: ce_plugin.cpp:37
 #, kde-format

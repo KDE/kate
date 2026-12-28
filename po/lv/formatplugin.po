@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kate package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-26 18:26+0000\n"
-"PO-Revision-Date: 2025-11-07 18:08+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: FormatApply.h:22 FormatApply.h:40 FormatApply.h:45 FormatPlugin.cpp:88
 #: FormatPlugin.cpp:234 Formatters.cpp:283 Formatters.cpp:303
@@ -85,12 +86,12 @@ msgstr "„%1“ nav instalēts. Lai formatētu šo dokumentu, tas ir jāieinsta
 #: Formatters.cpp:151
 #, kde-format
 msgid "%1 crashed"
-msgstr ""
+msgstr "%1 avarēja"
 
 #: Formatters.cpp:151
 #, kde-format
 msgid "%1 failed with exit code %2"
-msgstr ""
+msgstr "%1 neizdevās ar izejas kodu %2"
 
 #: Formatters.cpp:283
 #, kde-format
@@ -100,12 +101,12 @@ msgstr "Nezināms „formatterForJson“: %1"
 #: Formatters.cpp:303
 #, kde-format
 msgid "Unknown formatterForPython: %1"
-msgstr "nezināms „formatterForPython“: %1"
+msgstr "Nezināms „formatterForPython“: %1"
 
 #: Formatters.cpp:326
 #, kde-format
 msgid "Unknown formatterForYaml: %1, falling back to yamlfmt"
-msgstr "Nezināms „formatterForYaml“: %1, atgriežas uz „yamlfmt“"
+msgstr "Nezināms „formatterForYaml“: %1, tiek izmantots „yamlfmt“"
 
 #: Formatters.cpp:360
 #, kde-format

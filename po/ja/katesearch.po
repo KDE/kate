@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katesearch\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:07+0000\n"
+"POT-Creation-Date: 2026-12-28 01:10+0000\n"
 "PO-Revision-Date: 2026-09-09 20:05+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -216,7 +216,7 @@ msgstr ""
 "現在のタブで検索 (Ctrl を押したままクリックすると新しいタブで検索します)"
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:302 SearchPlugin.cpp:1199
+#: search.ui:40 SearchPlugin.cpp:302 SearchPlugin.cpp:1201
 #, kde-format
 msgid "Search"
 msgstr "検索"
@@ -620,68 +620,68 @@ msgstr ""
 msgid "Find"
 msgstr "検索"
 
-#: SearchPlugin.cpp:1192
+#: SearchPlugin.cpp:1194
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr ""
 "検索先のディレクトリ \"%1\" が存在しないため、検索は開始されませんでした。"
 
-#: SearchPlugin.cpp:1375
+#: SearchPlugin.cpp:1368
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr "入力中は検索の処理時間が長くなってしまうため、検索を中断しました。"
 
-#: SearchPlugin.cpp:1719
+#: SearchPlugin.cpp:1712
 #, kde-format
 msgid "Search Match"
 msgstr "検索マッチ"
 
-#: SearchPlugin.cpp:1883 SearchPlugin.cpp:1959
+#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
 #, kde-format
 msgid "Next from cursor"
 msgstr "カーソル位置から次の検索結果"
 
-#: SearchPlugin.cpp:1900
+#: SearchPlugin.cpp:1893
 #, kde-format
 msgid "Starting from first match"
 msgstr "検索結果の一番最初から始めます"
 
-#: SearchPlugin.cpp:1920
+#: SearchPlugin.cpp:1913
 #, kde-format
 msgid "Continuing from first match"
 msgstr "検索結果の最初に戻りました"
 
-#: SearchPlugin.cpp:1976
+#: SearchPlugin.cpp:1969
 #, kde-format
 msgid "Starting from last match"
 msgstr "検索結果の一番最後から始めます"
 
-#: SearchPlugin.cpp:1996
+#: SearchPlugin.cpp:1989
 #, kde-format
 msgid "Continuing from last match"
 msgstr "検索結果の最後に戻りました"
 
-#: SearchPlugin.cpp:2173
+#: SearchPlugin.cpp:2166
 #, kde-format
 msgid "Search: %1"
 msgstr "検索: %1"
 
-#: SearchPlugin.cpp:2320
+#: SearchPlugin.cpp:2313
 #, kde-format
 msgid "Copy all"
 msgstr "すべてコピー"
 
-#: SearchPlugin.cpp:2325
+#: SearchPlugin.cpp:2318
 #, kde-format
 msgid "Copy expanded"
 msgstr "展開されている項目をコピー"
 
-#: SearchPlugin.cpp:2328
+#: SearchPlugin.cpp:2321
 #, kde-format
 msgid "Export matches"
 msgstr "マッチ箇所をエクスポート"
 
-#: SearchPlugin.cpp:2330
+#: SearchPlugin.cpp:2323
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
@@ -693,37 +693,37 @@ msgstr ""
 "エクスポートするには \\1, \\2, ... を指定してください。パターン内の他のテキス"
 "トはエクスポート結果にそのまま返されます。"
 
-#: SearchPlugin.cpp:2336
+#: SearchPlugin.cpp:2329
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr "エディタのタブとして開く"
 
-#: SearchPlugin.cpp:2344
+#: SearchPlugin.cpp:2337
 #, kde-format
 msgid "Clear"
 msgstr "クリア"
 
-#: SearchPlugin.cpp:2453 SearchPlugin.cpp:2495
+#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
 #, kde-format
 msgid "Clear history"
 msgstr "履歴をクリア"
 
-#: SearchPlugin.cpp:2461 SearchPlugin.cpp:2502
+#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Add..."
 msgstr "追加..."
 
-#: SearchPlugin.cpp:2473
+#: SearchPlugin.cpp:2466
 #, kde-format
 msgid "Search As You Type"
 msgstr "入力しながら検索"
 
-#: SearchPlugin.cpp:2551
+#: SearchPlugin.cpp:2544
 #, kde-format
 msgid "In Current Project"
 msgstr "現在のプロジェクト内"
 
-#: SearchPlugin.cpp:2553
+#: SearchPlugin.cpp:2546
 #, kde-format
 msgid "In All Open Projects"
 msgstr "開いているすべてのプロジェクト内"

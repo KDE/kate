@@ -218,7 +218,8 @@ msgid ""
 "Add these apps in the input below (Comma separated list)"
 msgstr ""
 "Bu Esc tugmasidan foydalanadigan terminal ilovalarida (masalan, vim) "
-"muammolar keltirib çiqarişi mumkin."
+"muammolar keltirib çiqarişi mumkin. Bu ilovalarni quyidagi kiritiş maydoniga "
+"qöşing (vergul bilan ajratilgan röyxat)"
 
 #: kateconsole.cpp:802
 #, kde-format

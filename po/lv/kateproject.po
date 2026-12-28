@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kate package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:07+0000\n"
-"PO-Revision-Date: 2025-11-07 18:23+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,22 +17,22 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: branchcheckoutdialog.cpp:29
 #, kde-format
 msgid "Select branch to checkout. Press 'Esc' to cancel."
-msgstr "Atlasiet zaru, kuru paņemt. Spiediet „Esc“, lai atceltu."
+msgstr "Atlasiet zaru, uz kuru pārslēgties. Spiediet „Esc“, lai atceltu."
 
 #: branchcheckoutdialog.cpp:62
 #, kde-format
 msgid "Branch %1 checked out"
-msgstr "„%1“ zars ir paņemts"
+msgstr "Pārslēdzās uz zaru „%1“"
 
 #: branchcheckoutdialog.cpp:65
 #, kde-format
 msgid "Failed to checkout to branch %1, Error: %2"
-msgstr "Neizdevās paņemt uz zaru „%1“. Kļūda: %2"
+msgstr "Neizdevās pārslēgties uz zaru „%1“. Kļūda: %2"
 
 #: branchcheckoutdialog.cpp:93 branchcheckoutdialog.cpp:105
 #, kde-format
@@ -41,12 +42,13 @@ msgstr "Ierakstiet jaunā zara nosaukumu. Spiediet „Esc“, lai atceltu."
 #: branchcheckoutdialog.cpp:110
 #, kde-format
 msgid "Select branch to checkout from. Press 'Esc' to cancel."
-msgstr "Atlasiet zaru, no kura paņemt. Spiediet „Esc“, lai atceltu"
+msgstr ""
+"Atlasiet zaru, no kura izveidot jauno zaru. Spiediet „Esc“, lai atceltu."
 
 #: branchcheckoutdialog.cpp:133
 #, kde-format
 msgid "Checked out to new branch: %1"
-msgstr "Paņēma uz jaunu zaru: %1"
+msgstr "Pārslēdzās uz jaunu zaru: %1"
 
 #: branchcheckoutdialog.cpp:135
 #, kde-format
@@ -61,12 +63,12 @@ msgstr "Zars"
 #: branchdeletedialog.cpp:124
 #, kde-format
 msgid "Last Activity"
-msgstr ""
+msgstr "Pēdējā aktivitāte"
 
 #: branchdeletedialog.cpp:124
 #, kde-format
 msgid "Last Commit"
-msgstr "Pēdējais iesūtījums"
+msgstr "Pēdējais iesniegums"
 
 #: branchdeletedialog.cpp:137 kateprojecttreeviewcontextmenu.cpp:318
 #, kde-format
@@ -84,7 +86,7 @@ msgstr[2] "Vai tiešām vēlaties dzēst atlasītos zarus?"
 #: branchesdialog.cpp:93
 #, kde-format
 msgid "Select Branch..."
-msgstr "Atlasīt zaru..."
+msgstr "Atlasīt zaru…"
 
 #: branchesdialog.cpp:105 gitwidget.cpp:550 kateprojectconfigpage.cpp:32
 #: kateprojectpluginview.cpp:79
@@ -100,7 +102,7 @@ msgstr "Izveidot jaunu zaru"
 #: branchesdialogmodel.cpp:108
 #, kde-format
 msgid "Create New Branch From..."
-msgstr "Izveidot jaunu zaru no..."
+msgstr "Izveidot jaunu zaru no…"
 
 #: comparebranchesview.cpp:132
 #, kde-format
@@ -111,7 +113,7 @@ msgstr "Atpakaļ"
 #, kde-format
 msgctxt "Tooltip text, describing that '%1' commit is checked out"
 msgid "HEAD at commit %1"
-msgstr "HEAD pie iesūtījuma „%1“"
+msgstr "HEAD pie iesnieguma „%1“"
 
 #: currentgitbranchbutton.cpp:124
 #, kde-format
@@ -128,7 +130,7 @@ msgstr "Aktīvais zars: „%1“"
 #: git/gitforgeconfigwidget.cpp:32
 #, kde-format
 msgid "Detect Service"
-msgstr ""
+msgstr "Noteikt pakalpojumu"
 
 #: git/gitforgeconfigwidget.cpp:37
 #, kde-format
@@ -137,47 +139,51 @@ msgid ""
 "host is taken from the clone URL; the website URL is used to open repository "
 "links in a browser."
 msgstr ""
+"Piesaistiet „Git“ attālos resursdatorus to Forgejo, GitHub vai GitLab "
+"tīmekļa vietnei. Attālais resursdators tiek ņemts no klonēšanas URL; tīmekļa "
+"vietnes URL tiek izmantots repozitorija saišu atvēršanai pārlūkā."
 
 #: git/gitforgeconfigwidget.cpp:45
 #, kde-format
 msgid "Git Remote Host"
-msgstr ""
+msgstr "„Git“ attālais resursdators"
 
 #: git/gitforgeconfigwidget.cpp:45
 #, kde-format
 msgid "Hosting Service"
-msgstr ""
+msgstr "Mitināšanas pakalpojums"
 
 #: git/gitforgeconfigwidget.cpp:45
 #, kde-format
 msgid "Website URL"
-msgstr ""
+msgstr "Tīmekļa vietnes URL"
 
 #: git/gitforgeconfigwidget.cpp:46
 #, kde-format
 msgid "Host from the Git clone URL, optionally followed by its SSH port"
-msgstr ""
+msgstr "Resursdators no „Git“ klonēšanas URL, pēc izvēles ar SSH portu"
 
 #: git/gitforgeconfigwidget.cpp:47
 #, kde-format
 msgid "Forgejo, GitHub, or GitLab software running on the server"
-msgstr ""
+msgstr "Serverī darbojošā Forgejo, GitHub vai GitLab programmatūra"
 
 #: git/gitforgeconfigwidget.cpp:48
 #, kde-format
 msgid "HTTP or HTTPS address used to open repository links in a web browser"
 msgstr ""
+"HTTP vai HTTPS adrese, ko izmanto repozitorija saišu atvēršanai tīmekļa "
+"pārlūkā"
 
 #: git/gitforgeconfigwidget.cpp:56
 #, kde-format
 msgid "Add Mapping"
-msgstr ""
+msgstr "Pievienot piesaisti"
 
 #: git/gitforgeconfigwidget.cpp:57
-#, fuzzy, kde-format
-#| msgid "Remove Selected Files"
+#, kde-format
 msgid "Remove Selected Mapping"
-msgstr "Noņemt atlasītās datnes"
+msgstr "Noņemt atlasīto piesaisti"
 
 #: git/gitforgeconfigwidget.cpp:61
 #, kde-format
@@ -185,114 +191,114 @@ msgid ""
 "Try to identify Forgejo, GitHub, or GitLab from the selected mapping's "
 "website URL"
 msgstr ""
+"Mēģināt noteikt Forgejo, GitHub vai GitLab pēc atlasītās piesaistes tīmekļa "
+"vietnes URL"
 
 #: git/gitforgeconfigwidget.cpp:107
 #, kde-format
 msgctxt "Git hosting service, such as Forgejo, GitHub, or GitLab"
 msgid "The hosting service in row %1 is invalid."
-msgstr ""
+msgstr "Mitināšanas pakalpojums %1. rindā nav derīgs."
 
 #: git/gitforgeconfigwidget.cpp:112
 #, kde-format
 msgid "The Git remote host or website URL in row %1 is invalid."
 msgstr ""
+"„Git“ attālais resursdators vai tīmekļa vietnes URL %1. rindā nav derīgs."
 
 #: git/gitforgeconfigwidget.cpp:139
 #, kde-format
 msgid "git.example.com or git.example.com:2222"
-msgstr ""
+msgstr "git.example.com vai git.example.com:2222"
 
 #: git/gitforgeconfigwidget.cpp:157
 #, kde-format
 msgid "https://git.example.com"
-msgstr ""
+msgstr "https://git.example.com"
 
 #: git/gitforgeconfigwidget.cpp:174
 #, kde-format
 msgid "Select a mapping to detect its hosting service."
-msgstr ""
+msgstr "Atlasiet piesaisti, lai noteiktu tās mitināšanas pakalpojumu."
 
 #: git/gitforgeconfigwidget.cpp:181
 #, kde-format
 msgid ""
 "Enter a valid HTTP or HTTPS website URL before detecting the hosting service."
 msgstr ""
+"Pirms mitināšanas pakalpojuma noteikšanas ievadiet derīgu HTTP vai HTTPS "
+"tīmekļa vietnes URL."
 
 #: git/gitforgeconfigwidget.cpp:192
 #, kde-format
 msgid "Detecting…"
-msgstr ""
+msgstr "Nosaka…"
 
 #: git/gitforgeconfigwidget.cpp:238
 #, kde-format
 msgid "Detected %1."
-msgstr ""
+msgstr "Noteikts: %1."
 
 #: git/gitforgeconfigwidget.cpp:240
 #, kde-format
 msgid "The mapping changed; the detection result was ignored."
-msgstr ""
+msgstr "Piesaiste mainījās; noteikšanas rezultāts tika ignorēts."
 
 #: git/gitforgeconfigwidget.cpp:242
 #, kde-format
 msgid "Service could not be detected; select it manually."
-msgstr ""
+msgstr "Pakalpojumu neizdevās noteikt; izvēlieties to pašrocīgi."
 
 #: git/gitstatus.cpp:163
-#, fuzzy, kde-format
-#| msgid "Modified"
+#, kde-format
 msgid " ‣ Modified"
-msgstr "Mainīts"
+msgstr " ‣ Mainīts"
 
 #: git/gitstatus.cpp:165
-#, fuzzy, kde-format
-#| msgid "Untracked"
+#, kde-format
 msgid " ‣ Untracked"
-msgstr "Neizsekots"
+msgstr " ‣ Neizsekots"
 
 #: git/gitstatus.cpp:167
-#, fuzzy, kde-format
-#| msgid "&Rename"
+#, kde-format
 msgid " ‣ Renamed"
-msgstr "&Pārdēvēt"
+msgstr " ‣ Pārdēvēts"
 
 #: git/gitstatus.cpp:170
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgid " ‣ Deleted"
-msgstr "Dzēst"
+msgstr " ‣ Dzēsts"
 
 #: git/gitstatus.cpp:173
 #, kde-format
 msgid " ‣ Added"
-msgstr ""
+msgstr " ‣ Pievienots"
 
 #: git/gitstatus.cpp:175
 #, kde-format
 msgid " ‣ Copied"
-msgstr ""
+msgstr " ‣ Kopēts"
 
 #: git/gitstatus.cpp:177
 #, kde-format
 msgid " ‣ Ignored"
-msgstr ""
+msgstr " ‣ Ignorēts"
 
 #: git/gitstatus.cpp:185
-#, fuzzy, kde-format
-#| msgid "Conflict"
+#, kde-format
 msgid " ‣ Conflicted"
-msgstr "Konflikts"
+msgstr " ‣ Konflikts"
 
 #: gitcommitdialog.cpp:70 gitcommitdialog.cpp:121
 #, kde-format
 msgid "Commit Changes"
-msgstr "Iesūtīt izmaiņas"
+msgstr "Iesniegt izmaiņas"
 
 #: gitcommitdialog.cpp:74 gitcommitdialog.cpp:120 gitwidget.cpp:264
 #: gitwidget.cpp:1096
 #, kde-format
 msgid "Commit"
-msgstr "Iesūtīt"
+msgstr "Iesniegt"
 
 #: gitcommitdialog.cpp:75
 #, kde-format
@@ -302,12 +308,12 @@ msgstr "Atcelt"
 #: gitcommitdialog.cpp:77
 #, kde-format
 msgid "Write commit message..."
-msgstr "Rakstīt iesūtīšanas ziņojumu..."
+msgstr "Rakstīt iesnieguma ziņojumu…"
 
 #: gitcommitdialog.cpp:84
 #, kde-format
 msgid "Extended commit description..."
-msgstr "Paplašināts iesūtīšanas apraksts..."
+msgstr "Paplašināts iesnieguma apraksts…"
 
 #: gitcommitdialog.cpp:108
 #, kde-format
@@ -322,12 +328,12 @@ msgstr "Grozīt"
 #: gitcommitdialog.cpp:113 gitwidget.cpp:1049
 #, kde-format
 msgid "Amend Last Commit"
-msgstr "Grozīt pēdējo iesūtījumu"
+msgstr "Grozīt pēdējo iesniegumu"
 
 #: gitcommitdialog.cpp:127
 #, kde-format
 msgid "Amending Commit"
-msgstr "Groza iesūtījumu"
+msgstr "Groza iesniegumu"
 
 #: gitcommitdialog.cpp:210
 #, kde-format
@@ -344,7 +350,7 @@ msgstr "<span style=\"color:%1;\">%2</span> / 52"
 #: gitstatusmodel.cpp:98
 #, kde-format
 msgid "Staged"
-msgstr "Pievienots"
+msgstr "Sagatavots"
 
 #: gitstatusmodel.cpp:100
 #, kde-format
@@ -384,7 +390,7 @@ msgstr " atcelts."
 #: gitwidget.cpp:314
 #, kde-format
 msgid "Refresh git status"
-msgstr "Pārlādēt „git“ statusu"
+msgstr "Atsvaidzināt „git“ statusu"
 
 #: gitwidget.cpp:336 kateprojectview.cpp:52
 #, kde-format
@@ -394,7 +400,8 @@ msgstr "Filtrēt…"
 #: gitwidget.cpp:427
 #, kde-format
 msgid "Failed to find .git directory for '%1', things may not work correctly"
-msgstr "Neizdevās atrast „%1“ '.git' mapi. Kaut kas var līdz galam nedarboties"
+msgstr ""
+"Neizdevās atrast „%1“ mapi „.git“; dažas funkcijas var nedarboties pareizi"
 
 #: gitwidget.cpp:647
 #, kde-format
@@ -409,17 +416,17 @@ msgstr "„%1“ veiksmīgi izpildījās: %2"
 #: gitwidget.cpp:673
 #, kde-format
 msgid "Failed to stage file. Error:"
-msgstr "Neizdevās pievienot datni. Kļūda:"
+msgstr "Neizdevās sagatavot datni. Kļūda:"
 
 #: gitwidget.cpp:686
 #, kde-format
 msgid "Failed to unstage file. Error:"
-msgstr "Neizdevās noņemt pievienotu datni. Kļūda:"
+msgstr "Neizdevās atcelt datnes sagatavošanu. Kļūda:"
 
 #: gitwidget.cpp:697
 #, kde-format
 msgid "Failed to discard changes. Error:"
-msgstr "Neizdevās noraidīt izmaiņas. Kļūda:"
+msgstr "Neizdevās atmest izmaiņas. Kļūda:"
 
 #: gitwidget.cpp:708
 #, kde-format
@@ -434,32 +441,32 @@ msgstr "Neizdevās atvērt datni pie HEAD: %1"
 #: gitwidget.cpp:756
 #, kde-format
 msgid "Failed to get Diff of file: %1"
-msgstr "Neizdevās iegūt „Diff“ datnei: %1"
+msgstr "Neizdevās iegūt datnes atšķirības: %1"
 
 #: gitwidget.cpp:826
 #, kde-format
 msgid "Failed to commit: %1"
-msgstr "Neizdevās iesūtīt: %1"
+msgstr "Neizdevās iesniegt: %1"
 
 #: gitwidget.cpp:830
 #, kde-format
 msgid "Changes committed successfully."
-msgstr "Izmaiņas ir veiksmīgi iesūtītas."
+msgstr "Izmaiņas ir veiksmīgi iesniegtas."
 
 #: gitwidget.cpp:840
 #, kde-format
 msgid "Nothing to commit. Please stage your changes first."
-msgstr "Nav nekā, ko iesūtīt. Vispirms pievienojiet izmaiņas."
+msgstr "Nav nekā, ko iesniegt. Vispirms sagatavojiet izmaiņas."
 
 #: gitwidget.cpp:854
 #, kde-format
 msgid "Commit message cannot be empty."
-msgstr "Iesūtīšanas ziņa nevar būt tukša."
+msgstr "Iesnieguma ziņojums nevar būt tukšs."
 
 #: gitwidget.cpp:985
 #, kde-format
 msgid "No diff for %1...%2"
-msgstr "„Diff“ neko neatgrieza %1...%2"
+msgstr "Nav atšķirību %1...%2"
 
 #: gitwidget.cpp:991
 #, kde-format
@@ -469,17 +476,17 @@ msgstr "Neizdevās salīdzināt %1...%2"
 #: gitwidget.cpp:1006
 #, kde-format
 msgid "Failed to get numstat when diffing %1...%2"
-msgstr "„Diff“ laikā neizdevās iegūt „numstat“ %1...%2"
+msgstr "Neizdevās iegūt numstat, salīdzinot %1...%2"
 
 #: gitwidget.cpp:1041
 #, kde-format
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: gitwidget.cpp:1058
 #, kde-format
 msgid "Checkout Branch"
-msgstr "Paņemt zaru"
+msgstr "Pārslēgties uz zaru"
 
 #: gitwidget.cpp:1070
 #, kde-format
@@ -489,22 +496,22 @@ msgstr "Dzēst zaru"
 #: gitwidget.cpp:1084
 #, kde-format
 msgid "Compare Branch with..."
-msgstr "Salīdzināt zaru ar..."
+msgstr "Salīdzināt zaru ar…"
 
 #: gitwidget.cpp:1090
 #, kde-format
 msgid "Show Commit"
-msgstr "Rādīt iesūtījumu"
+msgstr "Rādīt iesniegumu"
 
 #: gitwidget.cpp:1108
 #, kde-format
 msgid "Show Last Commit"
-msgstr "Rādīt pēdējo iesūtījumu"
+msgstr "Rādīt pēdējo iesniegumu"
 
 #: gitwidget.cpp:1126
 #, kde-format
 msgid "Open Commit..."
-msgstr "Atvērt iesūtījumu..."
+msgstr "Atvērt iesniegumu…"
 
 #: gitwidget.cpp:1129 gitwidget.cpp:1163
 #, kde-format
@@ -519,32 +526,32 @@ msgstr "Rādīt vēsturi"
 #: gitwidget.cpp:1167
 #, kde-format
 msgid "Pop Last Stash"
-msgstr "Pielietot un dzēst pēdējo atlicinājumu"
+msgstr "Lietot un dzēst pēdējo atlicinājumu"
 
 #: gitwidget.cpp:1171
 #, kde-format
 msgid "Pop Stash"
-msgstr "Pielietot un dzēst atlicinājumu"
+msgstr "Lietot un dzēst atlicinājumu"
 
 #: gitwidget.cpp:1175
 #, kde-format
 msgid "Apply Last Stash"
-msgstr "Pielietot pēdējo atlicinājumu"
+msgstr "Lietot pēdējo atlicinājumu"
 
 #: gitwidget.cpp:1177
 #, kde-format
 msgid "Stash (Keep Staged)"
-msgstr "Atlicinājums (turēt pievienotu)"
+msgstr "Atlicināt (paturēt sagatavotās)"
 
 #: gitwidget.cpp:1181
 #, kde-format
 msgid "Stash (Include Untracked)"
-msgstr "Atlicinājums (iekļaut neizsekotu)"
+msgstr "Atlicināt (iekļaut neizsekotās)"
 
 #: gitwidget.cpp:1185
 #, kde-format
 msgid "Apply Stash"
-msgstr "Pielietot atlicinājumu"
+msgstr "Lietot atlicinājumu"
 
 #: gitwidget.cpp:1186
 #, kde-format
@@ -552,21 +559,19 @@ msgid "Drop Stash"
 msgstr "Nomest atlicinājumu"
 
 #: gitwidget.cpp:1190
-#, fuzzy, kde-format
-#| msgid "Pop Stash"
+#, kde-format
 msgid "Show Stash"
-msgstr "Pielietot un dzēst atlicinājumu"
+msgstr "Rādīt atlicinājumu"
 
 #: gitwidget.cpp:1194
-#, fuzzy, kde-format
-#| msgid "Show Diff"
+#, kde-format
 msgid "Show Stash Diff"
-msgstr "Rādīt „Diff“"
+msgstr "Rādīt atlicinājuma atšķirības"
 
 #: gitwidget.cpp:1232
 #, kde-format
 msgid "Stage All"
-msgstr "Atlicināt visu"
+msgstr "Sagatavot visu"
 
 #: gitwidget.cpp:1234
 #, kde-format
@@ -576,12 +581,12 @@ msgstr "Noņemt visu"
 #: gitwidget.cpp:1234
 #, kde-format
 msgid "Discard All"
-msgstr "Noraidīt visu"
+msgstr "Atmest visu"
 
 #: gitwidget.cpp:1237
 #, kde-format
 msgid "Open .gitignore"
-msgstr "Atvērt '.gitignore'"
+msgstr "Atvērt „.gitignore“"
 
 #: gitwidget.cpp:1238 gitwidget.cpp:1287 gitwidget.cpp:1338
 #: kateprojectconfigpage.cpp:137 kateprojectconfigpage.cpp:149
@@ -592,7 +597,7 @@ msgstr "Rādīt „Diff“"
 #: gitwidget.cpp:1255
 #, kde-format
 msgid "Are you sure you want to discard all changes?"
-msgstr "Vai tiešām vēlaties noraidīt visas izmaiņas?"
+msgstr "Vai tiešām vēlaties atmest visas izmaiņas?"
 
 #: gitwidget.cpp:1260
 #, kde-format
@@ -607,12 +612,12 @@ msgstr "Atvērt datni"
 #: gitwidget.cpp:1279
 #, kde-format
 msgid "Unstage File"
-msgstr "Noņemt datnes pievienošanu"
+msgstr "Atcelt datnes sagatavošanu"
 
 #: gitwidget.cpp:1279
 #, kde-format
 msgid "Stage File"
-msgstr "Pievienot datni"
+msgstr "Sagatavot datni"
 
 #: gitwidget.cpp:1280
 #, kde-format
@@ -622,7 +627,7 @@ msgstr "Noņemt"
 #: gitwidget.cpp:1280
 #, kde-format
 msgid "Discard"
-msgstr "Noraidīt"
+msgstr "Atmest"
 
 #: gitwidget.cpp:1288
 #, kde-format
@@ -642,7 +647,7 @@ msgstr "Rādīt vēsturi"
 #: gitwidget.cpp:1309
 #, kde-format
 msgid "Are you sure you want to discard the changes in this file?"
-msgstr "Vai tiešām vēlaties noraidīt šajā datnē veiktās izmaiņas?"
+msgstr "Vai tiešām vēlaties atmest šajā datnē veiktās izmaiņas?"
 
 #: gitwidget.cpp:1320
 #, kde-format
@@ -652,22 +657,22 @@ msgstr "Vai tiešām vēlaties noņemt šo datni?"
 #: gitwidget.cpp:1337
 #, kde-format
 msgid "Unstage All"
-msgstr "Noņemt visu datņu pievienošanu"
+msgstr "Atcelt visu sagatavošanu"
 
 #: gitwidget.cpp:1404
 #, kde-format
 msgid "Unstage Selected Files"
-msgstr "Noņemt atlasīto datņu pievienošanu"
+msgstr "Atcelt atlasīto datņu sagatavošanu"
 
 #: gitwidget.cpp:1404
 #, kde-format
 msgid "Stage Selected Files"
-msgstr "Pievienot atlasītās datnes"
+msgstr "Sagatavot atlasītās datnes"
 
 #: gitwidget.cpp:1405
 #, kde-format
 msgid "Discard Selected Files"
-msgstr "Izmest atlasītās datnes"
+msgstr "Atmest atlasītās datnes"
 
 #: gitwidget.cpp:1409
 #, kde-format
@@ -677,7 +682,7 @@ msgstr "Noņemt atlasītās datnes"
 #: gitwidget.cpp:1422
 #, kde-format
 msgid "Are you sure you want to discard the changes?"
-msgstr "Vai tiešām vēlaties izmest izmaiņas?"
+msgstr "Vai tiešām vēlaties atmest izmaiņas?"
 
 #: gitwidget.cpp:1427
 #, kde-format
@@ -685,16 +690,14 @@ msgid "Are you sure you want to remove these untracked changes?"
 msgstr "Vai tiešām vēlaties noņemt šīs neizsekotās izmaiņas?"
 
 #: kateproject.cpp:236
-#, fuzzy, kde-format
-#| msgid "Modified"
+#, kde-format
 msgid "(Modified)"
-msgstr "Mainīts"
+msgstr "(Mainīts)"
 
 #: kateproject.cpp:238
-#, fuzzy, kde-format
-#| msgid "Staged"
+#, kde-format
 msgid "(Staged)"
-msgstr "Pievienots"
+msgstr "(Sagatavots)"
 
 #: kateproject.cpp:312
 #, kde-format
@@ -704,24 +707,22 @@ msgstr "Kļūda"
 #: kateproject.cpp:317
 #, kde-format
 msgid "'%1' is not a valid file name."
-msgstr ""
+msgstr "„%1“ nav derīgs datnes nosaukums."
 
 #: kateproject.cpp:328
-#, fuzzy, kde-format
-#| msgid "File name already exists"
+#, kde-format
 msgid "A file named '%1' already exists."
-msgstr "Datne ar šādu nosaukumu jau pastāv"
+msgstr "Datne ar nosaukumu „%1“ jau pastāv."
 
 #: kateproject.cpp:350
-#, fuzzy, kde-format
-#| msgid "Failed to create file: %1, Error: %2"
+#, kde-format
 msgid "Failed to rename '%1' to '%2': %3"
-msgstr "Neizdevās izveidot datni: „%1“. Kļūda: %2"
+msgstr "Neizdevās pārdēvēt „%1“ par „%2“: %3"
 
 #: kateproject.cpp:459
 #, kde-format
 msgid "Malformed JSON file '%1': %2"
-msgstr "Slikto formatēta JSON datne „%1“: %2"
+msgstr "Slikti formatēta JSON datne „%1“: %2"
 
 #: kateproject.cpp:527 kateprojectplugin.cpp:916 kateprojectpluginview.cpp:84
 #: kateprojectpluginview.cpp:240 kateprojectviewtree.cpp:382
@@ -744,13 +745,13 @@ msgstr "Projekta pabeigšana"
 #: kateprojectconfigpage.cpp:31
 #, kde-format
 msgid "General"
-msgstr ""
+msgstr "Vispārīgi"
 
 #: kateprojectconfigpage.cpp:38
 #, kde-format
 msgctxt "Groupbox title"
 msgid "Autoload Repositories && Build Trees"
-msgstr "Automātiski ielādēt repozitorijus un būvēt kokus"
+msgstr "Automātiski ielādēt repozitorijus un būvēšanas kokus"
 
 #: kateprojectconfigpage.cpp:40
 #, kde-format
@@ -758,8 +759,8 @@ msgid ""
 "Project plugin is able to autoload repository working copies and build trees "
 "when there is no .kateproject file defined yet."
 msgstr ""
-"Projektu spraudnis spēj automātiski ielādēt repozitorija darba kopija un "
-"būvēt kokus, kad vēl nav definēta „.kateproject“ datne."
+"Projektu spraudnis spēj automātiski ielādēt repozitoriju darba kopijas un "
+"būvēšanas kokus, ja vēl nav definēta „.kateproject“ datne."
 
 #: kateprojectconfigpage.cpp:43
 #, kde-format
@@ -790,7 +791,7 @@ msgstr "&CMake"
 #, kde-format
 msgctxt "Groupbox title"
 msgid "Directory Listing"
-msgstr ""
+msgstr "Mapes satura uzskaite"
 
 #: kateprojectconfigpage.cpp:63
 #, kde-format
@@ -798,11 +799,13 @@ msgid ""
 "When directory listing is enabled, autoloaded repository projects show all "
 "files instead of only VCS-tracked files."
 msgstr ""
+"Ja mapes satura uzskaite ir ieslēgta, automātiski ielādētie repozitoriju "
+"projekti rāda visas datnes, nevis tikai versiju kontroles sistēmas izsekotās."
 
 #: kateprojectconfigpage.cpp:66
 #, kde-format
 msgid "Include files untracked by repository"
-msgstr ""
+msgstr "Iekļaut repozitorija neizsekotās datnes"
 
 #: kateprojectconfigpage.cpp:68
 #, kde-format
@@ -810,11 +813,13 @@ msgid ""
 "Show all files in the project directory including files not tracked by the "
 "version control system, such as those excluded via .gitignore."
 msgstr ""
+"Rādīt visas projekta mapes datnes, arī tās, kuras versiju kontroles sistēma "
+"neizseko, piemēram, ar .gitignore izslēgtās."
 
 #: kateprojectconfigpage.cpp:72
 #, kde-format
 msgid "Show hidden files in non-VCS projects"
-msgstr ""
+msgstr "Rādīt slēptās datnes projektos bez versiju kontroles"
 
 #: kateprojectconfigpage.cpp:73
 #, kde-format
@@ -822,6 +827,8 @@ msgid ""
 "Show hidden files (dotfiles) in the project file tree for projects not "
 "loaded using version control."
 msgstr ""
+"Rādīt slēptās datnes (ar punktu sākošās) projekta datņu kokā projektiem, kas "
+"nav ielādēti ar versiju kontroles sistēmu."
 
 #: kateprojectconfigpage.cpp:82
 #, kde-format
@@ -867,7 +874,7 @@ msgid ""
 "for very large repositories"
 msgstr ""
 "Ja nav norādīts, izmanto sistēmas pagaidu mapi, kas var pārpildīties ļoti "
-"lielu repozitoriju gadījumā."
+"lielu repozitoriju gadījumā"
 
 #: kateprojectconfigpage.cpp:107
 #, kde-format
@@ -890,23 +897,23 @@ msgstr "Šķērsprojektu pabeigšana"
 #: kateprojectconfigpage.cpp:111
 #, kde-format
 msgid "Cross-Project Goto Symbol"
-msgstr "Šķērprojektu „iet uz simbolu“"
+msgstr "Šķērsprojektu „iet uz simbolu“"
 
 #: kateprojectconfigpage.cpp:118
 #, kde-format
 msgctxt "Groupbox title"
 msgid "Window Title"
-msgstr ""
+msgstr "Loga virsraksts"
 
 #: kateprojectconfigpage.cpp:119
 #, kde-format
 msgid "Prefix window title with project name"
-msgstr ""
+msgstr "Loga virsrakstā vispirms rādīt projekta nosaukumu"
 
 #: kateprojectconfigpage.cpp:121
 #, kde-format
 msgid "Show the current project's name before the existing window title."
-msgstr ""
+msgstr "Rādīt pašreizējā projekta nosaukumu pirms esošā loga virsraksta."
 
 #: kateprojectconfigpage.cpp:131
 #, kde-format
@@ -932,7 +939,7 @@ msgstr "Atvērt datni"
 #: kateprojectconfigpage.cpp:139 kateprojectconfigpage.cpp:151
 #, kde-format
 msgid "Stage / Unstage"
-msgstr "Pievienot / noņemt pievienošanu"
+msgstr "Sagatavot / atcelt sagatavošanu"
 
 #: kateprojectconfigpage.cpp:146
 #, kde-format
@@ -943,7 +950,7 @@ msgstr "Dubultklikšķis „git“ statusa skatā"
 #, kde-format
 msgctxt "Groupbox title"
 msgid "Git Hosting"
-msgstr ""
+msgstr "„Git“ mitināšana"
 
 #: kateprojectconfigpage.cpp:200 kateprojectpluginview.cpp:78
 #: kateprojecttreeviewcontextmenu.cpp:310
@@ -999,7 +1006,7 @@ msgstr "Piezīmes"
 #: kateprojectinfoviewcodeanalysis.cpp:30
 #, kde-format
 msgid "Start Analysis..."
-msgstr "Sākt analīzi..."
+msgstr "Sākt analīzi…"
 
 #: kateprojectinfoviewcodeanalysis.cpp:38
 #, kde-format
@@ -1022,7 +1029,7 @@ msgid ""
 "Using %1 installed at: %2.<br/><br/>%3. The tool will be run on all project "
 "files which match this list of file extensions:<br/><b>%4</b>"
 msgstr ""
-"Izmanto „%1“, kas ir instalēts: %2.<br/><br/>%3. Rīku palaidīš visām "
+"Izmanto „%1“, kas ir instalēts: %2.<br/><br/>%3. Rīku palaidīs visām "
 "projekta datnēm atbilstoši šim datņu paplašinājumu sarakstam:<br/><b>%4</b>"
 
 #: kateprojectinfoviewcodeanalysis.cpp:144
@@ -1057,7 +1064,7 @@ msgstr "Nosaukums"
 #: kateprojectinfoviewindex.cpp:40
 #, kde-format
 msgid "Kind"
-msgstr "Tips"
+msgstr "Veids"
 
 #: kateprojectinfoviewindex.cpp:40
 #, kde-format
@@ -1087,7 +1094,7 @@ msgstr "Indeksēšana nav ieslēgta"
 #: kateprojectplugin.cpp:322
 #, kde-format
 msgid "Confirm project closing: %1"
-msgstr "Pirms aizvēršanas projektu apstipriniet: %1"
+msgstr "Apstipriniet projekta aizvēršanu: %1"
 
 #: kateprojectplugin.cpp:323
 #, kde-format
@@ -1107,23 +1114,22 @@ msgid ""
 "separator (backslash on Windows)."
 msgstr ""
 "Pilns ceļš uz pašreizējo projektu, neskaitot datnes nosaukumu, ar sistēmas "
-"ceļa atdalītāju (apgriezta slīpsvītra „Windows“ sistēmās)"
+"ceļa atdalītāju (apgriezta slīpsvītra „Windows“ sistēmās)."
 
 #: kateprojectplugin.cpp:803
 #, kde-format
 msgid "File path relative to the project directory"
-msgstr ""
+msgstr "Datnes ceļš relatīvi pret projekta mapi"
 
 #: kateprojectpluginview.cpp:68
 #, kde-format
 msgid "Project Manager"
-msgstr "Projekta vadītājs"
+msgstr "Projektu pārvaldnieks"
 
 #: kateprojectpluginview.cpp:89
-#, fuzzy, kde-format
-#| msgid "Close Project"
+#, kde-format
 msgid "Current Project"
-msgstr "Aizvērt projektu"
+msgstr "Pašreizējais projekts"
 
 #: kateprojectpluginview.cpp:91
 #, kde-format
@@ -1143,7 +1149,7 @@ msgstr "Aizvērt projektu"
 #: kateprojectpluginview.cpp:178
 #, kde-format
 msgid "Open &Folder..."
-msgstr "Atvērt &mapi..."
+msgstr "Atvērt &mapi…"
 
 #: kateprojectpluginview.cpp:184
 #, kde-format
@@ -1186,15 +1192,14 @@ msgid "Reload Project"
 msgstr "Pārlādēt projektu"
 
 #: kateprojectpluginview.cpp:226
-#, fuzzy, kde-format
-#| msgid "Reload Project"
+#, kde-format
 msgid "Reload All Projects"
-msgstr "Pārlādēt projektu"
+msgstr "Pārlādēt visus projektus"
 
 #: kateprojectpluginview.cpp:237
 #, kde-format
 msgid "Checkout Git Branch"
-msgstr "Paņemt „Git“ zaru"
+msgstr "Pārslēgties uz „Git“ zaru"
 
 #: kateprojectpluginview.cpp:243 kateprojectpluginview.cpp:899
 #, kde-format
@@ -1209,18 +1214,18 @@ msgstr "Iet uz: %1"
 #: kateprojectpluginview.cpp:246 kateprojecttreeviewcontextmenu.cpp:325
 #, kde-format
 msgid "Git Hosting"
-msgstr ""
+msgstr "„Git“ mitināšana"
 
 #: kateprojectpluginview.cpp:250 kateprojectpluginview.cpp:914
 #: kateprojectpluginview.cpp:944
 #, kde-format
 msgid "Open on Git Hosting Service"
-msgstr ""
+msgstr "Atvērt „Git“ mitināšanas pakalpojumā"
 
 #: kateprojectpluginview.cpp:251 kateprojectpluginview.cpp:910
 #, kde-format
 msgid "Copy Git Hosting Link"
-msgstr ""
+msgstr "Kopēt „Git“ mitināšanas saiti"
 
 #: kateprojectpluginview.cpp:338
 #, kde-format
@@ -1230,18 +1235,17 @@ msgstr "Projektu indekss"
 #: kateprojectpluginview.cpp:909 kateprojecttreeviewcontextmenu.cpp:199
 #, kde-format
 msgid "Detecting Git hosting service…"
-msgstr ""
+msgstr "Nosaka „Git“ mitināšanas pakalpojumu…"
 
 #: kateprojectpluginview.cpp:941 kateprojecttreeviewcontextmenu.cpp:212
 #, kde-format
 msgid "Open on %1"
-msgstr ""
+msgstr "Atvērt %1"
 
 #: kateprojectpluginview.cpp:942 kateprojecttreeviewcontextmenu.cpp:215
-#, fuzzy, kde-format
-#| msgid "Copy Location"
+#, kde-format
 msgid "Copy %1 Link"
-msgstr "Kopēt vietu"
+msgstr "Kopēt %1 saiti"
 
 #: kateprojectpluginview.cpp:1007
 #, kde-format
@@ -1316,7 +1320,7 @@ msgstr "Rādīt „Git“ vēsturi"
 #: kateprojecttreeviewcontextmenu.cpp:326
 #, kde-format
 msgid "External Tools"
-msgstr ""
+msgstr "Ārējie rīki"
 
 #: kateprojectviewtree.cpp:382
 #, kde-format
@@ -1346,7 +1350,7 @@ msgstr "Neizdodas atrast mapi: %1"
 #: kateprojectworker.cpp:314
 #, kde-format
 msgid "Invalid regex pattern in exclude_patterns %1"
-msgstr ""
+msgstr "Nederīgs regulārās izteiksmes paraugs exclude_patterns %1"
 
 #: kateprojectworker.cpp:800
 #, kde-format
@@ -1358,18 +1362,18 @@ msgid ""
 msgstr ""
 "Neizdevās ielādēt „%1“ balstītu projektu, jo „%1“ nav instalēts vai to "
 "neizdevās atrast PATH vides mainīgajā. Instalējiet „%1“ vai projekta "
-"iestatījumos izslēdziet opciju „Automātiski ielādēt repozitorijus un būvēt "
-"kokus“."
+"iestatījumos izslēdziet opciju „Automātiski ielādēt repozitorijus un "
+"būvēšanas kokus“."
 
 #: project_commands.cpp:35
 #, kde-format
 msgid "Execute a command in the active project's terminal."
-msgstr "Izpildīt programmu aktīvā projekta terminālī."
+msgstr "Izpildīt komandu aktīvā projekta terminālī."
 
 #: project_commands.cpp:47
 #, kde-format
 msgid "No cmd provided"
-msgstr "Nav norādīt komanda"
+msgstr "Nav norādīta komanda"
 
 #: project_commands.cpp:60
 #, kde-format
@@ -1380,21 +1384,18 @@ msgstr "Projekta komanda"
 #, kde-format
 msgid "Stash message (optional). Enter to confirm, Esc to leave."
 msgstr ""
-"Atlicināšanas ziņa (nav obligāta). Ievadiet, lai apstiprinātu, „Esc“, lai "
-"izietu."
+"Atlicinājuma ziņojums (nav obligāts). Enter — apstiprināt, Esc — iziet."
 
 #: stashdialog.cpp:43
 #, kde-format
 msgid "Type to filter, Enter to pop stash, Esc to leave."
 msgstr ""
-"Rakstiet, lai filtrētu, spiediet „Enter“, lai pielietotu un dzēstu "
-"atlicinājumu, vai „Esc“, lai izietu"
+"Rakstiet, lai filtrētu; Enter — lietot un dzēst atlicinājumu; Esc — iziet."
 
 #: stashdialog.cpp:137 stashdialog.cpp:199
-#, fuzzy, kde-format
-#| msgid "Failed to commit: %1"
+#, kde-format
 msgid "Failed to run git: %1"
-msgstr "Neizdevās iesūtīt: %1"
+msgstr "Neizdevās palaist git: %1"
 
 #: stashdialog.cpp:163
 #, kde-format
@@ -1409,7 +1410,7 @@ msgstr "Izmaiņas ir veiksmīgi atlicinātas."
 #: stashdialog.cpp:184
 #, kde-format
 msgid "Loading..."
-msgstr ""
+msgstr "Ielādē…"
 
 #: stashdialog.cpp:193
 #, kde-format
@@ -1419,7 +1420,7 @@ msgstr "Neizdevās iegūt atlicināšanas sarakstu. Kļūda: "
 #: stashdialog.cpp:219
 #, kde-format
 msgid "Failed to apply stash. Error: "
-msgstr "Neizdevās pielietot atlicinājumu. Kļūda: "
+msgstr "Neizdevās lietot atlicinājumu. Kļūda: "
 
 #: stashdialog.cpp:221
 #, kde-format
@@ -1429,12 +1430,12 @@ msgstr "Neizdevās nomest atlicinājumu. Kļūda: "
 #: stashdialog.cpp:223
 #, kde-format
 msgid "Failed to pop stash. Error: "
-msgstr "Neizdevās pielietot un dzēst atlicinājumu. Kļūda: "
+msgstr "Neizdevās lietot un dzēst atlicinājumu. Kļūda: "
 
 #: stashdialog.cpp:227
 #, kde-format
 msgid "Stash applied successfully."
-msgstr "Atlicinājums ir pielietots."
+msgstr "Atlicinājums ir lietots."
 
 #: stashdialog.cpp:229
 #, kde-format
@@ -1444,7 +1445,7 @@ msgstr "Atlicinājums ir nomests."
 #: stashdialog.cpp:231
 #, kde-format
 msgid "Stash popped successfully."
-msgstr "Atlicinājums ir pielietots un dzēsts."
+msgstr "Atlicinājums ir lietots un dzēsts."
 
 #: stashdialog.cpp:261
 #, kde-format
@@ -1454,67 +1455,67 @@ msgstr "Atlicinājuma parādīšana neizdevās. Kļūda: "
 #: stashdialog.cpp:264
 #, kde-format
 msgid "Diff - stash"
-msgstr "Diff — atlicināt"
+msgstr "Diff — atlicinājums"
 
 #: tools/clazy.h:26
 #, kde-format
 msgid "Clazy (Qt/C++)"
-msgstr ""
+msgstr "Clazy (Qt/C++)"
 
 #: tools/clazy.h:31
 #, kde-format
 msgid "Clazy is a static analysis tool for Qt/C++ code"
-msgstr ""
+msgstr "Clazy ir Qt/C++ koda statiskās analīzes rīks"
 
 #: tools/clazy.h:72
 #, kde-format
 msgid "Please install 'clazy'"
-msgstr ""
+msgstr "Lūdzu, instalējiet „clazy“"
 
 #: tools/clazycurrent.h:24
 #, kde-format
 msgid "Clazy - Current File"
-msgstr ""
+msgstr "Clazy — pašreizējā datne"
 
 #: tools/clazycurrent.h:29
 #, kde-format
 msgid "clang-tidy is a clang-based C++ “linter” tool"
-msgstr ""
+msgstr "clang-tidy ir uz clang balstīts C++ koda pārbaudes („linter“) rīks"
 
 #: tools/clippy.h:28
 #, kde-format
 msgid "Clippy (Rust)"
-msgstr ""
+msgstr "Clippy (Rust)"
 
 #: tools/clippy.h:33
 #, kde-format
 msgid "Clippy is a static analysis tool for Rust code"
-msgstr ""
+msgstr "Clippy ir Rust koda statiskās analīzes rīks"
 
 #: tools/clippy.h:96
 #, kde-format
 msgid "Please install 'cargo'"
-msgstr ""
+msgstr "Lūdzu, instalējiet „cargo“"
 
 #: tools/cppcheck.h:26
 #, kde-format
 msgid "Cppcheck (C++)"
-msgstr ""
+msgstr "Cppcheck (C++)"
 
 #: tools/cppcheck.h:31
 #, kde-format
 msgid "Cppcheck is a static analysis tool for C/C++ code"
-msgstr ""
+msgstr "Cppcheck ir C/C++ koda statiskās analīzes rīks"
 
 #: tools/cppcheck.h:64
 #, kde-format
 msgid "Please install 'cppcheck'"
-msgstr ""
+msgstr "Lūdzu, instalējiet „cppcheck“"
 
 #: tools/eslint.h:23
 #, kde-format
 msgid "ESLint"
-msgstr ""
+msgstr "ESLint"
 
 #: tools/eslint.h:28
 #, kde-format
@@ -1522,36 +1523,38 @@ msgid ""
 "ESLint is a static analysis tool & style guide enforcer for JavaScript/"
 "Typescript code"
 msgstr ""
+"ESLint ir JavaScript/Typescript koda statiskās analīzes un stila vadlīniju "
+"ievērošanas rīks"
 
 #: tools/eslint.h:67
 #, kde-format
 msgid "Please install 'eslint'"
-msgstr ""
+msgstr "Lūdzu, instalējiet „eslint“"
 
 #: tools/flake8.h:26
 #, kde-format
 msgid "Flake8 (Python)"
-msgstr ""
+msgstr "Flake8 (Python)"
 
 #: tools/flake8.h:31
 #, kde-format
 msgid "Flake8: Your Tool For Style Guide Enforcement for Python"
-msgstr ""
+msgstr "Flake8 — rīks Python stila vadlīniju ievērošanai"
 
 #: tools/flake8.h:77
 #, kde-format
 msgid "Please install 'flake8'"
-msgstr ""
+msgstr "Lūdzu, instalējiet „flake8“"
 
 #: tools/ruff.h:24
 #, kde-format
 msgid "Ruff (Python)"
-msgstr ""
+msgstr "Ruff (Python)"
 
 #: tools/ruff.h:29
 #, kde-format
 msgid "An extremely fast Python linter"
-msgstr ""
+msgstr "Ārkārtīgi ātrs Python koda pārbaudes rīks"
 
 #: tools/ruff.h:60
 #, kde-format
@@ -1559,31 +1562,33 @@ msgid ""
 "Ruff is not installed. Please use your package manager to install it. See "
 "https://docs.astral.sh/ruff/installation/"
 msgstr ""
+"Ruff nav instalēts. Lūdzu, instalējiet to ar pakotņu pārvaldnieku. Skatiet "
+"https://docs.astral.sh/ruff/installation/"
 
 #: tools/shellcheck.h:24
 #, kde-format
 msgid "ShellCheck (sh/bash)"
-msgstr ""
+msgstr "ShellCheck (sh/bash)"
 
 #: tools/shellcheck.h:29
 #, kde-format
 msgid "ShellCheck is a static analysis and linting tool for sh/bash scripts"
-msgstr ""
+msgstr "ShellCheck ir sh/bash skriptu statiskās analīzes un pārbaudes rīks"
 
 #: tools/shellcheck.h:73
 #, kde-format
 msgid "Please install ShellCheck (see https://www.shellcheck.net)"
-msgstr ""
+msgstr "Lūdzu, instalējiet ShellCheck (skatiet https://www.shellcheck.net)"
 
 #: tools/tidy.h:24
 #, kde-format
 msgid "Html Tidy"
-msgstr ""
+msgstr "Html Tidy"
 
 #: tools/tidy.h:29
 #, kde-format
 msgid "Runs html tidy on current file"
-msgstr ""
+msgstr "Palaiž html tidy pašreizējai datnei"
 
 #: tools/tidy.h:64
 #, kde-format
@@ -1591,6 +1596,8 @@ msgid ""
 "Html tidy is not installed. Please use your package manager to install it. "
 "See https://www.html-tidy.org/"
 msgstr ""
+"Html tidy nav instalēts. Lūdzu, instalējiet to ar pakotņu pārvaldnieku. "
+"Skatiet https://www.html-tidy.org/"
 
 #. i18n: ectx: Menu (projects)
 #: ui.rc:9
@@ -1600,13 +1607,11 @@ msgstr "&Projekti"
 
 #. i18n: ectx: ToolBar (projectplugin)
 #: ui.rc:30
-#, fuzzy, kde-format
-#| msgid "Project Completion"
+#, kde-format
 msgid "Project Plugin"
-msgstr "Projekta pabeigšana"
+msgstr "Projekta spraudnis"
 
 #, fuzzy
-#~| msgid "Failed to get stash list. Error: "
 #~ msgid "Failed to get the git status"
 #~ msgstr "Neizdevās iegūt atlicināšanas sarakstu. Kļūda: "
 

@@ -37,7 +37,9 @@ msgstr "Jarayonni işga tuşirib bölmadi"
 msgid ""
 "You are not allowed to execute arbitrary external applications. If you want "
 "to be able to do this, contact your system administrator."
-msgstr "Sizga ixtiyoriy taşqi ilovalarni bajarişga ruxsat berilmagan."
+msgstr ""
+"Sizga ixtiyoriy taşqi ilovalarni bajarişga ruxsat berilmagan. Agar buni "
+"qilişni xohlasangiz, tizim administratoringizga murojaat qiling."
 
 #: plugin_katetextfilter.cpp:163
 #, kde-format

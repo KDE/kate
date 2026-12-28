@@ -212,7 +212,7 @@ msgstr "Joriy ACP seansini yakunlaş"
 #: acpclientchat.ui:92
 #, kde-format
 msgid "Show the reasoning of the agent expanded instead of collapsed"
-msgstr "Agent mulohazasini yigilgan holda emas, yoyilgan holda körsatiş"
+msgstr "Agent mulohazasini yiğilgan holda emas, yoyilgan holda körsatiş"
 
 #. i18n: ectx: property (text), widget (QPushButton, clearChatButton)
 #: acpclientchat.ui:108
@@ -644,7 +644,7 @@ msgstr[1] "%1 satr"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click to collapse the text"
-msgstr "Matnni yigiş uçun bosing"
+msgstr "Matnni yiğiş uçun bosing"
 
 #: acpcollapsibletextwidget.cpp:237
 #, kde-format

@@ -75,7 +75,7 @@ msgstr "Go Fmt: Butun faylni formatlaş"
 #, kde-format
 msgctxt "External tool category"
 msgid "Go"
-msgstr "Ötiş"
+msgstr "Go"
 
 #. i18n: file: 9
 #, kde-format
@@ -308,7 +308,7 @@ msgstr "Vositani tahrirlaş"
 #: tooldialog.ui:20
 #, kde-format
 msgid "Na&me:"
-msgstr "&Ismi:"
+msgstr "No&mi:"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, edtName)
 #: tooldialog.ui:32
@@ -528,7 +528,8 @@ msgid ""
 "the name."
 msgstr ""
 "Agar bu yerda nom körsatsangiz, buyruqni köriniş buyruq satridan "
-"çaqirişingiz mumkin."
+"siz_körsatgan_nom bilan çaqirişingiz mumkin. Iltimos, nomda böş joy yoki "
+"tabulyatsiya işlatmang."
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, edtCommand)
 #: tooldialog.ui:281

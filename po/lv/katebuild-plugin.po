@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:07+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: ectx: attribute (title), widget (QWidget, buildOutput)
 #: build.ui:36
@@ -228,7 +228,7 @@ msgid ""
 "Cannot make \"%f\" substitution. No open file or the current file is "
 "untitled!"
 msgstr ""
-"Nav iespējams aizvietot „%f“. Nav atvērta datne vai pašreizējā datne nav "
+"Nav iespējams aizstāt „%f“. Nav atvērta datne vai pašreizējā datne nav "
 "nosaukta!"
 
 #: plugin_katebuild.cpp:1040
@@ -237,7 +237,7 @@ msgid ""
 "Cannot make \"%d\" substitution. No open file or the current file is "
 "untitled!"
 msgstr ""
-"Nav iespējams aizvietot „%d“. Nav atvērta datne vai pašreizējā datne nav "
+"Nav iespējams aizstāt „%d“. Nav atvērta datne vai pašreizējā datne nav "
 "nosaukta!"
 
 #: plugin_katebuild.cpp:1044
@@ -246,14 +246,13 @@ msgid ""
 "Cannot make \"%n\" substitution. No open file or the current file is "
 "untitled!"
 msgstr ""
-"Nav iespējams aizvietot „%n“. Nav atvērta datne vai pašreizējā datne nav "
+"Nav iespējams aizstāt „%n“. Nav atvērta datne vai pašreizējā datne nav "
 "nosaukta!"
 
 #: plugin_katebuild.cpp:1055
 #, kde-format
 msgid "Cannot make project substitution (%B). No open project!"
-msgstr ""
-"Nevar izveidot projekta aizvietojumu (%B). Nav atvērts neviens projekts!"
+msgstr "Nevar izveidot projekta aizstājumu (%B). Nav atvērts neviens projekts!"
 
 #: plugin_katebuild.cpp:1068
 #, kde-format
@@ -611,22 +610,18 @@ msgstr "Atlasīt mapi, ko ievietot"
 #~ msgstr "Tīrīt"
 
 #, fuzzy
-#~| msgid "Config"
 #~ msgid "ConfigClean"
 #~ msgstr "Konfigurācija"
 
 #, fuzzy
-#~| msgid "Build"
 #~ msgid "build"
 #~ msgstr "Būvēt"
 
 #, fuzzy
-#~| msgid "Clean"
 #~ msgid "clean"
 #~ msgstr "Tīrīt"
 
 #, fuzzy
-#~| msgid "Build failed."
 #~ msgid "Building <b>%1</b> had warnings."
 #~ msgstr "Būvēšana neizdevās."
 
@@ -649,48 +644,38 @@ msgstr "Atlasīt mapi, ko ievietot"
 #~ msgstr "Iepriekšējā kļūda"
 
 #, fuzzy
-#~| msgctxt "The same word as 'make' uses to mark an error."
-#~| msgid "error"
 #~ msgid "Error"
 #~ msgstr "kļūda"
 
 #, fuzzy
-#~| msgid "Warnings"
 #~ msgid "Warning"
 #~ msgstr "Brīdinājumi"
 
 #, fuzzy
-#~| msgid "Errors"
 #~ msgid "Only Errors"
 #~ msgstr "Kļūdas"
 
 #, fuzzy
-#~| msgid "Errors && Warnings"
 #~ msgid "Errors and Warnings"
 #~ msgstr "Kļūdas un brīdinājumi"
 
 #, fuzzy
-#~| msgid "Build Output"
 #~ msgid "Parsed Output"
 #~ msgstr "Būvēšanas izvade"
 
 #, fuzzy
-#~| msgid "Build Output"
 #~ msgid "Full Output"
 #~ msgstr "Būvēšanas izvade"
 
 #, fuzzy
-#~| msgid "Build failed."
 #~ msgid "Build and Run Default Target"
 #~ msgstr "Būvēšana neizdevās."
 
 #, fuzzy
-#~| msgid "Build failed."
 #~ msgid "Build Previous Target"
 #~ msgstr "Būvēšana neizdevās."
 
 #, fuzzy
-#~| msgid "Config"
 #~ msgid "config"
 #~ msgstr "Konfigurācija"
 
@@ -698,27 +683,22 @@ msgstr "Atlasīt mapi, ko ievietot"
 #~ msgstr "Būvēšanas izvade"
 
 #, fuzzy
-#~| msgid "Next Target"
 #~ msgid "Next Set of Targets"
 #~ msgstr "Nākamais mērķis"
 
 #, fuzzy
-#~| msgid "Target %1"
 #~ msgid "Target Set %1"
 #~ msgstr "Mērķis %1"
 
 #, fuzzy
-#~| msgid "Targets"
 #~ msgid "Target"
 #~ msgstr "Mērķi"
 
 #, fuzzy
-#~| msgid "Targets"
 #~ msgid "Target:"
 #~ msgstr "Mērķi"
 
 #, fuzzy
-#~| msgid "Next Target"
 #~ msgid "Sets of Targets"
 #~ msgstr "Nākamais mērķis"
 

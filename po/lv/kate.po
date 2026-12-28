@@ -8,21 +8,22 @@
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:07+0000\n"
-"PO-Revision-Date: 2025-11-07 18:21+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: 2026-12-28 01:10+0000\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -49,14 +50,14 @@ msgstr "„Kate“ — jaudīgs teksta redaktors"
 #: kate/main.cpp:123 kwrite/main.cpp:51
 #, kde-format
 msgid "(c) 2000-2024 The Kate Authors"
-msgstr "(c) 2000—2024 „Kate“ autori"
+msgstr "(c) 2000–2024 „Kate“ autori"
 
 #: kate/main.cpp:169 lib/autotests/kate_view_mgmt_test2.cpp:298
 #: lib/autotests/kate_view_mgmt_test2.cpp:600
 #: lib/autotests/kate_view_mgmt_test2.cpp:636
 #, kde-format
 msgid "Start Kate with a given session."
-msgstr "Palaist „Kate“ ar norādīto sesiju"
+msgstr "Palaist „Kate“ ar norādīto sesiju."
 
 #: kate/main.cpp:170 lib/autotests/kate_view_mgmt_test2.cpp:299
 #: lib/autotests/kate_view_mgmt_test2.cpp:601
@@ -68,7 +69,7 @@ msgstr "sesija"
 #: kate/main.cpp:175
 #, kde-format
 msgid "Start Kate with a new anonymous session, implies '-n'."
-msgstr "Palaist „Kate“ ar jaunu anonīmu sesiju, nozīmē arī „-n“"
+msgstr "Palaist „Kate“ ar jaunu anonīmu sesiju, nozīmē arī „-n“."
 
 #: kate/main.cpp:180
 #, kde-format
@@ -137,29 +138,36 @@ msgstr "kolonna"
 #: kate/main.cpp:211 kwrite/main.cpp:115
 #, kde-format
 msgid "Read the contents of stdin."
-msgstr "Lasīt „stdin„ saturu."
+msgstr "Lasīt „stdin“ saturu."
 
 #: kate/main.cpp:216 kwrite/main.cpp:119
 #, kde-format
 msgid "The files/URLs opened by the application will be deleted after use"
-msgstr "Programmas atvērtās datnes/URL pēc lietošanas dzēsīs"
+msgstr "Lietotnes atvērtās datnes/URL pēc lietošanas dzēsīs"
 
-#: kate/main.cpp:220 kwrite/main.cpp:123
+#: kate/main.cpp:221
+#, kde-format
+msgid "Open the specified diff/patch files in the diff viewer"
+msgstr ""
+
+#: kate/main.cpp:225 kwrite/main.cpp:123
 #, kde-format
 msgid ""
 "Starts the application in self-test mode for some basic functions checks and "
 "quits afterwards"
 msgstr ""
+"Palaiž lietotni pašpārbaudes režīmā, lai pārbaudītu dažas pamatfunkcijas, un "
+"pēc tam iziet"
 
-#: kate/main.cpp:224 kwrite/main.cpp:127
+#: kate/main.cpp:229 kwrite/main.cpp:127
 #, kde-format
 msgid "Documents to open."
 msgstr "Atveramie dokumenti."
 
-#: kate/main.cpp:224 kwrite/main.cpp:127
+#: kate/main.cpp:229 kwrite/main.cpp:127
 #, kde-format
 msgid "[urls...]"
-msgstr "[url...]"
+msgstr "[url…]"
 
 #: kwrite/main.cpp:47
 #, kde-format
@@ -204,29 +212,29 @@ msgstr "Git"
 #: lib/commitfilesview.cpp:626
 #, kde-format
 msgid "Renamed %1 => %2"
-msgstr ""
+msgstr "Pārdēvēts %1 => %2"
 
 #: lib/commitfilesview.cpp:646
 #, kde-format
 msgid "Invalid hash"
-msgstr "Nederīgs jaucējkods"
+msgstr "Nederīga jaucējvērtība"
 
 #: lib/commitfilesview.cpp:652 lib/filehistorywidget.cpp:907
 #, kde-format
 msgid "%1 doesn't exist in a git repo."
-msgstr "„%1“ nepastāv „git“ repozitorijā"
+msgstr "„%1“ nepastāv „git“ repozitorijā."
 
 #: lib/commitfilesview.cpp:662
 #, kde-format
 msgctxt "@title:tab"
 msgid "Commit %1"
-msgstr "Iesūtīt „%1“"
+msgstr "Iesniegums %1"
 
 #: lib/commitfilesview.cpp:675
 #, kde-format
 msgctxt "@title:tab"
 msgid "Stash %1"
-msgstr ""
+msgstr "Atlicinājums %1"
 
 #. i18n: ectx: Menu (file)
 #: lib/data/kateui.rc:6
@@ -458,10 +466,9 @@ msgid "Enable Suppression"
 msgstr "Ieslēgt apspiešanu"
 
 #: lib/diagnostics/diagnosticview.cpp:1648
-#, fuzzy, kde-format
-#| msgid "Show Side&bars"
+#, kde-format
 msgid "Show fixes"
-msgstr "Rādīt sānu &joslas"
+msgstr "Rādīt labojumus"
 
 #: lib/diff/diffeditor.cpp:204
 #, kde-format
@@ -492,14 +499,14 @@ msgstr "Rediģēt rindiņu"
 #, kde-format
 msgid "Stage Line"
 msgid_plural "Stage Lines"
-msgstr[0] "Pievienot rindu"
-msgstr[1] "Pievienot rindas"
-msgstr[2] "Pievienot rindas"
+msgstr[0] "Sagatavot rindu"
+msgstr[1] "Sagatavot rindas"
+msgstr[2] "Sagatavot rindas"
 
 #: lib/diff/diffeditor.cpp:293
 #, kde-format
 msgid "Stage Hunk"
-msgstr "Pievienot apgabalu"
+msgstr "Sagatavot apgabalu"
 
 #: lib/diff/diffeditor.cpp:300
 #, kde-format
@@ -518,28 +525,32 @@ msgstr "Izmest apgabalu"
 #, kde-format
 msgid "Unstage Line"
 msgid_plural "Unstage Lines"
-msgstr[0] "Noņemt rindas pievienošanu"
-msgstr[1] "Noņemt rindu pievienošanu"
-msgstr[2] "Noņemt rindu pievienošanu"
+msgstr[0] "Atcelt rindas sagatavošanu"
+msgstr[1] "Atcelt rindu sagatavošanu"
+msgstr[2] "Atcelt rindu sagatavošanu"
 
 #: lib/diff/diffeditor.cpp:317
 #, kde-format
 msgid "Unstage Hunk"
-msgstr "Noņemt apgabala pievienošanu"
+msgstr "Atcelt apgabala sagatavošanu"
 
-#: lib/diff/diffwidget.cpp:47
-#, fuzzy, kde-format
-#| msgid "Diff %1"
+#: lib/diff/diffwidget.cpp:55 lib/diff/diffwidget.cpp:71
+#: lib/diff/diffwidget.cpp:1307 lib/kateconfigdialog.cpp:377
+#, kde-format
+msgid "Diff"
+msgstr "Atšķirība"
+
+#: lib/diff/diffwidget.cpp:59
+#, kde-format
 msgid "Diff - %1"
-msgstr "Atšķirība %1"
+msgstr "Atšķirība — %1"
 
-#: lib/diff/diffwidget.cpp:50
-#, fuzzy, kde-format
-#| msgid "Diff %1..%2"
+#: lib/diff/diffwidget.cpp:62
+#, kde-format
 msgid "Diff - %1..%2"
-msgstr "Atšķirība %1..%2"
+msgstr "Atšķirība — %1..%2"
 
-#: lib/diff/diffwidget.cpp:56
+#: lib/diff/diffwidget.cpp:68
 #, kde-format
 msgid ""
 "<b>git</b> not found. Git is needed to diff the documents. If git is already "
@@ -550,65 +561,59 @@ msgstr ""
 "dokumentos. Ja „git“ sistēmā jau ir instalēts, pārliecinieties, ka PATH "
 "mainīgais ir pareizs. Skatīt https://git-scm.com/downloads"
 
-#: lib/diff/diffwidget.cpp:59 lib/diff/diffwidget.cpp:1301
-#: lib/kateconfigdialog.cpp:377
-#, kde-format
-msgid "Diff"
-msgstr "Atšķirība"
-
-#: lib/diff/diffwidget.cpp:126
+#: lib/diff/diffwidget.cpp:138
 #, kde-format
 msgid "Diff %1 .. %2"
 msgstr "Atšķirība %1 .. %2"
 
-#: lib/diff/diffwidget.cpp:156
+#: lib/diff/diffwidget.cpp:168
 #, kde-format
 msgid "Show/Hide Commit Info"
-msgstr "Rādīt/slēpt iesūtīšanas informāciju"
+msgstr "Rādīt/slēpt iesnieguma informāciju"
 
-#: lib/diff/diffwidget.cpp:161
+#: lib/diff/diffwidget.cpp:173
 #, kde-format
 msgid "Jump to Next File"
 msgstr "Pārlēkt uz nākamo datni"
 
-#: lib/diff/diffwidget.cpp:165
+#: lib/diff/diffwidget.cpp:177
 #, kde-format
 msgid "Jump to Previous File"
 msgstr "Pārlēkt uz iepriekšējo datni"
 
-#: lib/diff/diffwidget.cpp:169
+#: lib/diff/diffwidget.cpp:181
 #, kde-format
 msgid "Jump to Next Hunk"
 msgstr "Pārlēkt uz nākamo apgabalu"
 
-#: lib/diff/diffwidget.cpp:173
+#: lib/diff/diffwidget.cpp:185
 #, kde-format
 msgid "Jump to Previous Hunk"
 msgstr "Pārlēkt uz iepriekšējo apgabalu"
 
-#: lib/diff/diffwidget.cpp:177
+#: lib/diff/diffwidget.cpp:189
 #, kde-format
 msgctxt "Tooltip for a button, clicking the button reloads the diff"
 msgid "Reload Diff"
 msgstr "Pārlādēt atšķirību"
 
-#: lib/diff/diffwidget.cpp:181
+#: lib/diff/diffwidget.cpp:193
 #, kde-format
 msgctxt "Tooltip for a button"
 msgid "Show diff with full context, not just the changed lines"
 msgstr "Rādīt atšķirību ar pilnu kontekstu — ne tikai izmainītajām rindām"
 
-#: lib/diff/diffwidget.cpp:907 lib/diff/diffwidget.cpp:1113
+#: lib/diff/diffwidget.cpp:916 lib/diff/diffwidget.cpp:1119
 #, kde-format
 msgid "New file %1"
 msgstr "Jauna datne „%1“"
 
-#: lib/diff/diffwidget.cpp:909 lib/diff/diffwidget.cpp:1115
+#: lib/diff/diffwidget.cpp:918 lib/diff/diffwidget.cpp:1121
 #, kde-format
 msgid "Deleted file %1"
 msgstr "Dzēsta datne „%1“"
 
-#: lib/diff/diffwidget.cpp:1284 lib/diff/diffwidget.cpp:1285
+#: lib/diff/diffwidget.cpp:1290 lib/diff/diffwidget.cpp:1291
 #, kde-format
 msgid "No differences found"
 msgstr "Atšķirības nav atrastas"
@@ -635,18 +640,19 @@ msgid ""
 "terms are given then messages matching all the search terms will be shown.</"
 "li></ul>To trigger the filter, press the <b>Enter</b> key."
 msgstr ""
-"Filtrēt žurnālu.<ul><li>Lietojiet <code>\"a:\"</code> prefiksu, lai filtrētu "
-"pēc autora vārda. Piemēram, <b>a:jānis bērziņs</b></li><li>Lietojiet <code>"
-"\"!a:\"</code> prefiksu, lai nerādīto noteiktu autoru. Piemēram, <b>!a:jānis "
-"bērziņš</b></li><li>Lietojiet <code>\"since:\"</code> prefiksu, lai rādītu "
-"iesniegtās izmaiņas pēc noteikta datuma. Tiks pārbaudīts katru izmaiņu "
-"autora datums. Datuma formāts ir gggg-MM-dd, piemēram, <b>since:2025-04-17</"
-"b></li><li>Lietojiet <code>\"until:\"</code> prefiksu, lai parādītu "
-"iesniegtās izmaiņas pirms dotā datuma. Tiks pārbaudīts katru izmaiņu autora "
-"datums. Datuma formāts ir gggg-MM-dd, piemēram, <b>until:2025-04-17</b></"
-"li><li>Lai filtrētu ziņas, vienkārši rakstiet meklējamo tekstu. Ja ir "
-"ierakstīti vairāki meklējami teksti, programma parādīs visu meklējamo tekstu "
-"atbilsmes.</li></ul>Lai ieslēgtu filtru, spiediet <b>Enter</b> taustiņu."
+"Filtrēt žurnālu.<ul><li>Lietojiet prefiksu <code>\"a:\"</code>, lai filtrētu "
+"pēc autora vārda. Piemēram, <b>a:jānis bērziņš</b></li><li>Lietojiet "
+"prefiksu <code>\"!a:\"</code>, lai izslēgtu kādu autoru. Piemēram, <b>!a:"
+"jānis bērziņš</b></li><li>Lietojiet prefiksu <code>\"since:\"</code>, lai "
+"rādītu iesniegumus pēc dotā datuma. Tiks pārbaudīts katra iesnieguma autora "
+"datums. Datuma formāts ir yyyy-MM-dd, piemēram, <b>since:2025-04-17</b></"
+"li><li>Lietojiet prefiksu <code>\"until:\"</code>, lai rādītu iesniegumus "
+"pirms dotā datuma. Tiks pārbaudīts katra iesnieguma autora datums. Datuma "
+"formāts ir yyyy-MM-dd, piemēram, <b>until:2025-04-17</b></li><li>Lai "
+"filtrētu ziņojumus, vienkārši ierakstiet meklējamo tekstu. Ja ir doti "
+"vairāki meklējamie teksti, tiks parādīti ziņojumi, kas atbilst visiem "
+"meklējamajiem tekstiem.</li></ul>Lai ieslēgtu filtru, nospiediet taustiņu "
+"<b>Enter</b>."
 
 #: lib/filehistorywidget.cpp:726
 #, kde-format
@@ -663,405 +669,411 @@ msgstr ""
 #, kde-format
 msgctxt "@menu:action"
 msgid "Copy Commit Hash"
-msgstr "Kopēt iesūtīšanas jaucējkodu"
+msgstr "Kopēt iesnieguma jaucējvērtību"
 
 #: lib/filehistorywidget.cpp:790
 #, kde-format
 msgctxt "@menu:action"
 msgid "Show Full Commit"
-msgstr "Rādīt pilnu iesūtījumu"
+msgstr "Rādīt pilnu iesniegumu"
 
 #: lib/filehistorywidget.cpp:926
-#, fuzzy, kde-format
-#| msgctxt "@title:tab"
-#| msgid "File History - %1"
+#, kde-format
 msgctxt "@title:tab"
 msgid "History - %1"
-msgstr "Datnes vēsture — „%1“"
+msgstr "Vēsture — %1"
 
 #: lib/jsonsettings.cpp:30
-#, fuzzy, kde-format
-#| msgid "&Settings"
+#, kde-format
 msgid "User Settings"
-msgstr "Ie&statījumi"
+msgstr "Lietotāja iestatījumi"
 
 #: lib/jsonsettings.cpp:39
-#, fuzzy, kde-format
-#| msgid "&Settings"
+#, kde-format
 msgid "Settings file:"
-msgstr "Ie&statījumi"
+msgstr "Iestatījumu datne:"
 
 #: lib/jsonsettings.cpp:75
-#, fuzzy, kde-format
-#| msgid "&Settings"
+#, kde-format
 msgid "Default Settings"
-msgstr "Ie&statījumi"
+msgstr "Noklusējuma iestatījumi"
 
 #: lib/jsonsettings.cpp:125
 #, kde-format
 msgid "No JSON data to validate."
-msgstr ""
+msgstr "Nav JSON datu, ko validēt."
 
 #: lib/jsonsettings.cpp:134
 #, kde-format
 msgid "JSON data is valid."
-msgstr ""
+msgstr "JSON dati ir derīgi."
 
 #: lib/jsonsettings.cpp:136
 #, kde-format
 msgid "JSON data is invalid: no JSON object"
-msgstr ""
+msgstr "JSON dati nav derīgi: nav JSON objekta"
 
 #: lib/jsonsettings.cpp:139
 #, kde-format
 msgid "JSON data is invalid: %1"
-msgstr ""
+msgstr "JSON dati nav derīgi: %1"
 
-#: lib/kateapp.cpp:143
+#: lib/kateapp.cpp:144
 msgid ""
 "Running this editor with sudo can cause bugs and expose you to security "
 "vulnerabilities. Instead use this editor normally and you will be prompted "
 "for elevated privileges when saving documents if needed."
 msgstr ""
 "Redaktora palaišana ar „sudo“ var izraisīt kļūdas un ierīci pakļaut drošības "
-"ievainojamībām. Tā vietā programmu lietojiet ierastā veidā — ja, saglabājot "
+"ievainojamībām. Tā vietā redaktoru lietojiet ierastā veidā — ja, saglabājot "
 "dokumentu, būs nepieciešams paaugstināt privilēģijas, redaktors pats lūgs to "
 "izdarīt."
 
-#: lib/kateapp.cpp:150
+#: lib/kateapp.cpp:151
 msgid ""
 "Running this editor with kdesu can cause bugs and expose you to security "
 "vulnerabilities. Instead use this editor normally and you will be prompted "
 "for elevated privileges when saving documents if needed."
 msgstr ""
 "Redaktora palaišana ar „kdesu“ var izraisīt kļūdas un ierīci pakļaut "
-"drošības ievainojamībām. Tā vietā programmu lietojiet ierastā veidā — ja, "
+"drošības ievainojamībām. Tā vietā redaktoru lietojiet ierastā veidā — ja, "
 "saglabājot dokumentu, būs nepieciešams paaugstināt privilēģijas, redaktors "
 "pats lūgs to izdarīt."
 
-#: lib/kateapp.cpp:388
+#: lib/kateapp.cpp:389
 #, kde-format
 msgid "Christoph Cullmann"
 msgstr "Christoph Cullmann"
 
-#: lib/kateapp.cpp:388
+#: lib/kateapp.cpp:389
 #, kde-format
 msgid "Maintainer"
 msgstr "Uzturētājs"
 
-#: lib/kateapp.cpp:389
+#: lib/kateapp.cpp:390
 #, kde-format
 msgid "Dominik Haumann"
 msgstr "Dominik Haumann"
 
-#: lib/kateapp.cpp:389 lib/kateapp.cpp:392 lib/kateapp.cpp:393
-#: lib/kateapp.cpp:394 lib/kateapp.cpp:395 lib/kateapp.cpp:401
+#: lib/kateapp.cpp:390 lib/kateapp.cpp:393 lib/kateapp.cpp:394
+#: lib/kateapp.cpp:395 lib/kateapp.cpp:396 lib/kateapp.cpp:402
 #, kde-format
 msgid "Core Developer"
 msgstr "Pamatizstrādātājs"
 
-#: lib/kateapp.cpp:390
+#: lib/kateapp.cpp:391
 #, kde-format
 msgid "Sven Brauch"
 msgstr "Sven Brauch"
 
-#: lib/kateapp.cpp:390 lib/kateapp.cpp:391 lib/kateapp.cpp:396
+#: lib/kateapp.cpp:391 lib/kateapp.cpp:392 lib/kateapp.cpp:397
 #, kde-format
 msgid "Developer"
 msgstr "Izstrādātājs"
 
-#: lib/kateapp.cpp:391
+#: lib/kateapp.cpp:392
 #, kde-format
 msgid "Kåre Särs"
 msgstr "Kåre Särs"
 
-#: lib/kateapp.cpp:392
+#: lib/kateapp.cpp:393
 #, kde-format
 msgid "Waqar Ahmed"
 msgstr "Waqar Ahmed"
 
-#: lib/kateapp.cpp:393
+#: lib/kateapp.cpp:394
 #, kde-format
 msgid "Anders Lund"
 msgstr "Anders Lund"
 
-#: lib/kateapp.cpp:394
+#: lib/kateapp.cpp:395
 #, kde-format
 msgid "Joseph Wenninger"
 msgstr "Joseph Wenninger"
 
-#: lib/kateapp.cpp:395
+#: lib/kateapp.cpp:396
 #, kde-format
 msgid "Hamish Rodda"
 msgstr "Hamish Rodda"
 
-#: lib/kateapp.cpp:396
+#: lib/kateapp.cpp:397
 #, kde-format
 msgid "Alexander Neundorf"
 msgstr "Alexander Neundorf"
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:398
 #, kde-format
 msgid "Waldo Bastian"
 msgstr "Waldo Bastian"
 
-#: lib/kateapp.cpp:397
+#: lib/kateapp.cpp:398
 #, kde-format
 msgid "The cool buffersystem"
 msgstr "Lieliskā bufersistēma"
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:399
 #, kde-format
 msgid "Charles Samuels"
 msgstr "Charles Samuels"
 
-#: lib/kateapp.cpp:398
+#: lib/kateapp.cpp:399
 #, kde-format
 msgid "The Editing Commands"
 msgstr "Rediģēšanas komandas"
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:400
 #, kde-format
 msgid "Matt Newell"
 msgstr "Matt Newell"
 
-#: lib/kateapp.cpp:399
+#: lib/kateapp.cpp:400
 #, kde-format
 msgid "Testing, ..."
-msgstr "Testēšana, ..."
+msgstr "Testēšana, …"
 
-#: lib/kateapp.cpp:400
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "Michael Bartl"
 msgstr "Michael Bartl"
 
-#: lib/kateapp.cpp:400
+#: lib/kateapp.cpp:401
 #, kde-format
 msgid "Former Core Developer"
 msgstr "Iepriekšējais pamatizstrādātājs"
 
-#: lib/kateapp.cpp:401
+#: lib/kateapp.cpp:402
 #, kde-format
 msgid "Michael McCallum"
 msgstr "Michael McCallum"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "Jochen Wilhemly"
 msgstr "Jochen Wilhemly"
 
-#: lib/kateapp.cpp:402
+#: lib/kateapp.cpp:403
 #, kde-format
 msgid "KWrite Author"
 msgstr "„KWrite“ autors"
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "Michael Koch"
 msgstr "Michael Koch"
 
-#: lib/kateapp.cpp:403
+#: lib/kateapp.cpp:404
 #, kde-format
 msgid "KWrite port to KParts"
 msgstr "„KWrite“ ports uz „KParts“"
 
-#: lib/kateapp.cpp:404
+#: lib/kateapp.cpp:405
 #, kde-format
 msgid "Christian Gebauer"
 msgstr "Christian Gebauer"
 
-#: lib/kateapp.cpp:405
+#: lib/kateapp.cpp:406
 #, kde-format
 msgid "Simon Hausmann"
 msgstr "Simon Hausmann"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "Glen Parker"
 msgstr "Glen Parker"
 
-#: lib/kateapp.cpp:406
+#: lib/kateapp.cpp:407
 #, kde-format
 msgid "KWrite Undo History, Kspell integration"
-msgstr "„KWrite“ atatsaukšanas vēsture, „Kspell“ integrācija"
+msgstr "„KWrite“ atsaukšanas vēsture, „Kspell“ integrācija"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "Scott Manson"
 msgstr "Scott Manson"
 
-#: lib/kateapp.cpp:407
+#: lib/kateapp.cpp:408
 #, kde-format
 msgid "KWrite XML Syntax highlighting support"
 msgstr "„KWrite“ XML sintakses izcelšanas atbalsts"
 
-#: lib/kateapp.cpp:408
+#: lib/kateapp.cpp:409
 #, kde-format
 msgid "John Firebaugh"
 msgstr "John Firebaugh"
 
-#: lib/kateapp.cpp:408
+#: lib/kateapp.cpp:409
 #, kde-format
 msgid "Patches and more"
 msgstr "Labojumi un vairāk"
 
-#: lib/kateapp.cpp:409
+#: lib/kateapp.cpp:410
 #, kde-format
 msgid "Pablo Martín"
 msgstr "Pablo Martín"
 
-#: lib/kateapp.cpp:410
+#: lib/kateapp.cpp:411
 #, kde-format
 msgid "Python Plugin Developer"
 msgstr "„Python“ spraudņa izstrādātājs"
 
-#: lib/kateapp.cpp:413
+#: lib/kateapp.cpp:414
 #, kde-format
 msgid "Gerald Senarclens de Grancy"
 msgstr "Gerald Senarclens de Grancy"
 
-#: lib/kateapp.cpp:413
+#: lib/kateapp.cpp:414
 #, kde-format
 msgid "QA and Scripting"
 msgstr "Kvalitātes kontrole un skriptēšana"
 
-#: lib/kateapp.cpp:416
+#: lib/kateapp.cpp:417
 #, kde-format
 msgid "Tyson Tan"
 msgstr "Tyson Tan"
 
-#: lib/kateapp.cpp:417
+#: lib/kateapp.cpp:418
 #, kde-format
 msgid "Designer of Kate's mascot 'Kate the Cyber Woodpecker'"
 msgstr "„Kate“ talismana „Kiberdzenis Kate“ dizaineris"
 
-#: lib/kateapp.cpp:420
+#: lib/kateapp.cpp:421
 #, kde-format
 msgid "Matteo Merli"
 msgstr "Matteo Merli"
 
-#: lib/kateapp.cpp:420
+#: lib/kateapp.cpp:421
 #, kde-format
 msgid "Highlighting for RPM Spec-Files, Perl, Diff and more"
 msgstr "Izcelšana „RPM Spec“ datnēm, „Perl“, „Diff“ un vairāk"
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:422
 #, kde-format
 msgid "Rocky Scaletta"
 msgstr "Rocky Scaletta"
 
-#: lib/kateapp.cpp:421
+#: lib/kateapp.cpp:422
 #, kde-format
 msgid "Highlighting for VHDL"
 msgstr "VHDL izcelšana"
 
-#: lib/kateapp.cpp:422
+#: lib/kateapp.cpp:423
 #, kde-format
 msgid "Yury Lebedev"
 msgstr "Yury Lebedev"
 
-#: lib/kateapp.cpp:422
+#: lib/kateapp.cpp:423
 #, kde-format
 msgid "Highlighting for SQL"
 msgstr "SQL izcelšana"
 
-#: lib/kateapp.cpp:423
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Chris Ross"
 msgstr "Chris Ross"
 
-#: lib/kateapp.cpp:423
+#: lib/kateapp.cpp:424
 #, kde-format
 msgid "Highlighting for Ferite"
 msgstr "„Ferite“ izcelšana"
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Nick Roux"
 msgstr "Nick Roux"
 
-#: lib/kateapp.cpp:424
+#: lib/kateapp.cpp:425
 #, kde-format
 msgid "Highlighting for ILERPG"
 msgstr "ILERPG izcelšana"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Carsten Niehaus"
 msgstr "Carsten Niehaus"
 
-#: lib/kateapp.cpp:425
+#: lib/kateapp.cpp:426
 #, kde-format
 msgid "Highlighting for LaTeX"
 msgstr "„LaTeX“ izcelšana"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Per Wigren"
 msgstr "Per Wigren"
 
-#: lib/kateapp.cpp:426
+#: lib/kateapp.cpp:427
 #, kde-format
 msgid "Highlighting for Makefiles, Python"
 msgstr "„Makefile“ un „Python“ izcelšana"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Jan Fritz"
 msgstr "Jan Fritz"
 
-#: lib/kateapp.cpp:427
+#: lib/kateapp.cpp:428
 #, kde-format
 msgid "Highlighting for Python"
 msgstr "„Python“ izcelšana"
 
-#: lib/kateapp.cpp:428
+#: lib/kateapp.cpp:429
 #, kde-format
 msgid "Daniel Naber"
 msgstr "Daniel Naber"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Roland Pabel"
 msgstr "Roland Pabel"
 
-#: lib/kateapp.cpp:429
+#: lib/kateapp.cpp:430
 #, kde-format
 msgid "Highlighting for Scheme"
 msgstr "„Scheme“ izcelšana"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "Cristi Dumitrescu"
 msgstr "Cristi Dumitrescu"
 
-#: lib/kateapp.cpp:430
+#: lib/kateapp.cpp:431
 #, kde-format
 msgid "PHP Keyword/Datatype list"
 msgstr "PHP atslēgvārdu/datu tipu saraksts"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:432
 #, kde-format
 msgid "Carsten Pfeiffer"
 msgstr "Carsten Pfeiffer"
 
-#: lib/kateapp.cpp:431
+#: lib/kateapp.cpp:432
 #, kde-format
 msgid "Very nice help"
 msgstr "Ļoti jauka palīdzība"
 
-#: lib/kateapp.cpp:432
+#: lib/kateapp.cpp:433
 #, kde-format
 msgid "All people who have contributed and I have forgotten to mention"
 msgstr ""
 "Visi cilvēki, kuri ir snieguši palīdzību un kurus esmu aizmirsis pieminēt"
 
-#: lib/kateapp.cpp:603
+#: lib/kateapp.cpp:609
 #, kde-format
 msgid "Folders can only be opened when the projects plugin is enabled"
 msgstr "Mapes var atvērt tikai pēc projektu spraudņa ieslēgšanas"
 
-#: lib/kateapp.cpp:696
+#: lib/kateapp.cpp:642
+#, kde-format
+msgid "Cannot open directory '%1' as a diff."
+msgstr ""
+
+#: lib/kateapp.cpp:648
+#, fuzzy, kde-format
+#| msgid "File \"%1\" could not be moved to \"%2\""
+msgid "The diff file '%1' could not be opened: %2"
+msgstr "Datni „%1“ neizdevās pārvietot uz „%2“"
+
+#: lib/kateapp.cpp:748
 #, kde-format
 msgid ""
 "The file '%1' could not be opened: it is not a normal file, it is a folder."
@@ -1075,12 +1087,12 @@ msgstr "Konfigurēt"
 #: lib/kateconfigdialog.cpp:122
 #, kde-format
 msgid "Behavior"
-msgstr "Izturēšanās"
+msgstr "Uzvedība"
 
 #: lib/kateconfigdialog.cpp:124
 #, kde-format
 msgid "Behavior Options"
-msgstr "Izturēšanās opcijas"
+msgstr "Uzvedības opcijas"
 
 #: lib/kateconfigdialog.cpp:131
 #, kde-format
@@ -1094,14 +1106,14 @@ msgid ""
 "This list will be prepended to your PATH environment variable. E.g '/home/"
 "USER/myapps/bin/:/home/USER/.local/bin'"
 msgstr ""
-"Saraksts mapēm, kas atdalītas ar %1, kurās „Kate“ meklēs palaižamas "
-"programmas. Šo sarakstu varat pievienot PATH vides mainīgā sākumam, "
-"piemēram, /„home/USER/myapps/bin/:/home/USER/.local/bin“"
+"Ar %1 atdalītu mapju saraksts, kurās „Kate“ meklēs palaižamās programmas. "
+"Šis saraksts tiks pievienots PATH vides mainīgā sākumā, piemēram, „/home/"
+"USER/myapps/bin/:/home/USER/.local/bin“"
 
 #: lib/kateconfigdialog.cpp:153
 #, kde-format
 msgid "&Behavior"
-msgstr "&Izturēšanās"
+msgstr "&Uzvedība"
 
 #: lib/kateconfigdialog.cpp:158
 #, kde-format
@@ -1114,8 +1126,8 @@ msgid ""
 "If enabled, each document will be opened in its own window. If not enabled, "
 "each document will be opened in a new tab in the current window."
 msgstr ""
-"Ja ieslēgts, katru dokumentu atvērs savā logā. Ja nav ieslēgts, katru "
-"dokumentu atvērs jaunā aktīvā loga cilnē."
+"Ja ieslēgts, katrs dokuments tiks atvērts savā logā. Ja nav ieslēgts, katrs "
+"dokuments tiks atvērts jaunā cilnē pašreizējā logā."
 
 #: lib/kateconfigdialog.cpp:171
 #, kde-format
@@ -1151,7 +1163,8 @@ msgstr "Bez ierobežojuma"
 #: lib/kateconfigdialog.cpp:195
 #, kde-format
 msgid "Use a separate &dialog for handling externally modified files"
-msgstr "Izmantot atsevišķu &lodziņu, lai pārvaldītu ārēji izmainītas datnes"
+msgstr ""
+"Izmantot atsevišķu &dialoglodziņu, lai pārvaldītu ārēji izmainītas datnes"
 
 #: lib/kateconfigdialog.cpp:198
 #, kde-format
@@ -1160,20 +1173,22 @@ msgid ""
 "If not enabled, you will be individually asked what to do for each modified "
 "file only when that file's view receives focus."
 msgstr ""
-"Ja ieslēgts, atvērsies modālais lodziņš, kurā parādīsies visas izmainītās "
-"datnes. Ja nav ieslēgts, programma atsevišķi jautās, ko darīt ar katru "
-"izmainīto datni tikai tad, kad šī datne kļūs aktīva."
+"Ja ieslēgts, atvērsies modālais dialoglodziņš, kurā parādīsies visas "
+"izmainītās datnes. Ja nav ieslēgts, lietotne atsevišķi jautās, ko darīt ar "
+"katru izmainīto datni tikai tad, kad šī datne kļūs aktīva."
 
 #: lib/kateconfigdialog.cpp:203
 #, kde-format
 msgid "Output timestamps with date"
-msgstr "Izvadīt laika spiedogus ar datumu"
+msgstr "Izvadīt laikspiedolus ar datumu"
 
 #: lib/kateconfigdialog.cpp:205
 #, kde-format
 msgid ""
 "When enabled, the output line timestamp headers will be prefixed with date."
-msgstr "Kad ieslēgts, izvades rindu laika spiedogu galvenēm pievienos datumu."
+msgstr ""
+"Kad ieslēgts, izvades rindu laikspiedolu galvenēm priekšā tiks pievienots "
+"datums."
 
 #: lib/kateconfigdialog.cpp:213
 #, kde-format
@@ -1192,9 +1207,8 @@ msgid ""
 "tabs.\n"
 "This option does not affect the bottom sidebar."
 msgstr ""
-"Kad ieslēgts, sadaļas izmēru programma noteiks, ņemot vērā ciļņu "
-"novietojumu.\n"
-"Šī opcijas neietekmē sānu joslas apakšu."
+"Kad ieslēgts, sadaļas izmērs tiks noteikts pēc ciļņu novietojuma.\n"
+"Šī opcija neietekmē apakšējo sānu joslu."
 
 #: lib/kateconfigdialog.cpp:224
 #, kde-format
@@ -1204,7 +1218,7 @@ msgstr "Rādīt tekstu kreisās un labās sānu joslas pogām"
 #: lib/kateconfigdialog.cpp:229
 #, kde-format
 msgid "Icon size for left and right sidebar buttons:"
-msgstr "Ikonas izmērs kreisajās un labās sānu joslas pogām:"
+msgstr "Ikonas izmērs kreisās un labās sānu joslas pogām:"
 
 #: lib/kateconfigdialog.cpp:249
 #, kde-format
@@ -1222,9 +1236,9 @@ msgid ""
 "A high limit can increase the window size, please enable 'Allow tab "
 "scrolling' to prevent it. Unlimited tabs are always scrollable."
 msgstr ""
-"Augsta robeža vara palielināt loga izmēru, tāpēc, lai to novērstu, "
-"ieslēdziet „Atļaut ciļņu ritināšanu“. Neierobežots ciļņu skaits vienmēr "
-"ieslēdz ritināšanu."
+"Augsta robeža var palielināt loga izmēru, tāpēc, lai to novērstu, ieslēdziet "
+"„Atļaut ciļņu ritināšanu“. Neierobežots ciļņu skaits vienmēr ieslēdz "
+"ritināšanu."
 
 #: lib/kateconfigdialog.cpp:268
 #, kde-format
@@ -1245,7 +1259,7 @@ msgstr "&Rādīt aizvēršanas pogu"
 #: lib/kateconfigdialog.cpp:276
 #, kde-format
 msgid "When checked each tab will display a close button."
-msgstr "Kad atzīmēts, uz katras cilnes būs aizvēršanas poga"
+msgstr "Kad atzīmēts, uz katras cilnes būs aizvēršanas poga."
 
 #: lib/kateconfigdialog.cpp:280
 #, kde-format
@@ -1297,7 +1311,7 @@ msgstr "Saīsināt ciļņu tekstu"
 #: lib/kateconfigdialog.cpp:306
 #, kde-format
 msgid "When checked tab text might be elided if it is too long."
-msgstr "Kad atzīmēts, pārāk garu ciļņu tekstu programma var saīsināt."
+msgstr "Kad atzīmēts, pārāk garu ciļņu tekstu lietotne var saīsināt."
 
 #: lib/kateconfigdialog.cpp:310
 #, kde-format
@@ -1321,8 +1335,8 @@ msgid ""
 "If unchecked, the action '%1'/'%2' will not go to first/last tab after "
 "reaching the end."
 msgstr ""
-"Ja izslēgts, darbība „%1“/„%2“, mēģinot iet uz nākamo cilni vai iepriekšējo "
-"cilni, no pēdējās cilnes nenokļūsit pirmajā un no pirmās pēdējā."
+"Ja izslēgts, darbība „%1“/„%2“ pēc pēdējās/pirmās cilnes sasniegšanas "
+"nepāries uz pirmo/pēdējo cilni."
 
 #: lib/kateconfigdialog.cpp:348
 #, kde-format
@@ -1382,18 +1396,19 @@ msgstr "Diagnostikas limits:"
 #: lib/kateconfigdialog.cpp:413
 #, kde-format
 msgid "Max number of diagnostics allowed in the Diagnostics toolview."
-msgstr "Maksimālais diagnostikas skaist Diagnostikas rīka skatā."
+msgstr ""
+"Maksimālais atļautais diagnostikas ziņojumu skaits diagnostikas rīka skatā."
 
 #: lib/kateconfigdialog.cpp:418
 #, kde-format
 msgid "Show diagnostic messages at the end of the line"
-msgstr ""
+msgstr "Rādīt diagnostikas ziņojumus rindas beigās"
 
 #: lib/kateconfigdialog.cpp:420
 #, kde-format
 msgid ""
 "Show the message of the most severe diagnostic of a line after its text."
-msgstr ""
+msgstr "Rādīt rindas nopietnākās diagnostikas ziņojumu aiz rindas teksta."
 
 #: lib/kateconfigdialog.cpp:424 lib/texthint/hintview.cpp:24
 #, kde-format
@@ -1411,30 +1426,28 @@ msgid ""
 "A tool view to display context associated with the current cursor position "
 "(LSP hints, diagnostics)"
 msgstr ""
-"Rīku skats, lai parādītu kontekstu saistībā pašreizējo kursora pozīciju (LSP "
-"padomi, diagnostika)"
+"Rīku skats, kas parāda ar pašreizējo kursora pozīciju saistīto kontekstu "
+"(LSP padomus, diagnostiku)"
 
 #: lib/kateconfigdialog.cpp:443 lib/kateconfigdialog.cpp:445
-#, fuzzy, kde-format
-#| msgid "Context"
+#, kde-format
 msgid "Context Menus"
-msgstr "Konteksts"
+msgstr "Konteksta izvēlnes"
 
 #: lib/kateconfigdialog.cpp:453
 #, kde-format
 msgid "Select which entries should be shown in the context menus:"
-msgstr ""
+msgstr "Izvēlieties, kuri vienumi jārāda konteksta izvēlnēs:"
 
 #: lib/kateconfigdialog.cpp:486
-#, fuzzy, kde-format
-#| msgid "&Edit"
+#, kde-format
 msgid "Editor"
-msgstr "R&ediģēt"
+msgstr "Redaktors"
 
 #: lib/kateconfigdialog.cpp:500
 #, kde-format
 msgid "Open a document to configure the entries of this menu."
-msgstr ""
+msgstr "Atveriet dokumentu, lai konfigurētu šīs izvēlnes vienumus."
 
 #: lib/kateconfigdialog.cpp:548
 #, kde-format
@@ -1498,9 +1511,7 @@ msgstr "Ceļš „%1“ nepastāv"
 #, kde-format
 msgid ""
 "You have unsaved changes. Do you want to apply the changes or discard them?"
-msgstr ""
-"Programmā ir nesaglabātas izmaiņas. Vai vēlaties saglabāt izmaiņas, vai arī "
-"tās atmest?"
+msgstr "Jums ir nesaglabātas izmaiņas. Vai vēlaties tās lietot vai atmest?"
 
 #: lib/kateconfigplugindialogpage.cpp:78
 #, kde-format
@@ -1529,12 +1540,12 @@ msgstr "Sagatavojas darbam"
 #: lib/katedocmanager.cpp:361
 #, kde-format
 msgid "Reopening files from the last session..."
-msgstr "Atver pēdējās sesijas datnes..."
+msgstr "Atver pēdējās sesijas datnes…"
 
 #: lib/katedocmanager.cpp:536
 #, kde-format
 msgid "Cannot pin untitled documents."
-msgstr "Nevar piespraust nenosauktus dokumentus."
+msgstr "Nevar piespraust dokumentus bez nosaukuma."
 
 #: lib/katedocmanager.cpp:541
 #, kde-format
@@ -1557,6 +1568,8 @@ msgid ""
 "File \"%1\" is already open in another document. Please close that document "
 "first if you want to overwrite it or choose a different name."
 msgstr ""
+"Datne „%1“ jau ir atvērta citā dokumentā. Ja vēlaties to pārrakstīt, "
+"vispirms aizveriet šo dokumentu vai izvēlieties citu nosaukumu."
 
 #: lib/katefileactions.cpp:128
 #, kde-format
@@ -1581,7 +1594,7 @@ msgstr "Datni „%1“ neizdevās izdzēst."
 #: lib/katefileactions.cpp:232
 #, kde-format
 msgid "&Other Application..."
-msgstr "&Cita programma..."
+msgstr "&Cita lietotne…"
 
 #: lib/katemainwindow.cpp:301
 #, kde-format
@@ -1626,7 +1639,7 @@ msgstr "Ie&priekšējā cilne"
 #: lib/katemainwindow.cpp:342
 #, kde-format
 msgid "Focus the previous tab."
-msgstr "Fokuss uz iepriekšējās cilnes."
+msgstr "Fokusēt iepriekšējo cilni."
 
 #: lib/katemainwindow.cpp:349
 #, kde-format
@@ -1636,7 +1649,7 @@ msgstr "&Nākamā cilne"
 #: lib/katemainwindow.cpp:350
 #, kde-format
 msgid "Focus the next tab."
-msgstr "Fokuss uz nākamās cilnes."
+msgstr "Fokusēt nākamo cilni."
 
 #: lib/katemainwindow.cpp:359
 #, kde-format
@@ -1652,7 +1665,7 @@ msgstr "Ātrā a&tvēršana"
 #: lib/katemainwindow.cpp:382
 #, kde-format
 msgid "Open a form to quick open documents."
-msgstr "Atver formu ātrai dokumentu atvēršanai."
+msgstr "Atver logu ātrai dokumentu atvēršanai."
 
 #: lib/katemainwindow.cpp:419
 #, kde-format
@@ -1699,7 +1712,7 @@ msgstr "Pārlādē visus atvērtos dokumentus."
 #: lib/katemainwindow.cpp:463
 #, kde-format
 msgid "Copies the file path of the current file to clipboard."
-msgstr "Kopē pašreiz starpliktuvē esošās datnes ceļu."
+msgstr "Kopē pašreizējās datnes ceļu starpliktuvē."
 
 #: lib/katemainwindow.cpp:467
 #, kde-format
@@ -1707,10 +1720,9 @@ msgid "Copy Filename"
 msgstr "Kopēt datnes nosaukumu"
 
 #: lib/katemainwindow.cpp:473
-#, fuzzy, kde-format
-#| msgid "Copies the file path of the current file to clipboard."
+#, kde-format
 msgid "Copies the file name of the current file to clipboard."
-msgstr "Kopē pašreiz starpliktuvē esošās datnes ceļu."
+msgstr "Kopē pašreizējās datnes nosaukumu starpliktuvē."
 
 #: lib/katemainwindow.cpp:477 lib/welcomeview/welcomeview.cpp:274
 #, kde-format
@@ -1718,16 +1730,15 @@ msgid "&Open Containing Folder"
 msgstr "&Atvērt saturošu mapi"
 
 #: lib/katemainwindow.cpp:482
-#, fuzzy, kde-format
-#| msgid "Open new tabs to the right of the current tab"
+#, kde-format
 msgid "Opens containing folder of the current file."
-msgstr "Atvērt jaunas cilnes pa labi no pašreizējās cilnes"
+msgstr "Atver mapi, kurā atrodas pašreizējā datne."
 
 #: lib/katemainwindow.cpp:486
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Rename..."
-msgstr "Pārdēvēt..."
+msgstr "Pārdēvēt…"
 
 #: lib/katemainwindow.cpp:491
 #, kde-format
@@ -1743,7 +1754,7 @@ msgstr "Dzēst"
 #: lib/katemainwindow.cpp:500 lib/katemainwindow.cpp:509
 #, kde-format
 msgid "Deletes the file belonging to the current document."
-msgstr "Dzēš atvērtā dokumenta datni"
+msgstr "Dzēš atvērtā dokumenta datni."
 
 #: lib/katemainwindow.cpp:504 lib/kateviewspace.cpp:1364
 #, kde-format
@@ -1808,12 +1819,12 @@ msgstr "Aizver visus atvērtos dokumentus."
 #: lib/katemainwindow.cpp:540
 #, kde-format
 msgid "&Reopen Latest Closed Document(s)"
-msgstr "&No jauna atvērt pēdējo atvērto dokumentu(-us)"
+msgstr "&No jauna atvērt pēdējo aizvērto dokumentu(-us)"
 
 #: lib/katemainwindow.cpp:542
 #, kde-format
 msgid "Reopen the document or documents that were most recently closed"
-msgstr "No jauna atvērt dokumentu vai dokumentus, kas bija iepriekš atvērti"
+msgstr "No jauna atvērt dokumentu vai dokumentus, kas aizvērti visnesenāk"
 
 #: lib/katemainwindow.cpp:545
 #, kde-format
@@ -1828,7 +1839,7 @@ msgstr "Aizvērt šo logu"
 #: lib/katemainwindow.cpp:554
 #, kde-format
 msgid "Quit the application"
-msgstr "Iziet no programmas"
+msgstr "Iziet no lietotnes"
 
 #: lib/katemainwindow.cpp:558
 #, kde-format
@@ -1851,13 +1862,13 @@ msgid ""
 "Open the current document using another application registered for its file "
 "type, or an application of your choice."
 msgstr ""
-"Atvērt aktīvo dokumentu ar programmu, kas piesaistīta šim datņu tipam, vai "
-"jebkuru citu programmu."
+"Atvērt aktīvo dokumentu ar lietotni, kas piesaistīta šim datņu tipam, vai "
+"jebkuru citu lietotni."
 
 #: lib/katemainwindow.cpp:582
 #, kde-format
 msgid "Configure the application's keyboard shortcut assignments."
-msgstr "Konfigurēt šīs programmas taustiņu saīsnes."
+msgstr "Konfigurēt šīs lietotnes taustiņu saīsnes."
 
 #: lib/katemainwindow.cpp:585
 #, kde-format
@@ -1868,7 +1879,7 @@ msgstr "Konfigurēt, kam jāparādās rīkjoslā(s)."
 #, kde-format
 msgid ""
 "Configure various aspects of this application and the editing component."
-msgstr "Konfigurēt dažādas šīs programmas un rediģēšanas īpašības."
+msgstr "Konfigurēt dažādas šīs lietotnes un rediģēšanas īpašības."
 
 #: lib/katemainwindow.cpp:592
 #, kde-format
@@ -1904,7 +1915,7 @@ msgstr "&Visas sesijas"
 #: lib/katemainwindow.cpp:638
 #, kde-format
 msgid "&Manage Sessions..."
-msgstr "&Pārvaldīt sesijas..."
+msgstr "&Pārvaldīt sesijas…"
 
 #: lib/katemainwindow.cpp:647
 #, kde-format
@@ -1914,12 +1925,12 @@ msgstr "&Saglabāt sesiju"
 #: lib/katemainwindow.cpp:653
 #, kde-format
 msgid "Save Session &As..."
-msgstr "S&aglabāt sesiju kā..."
+msgstr "S&aglabāt sesiju kā…"
 
 #: lib/katemainwindow.cpp:661
 #, kde-format
 msgid "Pin/Unpin Active Document"
-msgstr "Piespraust/noņem piespraudi aktīvajam dokumentam"
+msgstr "Piespraust/atspraust aktīvo dokumentu"
 
 #: lib/katemainwindow.cpp:670
 #, kde-format
@@ -2008,8 +2019,8 @@ msgid ""
 "You dropped the directory %1 into Kate. Do you want to open all files "
 "contained in it?"
 msgstr ""
-"Jūs „Kate“ programmā iemetāt mapi „%1“. Vai vēlaties atvērt visas mapē "
-"esošās datnes?"
+"Jūs „Kate“ lietotnē iemetāt mapi „%1“. Vai vēlaties atvērt visas mapē esošās "
+"datnes?"
 
 #: lib/katemainwindow.cpp:1179
 #, kde-format
@@ -2071,7 +2082,7 @@ msgstr "Fokusēties uz „%1“"
 #: lib/katemdi.cpp:1127
 #, kde-format
 msgid "Configure..."
-msgstr "Konfigurēt..."
+msgstr "Konfigurēt…"
 
 #: lib/katemdi.cpp:1131
 #, kde-format
@@ -2137,11 +2148,10 @@ msgid ""
 "Sidebars</b> in the menu. It is still possible to show/hide the tool views "
 "with the assigned shortcuts.</qt>"
 msgstr ""
-"<qt>Sānu joslas būs paslēptas. Kad tās ir paslēptas, ar peli nevarēsiet "
-"tiešā veidā piekļūt rīku skatiem, tāpēc, lai tām piekļūtu atkal, vajadzēs "
-"atjaunot sānu joslu piekļuvi izvēlnē spiežot uz <b>Skats&gt; Rīku skati &gt; "
-"Rādīt sānu joslas</b>. Tāpat arī rīku skatus varēsiet noslēpt/parādīt ar "
-"atbilstošām saīsnēm.</qt>"
+"<qt>Sānu joslas tiks paslēptas. Kad tās ir paslēptas, ar peli vairs nevarēs "
+"tieši piekļūt rīku skatiem, tāpēc, lai tām piekļūtu atkal, izvēlnē "
+"izvēlieties <b>Skats &gt; Rīku skati &gt; Rādīt sānu joslas</b>. Rīku skatus "
+"joprojām varēs parādīt/paslēpt ar piešķirtajām saīsnēm.</qt>"
 
 #: lib/katemwmodonhddialog.cpp:52
 #, kde-format
@@ -2155,7 +2165,7 @@ msgid ""
 "once, and press an action button until the list is empty.</p></qt>"
 msgstr ""
 "<qt>Tālāk norādītie dokumenti diskā ir izmainīti.<p>Izvēlieties vienu vai "
-"vairākus un spiediet darbības pogu līdz saraksts ir tukšs.</p></qt>"
+"vairākus un spiediet darbības pogu, līdz saraksts ir tukšs.</p></qt>"
 
 #: lib/katemwmodonhddialog.cpp:77
 #, kde-format
@@ -2231,10 +2241,9 @@ msgstr ""
 "„%1“"
 
 #: lib/katemwmodonhddialog.cpp:279
-#, fuzzy, kde-format
-#| msgid "Failed to get file history: %1"
+#, kde-format
 msgid "Failed to create a temporary file"
-msgstr "Neizdevās iegūt datnes vēsturi: %1"
+msgstr "Neizdevās izveidot pagaidu datni"
 
 #: lib/katemwmodonhddialog.cpp:290
 #, kde-format
@@ -2247,7 +2256,7 @@ msgid ""
 "The diff command failed. Please make sure that git is installed and in your "
 "PATH."
 msgstr ""
-"Neizdevās palaist „diff“ komandu. Pārliecinieties ka „git“ ir instalēts un "
+"Neizdevās palaist „diff“ komandu. Pārliecinieties, ka „git“ ir instalēts un "
 "atrodas PATH mainīgajā."
 
 #: lib/katemwmodonhddialog.cpp:316
@@ -2268,7 +2277,7 @@ msgstr "[JAUNAIS]"
 #: lib/kateoutputview.cpp:175
 #, kde-format
 msgid "Search..."
-msgstr "Meklēt..."
+msgstr "Meklēt…"
 
 #: lib/kateoutputview.cpp:191
 #, kde-format
@@ -2325,7 +2334,7 @@ msgid ""
 "The document \"%1\" has been modified. Do you want to save your changes or "
 "discard them?"
 msgstr ""
-"Dokuments „%1“ ir mainīts. Vai vēlaties izmaiņās saglabāt vai tās atmest?"
+"Dokuments „%1“ ir mainīts. Vai vēlaties izmaiņas saglabāt vai tās atmest?"
 
 #: lib/katesavemodifieddialog.cpp:162
 #, kde-format
@@ -2371,11 +2380,10 @@ msgid "Copy Filename"
 msgstr "Kopēt datnes nosaukumu"
 
 #: lib/kateurlbar.cpp:927
-#, fuzzy, kde-format
-#| msgid "Copy Filename"
+#, kde-format
 msgctxt "@menu:action"
 msgid "Copy Item"
-msgstr "Kopēt datnes nosaukumu"
+msgstr "Kopēt vienumu"
 
 #: lib/kateviewmanager.cpp:152
 #, kde-format
@@ -2408,8 +2416,8 @@ msgid ""
 "Split the currently active view vertically into two views and move the "
 "currently active document to right view."
 msgstr ""
-"Sadala pašreiz aktīvo skatu vertikāli divos skatus, aktīvo dokumentu "
-"novietojot labajā pusē."
+"Sadala pašreiz aktīvo skatu vertikāli divos skatos un pārvieto aktīvo "
+"dokumentu uz labo skatu."
 
 #: lib/kateviewmanager.cpp:177
 #, kde-format
@@ -2422,8 +2430,8 @@ msgid ""
 "Split the currently active view horizontally into two views and move the "
 "currently active document to view below."
 msgstr ""
-"Sadala pašreiz aktīvo skatu horizontāli divos skatus, aktīvo dokumentu "
-"novietojot apakšā."
+"Sadala pašreiz aktīvo skatu horizontāli divos skatos un pārvieto aktīvo "
+"dokumentu uz apakšējo skatu."
 
 #: lib/kateviewmanager.cpp:186
 #, kde-format
@@ -2438,7 +2446,7 @@ msgstr "Aizvērt pašreiz aktīvo dalīto skatu"
 #: lib/kateviewmanager.cpp:194
 #, kde-format
 msgid "Close Inactive Views"
-msgstr "Aizvērt neaktīv&os skatus"
+msgstr "Aizvērt neaktīvos skatus"
 
 #: lib/kateviewmanager.cpp:197
 #, kde-format
@@ -2508,7 +2516,7 @@ msgstr "Padara dalīto skatu intuitīvi pa labi par aktīvo."
 #: lib/kateviewmanager.cpp:246
 #, kde-format
 msgid "Upward Split View"
-msgstr "Agušup dalītajā skatā"
+msgstr "Augšējais dalītais skats"
 
 #: lib/kateviewmanager.cpp:251
 #, kde-format
@@ -2518,7 +2526,7 @@ msgstr "Padara dalīto skatu intuitīvi augšup par aktīvo."
 #: lib/kateviewmanager.cpp:254
 #, kde-format
 msgid "Downward Split View"
-msgstr "Lejup dalītajā skatā"
+msgstr "Apakšējais dalītais skats"
 
 #: lib/kateviewmanager.cpp:259
 #, kde-format
@@ -2568,12 +2576,12 @@ msgstr "Pārvietot pašreizējā skata sadalītāju lejup"
 #: lib/kateviewmanager.cpp:286
 #, kde-format
 msgid "Focus Navigation Bar"
-msgstr "Fokusa navigācijas josla"
+msgstr "Fokusēt navigācijas joslu"
 
 #: lib/kateviewmanager.cpp:287
 #, kde-format
 msgid "Focus the navigation bar"
-msgstr "Fokusa navigācijas josla"
+msgstr "Fokusēt navigācijas joslu"
 
 #: lib/kateviewmanager.cpp:294
 #, kde-format
@@ -2598,7 +2606,7 @@ msgstr "Pārslēgt ritināšanas sinhronizāciju pašreizējam skatam"
 #: lib/kateviewmanager.cpp:316
 #, kde-format
 msgid "Detach Active Document"
-msgstr "A&tdalīt aktīvo dokumentu"
+msgstr "Atdalīt aktīvo dokumentu"
 
 #: lib/kateviewmanager.cpp:317
 #, kde-format
@@ -2636,7 +2644,8 @@ msgstr "Nav atrasts spraudnis mapju atvēršanai"
 #, kde-format
 msgid ""
 "In order to open folders, the <b>%1</b> plugin must be enabled. Enable it?"
-msgstr "Lai atvērto mapes, jābūt ieslēgtam <b>%1</b>spraudnim. Vai to ieslēgt?"
+msgstr ""
+"Lai atvērtu mapes, jābūt ieslēgtam spraudnim <b>%1</b>. Vai to ieslēgt?"
 
 #: lib/kateviewmanager.cpp:623
 #, kde-format
@@ -2704,7 +2713,7 @@ msgstr[1] ""
 "Ir atvērti vēl %1 dokumenti. Lai redzētu visus atvērtos dokumentus, "
 "pārslēdzieties uz ātrās atvēršanas skatu, klikšķinot te."
 msgstr[2] ""
-"Ir atvērti vēl %1 dokumenti. Lai redzētu visus atvērtos dokumentus, "
+"Ir atvērts vēl %1 dokumentu. Lai redzētu visus atvērtos dokumentus, "
 "pārslēdzieties uz ātrās atvēršanas skatu, klikšķinot te."
 
 #: lib/kateviewspace.cpp:1238
@@ -2723,10 +2732,9 @@ msgid "Pin Document"
 msgstr "Piespraust dokumentu"
 
 #: lib/kateviewspace.cpp:1349
-#, fuzzy, kde-format
-#| msgid "&Tabs"
+#, kde-format
 msgid "Tab"
-msgstr "&Cilnes"
+msgstr "Cilne"
 
 #: lib/kateviewspace.cpp:1355
 #, kde-format
@@ -2744,16 +2752,14 @@ msgid "Close All &Tabs"
 msgstr "Aizvērt &visas cilnes"
 
 #: lib/kateviewspace.cpp:1358
-#, fuzzy, kde-format
-#| msgid "&Reopen Latest Closed Document(s)"
+#, kde-format
 msgid "Reopen Latest Closed Document"
-msgstr "&No jauna atvērt pēdējo atvērto dokumentu(-us)"
+msgstr "No jauna atvērt pēdējo aizvērto dokumentu"
 
 #: lib/kateviewspace.cpp:1359
-#, fuzzy, kde-format
-#| msgid "&Open"
+#, kde-format
 msgid "Open…"
-msgstr "&Atvērt"
+msgstr "Atvērt…"
 
 #: lib/kateviewspace.cpp:1360
 #, kde-format
@@ -2761,23 +2767,19 @@ msgid "D&etach Document"
 msgstr "A&tdalīt dokumentu"
 
 #: lib/kateviewspace.cpp:1362
-#, fuzzy, kde-format
-#| msgid "Copy Filename"
+#, kde-format
 msgid "Copy File Name"
 msgstr "Kopēt datnes nosaukumu"
 
 #: lib/kateviewspace.cpp:1363
-#, fuzzy, kde-format
-#| msgid "&Open Containing Folder"
+#, kde-format
 msgid "Open Containing Folder"
-msgstr "&Atvērt saturošu mapi"
+msgstr "Atvērt saturošo mapi"
 
 #: lib/kateviewspace.cpp:1365
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Rename..."
+#, kde-format
 msgid "Rename…"
-msgstr "Pārdēvēt..."
+msgstr "Pārdēvēt…"
 
 #: lib/kateviewspace.cpp:1366
 #, kde-format
@@ -2795,10 +2797,9 @@ msgid "Compare with Active Document Using"
 msgstr "Salīdzināt ar aktīvo dokumentu, izmantojot"
 
 #: lib/kateviewspace.cpp:1370
-#, fuzzy, kde-format
-#| msgid "Unpin Document"
+#, kde-format
 msgid "Pin/Unpin Document"
-msgstr "Noņemt dokumenta piespraudi"
+msgstr "Piespraust/atspraust dokumentu"
 
 #: lib/ktexteditor_utils.cpp:253
 #, kde-format
@@ -2843,7 +2844,7 @@ msgstr ""
 msgctxt ""
 "The text is shown as a placeholder in an input line edit, keep it short"
 msgid "Search files in all projects (right click to configure)"
-msgstr "Meklē datnes visos projektus (konfigurējiet ar labo klikšķi)"
+msgstr "Meklēt datnes visos projektos (konfigurējiet ar labo klikšķi)"
 
 #: lib/quickopen/katequickopenlineedit.cpp:54
 #, kde-format
@@ -2873,10 +2874,9 @@ msgid "Wildcard Filtering"
 msgstr "Filtrēšana ar aizstājējzīmēm"
 
 #: lib/quickopen/katequickopenlineedit.cpp:129
-#, fuzzy, kde-format
-#| msgid "&View Mode:"
+#, kde-format
 msgid "Match Folder Names"
-msgstr "&Skata režīms:"
+msgstr "Meklēt arī mapju nosaukumos"
 
 #: lib/quickopen/katequickopenmodel.cpp:176
 #, kde-format
@@ -2889,11 +2889,10 @@ msgid "Manage Sessions"
 msgstr "Pārvaldīt sesijas"
 
 #: lib/session/katesessionmanagedialog.cpp:48
-#, fuzzy, kde-format
-#| msgid "Filter Sessions"
+#, kde-format
 msgctxt "@info:placeholder %1 is a keyboard shortcut"
 msgid "Filter Sessions (%1)"
-msgstr "Filtrēt sesijas"
+msgstr "Filtrēt sesijas (%1)"
 
 #: lib/session/katesessionmanagedialog.cpp:78
 #, kde-format
@@ -2901,15 +2900,14 @@ msgid "Session Chooser"
 msgstr "Sesiju izvēle"
 
 #: lib/session/katesessionmanagedialog.cpp:161
-#, fuzzy, kde-format
-#| msgid "Restore"
+#, kde-format
 msgid "Re&store"
-msgstr "Atjaunot"
+msgstr "Atjau&not"
 
 #: lib/session/katesessionmanagedialog.cpp:325
 #, kde-format
 msgid "Session will be deleted on dialog close"
-msgstr "Sesija dzēsīsies pēc lodziņa aizvēršanas"
+msgstr "Sesija dzēsīsies pēc dialoglodziņa aizvēršanas"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
 #: lib/session/katesessionmanagedialog.ui:52
@@ -2938,45 +2936,39 @@ msgstr "&Atvērt"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_newButton)
 #: lib/session/katesessionmanagedialog.ui:94
-#, fuzzy, kde-format
-#| msgctxt "Menu entry Session->New Session"
-#| msgid "&New Session"
+#, kde-format
 msgid "&New Session"
 msgstr "&Jauna sesija"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_templateButton)
 #: lib/session/katesessionmanagedialog.ui:104
-#, fuzzy, kde-format
-#| msgid "Open as Template"
+#, kde-format
 msgid "Open as &Template"
-msgstr "Atvērt kā veidni"
+msgstr "Atvērt kā &veidni"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_dontAskCheckBox)
 #: lib/session/katesessionmanagedialog.ui:111
-#, fuzzy, kde-format
-#| msgid "Don't ask again"
+#, kde-format
 msgid "Don't &ask again"
-msgstr "Vairs nejautāt"
+msgstr "Vairs &nejautāt"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_copyButton)
 #: lib/session/katesessionmanagedialog.ui:131
-#, fuzzy, kde-format
-#| msgid "Duplicate..."
+#, kde-format
 msgid "D&uplicate..."
-msgstr "Dublēt..."
+msgstr "D&ublēt…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_renameButton)
 #: lib/session/katesessionmanagedialog.ui:138
 #, kde-format
 msgid "&Rename..."
-msgstr "Pā&rdēvēt..."
+msgstr "Pā&rdēvēt…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
 #: lib/session/katesessionmanagedialog.ui:158
-#, fuzzy, kde-format
-#| msgid "Delete"
+#, kde-format
 msgid "&Delete"
-msgstr "Dzēst"
+msgstr "&Dzēst"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_closeButton)
 #: lib/session/katesessionmanagedialog.ui:180
@@ -3008,7 +3000,7 @@ msgstr "Atvērt no jauna"
 #: lib/session/katesessionmanager.cpp:369
 #, kde-format
 msgid "The session could not be renamed to \"%1\". Failed to write to \"%2\""
-msgstr "Neizdevās pārdēvēt sesiju par „%1“. Neizdevās rakstīt „%2“."
+msgstr "Neizdevās pārdēvēt sesiju par „%1“. Neizdevās rakstīt „%2“"
 
 #: lib/session/katesessionmanager.cpp:370
 #, kde-format
@@ -3048,7 +3040,7 @@ msgstr "Norādiet jaunu nosaukumu sesijai: „%1“"
 #: lib/ui/sessionconfigwidget.ui:17
 #, kde-format
 msgid "Application Startup Behavior"
-msgstr "Programmas palaišanas uzvedība"
+msgstr "Lietotnes palaišanas uzvedība"
 
 #. i18n: ectx: property (text), widget (QRadioButton, startNewSessionRadioButton)
 #: lib/ui/sessionconfigwidget.ui:23
@@ -3072,7 +3064,7 @@ msgstr "&Manuāli izvēlēties sesiju"
 #: lib/ui/sessionconfigwidget.ui:47
 #, kde-format
 msgid "Application Startup/Shutdown Behavior"
-msgstr "Programmas uzvedība, to palaižot/aizverot"
+msgstr "Lietotnes uzvedība, to palaižot/aizverot"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: lib/ui/sessionconfigwidget.ui:55
@@ -3096,7 +3088,7 @@ msgstr "Datnes ar nesaglabātām izmaiņām"
 #: lib/ui/sessionconfigwidget.ui:88
 #, kde-format
 msgid "If disabled, an untitled document will be shown for new windows."
-msgstr "Ja izslēgts, jaunajos logos parādīsies nesaglabāts dokuments"
+msgstr "Ja izslēgts, jaunajos logos tiks parādīts dokuments bez nosaukuma."
 
 #. i18n: ectx: property (text), widget (QCheckBox, showWelcomeViewForNewWindow)
 #: lib/ui/sessionconfigwidget.ui:91
@@ -3111,15 +3103,15 @@ msgid ""
 "If enabled, the application will shutdown when the last file being edited is "
 "closed, otherwise a blank page will open so that you can start a new file."
 msgstr ""
-"Ja ieslēgts, programma izslēgsies pēc pēdējās tajā atvērtās datnes "
-"aizvēršanas. Ja izslēgts, pēc pēdējās datnes aizvēršanas programmā paliks "
+"Ja ieslēgts, lietotne izslēgsies pēc pēdējās tajā atvērtās datnes "
+"aizvēršanas. Ja izslēgts, pēc pēdējās datnes aizvēršanas lietotnē paliks "
 "tukša lapa, ļaujot sākt jaunu dokumentu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, modCloseAfterLast)
 #: lib/ui/sessionconfigwidget.ui:101
 #, kde-format
 msgid "Close the application entirely when the last file is closed"
-msgstr "Aizvērt programmu uzreiz pēc pēdējās datnes aizvēršanas"
+msgstr "Aizvērt lietotni uzreiz pēc pēdējās datnes aizvēršanas"
 
 #. i18n: ectx: property (text), widget (QCheckBox, winClosesDocuments)
 #: lib/ui/sessionconfigwidget.ui:108
@@ -3143,7 +3135,7 @@ msgid ""
 msgstr ""
 "Sesijas satur sarakstus ar atvērtajiem dokumentiem, nesen atvērtajiem "
 "dokumentiem, grāmatzīmēm, kursora novietojumu u.c. Pēc sesijas ielādēšanas, "
-"programma atjauno visus elementus."
+"lietotne atjauno visus elementus."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: lib/ui/sessionconfigwidget.ui:136
@@ -3158,7 +3150,7 @@ msgid ""
 "Check this if you want all your views and frames restored each time you open "
 "the application."
 msgstr ""
-"Atzīmējot šo, ja vēlaties, lai pēc katras programmas atvēršanas atjaunotos "
+"Atzīmējiet šo, ja vēlaties, lai pēc katras lietotnes atvēršanas atjaunotos "
 "visi skati un rāmji."
 
 #. i18n: ectx: property (text), widget (QCheckBox, restoreVC)
@@ -3176,7 +3168,7 @@ msgid ""
 "document has not changed when reopened."
 msgstr ""
 "Atzīmējiet šo, ja vēlaties, lai dokumentu konfigurāciju (piemēram, "
-"grāmatzīmes) programma saglabā citām redaktora sesijām. Konfigurāciju "
+"grāmatzīmes) lietotne saglabā citām redaktora sesijām. Konfigurāciju "
 "atjaunos dokumenta atvēršanas brīdī, ja tas nav mainīts kopš iepriekšējās "
 "reizes."
 
@@ -3190,12 +3182,12 @@ msgstr "Glabāt &metadatus starp sesijām"
 #: lib/ui/sessionconfigwidget.ui:191
 #, kde-format
 msgid "Delete unused meta-information after:"
-msgstr "&Dzēst neizmantotos metadatus pēc:"
+msgstr "Dzēst neizmantotos metadatus pēc:"
 
 #: lib/welcomeview/welcomeview.cpp:56
 #, kde-format
 msgid "Welcome to %1"
-msgstr "Laipni lūgti „%1“!"
+msgstr "Laipni lūdzam „%1“!"
 
 #: lib/welcomeview/welcomeview.cpp:60
 #, kde-format
@@ -3225,7 +3217,7 @@ msgstr "Nav saglabātu sesiju"
 #: lib/welcomeview/welcomeview.cpp:254
 #, kde-format
 msgid "Open Selected Files..."
-msgstr "Atvērt atlasītās datnes..."
+msgstr "Atvērt atlasītās datnes…"
 
 #: lib/welcomeview/welcomeview.cpp:267
 #, kde-format
@@ -3241,7 +3233,7 @@ msgstr "&Noņemt"
 #: lib/welcomeview/welcomeview.ui:17
 #, kde-format
 msgid "Welcome"
-msgstr "Laipni lūgti!"
+msgstr "Laipni lūdzam!"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonNewFile)
 #: lib/welcomeview/welcomeview.ui:179
@@ -3253,7 +3245,7 @@ msgstr "Jauna datne"
 #: lib/welcomeview/welcomeview.ui:186
 #, kde-format
 msgid "Open Folder..."
-msgstr "Atvērt mapi..."
+msgstr "Atvērt mapi…"
 
 #. i18n: ectx: property (text), widget (QLabel, labelRecentItems)
 #: lib/welcomeview/welcomeview.ui:193
@@ -3265,7 +3257,7 @@ msgstr "Nesenās datnes"
 #: lib/welcomeview/welcomeview.ui:203
 #, kde-format
 msgid "Open File..."
-msgstr "Atvērt datni..."
+msgstr "Atvērt datni…"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, buttonClearRecentItems)
 #: lib/welcomeview/welcomeview.ui:242
@@ -3277,7 +3269,7 @@ msgstr "Notīrīt nesenās datnes"
 #: lib/welcomeview/welcomeview.ui:270
 #, kde-format
 msgid "Help"
-msgstr "Palidzība"
+msgstr "Palīdzība"
 
 #. i18n: ectx: property (text), widget (KUrlLabel, labelHomepage)
 #: lib/welcomeview/welcomeview.ui:280
@@ -3313,7 +3305,7 @@ msgstr "Jauna sesija"
 #: lib/welcomeview/welcomeview.ui:389
 #, kde-format
 msgid "Manage Sessions..."
-msgstr "Pārvaldīt sesijas..."
+msgstr "Pārvaldīt sesijas…"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBoxShowForNewWindow)
 #: lib/welcomeview/welcomeview.ui:442
@@ -3351,7 +3343,6 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ msgstr "Ātrās atvēršanas meklēšana (konfigurēt konteksta izvēlnē)"
 
 #, fuzzy
-#~| msgid "Create a new document"
 #~ msgid "Show for new window"
 #~ msgstr "Izveidot jaunu dokumentu"
 
@@ -3361,7 +3352,6 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ "Iekšēja kļūda — ir atvērta vairāk nekā viena kādas sesijas instance."
 
 #, fuzzy
-#~| msgid "Besides white space changes, the files are identical."
 #~ msgid "Ignoring amount of white space changed, the files are identical."
 #~ msgstr "Bez atstarpju atšķirībām, datņu saturs ir identisks."
 
@@ -3369,7 +3359,6 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ msgstr "Diff izvade"
 
 #, fuzzy
-#~| msgid "Save As"
 #~ msgid "Save"
 #~ msgstr "Saglabāt kā"
 
@@ -3377,29 +3366,24 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ msgstr "&Cits..."
 
 #, fuzzy
-#~| msgid "Create a new Kate view (a new window with the same document list)."
 #~ msgid "Open new window with fresh untitled document"
 #~ msgstr ""
 #~ "Izveido jaunu Kate skatu (jaunu logu ar tādu pašu dokumentu sarakstu)."
 
 #, fuzzy
-#~| msgid "Close the current document."
 #~ msgid "No recent files"
 #~ msgstr "Aizvērt pašreizējo dokumentu."
 
 #, fuzzy
-#~| msgid "Location"
 #~ msgid "&Copy Location"
 #~ msgstr "Atrašanās vieta"
 
 #, fuzzy
-#~| msgid "Close Document"
 #~ msgctxt "on welcome screen"
 #~ msgid "New Document"
 #~ msgstr "Aizvērt dokumentu"
 
 #, fuzzy
-#~| msgid "Clos&e All"
 #~ msgctxt "on welcome screen (recent document list)"
 #~ msgid "Forget All"
 #~ msgstr "Aizvē&rt visu"
@@ -3411,7 +3395,6 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ msgstr "Padarīt paliekošu"
 
 #, fuzzy
-#~| msgid "Copy Filename"
 #~ msgid "Copy File &Path"
 #~ msgstr "Kopēt datnes nosaukumu"
 
@@ -3427,7 +3410,6 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ msgstr "Ā&tri atvērt sesiju"
 
 #, fuzzy
-#~| msgid "Start Kate with a new anonymous session, implies '-n'"
 #~ msgid "Start Kate with a new session, implies '-n' (deprecated)."
 #~ msgstr "Sākt Kate ar jaunu anonīmu sesiju, nozīmē arī '-n'"
 
@@ -3441,7 +3423,6 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ msgstr "Neizdevās atrast lietotni"
 
 #, fuzzy
-#~| msgid "Copy Filename"
 #~ msgid "Filter By Path"
 #~ msgstr "Kopēt datnes nosaukumu"
 
@@ -3449,12 +3430,10 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ msgstr "Ātrās atvēršanas meklēšana"
 
 #, fuzzy
-#~| msgid "Filename"
 #~ msgid "Filepath"
 #~ msgstr "Datnes nosaukums"
 
 #, fuzzy
-#~| msgid "List Mode"
 #~ msgid "&List Mode:"
 #~ msgstr "Saraksta režīms"
 
@@ -3471,7 +3450,6 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ msgstr "Redaktora komponentes opcijas"
 
 #, fuzzy
-#~| msgid "Behavior on Application Startup"
 #~ msgid "Behaviour on Application Startup"
 #~ msgstr "Izturēšanās pie lietotnes palaišanas"
 
@@ -3490,25 +3468,20 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ msgstr "Pārrakstīt datni?"
 
 #, fuzzy
-#~| msgid "&Rename..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "Rename File..."
 #~ msgstr "Pā&rdēvēt..."
 
 #, fuzzy
-#~| msgid "Configuration Pages"
 #~ msgctxt "@title:window"
 #~ msgid "Confirmation"
 #~ msgstr "Konfigurācijas lapas"
 
 #, fuzzy
-#~| msgid "Close the current document."
 #~ msgid "C&lose Current Document"
 #~ msgstr "Aizvērt pašreizējo dokumentu."
 
 #, fuzzy
-#~| msgid ""
-#~| "This will close all open documents. Are you sure you want to continue?"
 #~ msgid "You have multiple documents open, are you sure you want to quit?"
 #~ msgstr ""
 #~ "Tas aizvērs visus atvērtos dokumentus. Vai tiešām vēlaties turpināt?"
@@ -3517,12 +3490,10 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ msgstr "Kļūdas/brīdinājumi, atverot dokumentus"
 
 #, fuzzy
-#~| msgid "No session selected to open."
 #~ msgid "Clone session settings"
 #~ msgstr "Nav izvēlēta atveramā sesija."
 
 #, fuzzy
-#~| msgid "Elements of Sessions"
 #~ msgid "Delete this session"
 #~ msgstr "Sesiju elementi"
 
@@ -3546,7 +3517,6 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ msgstr "Izstrādātājs un izcelšanas guru"
 
 #, fuzzy
-#~| msgid "Highlight Matches"
 #~ msgid "&Highlight Tab"
 #~ msgstr "Izcelt sakritības"
 
@@ -3714,7 +3684,6 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ msgstr " IEV "
 
 #, fuzzy
-#~| msgid " Line: %1 Col: %2 "
 #~ msgid " Line: %1 of %2 Col: %3 "
 #~ msgstr " Rinda: %1 Kol: %2 "
 
@@ -4250,7 +4219,6 @@ msgstr "Jaunajiem logiem rādīt sākuma lapu"
 #~ msgstr "Dokumentācija"
 
 #, fuzzy
-#~| msgid "Matteo Merli"
 #~ msgid "Pattern Model"
 #~ msgstr "Matteo Merli"
 

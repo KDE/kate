@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: katesearch\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:07+0000\n"
+"POT-Creation-Date: 2026-12-28 01:10+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -223,7 +223,7 @@ msgstr ""
 "turing."
 
 #. i18n: ectx: property (text), widget (QPushButton, searchButton)
-#: search.ui:40 SearchPlugin.cpp:302 SearchPlugin.cpp:1199
+#: search.ui:40 SearchPlugin.cpp:302 SearchPlugin.cpp:1201
 #, kde-format
 msgid "Search"
 msgstr "Qidiriş"
@@ -386,7 +386,7 @@ msgstr "Ikkilik (binary) fayllarni kiritiş"
 #: search.ui:449
 #, kde-format
 msgid "MB"
-msgstr " Mb"
+msgstr "MB"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: search.ui:462
@@ -502,12 +502,12 @@ msgstr "Raqam bölmagan belgi"
 #: SearchPlugin.cpp:128
 #, kde-format
 msgid "Whitespace (excluding line breaks)"
-msgstr "Böş joy belgisi"
+msgstr "Böş joy belgisi (qator uzilişlaridan taşqari)"
 
 #: SearchPlugin.cpp:129
 #, kde-format
 msgid "Non-whitespace (excluding line breaks)"
-msgstr "Böş joy bölmagan belgi"
+msgstr "Böş joy bölmagan belgi (qator uzilişlaridan taşqari)"
 
 #: SearchPlugin.cpp:130
 #, kde-format
@@ -590,8 +590,8 @@ msgid ""
 "This will cut all highlighted search match lines from the current document "
 "to the clipboard"
 msgstr ""
-"Bu joriy hujjatdagi barça ajratilgan qidiruv mosliklari qatorlarini qirqib "
-"oladi"
+"Bu joriy hujjatdagi barça ajratilgan qidiruv mosliklari qatorlarini almaşiş "
+"buferiga qirqib oladi"
 
 #: SearchPlugin.cpp:367
 #, kde-format
@@ -632,105 +632,109 @@ msgstr ""
 msgid "Find"
 msgstr "Qidiriş"
 
-#: SearchPlugin.cpp:1192
+#: SearchPlugin.cpp:1194
 #, kde-format
 msgid "Search was not started as directory '%1' to search in doesn't exist."
 msgstr "Qidiriladigan '%1' jildi mavjud bölmagani uçun qidiruv boşlanmadi."
 
-#: SearchPlugin.cpp:1375
+#: SearchPlugin.cpp:1368
 #, kde-format
 msgid "Searching while you type was interrupted. It would have taken too long."
 msgstr "Yoziş davomida qidiriş töxtatildi. Bu juda köp vaqt olgan bölardi."
 
-#: SearchPlugin.cpp:1719
+#: SearchPlugin.cpp:1712
 #, kde-format
 msgid "Search Match"
 msgstr "Qidiruv mosligi"
 
-#: SearchPlugin.cpp:1883 SearchPlugin.cpp:1959
+#: SearchPlugin.cpp:1876 SearchPlugin.cpp:1952
 #, kde-format
 msgid "Next from cursor"
 msgstr "Kursordan keyingisi"
 
-#: SearchPlugin.cpp:1900
+#: SearchPlugin.cpp:1893
 #, kde-format
 msgid "Starting from first match"
 msgstr "Birinçi moslikdan boşlanmoqda"
 
-#: SearchPlugin.cpp:1920
+#: SearchPlugin.cpp:1913
 #, kde-format
 msgid "Continuing from first match"
 msgstr "Birinçi moslikdan davom ettirilmoqda"
 
-#: SearchPlugin.cpp:1976
+#: SearchPlugin.cpp:1969
 #, kde-format
 msgid "Starting from last match"
 msgstr "Oxirgi moslikdan boşlanmoqda"
 
-#: SearchPlugin.cpp:1996
+#: SearchPlugin.cpp:1989
 #, kde-format
 msgid "Continuing from last match"
 msgstr "Oxirgi moslikdan davom ettirilmoqda"
 
-#: SearchPlugin.cpp:2173
+#: SearchPlugin.cpp:2166
 #, kde-format
 msgid "Search: %1"
 msgstr "Qidiruv: %1"
 
-#: SearchPlugin.cpp:2320
+#: SearchPlugin.cpp:2313
 #, kde-format
 msgid "Copy all"
 msgstr "Barçasidan nusxa oliş"
 
-#: SearchPlugin.cpp:2325
+#: SearchPlugin.cpp:2318
 #, kde-format
 msgid "Copy expanded"
 msgstr "Yoyilganidan nusxa oliş"
 
-#: SearchPlugin.cpp:2328
+#: SearchPlugin.cpp:2321
 #, kde-format
 msgid "Export matches"
 msgstr "Mosliklarni eksport qiliş"
 
-#: SearchPlugin.cpp:2330
+#: SearchPlugin.cpp:2323
 #, kde-format
 msgid ""
 "Transform and export search matches using a replacement pattern. To export "
 "the whole matches, use \\0. To export regular expression captures, use \\1,"
 "\\2,... The other text in the pattern is returned in the export results."
-msgstr "Qidiruv mosliklarini almaştiriş namunasi yordamida eksport qiliş."
+msgstr ""
+"Almaştiriş namunasi yordamida qidiruv mosliklarini özgartiriş va eksport "
+"qiliş. Töliq mosliklarni eksport qiliş uçun \\0 dan, muntazam ifoda "
+"tutqiçlarini eksport qiliş uçun \\1,\\2,... dan foydalaning. Namunadagi "
+"boşqa matnlar eksport natijalarida qaytariladi."
 
-#: SearchPlugin.cpp:2336
+#: SearchPlugin.cpp:2329
 #, kde-format
 msgid "Open as Editor Tab"
 msgstr "Muharrir varaği sifatida oçiş"
 
-#: SearchPlugin.cpp:2344
+#: SearchPlugin.cpp:2337
 #, kde-format
 msgid "Clear"
 msgstr "Tozalaş"
 
-#: SearchPlugin.cpp:2453 SearchPlugin.cpp:2495
+#: SearchPlugin.cpp:2446 SearchPlugin.cpp:2488
 #, kde-format
 msgid "Clear history"
 msgstr "Tarixni tozalaş"
 
-#: SearchPlugin.cpp:2461 SearchPlugin.cpp:2502
+#: SearchPlugin.cpp:2454 SearchPlugin.cpp:2495
 #, kde-format
 msgid "Add..."
 msgstr "Qöşiş..."
 
-#: SearchPlugin.cpp:2473
+#: SearchPlugin.cpp:2466
 #, kde-format
 msgid "Search As You Type"
 msgstr "Yozgan sari qidiriş"
 
-#: SearchPlugin.cpp:2551
+#: SearchPlugin.cpp:2544
 #, kde-format
 msgid "In Current Project"
 msgstr "Joriy loyihada"
 
-#: SearchPlugin.cpp:2553
+#: SearchPlugin.cpp:2546
 #, kde-format
 msgid "In All Open Projects"
 msgstr "Barça oçiq loyihalarda"

@@ -191,7 +191,7 @@ msgstr "Ikki marta şifrlaş aniqlandi! Ikki marta şifrlaş hozirça öçirilga
 #: kategpgplugin.cpp:533
 #, kde-format
 msgid "Save Encrypted File As"
-msgstr "Şifrlangan faylni saqlaş..."
+msgstr "Şifrlangan faylni boşqa nom bilan saqlaş"
 
 #: kategpgplugin.cpp:535
 #, kde-format
@@ -206,7 +206,7 @@ msgstr "Kalit barmoq izi"
 #: kategpgplugin.cpp:624
 #, kde-format
 msgid "Creation Date"
-msgstr "Yaratiş"
+msgstr "Yaratilgan sana"
 
 #: kategpgplugin.cpp:624
 #, kde-format
@@ -221,4 +221,4 @@ msgstr "Kalit uzunligi"
 #: kategpgplugin.cpp:624
 #, kde-format
 msgid "User IDs"
-msgstr "Sertifikat tafsilotlari..."
+msgstr "Foydalanuvçi identifikatorlari"

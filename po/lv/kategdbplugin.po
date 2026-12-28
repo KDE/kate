@@ -4,21 +4,22 @@
 # Einars Sprugis <einars8@gmail.com>, 2011, 2012.
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:07+0000\n"
-"PO-Revision-Date: 2025-11-07 18:23+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: backend.cpp:47 dapbackend.cpp:175
 #, kde-format
@@ -30,48 +31,42 @@ msgstr ""
 "sesiju."
 
 #: breakpointview.cpp:364
-#, fuzzy, kde-format
-#| msgid "Breakpoint"
+#, kde-format
 msgid "Line Breakpoints"
-msgstr "Pārtraukumpunkts"
+msgstr "Rindu pārtraukumpunkti"
 
 #: breakpointview.cpp:366
-#, fuzzy, kde-format
-#| msgid "function breakpoints"
+#, kde-format
 msgid "Function Breakpoints"
-msgstr "funkcionālie pārtraukumpunkti"
+msgstr "Funkciju pārtraukumpunkti"
 
 #: breakpointview.cpp:368
-#, fuzzy, kde-format
-#| msgid "function breakpoints"
+#, kde-format
 msgid "Exception Breakpoints"
-msgstr "funkcionālie pārtraukumpunkti"
+msgstr "Izņēmumu pārtraukumpunkti"
 
 #: breakpointview.cpp:427
 #, kde-format
 msgid "verified"
-msgstr ""
+msgstr "pārbaudīts"
 
 #: breakpointview.cpp:427 breakpointview.cpp:432
 #, kde-format
 msgid "pending"
-msgstr ""
+msgstr "gaida"
 
 #: breakpointview.cpp:990
-#, fuzzy, kde-format
-#| msgid "function breakpoints"
+#, kde-format
 msgid "Add Function Breakpoint…"
-msgstr "funkcionālie pārtraukumpunkti"
+msgstr "Pievienot funkcijas pārtraukumpunktu…"
 
 #: breakpointview.cpp:994
-#, fuzzy, kde-format
-#| msgid "Clear All Breakpoints"
+#, kde-format
 msgid "Clear All Function Breakpoints"
-msgstr "Notīrīt visus pārtraukumpunktus"
+msgstr "Notīrīt visus funkciju pārtraukumpunktus"
 
 #: breakpointview.cpp:1001
-#, fuzzy, kde-format
-#| msgid "Remove breakpoint"
+#, kde-format
 msgid "Remove Breakpoint"
 msgstr "Noņemt pārtraukumpunktu"
 
@@ -86,23 +81,19 @@ msgid "line %1 already has a breakpoint"
 msgstr "%1. rindā jau ir pārtraukumpunkts"
 
 #: breakpointview.cpp:1597
-#, fuzzy, kde-format
-#| msgid "breakpoint set"
+#, kde-format
 msgid "No breakpoints set"
-msgstr "pārtraukumpunkts ir iestatīts"
+msgstr "Nav iestatītu pārtraukumpunktu"
 
 #: breakpointview.cpp:1656
-#, fuzzy, kde-format
-#| msgid "function breakpoints"
+#, kde-format
 msgid "Add Function Breakpoint"
-msgstr "funkcionālie pārtraukumpunkti"
+msgstr "Pievienot funkcijas pārtraukumpunktu"
 
 #: breakpointview.cpp:1657
-#, fuzzy, kde-format
-#| msgctxt "Column label"
-#| msgid "Function"
+#, kde-format
 msgid "Function name:"
-msgstr "Funkcija"
+msgstr "Funkcijas nosaukums:"
 
 #: configview.cpp:88
 #, kde-format
@@ -196,7 +187,7 @@ msgstr "Atlasiet darba mapi"
 #: dap/client.cpp:208
 #, kde-format
 msgid "the incompatible server did not honor the specification"
-msgstr ""
+msgstr "nesaderīgais serveris neievēroja specifikāciju"
 
 #: dapbackend.cpp:187
 #, kde-format
@@ -211,7 +202,7 @@ msgstr "programma izbeigta"
 #: dapbackend.cpp:243
 #, kde-format
 msgid "Failed to terminate. Forcing shutdown..."
-msgstr "Neizdevās nobeigt. Piespiež izslēgšanos..."
+msgstr "Neizdevās nobeigt. Piespiež izslēgšanos…"
 
 #: dapbackend.cpp:254
 #, kde-format
@@ -281,7 +272,7 @@ msgstr "*** gaida lietotāja darbības ***"
 #: dapbackend.cpp:438
 #, kde-format
 msgid "error on response: %1"
-msgstr "kļūda atbildot: %1"
+msgstr "kļūda atbildē: %1"
 
 #: dapbackend.cpp:454
 #, kde-format
@@ -346,17 +337,17 @@ msgstr "neatbalstīts"
 #: dapbackend.cpp:656
 #, kde-format
 msgid "conditional breakpoints"
-msgstr "nosacījuma pārtraukumpunkts"
+msgstr "nosacījuma pārtraukumpunkti"
 
 #: dapbackend.cpp:657
 #, kde-format
 msgid "function breakpoints"
-msgstr "funkcionālie pārtraukumpunkti"
+msgstr "funkciju pārtraukumpunkti"
 
 #: dapbackend.cpp:658
 #, kde-format
 msgid "hit conditional breakpoints"
-msgstr "atrast nosacījuma pātraukumpunktus"
+msgstr "trāpījumu skaita nosacījuma pārtraukumpunkti"
 
 #: dapbackend.cpp:659
 #, kde-format
@@ -376,18 +367,17 @@ msgstr "„iet uz“ mērķu pieprasījums"
 #: dapbackend.cpp:661
 #, kde-format
 msgid "terminate request"
-msgstr "izbeigt pieprasījumu"
+msgstr "izbeigšanas pieprasījums"
 
 #: dapbackend.cpp:662
 #, kde-format
 msgid "terminate debuggee"
-msgstr "izbeigta atkļūdotāju"
+msgstr "izbeigt atkļūdojamo programmu"
 
 #: dapbackend.cpp:665
-#, fuzzy, kde-format
-#| msgid "function breakpoints"
+#, kde-format
 msgid "exception breakpoint filters"
-msgstr "funkcionālie pārtraukumpunkti"
+msgstr "izņēmumu pārtraukumpunktu filtri"
 
 #: dapbackend.cpp:812
 #, kde-format
@@ -405,7 +395,7 @@ msgstr "sintakses kļūda: %1"
 #: dapbackend.cpp:1206
 #, kde-format
 msgid "invalid line: %1"
-msgstr "nederīgs rinda: %1"
+msgstr "nederīga rinda: %1"
 
 #: dapbackend.cpp:847 dapbackend.cpp:852 dapbackend.cpp:883 dapbackend.cpp:888
 #: dapbackend.cpp:1176 dapbackend.cpp:1181 dapbackend.cpp:1214
@@ -439,7 +429,7 @@ msgstr "serveris neatbalsta nosacījuma pārtraukumpunktus"
 #: dapbackend.cpp:1169
 #, kde-format
 msgid "hit conditional breakpoints are not supported by the server"
-msgstr "serveris neatbalsta nosacījuma pārtraukumpunktu atrašanu"
+msgstr "serveris neatbalsta trāpījumu skaita nosacījuma pārtraukumpunktus"
 
 #: dapbackend.cpp:1231
 #, kde-format
@@ -510,13 +500,13 @@ msgstr "Atkļūdotājs"
 #, kde-format
 msgctxt "%1 refers to filepath"
 msgid "Failed to parse .vscode/launch.json at %1. "
-msgstr ""
+msgstr "Neizdevās parsēt .vscode/launch.json, kas atrodas %1. "
 
 #: launch_json_reader.cpp:52
 #, kde-format
 msgctxt "at line no:column no"
 msgid " at %1:%2"
-msgstr ""
+msgstr " pozīcijā %1:%2"
 
 #: localsview.cpp:39
 #, kde-format
@@ -536,7 +526,7 @@ msgstr "nosauktie vienumi"
 #: localsview.cpp:67 localsview.cpp:68
 #, kde-format
 msgid "Loading..."
-msgstr "Ielādē..."
+msgstr "Ielādē…"
 
 #: localsview.cpp:117
 #, kde-format
@@ -584,10 +574,9 @@ msgid "Locals and Stack"
 msgstr "Lokālie un steks"
 
 #: plugin_kategdb.cpp:136
-#, fuzzy, kde-format
-#| msgid "Breakpoint"
+#, kde-format
 msgid "Breakpoints"
-msgstr "Pārtraukumpunkts"
+msgstr "Pārtraukumpunkti"
 
 #: plugin_kategdb.cpp:223
 #, kde-kuit-format
@@ -692,10 +681,9 @@ msgid "Insert breakpoint"
 msgstr "Ievietot pārtraukumpunktu"
 
 #: plugin_kategdb.cpp:452
-#, fuzzy, kde-format
-#| msgid "Remove breakpoint"
+#, kde-format
 msgid "Toggle breakpoint"
-msgstr "Noņemt pārtraukumpunktu"
+msgstr "Pārslēgt pārtraukumpunktu"
 
 #: plugin_kategdb.cpp:567
 #, kde-format
@@ -779,7 +767,6 @@ msgstr "Atkļūdošanas spraudnis"
 #~ msgstr "Noklusējuma atkļūdošanas adaptera iestatījumi"
 
 #, fuzzy
-#~| msgid "file not specified: %1"
 #~ msgid "Failed to open file: %1"
 #~ msgstr "datne nav norādīta: %1"
 

@@ -1,0 +1,226 @@
+# Latvian translation for kate.
+# This file is distributed under the same license as the kate package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: kategpgplugin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-26 18:26+0000\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: gpgmeppwrapper.cpp:83
+#, kde-format
+msgid "Error! No keys found..."
+msgstr "Kļūda! Nav atrasta neviena atslēga…"
+
+#: gpgmeppwrapper.cpp:133 gpgmeppwrapper.cpp:135
+#, kde-format
+msgid "Error finding key: "
+msgstr "Kļūda, meklējot atslēgu: "
+
+#: gpgmeppwrapper.cpp:223 gpgmeppwrapper.cpp:225
+#, kde-format
+msgid "Error in symmetric encryption: "
+msgstr "Kļūda simetriskajā šifrēšanā: "
+
+#: gpgmeppwrapper.cpp:241 gpgmeppwrapper.cpp:243
+#, kde-format
+msgid "Encryption Failed: "
+msgstr "Šifrēšana neizdevās: "
+
+#: kategpgplugin.cpp:75
+#, kde-format
+msgid "GPG Plugin"
+msgstr "GPG spraudnis"
+
+#: kategpgplugin.cpp:80
+#, kde-format
+msgid "GPG Decrypt current document"
+msgstr "GPG — atšifrēt pašreizējo dokumentu"
+
+#: kategpgplugin.cpp:81
+#, kde-format
+msgid "GPG Encrypt current document"
+msgstr "GPG — šifrēt pašreizējo dokumentu"
+
+#: kategpgplugin.cpp:85
+#, kde-format
+msgid "<b>GPG Plugin Settings</b>"
+msgstr "<b>GPG spraudņa iestatījumi</b>"
+
+#: kategpgplugin.cpp:88
+#, kde-format
+msgid "Key ID"
+msgstr "Atslēgas ID"
+
+#: kategpgplugin.cpp:89
+#, kde-format
+msgid "A search string used to filter keys by available email addresses"
+msgstr "Meklēšanas virkne atslēgu filtrēšanai pēc pieejamajām e-pasta adresēm"
+
+#: kategpgplugin.cpp:92
+#, kde-format
+msgid "Selected GPG Key finerprint for encryption"
+msgstr "Šifrēšanai atlasītās GPG atslēgas pirkstu nospiedums"
+
+#: kategpgplugin.cpp:93
+#, kde-format
+msgid "<b>To: Email address used for encryption</b>"
+msgstr "<b>Kam: šifrēšanai izmantotā e-pasta adrese</b>"
+
+#: kategpgplugin.cpp:102
+#, kde-format
+msgid ""
+"Select an email address to which to encrypt.\n"
+"Only mail addresses associated with your currently selected\n"
+"key fingerprint are available."
+msgstr ""
+"Izvēlieties e-pasta adresi, kurai šifrēt.\n"
+"Pieejamas ir tikai tās adreses, kas saistītas ar pašlaik\n"
+"atlasītās atslēgas pirkstu nospiedumu."
+
+#: kategpgplugin.cpp:106
+#, kde-format
+msgid ""
+"This is your currently selected GPG key fingerprint that will be used for "
+"encryption."
+msgstr ""
+"Šis ir pašlaik atlasītās GPG atslēgas pirkstu nospiedums, kas tiks izmantots "
+"šifrēšanai."
+
+#: kategpgplugin.cpp:109
+#, kde-format
+msgid "Enable symmetric encryption"
+msgstr "Ieslēgt simetrisko šifrēšanu"
+
+#: kategpgplugin.cpp:112
+#, kde-format
+msgid "Show only keys for which a private key is available"
+msgstr "Rādīt tikai atslēgas, kurām ir pieejama privātā atslēga"
+
+#: kategpgplugin.cpp:115
+#, kde-format
+msgid "Hide Expired Keys"
+msgstr "Slēpt beigušās atslēgas"
+
+#: kategpgplugin.cpp:228
+#, kde-format
+msgid "  Decrypted  "
+msgstr "  Atšifrēts  "
+
+#: kategpgplugin.cpp:234
+#, kde-format
+msgid "  Encrypted  "
+msgstr "  Šifrēts  "
+
+#: kategpgplugin.cpp:325 kategpgplugin.cpp:456
+#, kde-format
+msgid "Error Decrypting Text! No fingerprint selected..."
+msgstr "Kļūda, atšifrējot tekstu! Nav atlasīts pirkstu nospiedums…"
+
+#: kategpgplugin.cpp:331 kategpgplugin.cpp:461
+#, kde-format
+msgid ""
+"Error Decrypting Text!\n"
+"No matching fingerprint found!\n"
+"Or this is not a GPG encrypted text..."
+msgstr ""
+"Kļūda, atšifrējot tekstu!\n"
+"Nav atrasts atbilstošs pirkstu nospiedums!\n"
+"Vai arī šis nav ar GPG šifrēts teksts…"
+
+#: kategpgplugin.cpp:339 kategpgplugin.cpp:469
+#, kde-format
+msgid "Error Decrypting Text!\n"
+msgstr "Kļūda, atšifrējot tekstu!\n"
+
+#: kategpgplugin.cpp:421 kategpgplugin.cpp:508
+#, kde-format
+msgid ""
+"Error Encrypting Text!\n"
+"No fingerprint selected..."
+msgstr ""
+"Kļūda, šifrējot tekstu!\n"
+"Nav atlasīts pirkstu nospiedums…"
+
+#: kategpgplugin.cpp:428 kategpgplugin.cpp:552
+#, kde-format
+msgid "Error Encrypting Text! No Matching Fingerprint found...\n"
+msgstr "Kļūda, šifrējot tekstu! Nav atrasts atbilstošs pirkstu nospiedums…\n"
+
+#: kategpgplugin.cpp:432 kategpgplugin.cpp:556
+#, kde-format
+msgid "Error Encrypting Text!"
+msgstr "Kļūda, šifrējot tekstu!"
+
+#: kategpgplugin.cpp:448 kategpgplugin.cpp:495
+#, kde-format
+msgid "Error! No views available..."
+msgstr "Kļūda! Nav pieejamu skatu…"
+
+#: kategpgplugin.cpp:452
+#, kde-format
+msgid "Error Decrypting Text! Document is empty..."
+msgstr "Kļūda, atšifrējot tekstu! Dokuments ir tukšs…"
+
+#: kategpgplugin.cpp:500
+#, kde-format
+msgid "Error Encrypting Text! No document available..."
+msgstr "Kļūda, šifrējot tekstu! Nav pieejama dokumenta…"
+
+#: kategpgplugin.cpp:504
+#, kde-format
+msgid "Error Encrypting Text! Document is empty..."
+msgstr "Kļūda, šifrējot tekstu! Dokuments ir tukšs…"
+
+#: kategpgplugin.cpp:512
+#, kde-format
+msgid ""
+"Attempted double encryption detected! Encrypting twice is disabled for now..."
+msgstr ""
+"Konstatēts mēģinājums šifrēt divreiz! Divkārša šifrēšana pagaidām ir "
+"izslēgta…"
+
+#: kategpgplugin.cpp:533
+#, kde-format
+msgid "Save Encrypted File As"
+msgstr "Saglabāt šifrēto datni kā"
+
+#: kategpgplugin.cpp:535
+#, kde-format
+msgid "GPG Files (*.gpg *.asc)"
+msgstr "GPG datnes (*.gpg *.asc)"
+
+#: kategpgplugin.cpp:624
+#, kde-format
+msgid "Key Fingerprint"
+msgstr "Atslēgas pirkstu nospiedums"
+
+#: kategpgplugin.cpp:624
+#, kde-format
+msgid "Creation Date"
+msgstr "Izveides datums"
+
+#: kategpgplugin.cpp:624
+#, kde-format
+msgid "Expiry Date"
+msgstr "Derīguma beigu datums"
+
+#: kategpgplugin.cpp:624
+#, kde-format
+msgid "Key Length"
+msgstr "Atslēgas garums"
+
+#: kategpgplugin.cpp:624
+#, kde-format
+msgid "User IDs"
+msgstr "Lietotāju ID"

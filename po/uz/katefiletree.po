@@ -65,7 +65,7 @@ msgstr "Git tarixini körsatiş"
 #: katefiletree.cpp:303
 #, kde-format
 msgid "Pin/Unpin Document"
-msgstr "Hujjatni qadaş/boşatiş"
+msgstr "Hujjatni qadaş/yeçiş"
 
 #: katefiletree.cpp:304
 #, kde-format
@@ -188,7 +188,7 @@ msgstr "Tanlangan hujjatni çop etiş."
 #: katefiletree.cpp:390
 #, kde-format
 msgid "Show print preview of current document"
-msgstr "Joriy hujjatni bosib çiqariş."
+msgstr "Joriy hujjatning çop etişdan oldingi körinişini körsatiş"
 
 #: katefiletree.cpp:398
 #, kde-format
@@ -221,13 +221,13 @@ msgstr "Hujjatning nomi"
 #: katefiletree.cpp:414
 #, kde-format
 msgid "Sort by Document Name"
-msgstr "Hujjatning nomi"
+msgstr "Hujjat nomi böyiça saralaş"
 
 #: katefiletree.cpp:419
 #, kde-format
 msgctxt "@action:inmenu sorting option"
 msgid "Document Path"
-msgstr "Hujjatlar röyxati"
+msgstr "Hujjat yöli"
 
 #: katefiletree.cpp:419
 #, kde-format
@@ -243,7 +243,7 @@ msgstr "Oçiş tartibi"
 #: katefiletree.cpp:424
 #, kde-format
 msgid "Sort by Opening Order"
-msgstr "Oçiş tartibi"
+msgstr "Oçiş tartibi böyiça saralaş"
 
 #: katefiletree.cpp:427 katefiletreeconfigpage.cpp:72
 #, kde-format
@@ -313,7 +313,7 @@ msgstr "Daraxt körinişi"
 #: katefiletreeconfigpage.cpp:83
 #, kde-format
 msgid "List View"
-msgstr "Oy körinişi"
+msgstr "Röyxat körinişi"
 
 #: katefiletreeconfigpage.cpp:88
 #, kde-format
@@ -378,14 +378,14 @@ msgstr ""
 #: katefiletreeconfigpage.cpp:159
 #, kde-format
 msgid "Configure Documents"
-msgstr "Joriy hujjat"
+msgstr "Hujjatlarni sozlaş"
 
 #: katefiletreemodel.cpp:501
 #, kde-format
 msgctxt ""
 "Open here is a description, i.e. 'list of widgets that are open' not a verb"
 msgid "Open Widgets"
-msgstr "Vidjetlarni oçiş"
+msgstr "Oçiq vidjetlar"
 
 #: katefiletreemodel.cpp:652
 #, kde-format

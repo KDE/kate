@@ -13,16 +13,16 @@ msgstr ""
 "Project-Id-Version: katekonsoleplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:07+0000\n"
-"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.08.0\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kateconsole.cpp:124 kateconsole.cpp:156 kateconsole.cpp:797
 #, kde-format
@@ -118,7 +118,7 @@ msgid ""
 "'%1'"
 msgstr ""
 "Vai tiešām vēlaties izpildīt šo dokumentu?\n"
-"Tā rezultātā programma terminālī izpildīs šo\n"
+"Tā rezultātā lietotne terminālī izpildīs šo\n"
 "komandu ar jūsu lietotāja tiesībām:\n"
 "„%1“"
 
@@ -215,8 +215,7 @@ msgstr "Iestatīt &EDITOR vides mainīgo uz „kate -b“"
 msgid ""
 "Important: The document has to be closed to make the console application "
 "continue"
-msgstr ""
-"Svarīgi — dokuments ir jāaizver, lai ļautu konsoles programmai turpināt"
+msgstr "Svarīgi — dokuments ir jāaizver, lai ļautu konsoles lietotnei turpināt"
 
 #: kateconsole.cpp:755
 #, kde-format
@@ -229,8 +228,8 @@ msgid ""
 "This may cause issues with terminal apps that use Esc key, for e.g., vim. "
 "Add these apps in the input below (Comma separated list)"
 msgstr ""
-"Tas var radīt problēmas ar termināļa programmām, kas izmanto „Esc“ taustiņu, "
-"piemēram, „vim“. Pievienojiet šīs programmas ievadei zemāk (ar komatu "
+"Tas var radīt problēmas ar termināļa lietotnēm, kas izmanto „Esc“ taustiņu, "
+"piemēram, „vim“. Pievienojiet šīs lietotnes ievadei zemāk (ar komatu "
 "atdalāms saraksts)"
 
 #: kateconsole.cpp:802
@@ -248,7 +247,6 @@ msgstr "&Rīki"
 #~ msgstr "Jums nepietiek karmas, lai piekļūtu čaulai vai termināļa emulatoram"
 
 #, fuzzy
-#~| msgid "Sorry, can not cd into '%1'"
 #~ msgid "Sorry, cannot cd into '%1'"
 #~ msgstr "Atvainojiet, neizdevās veikt cd uz “%1”"
 
@@ -261,12 +259,10 @@ msgstr "&Rīki"
 #~ msgstr "viesturs.zarins@mii.lu.lv"
 
 #, fuzzy
-#~| msgid "Terminal"
 #~ msgid "Kate Terminal"
 #~ msgstr "Terminālis"
 
 #, fuzzy
-#~| msgid "Terminal"
 #~ msgid "Terminal Panel"
 #~ msgstr "Terminālis"
 

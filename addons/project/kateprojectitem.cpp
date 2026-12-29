@@ -154,7 +154,12 @@ void KateProjectItem::setData(const QVariant &value, int role)
             Qt::QueuedConnection);
         return;
     } else if (role == Qt::UserRole) {
-        m_path = value.toString();
+        const QString newPath = value.toString();
+        if (m_path != newPath) {
+            m_path = newPath;
+            m_icon.reset();
+            emitDataChanged();
+        }
     }
 
     QStandardItem::setData(value, role);

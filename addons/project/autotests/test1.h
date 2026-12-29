@@ -21,6 +21,7 @@ private Q_SLOTS:
     void testCommonParent();
     void testShellCheckParsing();
     void testWindowTitleConfig();
+    void testProjectItemIconUpdateOnRename();
 };
 
 // kate: space-indent on; indent-width 4; replace-tabs on;

@@ -9,13 +9,17 @@
 #include "diagnostics/diagnostic_types.h"
 #include "fileutil.h"
 #include "kateprojectconfigpage.h"
+#include "kateprojectitem.h"
 #include "kateprojectplugin.h"
 #include "tools/shellcheck.h"
 
 #include <KConfigGroup>
 #include <KSharedConfig>
 #include <QCheckBox>
+#include <QIcon>
+#include <QMimeDatabase>
 #include <QSignalSpy>
+#include <QStandardItemModel>
 #include <QStandardPaths>
 #include <QTemporaryDir>
 #include <QTest>
@@ -84,6 +88,30 @@ void Test1::testWindowTitleConfig()
     KateProjectPlugin restoredPlugin(nullptr);
     QVERIFY(restoredPlugin.prefixWindowTitle());
     restoredPlugin.setPrefixWindowTitle(false);
+}
+
+void Test1::testProjectItemIconUpdateOnRename()
+{
+    QStandardItemModel model;
+    auto *item = new KateProjectItem(KateProjectItem::File, QStringLiteral("test.txt"), QStringLiteral("/tmp/test.txt"));
+    model.appendRow(item);
+
+    // Populate cached icon for the initial extension
+    const QIcon iconBefore = item->data(Qt::DecorationRole).value<QIcon>();
+
+    QSignalSpy dataChangedSpy(&model, &QAbstractItemModel::dataChanged);
+    const QString newPath = QStringLiteral("/tmp/test.cpp");
+    item->setData(newPath, Qt::UserRole);
+
+    QCOMPARE(item->data(Qt::UserRole).toString(), newPath);
+    QVERIFY(!dataChangedSpy.isEmpty());
+
+    const QIcon iconAfter = item->data(Qt::DecorationRole).value<QIcon>();
+    const QString mimeBefore = QMimeDatabase().mimeTypeForFile(QStringLiteral("/tmp/test.txt"), QMimeDatabase::MatchExtension).iconName();
+    const QString mimeAfter = QMimeDatabase().mimeTypeForFile(newPath, QMimeDatabase::MatchExtension).iconName();
+    if (mimeBefore != mimeAfter && !QIcon::fromTheme(mimeBefore).isNull() && !QIcon::fromTheme(mimeAfter).isNull()) {
+        QVERIFY(iconBefore.cacheKey() != iconAfter.cacheKey());
+    }
 }
 
 #include "moc_test1.cpp"

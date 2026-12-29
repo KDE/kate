@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-28 01:10+0000\n"
-"PO-Revision-Date: 2026-12-07 09:21+0100\n"
+"PO-Revision-Date: 2026-12-28 07:18+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -140,7 +140,7 @@ msgstr "აპლიკაციის მიერ გახსნილი ფ
 #: kate/main.cpp:221
 #, kde-format
 msgid "Open the specified diff/patch files in the diff viewer"
-msgstr ""
+msgstr "მითითებული სხვაობის/პაჩის ფაილების გახსნა სხვაობების დამთვალიერებელში"
 
 #: kate/main.cpp:225 kwrite/main.cpp:123
 #, kde-format
@@ -1054,13 +1054,12 @@ msgstr ""
 #: lib/kateapp.cpp:642
 #, kde-format
 msgid "Cannot open directory '%1' as a diff."
-msgstr ""
+msgstr "საქაღალდის '%1' სხვაობის სახით გახსნა შეუძლებელია."
 
 #: lib/kateapp.cpp:648
-#, fuzzy, kde-format
-#| msgid "File \"%1\" could not be moved to \"%2\""
+#, kde-format
 msgid "The diff file '%1' could not be opened: %2"
-msgstr "ფაილის (%1) \"%2\"-ში გადატანა შეუძლებელია"
+msgstr "სხვაობის ფაილის '%1' გახსნა შეუძლებელია: %2"
 
 #: lib/kateapp.cpp:748
 #, kde-format

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kategdbplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:07+0000\n"
+"POT-Creation-Date: 2026-12-29 01:03+0000\n"
 "PO-Revision-Date: 2026-12-25 12:00+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -94,93 +94,93 @@ msgstr "Dodavanje prelomne tačke na funkciji"
 msgid "Function name:"
 msgstr "Ime funkcije:"
 
-#: configview.cpp:88
+#: configview.cpp:89
 #, kde-format
 msgid "Add new target"
 msgstr "Dodaj novi cilj"
 
-#: configview.cpp:92
+#: configview.cpp:93
 #, kde-format
 msgid "Copy target"
 msgstr "Kopiraj cilj"
 
-#: configview.cpp:96
+#: configview.cpp:97
 #, kde-format
 msgid "Delete target"
 msgstr "Obriši cilj"
 
-#: configview.cpp:100
+#: configview.cpp:101
 #, kde-format
 msgid "Reload launch.json targets"
 msgstr "Ponovo učitaj ciljeve iz launch.json"
 
 # >> executable file
-#: configview.cpp:105
+#: configview.cpp:106
 #, kde-format
 msgid "Executable:"
 msgstr "Izvršni:"
 
-#: configview.cpp:125
+#: configview.cpp:126
 #, kde-format
 msgid "Working Directory:"
 msgstr "Radna fascikla:"
 
-#: configview.cpp:133
+#: configview.cpp:134
 #, kde-format
 msgid "Process Id:"
 msgstr "ID procesa:"
 
-#: configview.cpp:138
+#: configview.cpp:139
 #, kde-format
 msgctxt "Program argument list"
 msgid "Arguments:"
 msgstr "Argumenti:"
 
-#: configview.cpp:141
+#: configview.cpp:142
 #, kde-format
 msgctxt "Checkbox to for keeping focus on the command line"
 msgid "Keep focus"
 msgstr "Drži fokus"
 
-#: configview.cpp:142
+#: configview.cpp:143
 #, kde-format
 msgid "Keep the focus on the command line"
 msgstr "Drži fokus na komandnoj liniji"
 
-#: configview.cpp:144
+#: configview.cpp:145
 #, kde-format
 msgid "Redirect IO"
 msgstr "Preusmjeri U/I"
 
-#: configview.cpp:145
+#: configview.cpp:146
 #, kde-format
 msgid "Redirect the debugged programs IO to a separate tab"
 msgstr "Preusmjeri U/I ispravljanog programa u zaseban jezičak"
 
-#: configview.cpp:393
+#: configview.cpp:394
 #, kde-format
 msgctxt "Error message"
 msgid "No executable target set"
 msgstr "Nije zadat izvršni cilj"
 
-#: configview.cpp:403
+#: configview.cpp:404
 #, kde-format
 msgctxt "Error message"
 msgid "Invalid process id"
 msgstr "Loš ID procesa"
 
-#: configview.cpp:525 configview.cpp:538
+#: configview.cpp:526 configview.cpp:539
 #, kde-format
 msgid "Target %1"
 msgstr "Cilj %1"
 
 # >> executable file
-#: configview.cpp:761
+#: configview.cpp:762
 #, kde-format
 msgid "Select Executable"
 msgstr "Izbor izvršnog fajla"
 
-#: configview.cpp:774
+#: configview.cpp:775
 #, kde-format
 msgid "Select Working Directory"
 msgstr "Izbor radne fascikle"

@@ -24,7 +24,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-28 01:10+0000\n"
-"PO-Revision-Date: 2026-12-06 06:33-0300\n"
+"PO-Revision-Date: 2026-12-28 09:44-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -32,7 +32,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -157,7 +157,7 @@ msgstr "Os arquivos/URLs abertos pelo aplicativo serão excluídos após o uso"
 #: kate/main.cpp:221
 #, kde-format
 msgid "Open the specified diff/patch files in the diff viewer"
-msgstr ""
+msgstr "Abrir os arquivos de diff/patch especificados no visualizador de diffs"
 
 #: kate/main.cpp:225 kwrite/main.cpp:123
 #, kde-format
@@ -1069,13 +1069,12 @@ msgstr ""
 #: lib/kateapp.cpp:642
 #, kde-format
 msgid "Cannot open directory '%1' as a diff."
-msgstr ""
+msgstr "Não é possível abrir o diretório '%1' como um diff."
 
 #: lib/kateapp.cpp:648
-#, fuzzy, kde-format
-#| msgid "File \"%1\" could not be moved to \"%2\""
+#, kde-format
 msgid "The diff file '%1' could not be opened: %2"
-msgstr "Não foi possível mover o arquivo \"%1\" para \"%2\""
+msgstr "Não foi possível abrir o arquivo de diferenças '%1': %2"
 
 #: lib/kateapp.cpp:748
 #, kde-format

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:07+0000\n"
+"POT-Creation-Date: 2026-12-29 01:03+0000\n"
 "PO-Revision-Date: 2012-01-21 12:41+0200\n"
 "Last-Translator: Cristian Oneț <onet.cristian@gmail.com>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -99,97 +99,97 @@ msgstr "Inserează punct de oprire"
 msgid "Function name:"
 msgstr ""
 
-#: configview.cpp:88
+#: configview.cpp:89
 #, fuzzy, kde-format
 #| msgid "Add executable target"
 msgid "Add new target"
 msgstr "Adaugă țintă pentru executabil"
 
-#: configview.cpp:92
+#: configview.cpp:93
 #, fuzzy, kde-format
 #| msgid "Remove target"
 msgid "Copy target"
 msgstr "Elimină ținta"
 
-#: configview.cpp:96
+#: configview.cpp:97
 #, fuzzy, kde-format
 #| msgid "Remove target"
 msgid "Delete target"
 msgstr "Elimină ținta"
 
-#: configview.cpp:100
+#: configview.cpp:101
 #, kde-format
 msgid "Reload launch.json targets"
 msgstr ""
 
-#: configview.cpp:105
+#: configview.cpp:106
 #, kde-format
 msgid "Executable:"
 msgstr ""
 
-#: configview.cpp:125
+#: configview.cpp:126
 #, fuzzy, kde-format
 #| msgid "&Working Directory:"
 msgid "Working Directory:"
 msgstr "&Dosar de lucru:"
 
-#: configview.cpp:133
+#: configview.cpp:134
 #, kde-format
 msgid "Process Id:"
 msgstr ""
 
-#: configview.cpp:138
+#: configview.cpp:139
 #, fuzzy, kde-format
 #| msgid "Add Argument List"
 msgctxt "Program argument list"
 msgid "Arguments:"
 msgstr "Adaugă listă de argumenți"
 
-#: configview.cpp:141
+#: configview.cpp:142
 #, kde-format
 msgctxt "Checkbox to for keeping focus on the command line"
 msgid "Keep focus"
 msgstr "Păstrează focalizarea"
 
-#: configview.cpp:142
+#: configview.cpp:143
 #, kde-format
 msgid "Keep the focus on the command line"
 msgstr "Păstrează focalizarea pe linia de comandă"
 
-#: configview.cpp:144
+#: configview.cpp:145
 #, kde-format
 msgid "Redirect IO"
 msgstr "Redirectează IO"
 
-#: configview.cpp:145
+#: configview.cpp:146
 #, kde-format
 msgid "Redirect the debugged programs IO to a separate tab"
 msgstr "Redirectează IO-ul programelor depanate către o filă separată"
 
-#: configview.cpp:393
+#: configview.cpp:394
 #, kde-format
 msgctxt "Error message"
 msgid "No executable target set"
 msgstr ""
 
-#: configview.cpp:403
+#: configview.cpp:404
 #, kde-format
 msgctxt "Error message"
 msgid "Invalid process id"
 msgstr ""
 
-#: configview.cpp:525 configview.cpp:538
+#: configview.cpp:526 configview.cpp:539
 #, fuzzy, kde-format
 #| msgid "Targets"
 msgid "Target %1"
 msgstr "Ținte"
 
-#: configview.cpp:761
+#: configview.cpp:762
 #, kde-format
 msgid "Select Executable"
 msgstr ""
 
-#: configview.cpp:774
+#: configview.cpp:775
 #, fuzzy, kde-format
 #| msgid "&Working Directory:"
 msgid "Select Working Directory"

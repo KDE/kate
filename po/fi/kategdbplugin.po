@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kategdbplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:07+0000\n"
+"POT-Creation-Date: 2026-12-29 01:03+0000\n"
 "PO-Revision-Date: 2026-08-26 13:33+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -97,93 +97,93 @@ msgstr "Lisää funktiokeskeytyskohta"
 msgid "Function name:"
 msgstr "Funktion nimi:"
 
-#: configview.cpp:88
+#: configview.cpp:89
 #, kde-format
 msgid "Add new target"
 msgstr "Lisää uusi kohde"
 
-#: configview.cpp:92
+#: configview.cpp:93
 #, kde-format
 msgid "Copy target"
 msgstr "Kopioi kohde"
 
-#: configview.cpp:96
+#: configview.cpp:97
 #, kde-format
 msgid "Delete target"
 msgstr "Poista kohde"
 
-#: configview.cpp:100
+#: configview.cpp:101
 #, kde-format
 msgid "Reload launch.json targets"
 msgstr "Virkistä launch.json-kohteet"
 
-#: configview.cpp:105
+#: configview.cpp:106
 #, kde-format
 msgid "Executable:"
 msgstr "Ohjelmatiedosto:"
 
-#: configview.cpp:125
+#: configview.cpp:126
 #, kde-format
 msgid "Working Directory:"
 msgstr "Työkansio:"
 
-#: configview.cpp:133
+#: configview.cpp:134
 #, kde-format
 msgid "Process Id:"
 msgstr "Prosessitunniste:"
 
-#: configview.cpp:138
+#: configview.cpp:139
 #, kde-format
 msgctxt "Program argument list"
 msgid "Arguments:"
 msgstr "Argumentit:"
 
-#: configview.cpp:141
+#: configview.cpp:142
 #, kde-format
 msgctxt "Checkbox to for keeping focus on the command line"
 msgid "Keep focus"
 msgstr "Pidä kohdistus"
 
-#: configview.cpp:142
+#: configview.cpp:143
 #, kde-format
 msgid "Keep the focus on the command line"
 msgstr "Pidä kohdistus komentorivillä"
 
-#: configview.cpp:144
+#: configview.cpp:145
 #, kde-format
 msgid "Redirect IO"
 msgstr "Uudelleen ohjattu siirräntä"
 
-#: configview.cpp:145
+#: configview.cpp:146
 #, kde-format
 msgid "Redirect the debugged programs IO to a separate tab"
 msgstr ""
 "Ohjaa virheenpaikannuksessa olevien ohjelmien siirräntä uudelleen erilliseen "
 "välilehteen"
 
-#: configview.cpp:393
+#: configview.cpp:394
 #, kde-format
 msgctxt "Error message"
 msgid "No executable target set"
 msgstr "Kohdeohjelmatiedostoa ei ole asetettu"
 
-#: configview.cpp:403
+#: configview.cpp:404
 #, kde-format
 msgctxt "Error message"
 msgid "Invalid process id"
 msgstr "Virheellinen prosessitunniste"
 
-#: configview.cpp:525 configview.cpp:538
+#: configview.cpp:526 configview.cpp:539
 #, kde-format
 msgid "Target %1"
 msgstr "Kohde %1"
 
-#: configview.cpp:761
+#: configview.cpp:762
 #, kde-format
 msgid "Select Executable"
 msgstr "Valitse ohjelmatiedosto"
 
-#: configview.cpp:774
+#: configview.cpp:775
 #, kde-format
 msgid "Select Working Directory"
 msgstr "Valitse työkansio"

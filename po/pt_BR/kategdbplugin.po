@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kategdbplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:07+0000\n"
+"POT-Creation-Date: 2026-12-29 01:03+0000\n"
 "PO-Revision-Date: 2026-08-24 09:38-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -97,91 +97,91 @@ msgstr "Adicionar pontos de parada de função"
 msgid "Function name:"
 msgstr "Nome da função:"
 
-#: configview.cpp:88
+#: configview.cpp:89
 #, kde-format
 msgid "Add new target"
 msgstr "Adicionar um novo alvo"
 
-#: configview.cpp:92
+#: configview.cpp:93
 #, kde-format
 msgid "Copy target"
 msgstr "Copiar o alvo"
 
-#: configview.cpp:96
+#: configview.cpp:97
 #, kde-format
 msgid "Delete target"
 msgstr "Excluir o alvo"
 
-#: configview.cpp:100
+#: configview.cpp:101
 #, kde-format
 msgid "Reload launch.json targets"
 msgstr "Recarregar alvos launch.json"
 
-#: configview.cpp:105
+#: configview.cpp:106
 #, kde-format
 msgid "Executable:"
 msgstr "Executável:"
 
-#: configview.cpp:125
+#: configview.cpp:126
 #, kde-format
 msgid "Working Directory:"
 msgstr "Pasta de trabalho:"
 
-#: configview.cpp:133
+#: configview.cpp:134
 #, kde-format
 msgid "Process Id:"
 msgstr "ID do processo:"
 
-#: configview.cpp:138
+#: configview.cpp:139
 #, kde-format
 msgctxt "Program argument list"
 msgid "Arguments:"
 msgstr "Argumentos:"
 
-#: configview.cpp:141
+#: configview.cpp:142
 #, kde-format
 msgctxt "Checkbox to for keeping focus on the command line"
 msgid "Keep focus"
 msgstr "Manter o foco"
 
-#: configview.cpp:142
+#: configview.cpp:143
 #, kde-format
 msgid "Keep the focus on the command line"
 msgstr "Manter o foco na linha de comando"
 
-#: configview.cpp:144
+#: configview.cpp:145
 #, kde-format
 msgid "Redirect IO"
 msgstr "Redirecionar E/S"
 
-#: configview.cpp:145
+#: configview.cpp:146
 #, kde-format
 msgid "Redirect the debugged programs IO to a separate tab"
 msgstr "Redirecionar a E/S dos programas depurados para uma aba separada"
 
-#: configview.cpp:393
+#: configview.cpp:394
 #, kde-format
 msgctxt "Error message"
 msgid "No executable target set"
 msgstr "Nenhum alvo executável definido"
 
-#: configview.cpp:403
+#: configview.cpp:404
 #, kde-format
 msgctxt "Error message"
 msgid "Invalid process id"
 msgstr "Id de processo inválido"
 
-#: configview.cpp:525 configview.cpp:538
+#: configview.cpp:526 configview.cpp:539
 #, kde-format
 msgid "Target %1"
 msgstr "Alvo %1"
 
-#: configview.cpp:761
+#: configview.cpp:762
 #, kde-format
 msgid "Select Executable"
 msgstr "Selecionar executável"
 
-#: configview.cpp:774
+#: configview.cpp:775
 #, kde-format
 msgid "Select Working Directory"
 msgstr "Selecionar pasta de trabalho"

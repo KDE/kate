@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-28 01:10+0000\n"
-"PO-Revision-Date: 2026-12-06 07:46+0100\n"
+"PO-Revision-Date: 2026-12-28 07:11+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -153,7 +153,7 @@ msgstr "Datoteke in URL-ji, ki jih odpre program, bodo izbrisani po uporabi"
 #: kate/main.cpp:221
 #, kde-format
 msgid "Open the specified diff/patch files in the diff viewer"
-msgstr ""
+msgstr "Odpri navedene datoteke diff/patch v pregledovalniku diff"
 
 #: kate/main.cpp:225 kwrite/main.cpp:123
 #, kde-format
@@ -1072,13 +1072,12 @@ msgstr "Mape je mogoče odpreti le, ko je omogočen vtičnik za projekte"
 #: lib/kateapp.cpp:642
 #, kde-format
 msgid "Cannot open directory '%1' as a diff."
-msgstr ""
+msgstr "Imenika '%1' ni mogoče odpreti kot diff."
 
 #: lib/kateapp.cpp:648
-#, fuzzy, kde-format
-#| msgid "File \"%1\" could not be moved to \"%2\""
+#, kde-format
 msgid "The diff file '%1' could not be opened: %2"
-msgstr "Datoteke \"%1\" ni bilo moč prenesti na \"%2\""
+msgstr "Datoteke diff '%1' ni bilo mogoče odpreti: %2"
 
 #: lib/kateapp.cpp:748
 #, kde-format

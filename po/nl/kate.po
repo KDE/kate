@@ -20,14 +20,14 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-28 01:10+0000\n"
-"PO-Revision-Date: 2026-12-06 14:41+0100\n"
+"PO-Revision-Date: 2026-12-28 10:17+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -157,7 +157,7 @@ msgstr ""
 #: kate/main.cpp:221
 #, kde-format
 msgid "Open the specified diff/patch files in the diff viewer"
-msgstr ""
+msgstr "Open de gespecificeerde diff-/patchbestanden in de diff-viewer"
 
 #: kate/main.cpp:225 kwrite/main.cpp:123
 #, kde-format
@@ -1074,13 +1074,12 @@ msgstr ""
 #: lib/kateapp.cpp:642
 #, kde-format
 msgid "Cannot open directory '%1' as a diff."
-msgstr ""
+msgstr "Kan map '%1' niet openen als een diff."
 
 #: lib/kateapp.cpp:648
-#, fuzzy, kde-format
-#| msgid "File \"%1\" could not be moved to \"%2\""
+#, kde-format
 msgid "The diff file '%1' could not be opened: %2"
-msgstr "Bestand \"%1\" kon niet verplaats worden naar \"%2\"."
+msgstr "Het diff-bestand '%1' kon niet geopend worden: \"%2\"."
 
 #: lib/kateapp.cpp:748
 #, kde-format

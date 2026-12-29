@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-28 01:10+0000\n"
-"PO-Revision-Date: 2026-12-06 11:25+0200\n"
+"PO-Revision-Date: 2026-12-28 07:55+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -146,7 +146,7 @@ msgstr "Файли/адреси відкриті програмою буде в�
 #: kate/main.cpp:221
 #, kde-format
 msgid "Open the specified diff/patch files in the diff viewer"
-msgstr ""
+msgstr "Відкрити вказані файли різниць/латок на панелі перегляду різниці"
 
 #: kate/main.cpp:225 kwrite/main.cpp:123
 #, kde-format
@@ -1066,13 +1066,12 @@ msgstr "Теки можна відкривати, лише якщо увімкн
 #: lib/kateapp.cpp:642
 #, kde-format
 msgid "Cannot open directory '%1' as a diff."
-msgstr ""
+msgstr "Не вдалося відкрити каталог «%1» як різницю."
 
 #: lib/kateapp.cpp:648
-#, fuzzy, kde-format
-#| msgid "File \"%1\" could not be moved to \"%2\""
+#, kde-format
 msgid "The diff file '%1' could not be opened: %2"
-msgstr "Не вдалося пересунути файл «%1» до «%2»"
+msgstr "Не вдалося відкрити файл різниці «%1»: %2"
 
 #: lib/kateapp.cpp:748
 #, kde-format

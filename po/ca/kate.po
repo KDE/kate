@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-28 01:10+0000\n"
-"PO-Revision-Date: 2026-12-06 10:10+0100\n"
+"PO-Revision-Date: 2026-12-28 09:17+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -147,6 +147,7 @@ msgstr ""
 #, kde-format
 msgid "Open the specified diff/patch files in the diff viewer"
 msgstr ""
+"Obre els fitxers de «diff/patch» especificats al visualitzador de «diff»"
 
 #: kate/main.cpp:225 kwrite/main.cpp:123
 #, kde-format
@@ -1062,13 +1063,12 @@ msgstr ""
 #: lib/kateapp.cpp:642
 #, kde-format
 msgid "Cannot open directory '%1' as a diff."
-msgstr ""
+msgstr "No s'ha pogut obrir el directori «%1» com un «diff»."
 
 #: lib/kateapp.cpp:648
-#, fuzzy, kde-format
-#| msgid "File \"%1\" could not be moved to \"%2\""
+#, kde-format
 msgid "The diff file '%1' could not be opened: %2"
-msgstr "El fitxer «%1» no s'ha pogut moure a «%2»"
+msgstr "No s'ha pogut obrir el fitxer «diff» «%1»: «%2»"
 
 #: lib/kateapp.cpp:748
 #, kde-format

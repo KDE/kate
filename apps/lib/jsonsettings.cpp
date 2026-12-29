@@ -77,14 +77,11 @@ JSONSettings::JSONSettings(QObject *parent, QTabWidget *tabWidget, const QString
     defaultSettingsLayout->setContentsMargins(0, 0, 0, 0);
 
     auto *defaultConfigDoc = editor->createDocument(tabWidget);
-    defaultConfigDoc->setMode(QStringLiteral("JSON"));
     // setup default json settings
-    QFile defaultConfigFile(defaultConfigPath);
-    if (!defaultConfigFile.open(QIODevice::ReadOnly)) {
-        Q_UNREACHABLE();
-    }
-    Q_ASSERT(defaultConfigFile.isOpen());
-    defaultConfigDoc->setText(QString::fromUtf8(defaultConfigFile.readAll()));
+    Q_ASSERT(QFile::exists(defaultConfigPath));
+    defaultConfigDoc->setEncoding(QStringLiteral("UTF-8"));
+    defaultConfigDoc->openUrl(QUrl::fromLocalFile(defaultConfigPath));
+    defaultConfigDoc->setMode(QStringLiteral("JSON"));
     defaultConfigDoc->setReadWrite(false);
 
     auto *defaultConfigView = defaultConfigDoc->createView(tabWidget);

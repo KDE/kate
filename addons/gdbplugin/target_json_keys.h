@@ -1,5 +1,7 @@
 #pragma once
 
+#include <QLatin1String>
+
 namespace TargetKeys
 {
 constexpr static QLatin1String F_TARGET("target");

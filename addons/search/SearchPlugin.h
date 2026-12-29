@@ -118,7 +118,7 @@ private:
     void nextFocus(QWidget *currentWidget, bool *found, bool next);
 
     void tabCloseRequested(int index);
-    void toggleOptions(bool show);
+    void setFiltersVisible(bool show);
     void detachTabToMainWindow(Results *);
 
     void searchContextMenu(const QPoint &pos);

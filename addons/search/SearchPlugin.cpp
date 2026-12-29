@@ -379,11 +379,6 @@ KatePluginSearchView::KatePluginSearchView(KTextEditor::Plugin *plugin, KTextEdi
     QIcon smartCaseIcon = QIcon::fromTheme(QStringLiteral("format-text-capitalize"), matchCaseIcon);
     QIcon useRegExpIcon = QIcon::fromTheme(QStringLiteral("code-context"), QIcon::fromTheme(QStringLiteral("edit-find-replace")));
 
-    m_ui.gridLayout->setSpacing(searchUi->style()->pixelMetric(QStyle::PM_LayoutHorizontalSpacing));
-    m_ui.gridLayout->setContentsMargins(searchUi->style()->pixelMetric(QStyle::PM_LayoutLeftMargin),
-                                        searchUi->style()->pixelMetric(QStyle::PM_LayoutTopMargin),
-                                        searchUi->style()->pixelMetric(QStyle::PM_LayoutRightMargin),
-                                        searchUi->style()->pixelMetric(QStyle::PM_LayoutBottomMargin));
     m_ui.displayOptions->setIcon(dispOptIcon);
     m_ui.searchButton->setIcon(QIcon::fromTheme(QStringLiteral("edit-find")));
     m_ui.nextButton->setIcon(QIcon::fromTheme(QStringLiteral("go-down-search")));
@@ -445,7 +440,7 @@ KatePluginSearchView::KatePluginSearchView(KTextEditor::Plugin *plugin, KTextEdi
     connect(m_ui.excludeCombo, &KComboBox::returnPressed, this, &KatePluginSearchView::startSearch);
     connect(m_ui.searchButton, &QPushButton::clicked, this, &KatePluginSearchView::startSearch);
 
-    connect(m_ui.displayOptions, &QToolButton::toggled, this, &KatePluginSearchView::toggleOptions);
+    connect(m_ui.displayOptions, &QToolButton::toggled, this, &KatePluginSearchView::setFiltersVisible);
     connect(m_ui.searchPlaceCombo, &QComboBox::currentIndexChanged, this, &KatePluginSearchView::searchPlaceChanged);
 
     connect(m_ui.stopButton, &QPushButton::clicked, this, &KatePluginSearchView::stopClicked);
@@ -767,15 +762,6 @@ void KatePluginSearchView::setSearchString(const QString &pattern)
     m_ui.searchCombo->lineEdit()->setText(pattern);
 }
 
-void KatePluginSearchView::toggleOptions(bool show)
-{
-    m_ui.stackedWidget->setCurrentIndex((show) ? 1 : 0);
-    Results *curResults = qobject_cast<Results *>(m_ui.resultWidget->currentWidget());
-    if (curResults) {
-        curResults->displayFolderOptions = show;
-    }
-}
-
 void KatePluginSearchView::setSearchPlace(int place)
 {
     if (place >= m_ui.searchPlaceCombo->count()) {
@@ -972,13 +958,14 @@ void KatePluginSearchView::searchPlaceChanged()
     m_ui.hiddenCheckBox->setEnabled(inFolder);
     m_ui.symLinkCheckBox->setEnabled(inFolder);
     m_ui.binaryCheckBox->setEnabled(inFolder);
+    m_ui.folderInputRow->setVisible(inFolder);
+    m_ui.folderLabel->setVisible(inFolder);
 
     if (inFolder && sender() == m_ui.searchPlaceCombo) {
         setCurrentFolder();
     }
 
     // ... and the labels:
-    m_ui.folderLabel->setEnabled(m_ui.folderRequester->isEnabled());
     m_ui.filterLabel->setEnabled(m_ui.filterCombo->isEnabled());
     m_ui.excludeLabel->setEnabled(m_ui.excludeCombo->isEnabled());
 
@@ -986,6 +973,34 @@ void KatePluginSearchView::searchPlaceChanged()
     if (res) {
         res->searchPlaceIndex = searchPlace;
     }
+
+    setFiltersVisible(m_ui.displayOptions->isChecked());
+}
+
+void KatePluginSearchView::setFiltersVisible(bool show)
+{
+    int searchPlace = m_ui.searchPlaceCombo->currentIndex();
+    const bool inFolder = (searchPlace == MatchModel::Folder);
+
+    m_ui.folderOptionsGrid->addWidget(m_ui.folderSeparator, 0, 0, 1, 2);
+    int filterRow = 1;
+    if (inFolder) {
+        m_ui.folderOptionsGrid->addWidget(m_ui.folderLabel, 1, 0);
+        m_ui.folderOptionsGrid->addWidget(m_ui.folderInputRow, 1, 1);
+        filterRow++;
+    }
+
+    if (show) {
+        m_ui.folderOptionsGrid->addWidget(m_ui.filterLabel, filterRow, 0);
+        m_ui.folderOptionsGrid->addWidget(m_ui.folderFilterWidget, filterRow, 1, 2, 1);
+    } else {
+        m_ui.folderOptionsGrid->removeWidget(m_ui.filterLabel);
+        m_ui.folderOptionsGrid->removeWidget(m_ui.folderFilterWidget);
+    }
+
+    m_ui.filterLabel->setVisible(show);
+    m_ui.folderFilterWidget->setVisible(show);
+    m_ui.folderOptions->setVisible(inFolder || show);
 }
 
 void KatePluginSearchView::matchesFound(const QUrl &url, const QList<KateSearchMatch> &searchMatches, KTextEditor::Document *doc)
@@ -2143,7 +2158,6 @@ void KatePluginSearchView::addTab()
     m_ui.resultWidget->addWidget(res);
     m_tabBar->addTab(QString());
     m_tabBar->setCurrentIndex(m_tabBar->count() - 1);
-    m_ui.stackedWidget->setCurrentIndex(0);
 
     // Don't show folder options widget for every new tab
     if (m_tabBar->count() == 1) {
@@ -2257,24 +2271,32 @@ void KatePluginSearchView::onResize(const QSize &size)
         m_isVerticalLayout = true;
 
         // Search row 1
-        m_ui.gridLayout->addWidget(m_ui.searchCombo, 0, 0, 1, 5);
+        m_ui.gridLayout->addWidget(m_ui.searchCombo, 0, 0, 1, 4);
         // Search row 2
         m_ui.gridLayout->addWidget(m_ui.searchButton, 1, 0);
         m_ui.gridLayout->addWidget(m_ui.stopAndNext, 1, 1);
-        m_ui.gridLayout->addWidget(m_ui.searchPlaceLayoutW, 1, 2, 1, 3);
+        m_ui.gridLayout->addWidget(m_ui.searchOptionsLayoutW, 1, 2);
+        m_ui.gridLayout->addWidget(m_ui.newTabButton, 1, 3);
 
         // Replace row 1
-        m_ui.gridLayout->addWidget(m_ui.replaceCombo, 2, 0, 1, 5);
+        m_ui.gridLayout->addWidget(m_ui.replaceCombo, 2, 0, 1, 4);
 
         // Replace row 2
         m_ui.gridLayout->addWidget(m_ui.replaceButton, 3, 0);
         m_ui.gridLayout->addWidget(m_ui.replaceCheckedBtn, 3, 1);
-        m_ui.gridLayout->addWidget(m_ui.searchOptionsLayoutW, 3, 2);
-        m_ui.gridLayout->addWidget(m_ui.newTabButton, 3, 3);
-        m_ui.gridLayout->addWidget(m_ui.displayOptions, 3, 4);
+        m_ui.gridLayout->addWidget(m_ui.searchPlaceCombo, 3, 2);
+        m_ui.gridLayout->addWidget(m_ui.displayOptions, 3, 3);
+
+        // Folder options row 1
+        m_ui.gridLayout->addWidget(m_ui.folderOptions, 4, 0, 1, 4);
+
+        // Results
+        m_ui.gridLayout->addWidget(m_ui.resultWidget, 5, 0, 1, 4);
 
         m_ui.gridLayout->setColumnStretch(0, 0);
-        m_ui.gridLayout->setColumnStretch(2, 4);
+        m_ui.gridLayout->setColumnStretch(2, 1);
+        m_ui.gridLayout->setRowStretch(3, 0);
+        m_ui.gridLayout->setRowStretch(5, 1);
 
     } else if (m_isVerticalLayout && !vertical) {
         // Change layout to horizontal (top/bottom)
@@ -2283,18 +2305,26 @@ void KatePluginSearchView::onResize(const QSize &size)
         m_ui.gridLayout->addWidget(m_ui.searchCombo, 0, 0);
         m_ui.gridLayout->addWidget(m_ui.searchButton, 0, 1);
         m_ui.gridLayout->addWidget(m_ui.stopAndNext, 0, 2);
-        m_ui.gridLayout->addWidget(m_ui.searchPlaceLayoutW, 0, 3, 1, 3);
+        m_ui.gridLayout->addWidget(m_ui.searchOptionsLayoutW, 0, 3);
+        m_ui.gridLayout->addWidget(m_ui.newTabButton, 0, 4);
 
         // Second row
         m_ui.gridLayout->addWidget(m_ui.replaceCombo, 1, 0);
         m_ui.gridLayout->addWidget(m_ui.replaceButton, 1, 1);
         m_ui.gridLayout->addWidget(m_ui.replaceCheckedBtn, 1, 2);
-        m_ui.gridLayout->addWidget(m_ui.searchOptionsLayoutW, 1, 3);
-        m_ui.gridLayout->addWidget(m_ui.newTabButton, 1, 4);
-        m_ui.gridLayout->addWidget(m_ui.displayOptions, 1, 5);
+        m_ui.gridLayout->addWidget(m_ui.searchPlaceCombo, 1, 3);
+        m_ui.gridLayout->addWidget(m_ui.displayOptions, 1, 4);
 
-        m_ui.gridLayout->setColumnStretch(0, 4);
+        // Third row
+        m_ui.gridLayout->addWidget(m_ui.folderOptions, 2, 0, 1, 5);
+
+        // Results
+        m_ui.gridLayout->addWidget(m_ui.resultWidget, 3, 0, 1, 5);
+
+        m_ui.gridLayout->setColumnStretch(0, 1);
         m_ui.gridLayout->setColumnStretch(2, 0);
+        m_ui.gridLayout->setRowStretch(3, 1);
+        m_ui.gridLayout->setRowStretch(5, 0);
     }
 }
 

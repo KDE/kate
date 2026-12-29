@@ -37,6 +37,7 @@ SearchResultsDelegate::SearchResultsDelegate(QObject *parent)
 
         m_numBackground = m_altBackground = QColor::fromRgba(theme.editorColor(KSyntaxHighlighting::Theme::IconBorder));
         m_numBackground.setAlpha(150);
+        m_altBackground.setAlpha(100);
 
         m_borderColor = QColor::fromRgba(theme.editorColor(KSyntaxHighlighting::Theme::Separator));
 

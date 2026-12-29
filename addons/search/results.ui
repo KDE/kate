@@ -6,11 +6,14 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>689</width>
-    <height>283</height>
+    <width>557</width>
+    <height>393</height>
    </rect>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing">
+    <number>0</number>
+   </property>
    <property name="leftMargin">
     <number>0</number>
    </property>
@@ -21,9 +24,6 @@
     <number>0</number>
    </property>
    <property name="bottomMargin">
-    <number>0</number>
-   </property>
-   <property name="spacing">
     <number>0</number>
    </property>
    <item>
@@ -39,7 +39,7 @@
    <item>
     <widget class="QLineEdit" name="filterLineEdit">
      <property name="visible">
-      <bool>false</bool>
+      <bool>true</bool>
      </property>
     </widget>
    </item>

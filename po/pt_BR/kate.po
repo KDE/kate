@@ -23,7 +23,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:10+0000\n"
+"POT-Creation-Date: 2026-12-30 01:17+0000\n"
 "PO-Revision-Date: 2026-12-28 09:44-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -704,22 +704,22 @@ msgstr "Arquivo de configurações:"
 msgid "Default Settings"
 msgstr "Configurações padrão"
 
-#: lib/jsonsettings.cpp:125
+#: lib/jsonsettings.cpp:122
 #, kde-format
 msgid "No JSON data to validate."
 msgstr "Nenhum dado JSON para validar."
 
-#: lib/jsonsettings.cpp:134
+#: lib/jsonsettings.cpp:131
 #, kde-format
 msgid "JSON data is valid."
 msgstr "Os dados JSON são válidos."
 
-#: lib/jsonsettings.cpp:136
+#: lib/jsonsettings.cpp:133
 #, kde-format
 msgid "JSON data is invalid: no JSON object"
 msgstr "Dados JSON inválidos: nenhum objeto JSON"
 
-#: lib/jsonsettings.cpp:139
+#: lib/jsonsettings.cpp:136
 #, kde-format
 msgid "JSON data is invalid: %1"
 msgstr "Dados JSON inválidos: %1"

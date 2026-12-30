@@ -1,6 +1,6 @@
 # translation of kate.po to Polish
 # translation of kate.po to
-# Version: $Revision: 1756585 $
+# Version: $Revision: 1756663 $
 # Kate polish translation file.
 # Main translation work:
 # SPDX-FileCopyrightText: 2011-2026 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:10+0000\n"
+"POT-Creation-Date: 2026-12-30 01:17+0000\n"
 "PO-Revision-Date: 2026-11-22 08:28+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -705,22 +705,22 @@ msgstr "Plik ustawień:"
 msgid "Default Settings"
 msgstr "Ustawienia domyślne"
 
-#: lib/jsonsettings.cpp:125
+#: lib/jsonsettings.cpp:122
 #, kde-format
 msgid "No JSON data to validate."
 msgstr "Brak danych JSON do potwierdzenia."
 
-#: lib/jsonsettings.cpp:134
+#: lib/jsonsettings.cpp:131
 #, kde-format
 msgid "JSON data is valid."
 msgstr "Dane JSON są prawidłowe."
 
-#: lib/jsonsettings.cpp:136
+#: lib/jsonsettings.cpp:133
 #, kde-format
 msgid "JSON data is invalid: no JSON object"
 msgstr "Dane JSON są nieprawidłowe: brak obiektu JSON"
 
-#: lib/jsonsettings.cpp:139
+#: lib/jsonsettings.cpp:136
 #, kde-format
 msgid "JSON data is invalid: %1"
 msgstr "Dane JSON są nieprawidłowe: %1"

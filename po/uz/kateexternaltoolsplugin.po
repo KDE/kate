@@ -166,7 +166,7 @@ msgstr "&Qöşiş"
 #: configwidget.ui:36
 #, kde-format
 msgid "&Edit..."
-msgstr "&Tahrirlaş"
+msgstr "&Tahrirlaş..."
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRemove)
 #: configwidget.ui:43

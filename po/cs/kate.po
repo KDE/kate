@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:10+0000\n"
-"PO-Revision-Date: 2026-12-07 00:40+0100\n"
+"POT-Creation-Date: 2026-12-30 01:17+0000\n"
+"PO-Revision-Date: 2026-12-28 10:36+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -147,7 +147,7 @@ msgstr "Soubory/URL otevřené aplikací budou po použití smazány"
 #: kate/main.cpp:221
 #, kde-format
 msgid "Open the specified diff/patch files in the diff viewer"
-msgstr ""
+msgstr "Otevřít zadané soubory diff/patch v prohlížeči rozdílů"
 
 #: kate/main.cpp:225 kwrite/main.cpp:123
 #, kde-format
@@ -697,22 +697,22 @@ msgstr "Soubor nastavení:"
 msgid "Default Settings"
 msgstr "Výchozí nastavení"
 
-#: lib/jsonsettings.cpp:125
+#: lib/jsonsettings.cpp:122
 #, kde-format
 msgid "No JSON data to validate."
 msgstr "Žádná data JSON k ověření."
 
-#: lib/jsonsettings.cpp:134
+#: lib/jsonsettings.cpp:131
 #, kde-format
 msgid "JSON data is valid."
 msgstr "Data JSON jsou platná."
 
-#: lib/jsonsettings.cpp:136
+#: lib/jsonsettings.cpp:133
 #, kde-format
 msgid "JSON data is invalid: no JSON object"
 msgstr "Data JSON jsou neplatná: žádný objekt JSON"
 
-#: lib/jsonsettings.cpp:139
+#: lib/jsonsettings.cpp:136
 #, kde-format
 msgid "JSON data is invalid: %1"
 msgstr "Data JSON jsou neplatná: %1"
@@ -1065,13 +1065,12 @@ msgstr ""
 #: lib/kateapp.cpp:642
 #, kde-format
 msgid "Cannot open directory '%1' as a diff."
-msgstr ""
+msgstr "Nelze otevřít adresář \"%1\" jako diff."
 
 #: lib/kateapp.cpp:648
-#, fuzzy, kde-format
-#| msgid "File \"%1\" could not be moved to \"%2\""
+#, kde-format
 msgid "The diff file '%1' could not be opened: %2"
-msgstr "Soubor \"%1\" nelze přesunout do \"%2\""
+msgstr "Soubor diff \"%1\" se nepodařilo otevřít: %2"
 
 #: lib/kateapp.cpp:748
 #, kde-format

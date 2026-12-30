@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:10+0000\n"
+"POT-Creation-Date: 2026-12-30 01:17+0000\n"
 "PO-Revision-Date: 2026-04-29 15:52+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -682,22 +682,22 @@ msgstr "Stillingaskrá:"
 msgid "Default Settings"
 msgstr "Sjálfgefnar stillingar"
 
-#: lib/jsonsettings.cpp:125
+#: lib/jsonsettings.cpp:122
 #, kde-format
 msgid "No JSON data to validate."
 msgstr "Engin JSON-gögn til að staðfesta."
 
-#: lib/jsonsettings.cpp:134
+#: lib/jsonsettings.cpp:131
 #, kde-format
 msgid "JSON data is valid."
 msgstr "JSON-gögn eru gild."
 
-#: lib/jsonsettings.cpp:136
+#: lib/jsonsettings.cpp:133
 #, kde-format
 msgid "JSON data is invalid: no JSON object"
 msgstr "JSON-gögn eru ógild: enginn JSON-hlutur"
 
-#: lib/jsonsettings.cpp:139
+#: lib/jsonsettings.cpp:136
 #, kde-format
 msgid "JSON data is invalid: %1"
 msgstr "JSON-gögn eru ógild: %1"

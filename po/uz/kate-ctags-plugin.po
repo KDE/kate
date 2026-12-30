@@ -214,7 +214,7 @@ msgstr "dastur"
 #: ctagskinds.cpp:73
 msgctxt "Tag Type"
 msgid "type"
-msgstr "Turi"
+msgstr "tur"
 
 #: ctagskinds.cpp:78
 msgctxt "Tag Type"

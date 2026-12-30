@@ -80,7 +80,7 @@ msgstr "Köriniş"
 #: previewwidget.cpp:95
 #, kde-format
 msgid "No preview available."
-msgstr "Körib çiqişni iloji yöq."
+msgstr "Körib çiqişning iloji yöq."
 
 #: previewwidget.cpp:240
 #, kde-format

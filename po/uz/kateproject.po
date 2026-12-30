@@ -498,7 +498,7 @@ msgstr "Tarmoqni öçiriş"
 #: gitwidget.cpp:1084
 #, kde-format
 msgid "Compare Branch with..."
-msgstr "Tarmoqni ... bilan soliştiriş"
+msgstr "Tarmoqni ... bilan soliştiriş..."
 
 #: gitwidget.cpp:1090
 #, kde-format

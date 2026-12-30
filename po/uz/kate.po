@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:10+0000\n"
+"POT-Creation-Date: 2026-12-30 01:17+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -143,7 +143,7 @@ msgstr ""
 #: kate/main.cpp:221
 #, kde-format
 msgid "Open the specified diff/patch files in the diff viewer"
-msgstr ""
+msgstr "Körsatilgan diff/patch fayllarini diff köruvçisida oçiş"
 
 #: kate/main.cpp:225 kwrite/main.cpp:123
 #, kde-format
@@ -691,22 +691,22 @@ msgstr "Sozlamalar fayli:"
 msgid "Default Settings"
 msgstr "Standart sozlamalar"
 
-#: lib/jsonsettings.cpp:125
+#: lib/jsonsettings.cpp:122
 #, kde-format
 msgid "No JSON data to validate."
 msgstr "Tekşiriş uçun JSON maʼlumotlari yöq."
 
-#: lib/jsonsettings.cpp:134
+#: lib/jsonsettings.cpp:131
 #, kde-format
 msgid "JSON data is valid."
 msgstr "JSON maʼlumotlari töğri."
 
-#: lib/jsonsettings.cpp:136
+#: lib/jsonsettings.cpp:133
 #, kde-format
 msgid "JSON data is invalid: no JSON object"
 msgstr "JSON maʼlumotlari notöğri: JSON obyekti yöq"
 
-#: lib/jsonsettings.cpp:139
+#: lib/jsonsettings.cpp:136
 #, kde-format
 msgid "JSON data is invalid: %1"
 msgstr "JSON maʼlumotlari notöğri: %1"
@@ -1058,13 +1058,12 @@ msgstr "Jildlarni faqat loyihalar plagini yoqilganda oçiş mumkin"
 #: lib/kateapp.cpp:642
 #, kde-format
 msgid "Cannot open directory '%1' as a diff."
-msgstr ""
+msgstr "'%1' katalogini farq sifatida oçib bölmadi."
 
 #: lib/kateapp.cpp:648
-#, fuzzy, kde-format
-#| msgid "File \"%1\" could not be moved to \"%2\""
+#, kde-format
 msgid "The diff file '%1' could not be opened: %2"
-msgstr "\"%1\" faylini \"%2\" ga köçirib bölmadi"
+msgstr "'%1' farq faylini oçib bölmadi: %2"
 
 #: lib/kateapp.cpp:748
 #, kde-format
@@ -2804,7 +2803,7 @@ msgstr "Faol hujjat bilan quyidagi yordamida soliştiriş"
 #: lib/kateviewspace.cpp:1370
 #, kde-format
 msgid "Pin/Unpin Document"
-msgstr "Hujjatni qadaş/boşatiş"
+msgstr "Hujjatni qadaş/böşatiş"
 
 #: lib/ktexteditor_utils.cpp:253
 #, kde-format

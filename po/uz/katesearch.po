@@ -492,7 +492,7 @@ msgstr "Söz çegarasi bölmagan"
 #: SearchPlugin.cpp:126
 #, kde-format
 msgid "Digit"
-msgstr "Son"
+msgstr "Raqam"
 
 #: SearchPlugin.cpp:127
 #, kde-format

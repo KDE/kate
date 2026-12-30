@@ -43,7 +43,7 @@ msgstr "Xabar matnini nusxalaş"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Message Markdown"
-msgstr "Xabar Markdown ini nusxalaş"
+msgstr "Xabar Markdownini nusxalaş"
 
 #: acpchatmessagewidget.cpp:312
 #, kde-format
@@ -560,7 +560,7 @@ msgstr "Boşlangiç javobni tahlil qilib bölmadi"
 #: acpclientserver.cpp:168
 #, kde-format
 msgid "Failed to send initialize request"
-msgstr "Boşlangiç sörövni yuborib bölmadi"
+msgstr "Boşlangiç sörovni yuborib bölmadi"
 
 #: acpclientserver.cpp:272
 #, kde-format
@@ -610,7 +610,7 @@ msgstr "Faol ACP serveri mavjud emas"
 #: acpclientservermanager.cpp:428
 #, kde-format
 msgid "Failed to send prompt to agent"
-msgstr "Agentga söröv yuborib bölmadi"
+msgstr "Agentga sörov yuborib bölmadi"
 
 #: acpclientservermanager.cpp:695
 #, kde-format
@@ -690,7 +690,7 @@ msgstr "Kate uçun Agent Client Protocol (ACP) agentlarini sozlaş."
 #: acpconfigwidget.ui:66
 #, kde-format
 msgid "Tool call permission:"
-msgstr "Vosita çiqirişi ruxsati:"
+msgstr "Vosita çaqirişi ruxsati:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, toolCallPermissionComboBox)
 #: acpconfigwidget.ui:74

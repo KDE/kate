@@ -12,14 +12,14 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-04 01:07+0000\n"
-"PO-Revision-Date: 2026-09-09 17:12+0200\n"
+"PO-Revision-Date: 2026-12-29 19:32+0100\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -1504,6 +1504,8 @@ msgid ""
 "File \"%1\" is already open in another document. Please close that document "
 "first if you want to overwrite it or choose a different name."
 msgstr ""
+"Filen \"%1\" är redan öppen i ett annat dokument. Stäng det dokumentet först "
+"om du vill skriva över den eller välj ett annat namn."
 
 #: lib/katefileactions.cpp:130
 #, kde-format
@@ -1656,10 +1658,9 @@ msgid "Copy Filename"
 msgstr "Kopiera filnamn"
 
 #: lib/katemainwindow.cpp:478
-#, fuzzy, kde-format
-#| msgid "Copies the file path of the current file to clipboard."
+#, kde-format
 msgid "Copies the file name of the current file to clipboard."
-msgstr "Kopierar filsökväg för aktuell fil till klippbordet."
+msgstr "Kopierar filnamnet på aktuell fil till klippbordet."
 
 #: lib/katemainwindow.cpp:482 lib/welcomeview/welcomeview.cpp:268
 #, kde-format
@@ -1667,10 +1668,9 @@ msgid "&Open Containing Folder"
 msgstr "Ö&ppna katalog med innehåll"
 
 #: lib/katemainwindow.cpp:487
-#, fuzzy, kde-format
-#| msgid "Open new tabs to the right of the current tab"
+#, kde-format
 msgid "Opens containing folder of the current file."
-msgstr "Öppna nya flikar till höger om aktuell flik"
+msgstr "Öppna katalogen som innehåller den aktuella filen."
 
 #: lib/katemainwindow.cpp:491
 #, kde-format

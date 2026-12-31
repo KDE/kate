@@ -281,7 +281,7 @@
 > <guimenu
 >Dosya</guimenu
 > <guimenuitem
->Kaydet</guimenuitem
+>Kapat</guimenuitem
 > </menuchoice
 ></term>
 <listitem>
@@ -502,7 +502,7 @@
 <para
 >Bu, daha önce seçilmiş olan <ulink url="https://en.wikipedia.org/wiki/Clipboard_(computing)#X_Window_System"
 >fare seçimi</ulink
-> içeriğini yapıştırır. Bu menü ögesini kullanarak, o anda açık olan dosyaya yapıştırmak için fare işaretçisiyle bir metni işaretleyin.</para>
+> içeriğini yapıştırır. Bu menü ögesini kullanarak, o anda açık olan dosyaya yapıştırmak için fare işaretçisiyle bir metni imleyin.</para>
 </listitem>
 </varlistentry>
 
@@ -631,7 +631,7 @@
 ></term>
 <listitem>
 <para
->Normal ve vi benzeri kipsel düzenleme kipi arasında geçiş yapın. Vi giriş kipi, Vim’in normal ve görsel modundan en çok kullanılan komutları ve hareketleri destekler ve isteğe bağlı bir Vi kipi durum çubuğuna sahiptir. Bu durum çubuğu, girilirken komutları, komutlardan çıktıyı ve geçerli kipi gösterir. Bu kipin davranışı &kappname;’in ayarlar iletişim kutusundaki <guilabel
+>Normal ve vi benzeri kipsel düzenleme kipi arasında geçiş yapın. Vi giriş kipi, Vim’in normal ve görsel kipinden en çok kullanılan komutları ve hareketleri destekler ve isteğe bağlı bir Vi kipi durum çubuğuna sahiptir. Bu durum çubuğu, girilirken komutları, komutlardan çıktıyı ve geçerli kipi gösterir. Bu kipin davranışı &kappname;’in ayarlar iletişim kutusundaki <guilabel
 >Düzenleme</guilabel
 > sayfasının <ulink url="help:/katepart/config-dialog-editor.html#pref-edit-vi-input-mode"
 >Vi Giriş Kipi</ulink
@@ -688,9 +688,9 @@
 <para
 >Bu, düzenleyici penceresinin altındaki artımlı arama çubuğunu açar. Çubuğun sol tarafında, çubuğu kapatmak için bir simgenin bulunduğu bir düğme ve ardından arama dizgisini girmek için küçük bir metin kutusu bulunur.</para>
 <para
->Arama dizginizin karakterlerini girmeye başladığınızda arama hemen başlar. Metinde bir eşleşme varsa bu vurgulanır ve giriş alanının arka plan rengi açık yeşile döner. Arama modeli metindeki herhangi bir dizgeyle eşleşmiyorsa bu durum giriş alanının açık kırmızı arka plan rengiyle gösterilir.</para>
+>Arama dizginizin karakterlerini girmeye başladığınızda arama hemen başlar. Metinde bir eşleşme varsa bu vurgulanır ve giriş alanının arka plan rengi açık yeşile döner. Arama dizgisi metindeki herhangi bir dizgeyle eşleşmiyorsa bu durum giriş alanının açık kırmızı arka plan rengiyle gösterilir.</para>
 <para
->Belgedeki önceki veya sonraki eşleşmeye atlamak için <inlinemediaobject
+>Belgedeki sonraki veya önceki eşleşmeye atlamak için <inlinemediaobject
 ><imageobject
 ><imagedata fileref="arrow-up-double-22.png" format="PNG"/></imageobject
 ></inlinemediaobject
@@ -735,7 +735,7 @@
 ></term>
  <listitem>
 <para
->Bu, artımlı arama çubuğunu çağırmadan ve imleç konumundan başlayarak belgede ileriye doğru arama yapmadan, varsa son bulma işlemini yineler. </para>
+>Bu, artımlı arama çubuğunu çağırmadan, varsa son bulma işlemini imleç konumundan başlayıp belgede ileriye doğru arayarak yineler. </para>
 </listitem>
 </varlistentry>
 
@@ -758,7 +758,7 @@
 ></term>
 <listitem>
 <para
->Bu, artımlı arama çubuğunu çağırmadan ve belgede ileri yerine geriye doğru arama yapmadan, varsa son bulma işlemini yineler. </para>
+>Bu, artımlı arama çubuğunu çağırmadan, varsa son bulma işlemini belgede ileri yerine geriye doğru arayarak yineler. </para>
 </listitem>
 </varlistentry>
 
@@ -831,7 +831,7 @@
 >Arama kipini açılır menüden; <guilabel
 >Düz metin</guilabel
 >, <guilabel
->Tüm sözcükler</guilabel
+>Tam sözcükler</guilabel
 >, <guilabel
 >Kaçış dizileri</guilabel
 > veya <guilabel
@@ -844,9 +844,9 @@
 >Düzenli ifade</guilabel
 > seçiliyse metin kutularının bağlam menüsünün alt kısmındaki <guibutton
 >Ekle…</guibutton
-> menü ögesi etkinleştirilir ve önceden tanımlanmış listelerden aramaya kaçış dizileri veya düzenli ifade ögeleri eklemenize veya dizgileri değiştirmenize olanak tanır.</para>
+> menü ögesi etkinleştirilir ve önceden tanımlanmış listelerden arama veya değiştirme dizgisine kaçış dizileri veya düzenli ifade ögeleri eklemenize olanak tanır.</para>
 <para
->Belgedeki önceki veya sonraki eşleşmeye atlamak için <inlinemediaobject
+>Belgedeki sonraki veya önceki eşleşmeye atlamak için <inlinemediaobject
 ><imageobject
 ><imagedata fileref="arrow-up-double-22.png" format="PNG"/></imageobject
 ></inlinemediaobject
@@ -868,7 +868,7 @@
 ><imageobject
 ><imagedata fileref="format-text-superscript-22.png" format="PNG"/></imageobject
 ></inlinemediaobject
-> seçmek, arama dizgisindeki karakterlerin her birinin BÜYÜK/küçük harfle (BÜYÜK veya küçük) eşleşen girişlerle bulmaya sınırlandıracaktır. <inlinemediaobject
+> seçmek, bulguları, arama dizgisindeki karakterlerin her birinin BÜYÜK/küçük harf durumuyla eşleşen girdilerle sınırlandırır. <inlinemediaobject
 ><imageobject
 ><imagedata fileref="edit-select-all-22.png" format="PNG"/></imageobject
 ></inlinemediaobject
@@ -938,12 +938,12 @@
 > <guisubmenu
 >Git</guisubmenu
 > <guimenuitem
->Önceki Düzenlenmiş Satıra Git</guimenuitem
+>Önceki Değiştirilen Satıra Git</guimenuitem
 > </menuchoice
 ></term>
 <listitem>
 <para
->Dosya açıldıktan sonra değiştirilen satırlara modifiye satırlar denir. Bu eylem önceki değiştirilen satıra atlar. </para>
+>Dosya açıldıktan sonra değiştirilen satırlara değiştirilen satırlar denir. Bu eylem önceki değiştirilen satıra atlar. </para>
 </listitem>
 </varlistentry>
 
@@ -955,12 +955,12 @@
 > <guisubmenu
 >Git</guisubmenu
 > <guimenuitem
->Sonraki Düzenlenmiş Satıra Git</guimenuitem
+>Sonraki Değiştirilen Satıra Git</guimenuitem
 > </menuchoice
 ></term>
 <listitem>
 <para
->Dosya açıldıktan sonra değiştirilen satırlara modifiye satırlar denir. Bu eylem sonraki değiştirilen satıra atlar. </para>
+>Dosya açıldıktan sonra değiştirilen satırlara değiştirilen satırlar denir. Bu eylem sonraki değiştirilen satıra atlar. </para>
 </listitem>
 </varlistentry>
 
@@ -1064,7 +1064,7 @@
 > <guimenu
 >Görünüm</guimenu
 > <guimenuitem
->Son Kapatılan Belgeleri Yeniden Aç</guimenuitem
+>Son Kapatılan Belgeyi Yeniden Aç</guimenuitem
 > </menuchoice
 ></term>
 <listitem>
@@ -1300,7 +1300,7 @@
 </term>
 <listitem>
 <para
->Bu, geçerli etkin görünümü dikey olarak iki görünüme bölecek ve geçerli etkin belgeyi aşağı görünüme taşıyacaktır.</para>
+>Bu, geçerli etkin görünümü yatay olarak iki görünüme bölecek ve geçerli etkin belgeyi aşağı görünüme taşıyacaktır.</para>
 <para
 >Ayrıca <link linkend="kate-mdi"
 >&kate; MDI ile çalışmak</link
@@ -1344,7 +1344,7 @@
 </term>
 <listitem>
 <para
->Yanıp sönen imleci görüntüleyen çerçeveyi olarak tanımlanabilecek etkin çerçeveyi kapatır. Yalnızca bir kare (ana düzenleme alanı) varsa bu devre dışı bırakılır.</para
+>Yanıp sönen imleci görüntüleyen çerçeve olarak tanımlanabilecek etkin çerçeveyi kapatır. Yalnızca bir çerçeve (ana düzenleme alanı) varsa bu devre dışı bırakılır.</para
 > <para
 >Hiçbir belge bir çerçeve kapatılarak kapatılmaz; belgelere dosya listesinin yanı sıra <link linkend="view-menu"
 ><guimenu
@@ -1371,7 +1371,7 @@
 </term>
 <listitem>
 <para
->Etkin çerçeve (yanıp sönen imlecin bulunduğu çerçeve) dışındaki tüm çerçeveleri kapatır. Yalnızca bir kare (ana düzenleme alanı) varsa bu devre dışı bırakılır.</para>
+>Etkin çerçeve (yanıp sönen imlecin bulunduğu çerçeve) dışındaki tüm çerçeveleri kapatır. Yalnızca bir çerçeve (ana düzenleme alanı) varsa bu devre dışı bırakılır.</para>
 <para
 >Hiçbir belge bir çerçeve kapatılarak kapatılmaz; belgelere dosya listesinin yanı sıra <link linkend="view-menu"
 ><guimenu
@@ -1445,7 +1445,7 @@
 </term>
 <listitem>
 <para
->Bölünmüş Görünüm etkinleştirildiğinde, bu, dikey olarak bölünmüş iki belge arasındaki kenarlığı daha yukarı kaydırır.</para>
+>Bölünmüş Görünüm etkinleştirildiğinde, bu, yatay olarak bölünmüş iki belge arasındaki kenarlığı daha yukarı kaydırır.</para>
 </listitem>
 </varlistentry>
 
@@ -1462,7 +1462,7 @@
 </term>
 <listitem>
 <para
->Bölünmüş Görünüm etkinleştirildiğinde, bu, dikey olarak bölünmüş iki belge arasındaki kenarlığı daha aşağı kaydırır.</para>
+>Bölünmüş Görünüm etkinleştirildiğinde, bu, yatay olarak bölünmüş iki belge arasındaki kenarlığı daha aşağı kaydırır.</para>
 </listitem>
 </varlistentry>
 
@@ -1575,7 +1575,7 @@
 > <guimenu
 >Görünüm</guimenu
 > <guimenuitem
->Yazı Tipini Büyüt</guimenuitem
+>Yazı Tipi Puntosunu Artır</guimenuitem
 > </menuchoice
 ></term>
 <listitem
@@ -1596,7 +1596,7 @@
 > <guimenu
 >Görünüm</guimenu
 > <guimenuitem
->Yazı Tipini Küçült</guimenuitem
+>Yazı Tipi Puntosunu Azalt</guimenuitem
 > </menuchoice
 ></term>
 <listitem
@@ -1653,12 +1653,12 @@
 > <guisubmenu
 >Sözcük Kaydırma</guisubmenu
 > <guisubmenu
->Devingen Sözcük Kaydırma Belirteçleri</guisubmenu
+>Devingen Sözcük Kaydırma Göstergeleri</guisubmenu
 > </menuchoice
 ></term>
 <listitem>
 <para
->Devingen sözcük kaydırma belirteçlerinin ne zaman ve nasıl görüntüleneceğini seçin. Bu yalnızca <guilabel
+>Devingen sözcük kaydırma göstergelerinin ne zaman ve nasıl görüntüleneceğini seçin. Bu yalnızca <guilabel
 >Devingen Sözcük Kaydırma</guilabel
 > seçeneği işaretliyse kullanılabilir.</para>
 </listitem>
@@ -1672,7 +1672,7 @@
 > <guisubmenu
 >Sözcük Kaydırma</guisubmenu
 > <guimenuitem
->Durağan Sözcük Kaydırma İşaretçisini Göster</guimenuitem
+>Durağan Sözcük Kaydırma İmleyicisini Göster</guimenuitem
 > </menuchoice
 ></term>
 <listitem
@@ -1702,7 +1702,7 @@
 ></term>
 <listitem>
 <para
->Bu bir geçiş ögesidir. İşaretli olarak ayarlamak, simge kenarlığının etkin düzenleyicinin sol tarafında görünmesini sağlar (veya bunun tersi de geçerlidir). Simge kenarlığı, işaretli satırların düzenleyicideki konumlarını gösterir.</para>
+>Bu bir geçiş ögesidir. İşaretli olarak ayarlamak, simge kenarlığının etkin düzenleyicinin sol tarafında görünmesini sağlar (veya bunun tersi de geçerlidir). Simge kenarlığı, imli satırların düzenleyicideki konumlarını gösterir.</para>
 </listitem>
 </varlistentry>
 
@@ -1742,7 +1742,7 @@
 ></term>
 <listitem
 ><para
->Dikey sarma çubuğundaki yer imlerinin (ve diğer işaretlerin) görselleştirilmesini açar/kapatır. Etkinleştirildiğinde, bir im, sarma çubuğundaki im renginde ince bir çizgiyle temsil edilir; çizgideki &MMB; düğmesine tıklamak, görünümü imin yakınındaki bir konuma saracaktır.</para
+>Dikey sarma çubuğundaki yer imlerinin (ve diğer imlerin) görselleştirilmesini açar/kapatır. Etkinleştirildiğinde, bir im, sarma çubuğundaki im renginde ince bir çizgiyle temsil edilir; çizgiye &MMB; ile tıklamak, görünümü imin yakınındaki bir konuma saracaktır.</para
 ></listitem>
 </varlistentry>
 
@@ -1754,7 +1754,7 @@
 > <guisubmenu
 >Kenarlıklar</guisubmenu
 > <guimenuitem
->Sarma Çubuğu Küçük Haritasını Göster</guimenuitem
+>Sarma Çubuğu Mini Haritasını Göster</guimenuitem
 > </menuchoice
 ></term>
 <listitem
@@ -1791,12 +1791,12 @@
 ></keycombo
 > </shortcut
 > <guimenuitem
->Katlama İmleyicilerini Göster</guimenuitem
+>Katlama İmlerini Göster</guimenuitem
 > </menuchoice
 ></term>
 <listitem
 ><para
->Görünümün sol tarafındaki katlama imleyicisi bölmesinin görüntülenmesini açar/kapatır.</para
+>Görünümün sol tarafındaki katlama imi bölmesinin görüntülenmesini açar/kapatır.</para
 ></listitem>
 </varlistentry>
 
@@ -1836,12 +1836,12 @@
 ></keycombo
 > </shortcut
 > <guimenuitem
->Üst Düzey Düğümleri Katla</guimenuitem
+>En Üst Düzey Düğümleri Katla</guimenuitem
 > </menuchoice
 ></term>
 <listitem
 ><para
->Belgedeki tüm üst düzey bölgeleri daraltın. Tüm üst düzey bölgeleri genişletmek için sağdaki işaret üçgenine tıklayın.</para
+>Belgedeki tüm en üst düzey bölgeleri daraltın. Tüm en üst düzey bölgeleri genişletmek için sağı gösteren üçgene tıklayın.</para
 ></listitem>
 </varlistentry>
 
@@ -1855,12 +1855,12 @@
 ></keycombo
 > </shortcut
 > <guimenuitem
->Üst Düzey Düğümlerin Katını Aç</guimenuitem
+>En Üst Düzey Düğümleri Aç</guimenuitem
 > </menuchoice
 ></term>
 <listitem
 ><para
->Belgedeki tüm üst düzey bölgeleri genişletin.</para
+>Belgedeki tüm en üst düzey bölgeleri genişletin.</para
 ></listitem>
 </varlistentry>
 </variablelist>
@@ -1872,12 +1872,12 @@
 <term
 ><menuchoice>
 <guimenuitem
->Yazdırılamaz Boşlukları Göster</guimenuitem>
+>Yazdırılmayacak Boşlukları Göster</guimenuitem>
 </menuchoice
 ></term>
 <listitem
 ><para
->Yazdırılamaz alanların çevresindeki sınırlayıcı kutuyu gösterin/gizleyin.</para
+>Yazdırılamaz boşlukların çevresindeki sınırlayıcı kutuyu gösterin/gizleyin.</para
 ></listitem>
 </varlistentry>
 
@@ -1945,7 +1945,7 @@
 ></term>
 <listitem
 ><para
->Bu, imleci yukarıdaki yer iminin bulunduğu ilk satırın başına taşır. Menü ögesi metni, satır numarasını ve satırdaki ilk metin parçasını içerecektir. Bu öge yalnızca imlecin üzerindeki satırda bir yer imi bulunduğunda kullanılabilir.</para
+>Bu, imleci yukarıda yer imi bulunan ilk satırın başına taşır. Menü ögesi metni, satır numarasını ve satırdaki ilk metin parçasını içerecektir. Bu öge yalnızca imlecin üstündeki bir satırda bir yer imi bulunduğunda kullanılabilir.</para
 ></listitem>
 </varlistentry>
 
@@ -1964,7 +1964,7 @@
 ></term>
 <listitem
 ><para
->Bu, imleci yukarıdaki yer iminin bulunduğu sonraki satırın başına taşır. Menü ögesi metni, satır numarasını ve satırdaki ilk metin parçasını içerecektir. Bu öge yalnızca imlecin üzerindeki satırda bir yer imi bulunduğunda kullanılabilir.</para
+>Bu, imleci yer imi bulunan sonraki satırın başına taşır. Menü ögesi metni, satır numarasını ve satırdaki ilk metin parçasını içerecektir. Bu öge yalnızca imlecin altındaki bir satırda bir yer imi bulunduğunda kullanılabilir.</para
 ></listitem>
 </varlistentry>
 
@@ -2179,13 +2179,15 @@
 ></term>
 <listitem>
 <para
->Etkin belgeniz için istediğiniz kodlamayı seçin. Bu, yalnızca geçerli belgeniz için <menuchoice
+><menuchoice
 > <guimenu
 >Ayarlar</guimenu
 ><guimenuitem
 >Düzenleyiciyi Yapılandır…</guimenuitem
 > </menuchoice
-> bölümünde ayarlanan global kodlamanın üzerine yazar. Burada ayarladığınız kodlama, yalnızca şu anki belgeniz için geçerli olacaktır.</para>
+> iletişim kutusunun <guilabel
+>Aç/Kaydet</guilabel
+> sayfasında ayarlanan varsayılan kodlamayı, geçerli belgeniz için geçersiz kılabilirsiniz. Burada ayarladığınız kodlama, yalnızca geçerli belgeniz için geçerli olur.</para>
 </listitem>
 </varlistentry>
 
@@ -2216,12 +2218,12 @@
 ><guimenu
 >Araçlar</guimenu
 > <guisubmenu
->Bayt Sıralama İmi (BOM) Ekle</guisubmenu
+>Bayt Sırası İmi (BOM) Ekle</guisubmenu
 > </menuchoice
 ></term>
 <listitem>
 <para
->Bu eylemi işaretleyerek Unicode kodlu belgeler için açıkça bir bayt sırası imi ekleyebilirsiniz. Bayt Sırası İmi (BOM), bir metin dosyasının veya akışın son haneliliğini (bayt sırasını) belirtmek için kullanılan bir Unicode karakterdir; daha fazla bilgi için <ulink url="https://en.wikipedia.org/wiki/Byte_order_mark"
+>Bu eylemi işaretleyerek Unicode kodlu belgeler için açıkça bir bayt sırası imi ekleyebilirsiniz. Bayt Sırası İmi (BOM), bir metin dosyasının veya akışın bayt sıralamasını belirtmek için kullanılan bir Unicode karakterdir; daha fazla bilgi için <ulink url="https://en.wikipedia.org/wiki/Byte_order_mark"
 >Bayt Sırası İmi</ulink
 > sayfasına bakın.</para>
 </listitem>
@@ -2291,7 +2293,7 @@
 >8</keycap
 ></keycombo
 >), şu anda yazılan sözcüğü, imleç konumundan öne veya arkaya benzer sözcükleri arayarak tamamlar. <guimenuitem
->Kabuk Tamamlama</guimenuitem
+>Kabuk Tamamlaması</guimenuitem
 >, eşleşen girdilerle birlikte bir tamamlama kutusu açar.</para>
 </listitem>
 </varlistentry>
@@ -2357,7 +2359,7 @@
 > <guisubmenu
 >Yazım Denetimi</guisubmenu
 > <guimenuitem
->Yazım Denetimi (İmleçten İtibaren)…</guimenuitem
+>Yazım Denetimi (İmleçten Sonra)…</guimenuitem
 > </menuchoice
 ></term>
 <listitem>
@@ -2713,9 +2715,9 @@ Editor...</guimenuitem
 ></term>
 <listitem
 ><para
-><ulink url="help:/kcontrol/colors/index.html"
+>Sistemin, &systemsettings; içindeki <ulink url="help:/kcontrol/colors/index.html"
 >Renkler</ulink
-> &systemsettings; modülünde açıklanan sistem global renk şemasından farklı bir renk şeması kullanın. </para
+> modülünde açıklanan global renk şemalarından farklı bir renk şeması kullanın. </para
 ></listitem>
 </varlistentry>
 
@@ -2738,7 +2740,7 @@ Editor...</guimenuitem
 ><guibutton
 >Tez Aç</guibutton
 > </link
-> düğmesini kullanmak, belgeler arasında geçiş yapmayı pek kolay kılar. <guimenu
+> düğmesini kullanmak, belgeler arasında geçiş yapmayı kolaylaştırır. <guimenu
 >Görünüm</guimenu
 ><guisubmenu
 >Bölünmüş Görünüm</guisubmenu

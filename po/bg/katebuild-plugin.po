@@ -597,13 +597,3 @@ msgstr "Вмъкване на път"
 #, kde-format
 msgid "Select directory to insert"
 msgstr "Избор на директория за вмъкване"
-
-# [проверка] правопис: Кондарев
-#~ msgctxt "NAME OF TRANSLATORS"
-#~ msgid "Your names"
-#~ msgstr "Минчо Кондарев"
-
-# [проверка] граматика: ГРЕШКА: Липсва съгласуване по род и число.
-#~ msgctxt "EMAIL OF TRANSLATORS"
-#~ msgid "Your emails"
-#~ msgstr "mkondarev@yahoo.de"

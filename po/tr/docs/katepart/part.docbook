@@ -44,7 +44,7 @@
 >Düzenleme Alanı</term>
 <listitem
 ><para
->Bu belgenizin metninin konumlandığı yerdir.</para
+>Bu, belgenizin metninin konumlandığı yerdir.</para
 ></listitem>
 </varlistentry>
 
@@ -150,7 +150,7 @@
 <listitem
 ><para
 ><link linkend="kate-part-autoindent"
->Otomatik girintileme kullanarak</link
+>Kendiliğinden girintilemeyi kullanmak</link
 ></para
 ></listitem>
 </itemizedlist>
@@ -228,11 +228,11 @@
 
 <note>
 <para
->Fareyi sürükleyerek metin seçerken, seçili metin panoya kopyalanır ve düzenleyicide veya metni yapıştırmak istediğiniz başka herhangi bir uygulamada farenin orta tuşuna basılarak yapıştırılabilir. </para>
+>Fareyi sürükleyerek metin seçerken, seçili metin panoya kopyalanır ve düzenleyicide veya metni yapıştırmak istediğiniz başka herhangi bir uygulamada farenin orta düğmesiyle tıklanarak yapıştırılabilir. </para>
 </note>
 
 <para
->Klavyeyi kullanarak seçim yapmak için dolaşma (ok düğmeleri, &PgUp;, &PgDn;, &Home; ve &End;, metin imlecinin hareketini genişletmek için büyük olasılıkla &Ctrl; ile birlikte) düğmelerini kullanırken &Shift; düğmesini basılı tutun.</para>
+>Klavyeyi kullanarak seçim yapmak için dolaşma (ok düğmeleri, &PgUp;, &PgDn;, &Home; ve &End;, metin imlecinin hareketini genişletmek için gerekirse &Ctrl; ile birlikte) düğmelerini kullanırken &Shift; düğmesini basılı tutun.</para>
 
 <para
 >Bu fasıldaki <link linkend="kate-part-navigation"
@@ -353,7 +353,7 @@
 > <guimenuitem
 >Kopyala</guimenuitem
 ></menuchoice
-> menü ögesini kullanın. Ek olarak, metni fareyle seçmek, metnin X panosuna kopyalanmasıne neden olacaktır.</para>
+> menü ögesini kullanın. Ek olarak, metni fareyle seçmek, seçili metnin X seçimine kopyalanmasına neden olacaktır.</para>
 
 <para
 >Şu anda panoda olan metni yapıştırmak için <menuchoice
@@ -385,7 +385,7 @@
 
 
 <para
->&kappname;’de artımlı bir arama çubuğu ve güçlü arama ve değiştirme çubuğu bulunur; bu, birkaç ek seçeneğin yanı sıra yeni bir dizge girme olanağı sunar.</para>
+>&kappname;’de artımlı bir arama çubuğu ve gelişmiş arama ve değiştirme çubuğu bulunur; bu, birkaç ek seçeneğin yanı sıra yerine koyulacak dizgeyi girme olanağı sunar.</para>
 
 <para
 >Çubuklar şu ortak seçenekleri sunar:</para>
@@ -428,7 +428,7 @@
 ></term>
 <listitem>
 <para
->Arama dizgesinin herhangi bir örneğini eşleştirin.</para>
+>Arama dizgesinin geçtiği yerleri olduğu gibi eşleştirir.</para>
 </listitem>
 </varlistentry>
 
@@ -439,7 +439,7 @@
 ></term>
 <listitem>
 <para
->Seçilirse arama, yalnızca dizge eşleşmesinin her iki ucunda da bir sözcük sınırı varsa eşleşir; bu, abece–sayısal bir karakter anlamına gelmez — başka bir görünür karakter veya satır sonu olabilir.</para>
+>Seçilirse arama, yalnızca dizge eşleşmesinin her iki ucunda da bir sözcük sınırı varsa eşleşir; yani uçlarda abece–sayısal bir karakter olmamalıdır — başka bir görünür karakter veya satır sonu olabilir.</para>
 </listitem>
 </varlistentry>
 
@@ -459,7 +459,7 @@
 <varlistentry>
 <term
 ><guilabel
->Düzenli ifadeler</guilabel
+>Düzenli ifade</guilabel
 ></term>
 <listitem>
 <para
@@ -521,7 +521,7 @@
 <para
 >Arama dizginizin karakterlerini girmeye başladığınızda arama hemen başlar. Metinde bir eşleşme varsa bu vurgulanır ve giriş alanının arka plan rengi açık yeşil olarak değişir. Arama dizgisi herhangi bir dizgeyle eşleşmezse metinde bu, giriş alanının açık kırmızı arka plan rengiyle belirtilir.</para>
 <para
->Belgedeki önceki veya sonraki eşleşmeye atlamak için <inlinemediaobject
+>Belgedeki sonraki veya önceki eşleşmeye atlamak için <inlinemediaobject
 ><imageobject
 ><imagedata fileref="arrow-up-double-22.png" format="PNG"/></imageobject
 ></inlinemediaobject
@@ -531,13 +531,13 @@
 ></inlinemediaobject
 > düğmelerini kullanın.</para>
 <para
->Arama çubuğunu kapattığınızda bile belgedeki eşleşmeler vurgulanır. Bu vurgulamayı temizlemek için Esc; düğmesine basın.</para>
+>Arama çubuğunu kapattığınızda bile belgedeki eşleşmeler vurgulanır. Bu vurgulamayı temizlemek için &Esc; düğmesine basın.</para>
 <para
 >Aramanızın BÜYÜK/küçük harf duyarlı olup olmayacağını seçebilirsiniz. <inlinemediaobject
 ><imageobject
 ><imagedata fileref="format-text-superscript-22.png" format="PNG"/></imageobject
 ></inlinemediaobject
-> seçmek, arama dizgisindeki her bir karakterin metindeki BÜYÜK/küçük harflerle eşleşip eşleşmeyeceğini seçmenize olanak tanır.</para>
+> seçmek, bulguları, arama dizgisindeki karakterlerin her birinin BÜYÜK/küçük harf durumuyla eşleşen girdilerle sınırlandırır.</para>
 <para
 >Gelişmiş ara ve değiştir çubuğuna geçmek için artımlı arama çubuğunun sağ tarafındaki <inlinemediaobject
 ><imageobject
@@ -611,7 +611,7 @@
 >Ekle…</guibutton
 > düğmesi etkinleştirilir ve ara ve değiştir dizgilerine önceden tanımlanan listelerden kaçış dizileri veya düzenli ifade ögeleri eklemenize olanak tanır.</para>
 <para
->Belgedeki önceki veya sonraki eşleşmeye atlamak için <inlinemediaobject
+>Belgedeki sonraki veya önceki eşleşmeye atlamak için <inlinemediaobject
 ><imageobject
 ><imagedata fileref="arrow-up-double-22.png" format="PNG"/></imageobject
 ></inlinemediaobject
@@ -625,7 +625,7 @@
 >Değiştir</guilabel
 > etiketli metin kutusuna değiştirilecek metni girin ve yalnızca vurgulanan metni değiştirmek için <guibutton
 >Değiştir</guibutton
-> düğmesini veya tüm belgedeki arama metnini değiştirmek için <guibutton
+> düğmesine veya tüm belgedeki arama metnini değiştirmek için <guibutton
 >Tümünü Değiştir</guibutton
 > düğmesine tıklayın. </para>
 <para
@@ -750,7 +750,7 @@
 <para
 >En büyük satır genişliğini ayarlamak için (satır başına en çok karakter) <link linkend="config-dialog"
 >yapılandırma iletişim kutusundaki</link
-> <link linkend="pref-word-wrap"
+> <link linkend="pref-edit"
 >Düzenleme</link
 > sayfasından <link linkend="pref-wrap-words-at"
 ><guibutton
@@ -829,7 +829,7 @@
 >Normal</term>
 <listitem
 ><para
->Bu girinti, boşluk dışındaki herhangi bir içerikteki girintiyi önceki satıra benzer şekilde tutar. Bunu, kendi zevkinize göre girinti yapmak için girintileme ve girintiyi kaldırma eylemlerini kullanarak birleştirebilirsiniz. </para
+>Bu girintileyici, girintilemeyi boşluk dışında içeriği olan bir önceki satırdakine benzer tutar. Bunu, kendi zevkinize göre girinti yapmak için girintileme ve girintiyi kaldırma eylemlerini kullanmakla birleştirebilirsiniz. </para
 ></listitem>
 </varlistentry>
 
@@ -949,7 +949,7 @@
 ><guimenuitem
 >Sarma Çubuğu Mini Haritası</guimenuitem
 ></menuchoice
-> menü ögesini seçerek veya &kappname; yapılandırmasının <link linkend="appearance-borders"
+> menü ögesini seçerek geçici olarak veya &kappname; yapılandırmasının <link linkend="appearance-borders"
 >Görünüş</link
 > bölümünden kalıcı olarak etkinleştirebilir veya devre dışı bırakabilirsiniz.</para>
 
@@ -969,7 +969,7 @@
 <itemizedlist>
 <listitem
 ><para
->Onları oluşturmak için &Alt; + &LMB; kullanın. Niteleyici kombinasyon yapılandırılabilirdir; <link linkend="multicursor-modifier-configure"
+>Onları fareyle oluşturmak için &Alt; + &LMB; kullanın. Niteleyici kombinasyon yapılandırılabilirdir; <link linkend="multicursor-modifier-configure"
 >Çoklu imleç niteleyicisini yapılandırmak</link
 > bölümüne bakın</para
 ></listitem>
@@ -994,11 +994,11 @@
 
 <listitem
 ><para
->İmlecin altındaki sözcüğün bir sonraki oluşunu bulmak için <keycombo action="simul"
+>İmlecin altındaki sözcüğün bir sonraki oluşunu bulup seçmek ve bir imleç oluşturmak için <keycombo action="simul"
 >&Alt;<keycap
 >J</keycap
 ></keycombo
-> kısayolunu kullanın ve onu seçin, sonrasında bir imleç oluşturun. İmleç altındaki geçerli sözcüğü atlamak istiyorsanız <keycombo action="simul"
+> kısayolunu kullanın. İmleç altındaki geçerli sözcüğü atlamak istiyorsanız <keycombo action="simul"
 >&Alt;<keycap
 >K</keycap
 ></keycombo
@@ -1015,11 +1015,11 @@
 >&Ctrl;&Alt;&Shift;<keycap
 >J</keycap
 ></keycombo
-> kısayolunu kullanın ve bunları her seçimin sonunda imleçle seçin. Seçili sözcükler arasında geçiş yapmak için <keycombo action="simul"
+> kısayolunu kullanın; bunlar, her seçimin sonunda bir imleç olacak biçimde seçilir. Seçili sözcükler arasında geçiş yapmak için <keycombo action="simul"
 >&Alt;<keycap
 >J</keycap
 ></keycombo
-> kullanabilir ve önceki paragrafta belirtildiği gibi herhangi bir kelimenin seçimini kaldırmak için <keycombo action="simul"
+> kullanabilir ve önceki paragrafta belirtildiği gibi herhangi bir sözcüğün seçimini kaldırmak için <keycombo action="simul"
 >&Alt;<keycap
 >K</keycap
 ></keycombo
@@ -1033,10 +1033,10 @@
 ><title
 >Birden çok imleçle çalışmak</title>
 <para
->Birkaç imleç oluşturduğunuzda, tek bir imleçte yaptığınız gibi düzenleme işlemlerinin çoğunu bunlar üzerinde gerçekleştirebilirsiniz. Örneğin, bir harf yazmak, her imleç için o harfi yazacaktır. Benzer şekilde metin dönüşümleri gerçekleştirebilirsiniz; örneğin tüm pozisyonlar veya seçimler için büyük harf kullanımı gibi.</para>
+>Birkaç imleç oluşturduğunuzda, tek bir imleçte yaptığınız gibi düzenleme işlemlerinin çoğunu bunlar üzerinde gerçekleştirebilirsiniz. Örneğin, bir harf yazmak, her imleç için o harfi yazacaktır. Benzer şekilde metin dönüşümleri gerçekleştirebilirsiniz; örneğin tüm konumlar veya seçimler için büyük harf kullanımı gibi.</para>
 
 <para
->Bazen imleçleri kaldırmak isteyeceksiniz. Bunu yapmak için kaldırmak istediğiniz imlecin üzerinde &Alt;+&LMB; kullanın. Yalnızca boş satırlardaki imleçleri kaldırmak istiyorsanız bunu sizin için yapacak bir işlev bulunur. Eylemi başlatmak için <keycombo action="simul"
+>Bazen imleçleri kaldırmak isteyeceksiniz. Bunu yapmak için kaldırmak istediğiniz imlecin üzerinde &Alt;+&LMB; kullanın. Yalnızca boş satırlardaki imleçleri kaldırmak istiyorsanız bunu sizin için yapacak bir eylem bulunur. Eylemi başlatmak için <keycombo action="simul"
 >&Ctrl;&Alt;<keycap
 >I</keycap
 ></keycombo

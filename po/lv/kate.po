@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:17+0000\n"
-"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -148,7 +148,7 @@ msgstr "Lietotnes atvērtās datnes/URL pēc lietošanas dzēsīs"
 #: kate/main.cpp:221
 #, kde-format
 msgid "Open the specified diff/patch files in the diff viewer"
-msgstr ""
+msgstr "Atvērt norādītās atšķirību/ielāpu datnes atšķirību skatītājā"
 
 #: kate/main.cpp:225 kwrite/main.cpp:123
 #, kde-format
@@ -1065,13 +1065,12 @@ msgstr "Mapes var atvērt tikai pēc projektu spraudņa ieslēgšanas"
 #: lib/kateapp.cpp:642
 #, kde-format
 msgid "Cannot open directory '%1' as a diff."
-msgstr ""
+msgstr "Mapi „%1“ nevar atvērt kā atšķirību datni."
 
 #: lib/kateapp.cpp:648
-#, fuzzy, kde-format
-#| msgid "File \"%1\" could not be moved to \"%2\""
+#, kde-format
 msgid "The diff file '%1' could not be opened: %2"
-msgstr "Datni „%1“ neizdevās pārvietot uz „%2“"
+msgstr "Neizdevās atvērt atšķirību datni „%1“: %2"
 
 #: lib/kateapp.cpp:748
 #, kde-format

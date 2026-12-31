@@ -370,11 +370,3 @@ msgstr "Филтър..."
 #, kde-format
 msgid "&Tools"
 msgstr "&Инструменти"
-
-#~ msgctxt "NAME OF TRANSLATORS"
-#~ msgid "Your names"
-#~ msgstr "Минчо Кондарев"
-
-#~ msgctxt "EMAIL OF TRANSLATORS"
-#~ msgid "Your emails"
-#~ msgstr "mkondarev@yahoo.de"

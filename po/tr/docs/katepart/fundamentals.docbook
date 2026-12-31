@@ -32,7 +32,7 @@
 ></entry>
 <entry
 ><para
->Ekle ve Üzerine Yaz kipi arasında geçiş yapın. Ekleme kipindeyken düzenleyici, herhangi bir veriyi metin imlecinin sağına doğru iterken, yazılan karakterleri metne ekleyecektir. Üzerine yazma kipi, her karakterin girişinin, metin imlecinin sağındaki karakteri hemen ortadan kaldırmasına neden olur.</para
+>Ekle ve Üzerine Yaz kipi arasında geçiş yapın. Ekleme kipindeyken düzenleyici, metin imlecinin sağındaki verileri ileri iterek yazılan karakterleri metne ekler. Üzerine yazma kipi, her karakterin girişinin, metin imlecinin sağındaki karakteri hemen ortadan kaldırmasına neden olur.</para
 ></entry>
 </row>
 <row>
@@ -138,7 +138,7 @@
 ></entry>
 <entry
 ><para
->Eşleyen ayraca taşıyın.</para
+>İmleci eşleşen ayraca taşıyın.</para
 ></entry>
 </row>
 <row>
@@ -190,7 +190,7 @@
 ></entry>
 <entry
 ><para
->Belgenin başına taşıyın.</para
+>İmleci belgenin başına taşıyın.</para
 ></entry>
 </row>
 <row>
@@ -202,7 +202,7 @@
 ></entry>
 <entry
 ><para
->Belgenin sonuna taşıyın.</para
+>İmleci belgenin sonuna taşıyın.</para
 ></entry>
 </row>
 <row>
@@ -238,7 +238,7 @@
 ></entry>
 <entry
 ><para
->Sözcüğü sağa taşıyın.</para
+>İmleci bir sözcük sağa taşıyın.</para
 ></entry>
 </row>
 <row>
@@ -250,7 +250,7 @@
 ></entry>
 <entry
 ><para
->Sözcüğü sola taşıyın.</para
+>İmleci bir sözcük sola taşıyın.</para
 ></entry>
 </row>
 <row>
@@ -765,7 +765,7 @@ action="simul"
 ></entry>
 <entry
 ><para
->Yorum yazın/geçin.</para
+>Yoruma dönüştürün.</para
 ></entry>
 </row>
 <row>
@@ -1001,8 +1001,8 @@ action="simul"
 <entry
 ><para
 ><link linkend="edit-undo"
->Geri al</link
-> yapın.</para
+>Geri alın</link
+>.</para
 ></entry>
 </row>
 <row>
@@ -1034,7 +1034,7 @@ action="simul"
 ></entry>
 <entry
 ><para
->Yazı tipini küçültün.</para
+>Yazı tipi puntosunu azaltın.</para
 ></entry>
 </row>
 <row>
@@ -1052,7 +1052,7 @@ action="simul"
 ></entry>
 <entry
 ><para
->Yazı tipini büyütün.</para
+>Yazı tipi puntosunu artırın.</para
 ></entry>
 </row>
 <row>
@@ -1067,7 +1067,7 @@ action="simul"
 ></entry>
 <entry
 ><para
->Üst düzey düğümleri katlayın.</para
+>En üst düzey düğümleri katlayın.</para
 ></entry>
 </row>
 <row>
@@ -1082,7 +1082,7 @@ action="simul"
 ></entry>
 <entry
 ><para
->Üst düzey düğümlerin katını açın.</para
+>En üst düzey düğümlerin katını açın.</para
 ></entry>
 </row>
 <row>

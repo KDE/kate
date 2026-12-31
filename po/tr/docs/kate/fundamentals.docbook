@@ -106,7 +106,7 @@
 >kate</command
 > <option
 ><replaceable
->dosyam.txt</replaceable
+>&kde-ftp;README</replaceable
 ></option
 ></userinput
 >
@@ -118,7 +118,7 @@
 >/tmp</filename
 >) &kate;’i başlatmadan önce <envar
 >TMPDIR</envar
-> çevre değişkenini ayarlayın; &eg; <informalexample
+> ortam değişkenini ayarlayın; &eg; <informalexample
 > <screen
 ><prompt
 >%</prompt
@@ -324,11 +324,11 @@
 ></term>
 <listitem
 ><para
->Hâlihazırda çalışan bir &kate; örneği kullanıyorsanız URL’ler açılmaları için verilmişse çıkana kadar engelleyin.</para>
+>Hâlihazırda çalışan bir &kate; örneği kullanılıyorsa ve açılacak URL’ler verilmişse örnek çıkana kadar engelle.</para>
 <para
 >Bu seçenekle, &git; veya <application
 >Subversion</application
-> gibi sürüm denetim sistemleri için işleme iletileri yazmak amacıyla düzenleyici olarak &kate;’i kullanabilirsiniz. Bu sistemler, siz iletinizi girene kadar düzenleyiciyi engellerler; çünkü o zaman &kate; çağırana hemen geri dönerse boş olacak olan geçici dosyayı açarlar. </para>
+> gibi sürüm denetim sistemleri için işleme iletileri yazmak amacıyla düzenleyici olarak &kate;’i kullanabilirsiniz. Bu sistemler, siz iletinizi girene kadar düzenleyicinin beklemesini ister; çünkü ardından geçici dosyayı açarlar ve &kate; çağırana hemen geri dönerse bu dosya boş olur. </para>
 <para
 >Bu seçenek, uzak bir dosyayı (geçici olarak indirilmiş olan) açarsanız ve kaydettikten sonra yeniden karşıya yüklenmesi gerekiyorsa KIO (&kde; Giriş/Çıkış) için de gereklidir. </para
 ></listitem>
@@ -434,10 +434,10 @@
 >&kate; ile Çalışmak</title>
 <para
 ><link linkend="quick-start"
->Tez Başlat</link
+>Tez Başlangıç</link
 >, &kate;’in daha güçlü özelliklerini yapılandırmanızı sağlayan dört basit seçeneği nasıl değiştireceğinizi gösterir. <link linkend="keystroke-commands"
 > Kısayollar</link
->, fare kullanmak istemeyen ve kullanmayanlar için varsayılan klavye kısayollarını gösterir. </para>
+>, fare kullanamayan veya kullanmak istemeyenler için varsayılan klavye kısayollarını gösterir. </para>
 
 <sect2 id="quick-start">
 <title
@@ -459,9 +459,9 @@
 > pencerelerini birleştirir. Pencerenin solundaki sekmelere tıklayarak ikisi arasında geçiş yapın. </para>
 
 <para
->&kate;’i bir dosya ile başlatırsanız sağdaki pencere düzenlediğiniz dosyayı ve kenar çubuğundaki <guilabel
+>&kate;’i bir dosya ile başlatırsanız sağdaki pencere düzenlediğiniz dosyayı, kenar çubuğundaki <guilabel
 >Belgeler</guilabel
-> dosyanın adını gösterir. Dosyaları açmak için <guilabel
+> ise dosyanın adını gösterir. Dosyaları açmak için <guilabel
 >Dosya Sistemi Tarayıcısı</guilabel
 >’nı kullanın. </para>
 
@@ -480,7 +480,7 @@
 
 <para
 ><guisubmenu
->Araç Görünümü</guisubmenu
+>Araç Görünümleri</guisubmenu
 > bölümünde tüm etkin eklentilerin bir listesi vardır. Bu araç görünümünü açıp kapatmak için her bir ögenin önündeki onay kutularına veya kenar çubuğundaki araç düğmelerine &LMB; ile tıklayın. </para>
 
 </sect2>
@@ -798,7 +798,7 @@ action="simul"
 >Genel Görünüm</title>
 
 <para
->Pencere, Görünüm, Belge, Çerçeve, Düzenleyici …; &kate; terminolojisinde bunlar nedir ve bunların çoğunu nasıl anlarsınız? Bu bölüm, bunların tümünü ve çok daha fazlasını anlatacaktır.</para>
+>Pencere, Görünüm, Belge, Çerçeve, Düzenleyici …; &kate; terminolojisinde bunlar nedir ve bunlardan en iyi biçimde nasıl yararlanırsınız? Bu bölüm, bunların tümünü ve çok daha fazlasını anlatacaktır.</para>
 
 <sect3 id="kate-mdi-overview-mainwindow">
 
@@ -854,7 +854,7 @@ action="simul"
 >Bir örneğin düzenlenirken diğerinin düzenlenmeyeceği anlamında aynı belgenin daha fazla örneğinin açık olması şu anda olanaklı değildir.</para>
 
 <para
->Bir düzenleyiciyi iki çerçeveye böldüğünüzde, her ikisi de o düzenleyicinin geçerli belgesini görüntüleyen eşit boyutlu iki çerçeveye bölünür. Yeni çerçeve altta (yatay bölme durumunda) veya sağda (dikey bölme durumunda) olacaktır. Yeni kare, odaklanılan karedeki yanıp sönen imleç çubuğuyla görselleştirilen odağı alır.</para>
+>Bir düzenleyiciyi iki çerçeveye böldüğünüzde, her ikisi de o düzenleyicinin geçerli belgesini görüntüleyen eşit boyutlu iki çerçeveye bölünür. Yeni çerçeve altta (yatay bölme durumunda) veya sağda (dikey bölme durumunda) olacaktır. Yeni çerçeve, odaklanılan çerçevedeki yanıp sönen imleç çubuğuyla görselleştirilen odağı alır.</para>
 
 </sect2>
 
@@ -927,7 +927,7 @@ action="simul"
 >PID</acronym
 >’si <envar
 >KATE_PID</envar
-> çevre değişkenine dışa aktarılır. Yerleşik uçbirimden dosyalar açarken Kate, komut satırında başka bir şey belirtilmemişse kendiliğinden geçerli örneği seçer.</para>
+> ortam değişkenine dışa aktarılır. Yerleşik uçbirimden dosyalar açarken Kate, komut satırında başka bir şey belirtilmemişse kendiliğinden geçerli örneği seçer.</para>
 
 </sect1>
 
@@ -943,7 +943,7 @@ action="simul"
 > kısayoluyla açabilirsiniz. </para>
 
 <para
->Tez Aç, Kate’de açık olan tüm açık belgeleri ve projeleri gösterebilir. Proje dosyalarını görebilmek için <link linkend="kate-application-plugin-projects"
+>Tez Aç, Kate’de açık olan tüm belgeleri ve açık projelerdeki tüm dosyaları gösterebilir. Proje dosyalarını görebilmek için <link linkend="kate-application-plugin-projects"
 >Proje Eklentisi</link
 >’ni etkinleştirmeniz gerekir. </para>
 
@@ -956,7 +956,7 @@ action="simul"
 <para
 >Varsayılan olarak, süzme sırasında yalnızca dosya adı eşleştirilir. Yolu eşleştirmek isterseniz yazılan metinde bir "/" olmalıdır. Örneğin: "belge/indeks", "belge" klasöründe "indeks" içeren tüm belgelerle eşleşecektir. </para>
 <para
->hâlihazırda açık olan belgeler kalın harflerle vurgulanır ve iletişim kutusu açıldığında en üstte listelenir. Ayrıca, Tez Aç görüntülendiğinde önceki açık belge hâlihazırda seçilidir, böylece yalnızca &Enter; düğmesine basabilirsiniz ve bu sizi o belgeye götürecektir. </para>
+>Hâlihazırda açık olan belgeler kalın harflerle vurgulanır ve iletişim kutusu açıldığında en üstte listelenir. Ayrıca, Tez Aç görüntülendiğinde önceki açık belge hâlihazırda seçilidir, böylece yalnızca &Enter; düğmesine basabilirsiniz ve bu sizi o belgeye götürecektir. </para>
 
 </sect2>
 
@@ -1078,7 +1078,7 @@ action="simul"
 >Metin Dosyalarınızla</title>
 
 <para
->&kate;, henüz düzenlediğiniz projelere ilişik belgelendirmeleri (örneğin kod veya API belgelendirmesi) okumak için henüz bir yordam sağlamıyor. Düzenlediğiniz dosyaya bağlı olarak, &UNIX; kılavuz sayfalarını görüntülemek için <link linkend="kate-application-plugin-konsole"
+>&kate;, henüz düzenlediğiniz projelere ilişik belgelendirmeleri okumak için bir yordam sağlamıyor. Düzenlediğiniz dosyaya bağlı olarak, &UNIX; kılavuz sayfalarını görüntülemek için <link linkend="kate-application-plugin-konsole"
 >Yerleşik Uçbirim Öykünücüsü</link
 >’nü veya &konqueror;’ı kullanabilirsiniz.</para>
 

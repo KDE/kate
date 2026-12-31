@@ -200,7 +200,7 @@
 ><para
 >Açılacak dosya için kodlamayı ayarla.</para
 ><para
->Örneğin utf-8 biçiminde açılan bir dosyayı zorlamak için bunu kullanabilirsiniz. (<command
+>Bunu, örneğin bir dosyanın UTF-8 biçiminde açılmasını zorlamak için kullanabilirsiniz. (<command
 >iconv -l</command
 > komutu, size yardımcı olabilecek kodlamaların bir listesini sağlar.)</para
 ></listitem>
@@ -269,7 +269,7 @@
 
 <refsect1>
 <title
->Ayrıca</title>
+>Ayrıca Bakınız</title>
 
 <simplelist
 ><member
@@ -323,7 +323,7 @@
 >kate</command
 > <option
 ><replaceable
->&kde-ftp;BENİOKU</replaceable
+>&kde-ftp;README</replaceable
 ></option
 ></userinput
 ></screen>

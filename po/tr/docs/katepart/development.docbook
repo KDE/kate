@@ -78,22 +78,22 @@
 >İki örnekten hangisini okuması daha kolay?</para>
 
 <para
->&kappname;, söz dizimi vurgulaması yapmak için esnek, yapılandırılabilir ve yetenekli bir sistemle birlikte gelir ve standart dağıtım, çok çeşitli programlama, komut dosyası yazma ve işaretleme dilleri ve diğer metin dosyası biçimleri için tanımlar sağlar. Ayrıca basit &XML; dosyalarında kendi tanımlarınızı da sağlayabilirsiniz.</para>
+>&kappname;, söz dizimi vurgulaması yapmak için esnek, yapılandırılabilir ve yetenekli bir sistemle birlikte gelir ve standart dağıtım, çok çeşitli programlama, betik yazma ve biçimlendirme dilleri ve diğer metin dosyası biçimleri için tanımlar sağlar. Ayrıca basit &XML; dosyalarında kendi tanımlarınızı da sağlayabilirsiniz.</para>
 
 <para
->&kappname;, bir dosyayı açtığınızda onun doğru söz dizimi kurallarını sırasıyla &MIME; türü, dosya uzantısı veya bunlardan ikisi de yoksa içeriğine bakarak algılayacaktır. Yanlış bir seçimle karşı karşıya kalırsanız <menuchoice
+>&kappname;, bir dosyayı açtığınızda doğru söz dizimi kurallarını; dosyanın uzantısından, uzantısı yoksa içeriğinden belirlenen &MIME; türüne dayanarak kendiliğinden algılar. Yanlış bir seçimle karşı karşıya kalırsanız <menuchoice
 ><guimenu
 >Araçlar</guimenu
 ><guisubmenu
 >Vurgulama</guisubmenu
 ></menuchoice
-> menüsünden elle bir vurgulama türü seçebilirsiniz.</para>
+> menüsünden kullanılacak söz dizimini elle seçebilirsiniz.</para>
 
 <para
 >Söz dizimi vurgulamaları tarafından kullanılan stiller ve renkler <link linkend="config-dialog"
 >yapılandırma iletişim kutusunun</link
 > <link linkend="prefcolors-highlighting-text-styles"
->Vurgulanan Metin Stilleri</link
+>Vurgulama Metin Stilleri</link
 > sekmesinden düzenlenebilirken, &MIME; türleri ve kullanması gereken dosya uzantıları ise <link linkend="pref-open-save-modes-filetypes"
 >Kipler ve Dosya Türleri</link
 > sekmesinden ayarlanır.</para>
@@ -119,7 +119,7 @@
 >Nasıl Çalışır</title>
 
 <para
->Bir dosyayı açtığınızda &kappname; düzenleyicisinin yaptığı ilk şeylerden biri, dosya için hangi söz dizim tanımının kullanılacağını algılamaktır. Dosya metnini okurken ve siz dosyaya bir şeyler yazarken, söz dizim vurgulama sistemi, söz dizim tanımıyla tanımlanan kuralları kullanarak metni çözümleyecek ve farklı bağlamların ve biçimlerin başladığı ve bittiği yerleri imleyecektir.</para>
+>Bir dosyayı açtığınızda &kappname; düzenleyicisinin yaptığı ilk şeylerden biri, dosya için hangi söz dizimi tanımının kullanılacağını algılamaktır. Dosya metnini okurken ve siz dosyaya bir şeyler yazarken, söz dizimi vurgulama sistemi, söz dizimi tanımıyla tanımlanan kuralları kullanarak metni çözümleyecek ve farklı bağlamların ve stillerin başladığı ve bittiği yerleri imleyecektir.</para>
 
 <para
 >Belgeye bir şeyler yazdığınızda, yeni metin anında çözümlenir ve imlenir; böylece, bir bağlamın başlangıcı veya sonu olarak imlenen bir karakteri silerseniz çevreleyen metnin stili buna göre değişir.</para>
@@ -128,7 +128,7 @@
 >&kappname; Söz Dizimi Vurgulama Sistemi tarafından kullanılan söz dizimi tanımları &XML; dosyalarıdır ve şunları içerir: <itemizedlist>
 <listitem
 ><para
->Bağlam blokları halinde düzenlenmiş metnin rolünü algılamaya yönelik kurallar</para
+>Metnin rolünü algılamaya yönelik, bağlam blokları hâlinde düzenlenmiş kurallar</para
 ></listitem>
 <listitem
 ><para
@@ -156,7 +156,7 @@
 >. Metnin eşleşen kısmı için hangi stilin kullanılacağı hakkında bilgi içerir. Sistemin çalışma bağlamını ya açıkça belirtilen bir bağlama ya da metin tarafından kullanılan önceki bağlama çevirebilir.</para>
 
 <para
->Kurallar bağlam gruplarında düzenlenir. Bir bağlam grubu, biçim içindeki ana metin kavramları için kullanılır; örneğin, alıntılanan metin dizgeleri veya program kaynak kodundaki yorum blokları. Bu, vurgulama sisteminin gerekli olmadığında tüm kurallar arasında döngü yapmasına gerek kalmamasını ve metindeki bazı dizgelerin geçerli bağlama bağlı olarak farklı şekilde ele alınabilmesini sağlar. </para>
+>Kurallar bağlam gruplarında düzenlenir. Bir bağlam grubu, biçim içindeki ana metin kavramları için kullanılır; örneğin, alıntılanan metin dizgeleri veya program kaynak kodundaki yorum blokları. Bu, vurgulama sisteminin gerekli olmadığında tüm kurallar arasında döngü yapmasına gerek kalmamasını ve metindeki bazı karakter dizilerinin geçerli bağlama bağlı olarak farklı şekilde ele alınabilmesini sağlar. </para>
 
 <para
 >Örneklere özgü verinin kurallarda kullanılmasına izin vermek için bağlamlar devingen olarak oluşturulabilir.</para>
@@ -186,7 +186,7 @@
 >&kappname;’de bir C++ kaynak dosyası, bir &Java; kaynak dosyası ve bir &HTML; belgesi açarsanız biçimler farklı olsa ve dolayısıyla özel işlem için farklı sözcükler seçilse bile, kullanılan renklerin aynı olduğunu göreceksiniz. Bunun nedeni, &kappname;’in ayrı ayrı söz dizimi tanımları tarafından kullanılan, önceden tanımlanmış bir Varsayılan Stiller listesine sahip olmasıdır.</para>
 
 <para
->Bu, farklı metin biçimlerindeki benzer kavramların tanınmasını kolaylaştırır. Örneğin, yorumlar hemen hemen her programlama, komut dosyası veya biçimlendirme dilinde bulunur ve tüm dillerde aynı stil kullanılarak oluşturulduklarında, bunları metin içinde bunların ne olduğunu tanımlamaya çalışmakla vakit kaybetmezsiniz.</para>
+>Bu, farklı metin biçimlerindeki benzer kavramların tanınmasını kolaylaştırır. Örneğin, yorumlar hemen hemen her programlama, betik veya biçimlendirme dilinde bulunur ve tüm dillerde aynı stil kullanılarak oluşturulduklarında, bunları metin içinde tanımak için durup düşünmeniz gerekmez.</para>
 
 <tip>
 <para
@@ -208,7 +208,7 @@
 >Genel Bakış</title>
 
 <para
->&kappname;, &kde-frameworks;’ten Syntax-Highlighting kitaplığını kullanır. &kappname; ile verilen varsayılan &XML; vurgulama dosyaları, Syntax-Highlighting tarafından varsayılan olarak derlenirler. </para>
+>&kappname;, &kde-frameworks;’ten Syntax-Highlighting kitaplığını kullanır. &kappname; ile verilen varsayılan &XML; vurgulama dosyaları, varsayılan olarak Syntax-Highlighting kitaplığının içine derlenir. </para>
 
 <para
 >Bu bölüm, &XML; Vurgu Tanımı biçimine genel bir bakış sunar. Küçük bir örneğe dayanarak ana bileşenleri, bunların anlamlarını ve kullanımlarını açıklayacağız. Bir sonraki bölümde vurgu algılama kurallarının ayrıntılarına girilecektir.</para>
@@ -217,29 +217,29 @@
 ><acronym
 >XSD</acronym
 > olarak da bilinen resmî tanım, <ulink url="https://commits.kde.org/syntax-highlighting?path=data/schema"
->Söz Dizim Vurgulama</ulink
+>Söz Dizimi Vurgulama</ulink
 > deposundaki <filename
 >language.xsd</filename
 > dosyasında bulunabilir. </para>
 
 <para
-><filename class="extension"
+>Özel <filename class="extension"
 >.xml</filename
-> vurgu tanımlama dosyaları, kullanıcı klasörünüzde genelde <filename class="directory"
-><envar
->$HOME</envar
->/.local/share/</filename
-> ve <filename class="directory"
->/usr/share/</filename
-> olan <userinput
+> vurgu tanımı dosyaları, kullanıcı klasörünüzdeki <filename class="directory"
+>org.kde.syntax-highlighting/syntax/</filename
+> konumunda bulunur. Bu klasör, <userinput
 ><command
 >qtpaths</command
 ><option
 > --paths GenericDataLocation</option
 ></userinput
-> ile <filename class="directory"
->org.kde.syntax-highlighting/syntax/</filename
-> konumunda bulunur. </para>
+> komutuyla bulunabilir ve genelde <filename class="directory"
+><envar
+>$HOME</envar
+>/.local/share/</filename
+> ve <filename class="directory"
+>/usr/share/</filename
+> olur. </para>
 
 <para
 >Flatpak ve Snap paketlerinde, yukarıdaki dizin işe yaramaz; çünkü her bir uygulamanın veri konumları farklıdır. Bir Flatpak uygulamasında, özel &XML; dosyalarının konumu genellikle <filename class="directory"
@@ -257,15 +257,15 @@
 > olur. </para>
 
 <para
->&Windows;’ta bu dosyalar genelde <filename
+>&Windows;’ta bu dosyalar <filename
+>%USERPROFILE%&#92;AppData&#92;Local&#92;org.kde.syntax-highlighting&#92;syntax</filename
+> konumundadır. <replaceable
+>%USERPROFILE%</replaceable
+>, genelde <filename
 >C:&#92;Users&#92;<replaceable
 >user</replaceable
 ></filename
-> <filename
->%USERPROFILE%&#92;AppData&#92;Local&#92;org.kde.syntax-highlighting&#92;syntax</filename
-> olarak genişleyen <replaceable
->%USERPROFILE%</replaceable
-> konumundadır.</para>
+> olarak genişler.</para>
 
 <para
 >Özetle, çoğu yapılandırma için özel &XML; dosyalarının dizini aşağıdaki gibidir:</para>
@@ -386,7 +386,7 @@
 <para
 ><userinput
 >kateversion</userinput
->, en son desteklenen &kappname; sürümünü belirtir.</para>
+>, desteklenen en son &kappname; sürümünü belirtir.</para>
 
 <para
 >İsteğe bağlı öznitelikler:</para>
@@ -413,9 +413,9 @@
 <para
 ><userinput
 >style</userinput
->, sağlanan dili içerir ve <literal
+>, sağlanan dili içerir ve girintileyiciler tarafından <literal
 >required-syntax-style</literal
-> özniteliği için olan girintileyiciler tarafından kullanılır.</para>
+> özniteliği için kullanılır.</para>
 <para
 ><userinput
 >indenter</userinput
@@ -460,7 +460,7 @@
 <para
 >&kde-frameworks; 5.53 sürümünden bu yana, bir liste, başka bir listeden ve/veya dilden/dosyadan <userinput
 >include</userinput
-> ögesini kullanarak anahtar sözcükler içerebilirler. <userinput
+> ögesini kullanarak anahtar sözcükler içerebilir. <userinput
 >IncludeRules</userinput
 > kuralında olduğu gibi, <userinput
 >##</userinput
@@ -529,13 +529,13 @@
 <term
 >Bir vurgu tanımının son kısmı ise isteğe bağlı olan <userinput
 >general</userinput
-> bölümüdür. Anahtar sözcükler, kod katlama, yorumlar, girintileme, boş satırlar ve yazım denetim üzerine bilgiler içerir.</term>
+> bölümüdür. Anahtar sözcükler, kod katlama, yorumlar, girintileme, boş satırlar ve yazım denetimi üzerine bilgiler içerir.</term>
 
 <listitem>
 <para
 ><userinput
 >comment</userinput
-> bölümü, tek bir satırlık bir yorumun hangi dizgeye konulduğunu tanımlar. Ayrıca, ek <emphasis
+> bölümü, tek satırlık bir yorumun hangi dizgeyle başladığını tanımlar. Ayrıca, ek <emphasis
 >end</emphasis
 > özniteliği ile <emphasis
 >multiLine</emphasis
@@ -606,7 +606,7 @@
 <para
 ><userinput
 >attribute</userinput
->, hiçbir kural eşleşmediğinde veya bir kural özniteliği belirtilmediğinde bir karakter için kullanılacak stili tanımlar. Sonraki durumda, kuralın <emphasis
+>, hiçbir kural eşleşmediğinde veya bir kural öznitelik belirtmediğinde bir karakter için kullanılacak stili tanımlar. Sonraki durumda, kuralın <emphasis
 >context</emphasis
 >’inde belirtilen <emphasis
 >attribute</emphasis
@@ -615,31 +615,31 @@
 <para
 ><userinput
 >lineEndContext</userinput
->, vurgu sistemi satırın sonuna geldiğinde geçiş yapılacak bağlamı tanımlar. Bu, ya başka bir bağlam adı, bağlamı değiştirmemek (bir şey yapmamak) için <userinput
+>, vurgu sistemi satırın sonuna geldiğinde geçiş yapılacak bağlamı tanımlar. Bu; başka bir bağlamın adı, bağlamı değiştirmemek (bir şey yapmamak) için <userinput
 >#stay</userinput
 > veya bağlamdan çıkış yapmak için <userinput
 >#pop</userinput
-> olabilir. Örneğin, üç kez <userinput
+> olabilir. Örneğin, üç kez çıkış yapmak için <userinput
 >#pop#pop#pop</userinput
-> yapmak veya hatta iki kez <userinput
->#pop#pop!OtherContext</userinput
-> ve <userinput
+>, hatta iki kez çıkış yapıp <userinput
 >OtherContext</userinput
-> adlı başka bağlama geçiş yapmak da olabilir. Ayrıca başka bir dil tanımına ait olan başka bir bağlama geçiş yapmak da olanaklıdır. Bu, <userinput
+> adlı bağlama geçmek için <userinput
+>#pop#pop!OtherContext</userinput
+> kullanılabilir. Ayrıca, <userinput
 >IncludeRules</userinput
-> kuralları ile aynı tarzdadır; &eg;, <userinput
+> kurallarında olduğu gibi, başka bir dil tanımına ait bir bağlama geçiş yapmak da olanaklıdır; &eg;, <userinput
 >SomeContext##JavaScript</userinput
->. Bağlam anahtarları ek olarak <xref linkend="kate-highlight-rules-detailled"/> içinde açıklanırlar. Varsayılan: #stay.</para>
+>. Bağlam geçişleri <xref linkend="kate-highlight-rules-detailled"/> içinde de açıklanır. Varsayılan: #stay.</para>
 <para
 ><userinput
 >lineEmptyContext</userinput
->, boş bir satıra rastlandığındaki bağlamı tanımlar. Bağlam anahtarlarının terminolojisi daha önce <emphasis
+>, boş bir satıra rastlandığındaki bağlamı tanımlar. Bağlam geçişlerinin terminolojisi daha önce <emphasis
 >lineEndContext</emphasis
 >’te açıklananla aynıdır. Varsayılan: #stay.</para>
 <para
 ><userinput
 >fallthroughContext</userinput
->, hiçbir kural eşleşmediğinde geçiş yapılacak sonraki bağlamı belirtir. Bağlam anahtarlarının terminolojisi daha önce <emphasis
+>, hiçbir kural eşleşmediğinde geçiş yapılacak sonraki bağlamı belirtir. Bağlam geçişlerinin terminolojisi daha önce <emphasis
 >lineEndContext</emphasis
 >’te açıklananla aynıdır. Varsayılan: #stay.</para>
 <para
@@ -647,9 +647,9 @@
 >fallthrough</userinput
 >, hiçbir kural eşleşmediğinde sistemin <userinput
 >fallthroughContext</userinput
-> içinde belirtilen geçiş yapacağı bağlamı belirtir. &kde; &frameworks; 5.62 sürümünden bu yana bu özniteliğin <userinput
+> içinde belirtilen bağlama geçiş yapıp yapmayacağını tanımlar. &kde; &frameworks; 5.62 sürümünden bu yana bu özniteliğin <userinput
 >fallthroughContext</userinput
-> namına kullanımdan kaldırıldığını aklınızdan çıkarmayın. Özellikle, <userinput
+> yararına kullanımdan kaldırıldığını aklınızdan çıkarmayın. Özellikle, <userinput
 >fallthroughContext</userinput
 > özniteliği varsa örtük olarak <userinput
 >fallthrough</userinput
@@ -690,7 +690,7 @@
 <para
 ><userinput
 >defStyleNum</userinput
->, hangi varsayılan stilin kullanılacağını tanımlar. Kullanılabilir varsayılan stiller ilerde daha ayrıntılı açıklanır.</para>
+>, hangi varsayılan stilin kullanılacağını tanımlar. Kullanılabilir varsayılan stiller ileride daha ayrıntılı açıklanır.</para>
 <para
 ><userinput
 >color</userinput
@@ -759,7 +759,7 @@
 >'.'</userinput
 > noktası bir sözcük sınırlandırıcısıdır. <userinput
 >list</userinput
-> içindeki bir anahtar sözcüğün bir nokta içerdiğini varsayalım; bu, noktayı eğer yalnızca bir zayıf sınırlandırıcı olarak tanımlarsanız eşleştirir.</para>
+> içindeki bir anahtar sözcüğün bir nokta içerdiğini varsayalım; bu, yalnızca noktayı bir zayıf sınırlandırıcı olarak belirtirseniz eşleşir.</para>
 <para
 ><userinput
 >additionalDeliminator</userinput
@@ -796,13 +796,13 @@
 ><guimenu
 >Araçlar</guimenu
 ><guimenuitem
->Yorumu Kapat</guimenuitem
+>Yorumu Kaldır</guimenuitem
 ></menuchoice
 > ve <menuchoice
 ><guimenu
 >Araçlar</guimenu
 ><guimenuitem
->Yorumu Aç/Kapat</guimenuitem
+>Yorum/Yorumları Kaldır</guimenuitem
 ></menuchoice
 > seçenekleri için kullanılan yorum özelliklerini tanımlar. Kullanılabilir öznitelikler şunlardır:</term>
 
@@ -848,7 +848,7 @@
 >endRegion="Comment"</emphasis
 > olduğunu varsayalım; o zaman <emphasis
 >region="Comment"</emphasis
-> kullanmalısınız. Böylece, çoklu satır yorumun tüm metnini seçmeseniz bile yorumu kapatmak çalışır. Yalnızca, imleç çoklu satır yorumun içerisinde olmalıdır. Bu öznitelik, yalnızca <emphasis
+> kullanmalısınız. Böylece, çoklu satır yorumun tüm metnini seçmeseniz bile yorumu kaldırmak çalışır. Yalnızca, imleç çoklu satır yorumun içerisinde olmalıdır. Bu öznitelik, yalnızca <emphasis
 >multiLine</emphasis
 > türü için kullanılabilirdir.</para>
 <para
@@ -856,7 +856,7 @@
 >position</userinput
 >, tek satırlık yorumun nereye eklendiğini tanımlar. Varsayılan olarak, tek satırlık yorum satırın başında 0. sütuna koyulur; ancak <emphasis
 >position="afterwhitespace"</emphasis
-> kullanırsanız yorum, ilk boş olmayan karakterden sonra sağa doğru boşluk bırakılarak eklenir. Bu; örneğin, Python veya YAML gibi girintilemenin önemli olduğu diller için kullanışlıdır. Bu öznitelik isteğe bağlıdır ve tek olası değeri <emphasis
+> kullanırsanız yorum, baştaki boşlukların hemen ardına, ilk boşluk olmayan karakterden önce eklenir. Bu; örneğin, Python veya YAML gibi girintilemenin önemli olduğu diller için kullanışlıdır. Bu öznitelik isteğe bağlıdır ve tek olası değeri <emphasis
 >afterwhitespace</emphasis
 >’dir. Bu, yalnızca <emphasis
 >singleLine</emphasis
@@ -944,8 +944,8 @@
 >Kullanılabilir Varsayılan Stiller</title>
 <para
 >Varsayılan Stiller daha önce <link linkend="kate-highlight-system-default-styles"
->hâlihazırda kısa bir özet olarak</link
-> açıklammıştı: Varsayılan stiller, önceden tanımlanan yazı tipi ve renk stilleridir.</para>
+>açıklanmıştı</link
+>; kısa bir özet olarak: Varsayılan stiller, önceden tanımlanan yazı tipi ve renk stilleridir.</para>
 <variablelist>
 <varlistentry>
 <term
@@ -966,7 +966,7 @@
 <para
 ><userinput
 >dsVariable</userinput
->, kullanılabiliyorsa değişken adları (&eg;., PHP/Perl için $someVar).</para>
+>, kullanılabiliyorsa değişken adları (&eg;, PHP/Perl için $someVar).</para>
 <para
 ><userinput
 >dsControlFlow</userinput
@@ -1005,7 +1005,7 @@
 <para
 ><userinput
 >dsSpecialChar</userinput
->; kaçışlar, yer değiştirmeler, veya düzenli ifade işleçleri gibi özel anlama sahip dizgelerdir.</para>
+>; kaçışlar, yer değiştirmeler veya düzenli ifade işleçleri gibi, dizgeler içinde özel anlama sahip karakterler.</para>
 <para
 ><userinput
 >dsString</userinput
@@ -1048,7 +1048,7 @@
 <para
 ><userinput
 >dsConstant</userinput
->, Pİ gibi yerleşik ve kullanıcı tanımlı sabitler.</para>
+>, PI gibi yerleşik ve kullanıcı tanımlı sabitler.</para>
 </listitem>
 </varlistentry>
 
@@ -1120,7 +1120,7 @@
 
 <para
 >Her kural, sınandıkları dizgenin başlangıcındaki sıfır veya daha fazla karakterle eşleşebilir. Kural eşleşirse eşleşen karakterlere kural tarafından tanımlanan stil veya <emphasis
->öznitelik</emphasis
+>attribute</emphasis
 > atanır ve bir kural, geçerli bağlamın değiştirilmesini isteyebilir.</para>
 
 <para
@@ -1144,25 +1144,25 @@
 <itemizedlist>
 <listitem>
 <para
-><emphasis
->identifier</emphasis
->, bu diğer bağlamın adıdır.</para>
+>Diğer bağlamın adı olan bir <emphasis
+>tanımlayıcı</emphasis
+>.</para>
 </listitem>
 <listitem>
 <para
->Bir <emphasis
->order</emphasis
->, işletkeye geçerli bağlamda kalmasını  (<userinput
+>İşletkeye geçerli bağlamda kalmasını (<userinput
 >#stay</userinput
->) veya dizgede kullanılan bir önceki bağlama geri gitmesini (<userinput
+>) veya dizgede kullanılan bir önceki bağlama geri dönmesini (<userinput
 >#pop</userinput
->) söyler. Boş veya var olmayan bir bağlam <userinput
+>) söyleyen bir <emphasis
+>komut</emphasis
+>. Boş veya var olmayan bir bağlam <userinput
 >#stay</userinput
 > ile eşdeğerdir.</para>
 <para
 >Daha çok adım geri gitmek için #pop anahtar sözcüğü yinelenebilir: <userinput
 >#pop#pop#pop</userinput
-> veya parantez içinde bir sayı argümanı verilebilir: <userinput
+> veya ardından ayraç içinde bir sayı verilebilir: <userinput
 >#pop(3)</userinput
 >.</para>
 </listitem>
@@ -1170,33 +1170,33 @@
 <para
 >Bir ünlem işareti (<emphasis
 >!</emphasis
->) ve <emphasis
+>) ve bir <emphasis
 >tanımlayıcı</emphasis
 > tarafından izlenen bir <emphasis
->sıra</emphasis
->, işletkenin ilk sırayı izlemesini ve başka bir bağlama geçmesini söyler; örneğin, <userinput
+>komut</emphasis
+>. Bu, işletkenin önce komutu izlemesini, sonra diğer bağlama geçmesini sağlar; örneğin, <userinput
 >#pop#pop!OtherContext</userinput
 >.</para>
 <para
 >İmi (<emphasis
 >!</emphasis
->) veya bir <emphasis
+>) ve bir <emphasis
 >tanımlayıcıyı</emphasis
->`; örneğin, <userinput
+> yineleyerek birden çok bağlamı üst üste yığabilirsiniz; örneğin, <userinput
 >ContextA!ContextB!ContextC</userinput
-> yineleyerek, birden çok bağlamı üst üste yığabilirsiniz. Listedeki en son bağlam hemen etkin olur, diğerlerine #pop kullanarak erişebilirsiniz.</para>
+>. Listedeki en son bağlam hemen etkin olur, diğerlerine #pop kullanarak erişilir.</para>
 </listitem>
 <listitem>
 <para
->Bir bağlam adı olan, iki adet kare tarafından izlenen (<userinput
+>Bir bağlam adı olan bir <emphasis
+>tanımlayıcı</emphasis
+> ve onu izleyen iki kare (<userinput
 >##</userinput
->) ve sonrasında başka bir <emphasis
+>) ile bir dil tanımının adı olan başka bir <emphasis
 >tanımlayıcı</emphasis
-> olan bir <emphasis
->tanımlayıcı</emphasis
->, bir dil tanımının adıdır. Bu adlandırma, <userinput
+>. Bu adlandırma, <userinput
 >IncludeRules</userinput
-> kurallarında kullanılana benzerdir ve başka bir söz dizimi vurgulama tanımında kullanılan bağlama geçiş yapmanıza olanak tanır; örneğin, <userinput
+> kurallarında kullanılana benzerdir ve başka bir söz dizimi vurgulama tanımına ait bir bağlama geçiş yapmanıza olanak tanır; örneğin, <userinput
 >SomeContext##JavaScript</userinput
 >. </para>
 </listitem>
@@ -1209,21 +1209,21 @@
 <title
 >Ortak öznitelikler</title>
 <para
->Tüm kurallar aşağıdaki ortak özelliklere sahiptir ve <userinput
->(ortak özellikler)</userinput
-> göründüğünde kullanılabilir. Tüm özellikler isteğe bağlıdır. </para>
+>Tüm kurallar aşağıdaki ortak özniteliklere sahiptir ve <userinput
+>(ortak öznitelikler)</userinput
+> göründüğünde kullanılabilir. Tüm öznitelikler isteğe bağlıdır. </para>
 
 <listitem>
 <para
 ><emphasis
 >attribute</emphasis
->: Bir tanımlı ile <emphasis
+>: Bir öznitelik, tanımlı bir <emphasis
 >itemData</emphasis
-> eşlemlenen öznitelik. Varsayılan: <emphasis
+> ile eşlemlenir. Varsayılan: <emphasis
 >context</emphasis
-> özniteliğinde tanımlanan <emphasis
+> özniteliğinde belirtilen bağlamın <emphasis
 >attribute</emphasis
->.</para>
+> değeri.</para>
 </listitem>
 <listitem>
 <para
@@ -1249,7 +1249,7 @@
 >lookAhead</emphasis
 >: <emphasis
 >true</emphasis
-> ise vurgulama sistemi eşleşmelerin uzunluğunu dikkate almaz.Varsayılan: <emphasis
+> ise vurgulama sistemi eşleşmelerin uzunluğunu dikkate almaz. Varsayılan: <emphasis
 >false</emphasis
 >.</para>
 </listitem>
@@ -1257,7 +1257,7 @@
 <para
 ><emphasis
 >firstNonSpace</emphasis
->: Dizge, satırdaki ilk boşluk olmayan karakterse eşleşir. Varsayılan: <emphasis
+>: Yalnızca dizge, satırdaki ilk boşluk olmayan ögeyse eşleşir. Varsayılan: <emphasis
 >false</emphasis
 >.</para>
 </listitem>
@@ -1277,28 +1277,28 @@
 >false</emphasis
 > olan isteğe bağlı Boole türündeki <userinput
 >dynamic</userinput
-> özniteliğine izin verirler. Dynamic <emphasis
+> özniteliğine izin verir. Dynamic <emphasis
 >true</emphasis
-> ise bir kural bir <emphasis
->regular expression</emphasis
-> ile eşleşen metni temsil eden yer tutucular kullanabilir. Bunlar kendi <userinput
+> ise bir kural, <userinput
 >string</userinput
 > veya <userinput
 >char</userinput
-> özniteliklerinde geçerli bağlama geçiş yaparlar. Bir <userinput
+> özniteliklerinde, geçerli bağlama geçişi yapan <emphasis
+>düzenli ifade</emphasis
+> kuralının eşleştiği metni temsil eden yer tutucular kullanabilir. Bir <userinput
 >string</userinput
->’de, <replaceable
+> içinde, <replaceable
 >%N</replaceable
-> yer tutucusu (N bir sayıdır), çağırdığı düzenli ifadede ilişkili olduğu <replaceable
+> yer tutucusu (N bir sayıdır), çağıran düzenli ifadedeki karşılık gelen <replaceable
 >N</replaceable
-> ile değiştirilir. Bir <userinput
+> yakalamasıyla değiştirilir; sayım 1’den başlar. Bir <userinput
 >char</userinput
->’da, yer tutucu bir <replaceable
+> içinde yer tutucu bir <replaceable
 >N</replaceable
-> sayısı olmalıdır ve çağıran düzenli ifadedeki ilişkili olduğu <replaceable
+> sayısı olmalıdır ve çağıran düzenli ifadedeki karşılık gelen <replaceable
 >N</replaceable
-> ile değiştirilir. Bir kural bu özniteliğe izin veriyorsa bir <emphasis
->(dynamic)</emphasis
+> yakalamasının ilk karakteriyle değiştirilir. Bu özniteliğe izin veren kurallar bir <emphasis
+>(devingen)</emphasis
 > içerir.</para>
 
 <listitem>
@@ -1319,15 +1319,15 @@
 <para
 ><userinput
 >RegExpr</userinput
-> kuallarının <link linkend="regular-expressions"
+> kurallarının <link linkend="regular-expressions"
 >düzenli ifadelerinde</link
->, basit süslü ayraçlar arasındaki tüm metin <userinput
+>, yalın ayraçlar <userinput
 >(PATTERN)</userinput
-> yakalanır ve anımsanır. Bu yakalamalar, geçiş yapıldıkları bağlama göre kullanılabilirler. Bu, <userinput
+> içindeki tüm metin yakalanır ve anımsanır. Bu yakalamalar; geçiş yapılan bağlamda, <userinput
 >dynamic</userinput
 > özniteliği <emphasis
 >true</emphasis
-> iken ve <replaceable
+> olan kurallarda <replaceable
 >%N</replaceable
 > (<emphasis
 >String</emphasis
@@ -1335,7 +1335,7 @@
 >N</replaceable
 > (<emphasis
 >char</emphasis
-> içinde) iken geçerlidir.</para>
+> içinde) ile kullanılabilir.</para>
 
 <para
 >Bir <userinput
@@ -1349,7 +1349,7 @@
 
 <listitem>
 <para
->Yakalamalar, hem devingen kurallar hem de düzenli ifadeler tarafından kullanılmayacaksa <userinput
+>Yakalamalar, ne devingen kurallar tarafından ne de aynı düzenli ifade içinde kullanılacaksa <userinput
 >yakalamayan gruplar</userinput
 > kullanılmalıdır: <userinput
 >(?:PATTERN)</userinput
@@ -1359,7 +1359,7 @@
 >(?=PATTERN)</userinput
 >, <userinput
 >(?!PATTERN)</userinput
-> or <userinput
+> veya <userinput
 >(?&lt;=PATTERN)</userinput
 > gibi <emphasis
 >lookahead</emphasis
@@ -1393,13 +1393,13 @@
 >=*</userinput
 > düzenli ifadesi ile eşleşen metin yakalanır ve devingen kuralda <replaceable
 >%1</replaceable
-> yerine yerleştirilir. Bu, yorumun başlangıçta aynı sayıda <userinput
+> yerine yerleştirilir. Bu, yorumun başlangıçtakiyle aynı sayıda <userinput
 >=</userinput
 > ile bitmesine olanak tanır. Şu tür metinlerle eşleştirilir: <userinput
 >[[ comment ]]</userinput
 >, <userinput
 >[=[ comment ]=]</userinput
->veya <userinput
+> veya <userinput
 >[=====[ comment ]=====]</userinput
 >.</para>
 <para
@@ -1473,21 +1473,21 @@
 <title
 >Yerel sınırlandırıcılar</title>
 <para
->Bazı kurallar, aynı adlı <userinput
+>Bazı kurallar, <userinput
 >keywords</userinput
-> etiketinin öznitelikleriyle birleştirilen <userinput
+> künyesinin aynı adlı öznitelikleriyle birleştirilen isteğe bağlı <userinput
 >weakDeliminator</userinput
 > ve <userinput
 >additionalDeliminator</userinput
-> gibi isteğe bağlı özniteliklere izin verirler. Örneğin, <userinput
+> özniteliklerine izin verir. Örneğin, <userinput
 >'%'</userinput
 >, <userinput
 >keywords</userinput
->’ün zayıf bir sınırlandırıcısıysa yalnızca onun <userinput
+> için zayıf bir sınırlandırıcıysa bir kuralın <userinput
 >additionalDeliminator</userinput
-> özniteliğine konularak bir sözcük sınırlandırıcısı olabilir. Ne zaman bir kural bu özniteliklere izin veriyorsa o bir <emphasis
->(local deliminators)</emphasis
-> (yerel sınırlandırıcılar) içerir.</para>
+> özniteliğine konularak yalnızca o kural için sözcük sınırlandırıcısı olabilir. Bu özniteliklere izin veren kurallar bir <emphasis
+>(yerel sınırlandırıcılar)</emphasis
+> içerir.</para>
 
 <listitem>
 <para
@@ -1530,7 +1530,7 @@
 <para
 >Tanımlı bir sırada iki belirli karakteri algılar.</para>
 <programlisting
->&lt;2KarakterAlgıla char=&quot;(karakter)&quot; char1=&quot;(karakter)&quot; (ortak öznitelikler) /&gt;</programlisting>
+>&lt;Detect2Chars char=&quot;(karakter)&quot; char1=&quot;(karakter)&quot; (ortak öznitelikler) /&gt;</programlisting>
 <para
 ><userinput
 >char</userinput
@@ -1593,7 +1593,7 @@
 >RegExpr</userinput
 > kuralından daha hızlıdır.</para>
 <programlisting
->&lt;SözcükAlgıla String=&quot;(dizge)&quot; [insensitive=&quot;true|false&quot;] (ortak öznitelikler) (yerel sınırlandırıcılar) /&gt;</programlisting>
+>&lt;WordDetect String=&quot;(dizge)&quot; [insensitive=&quot;true|false&quot;] (ortak öznitelikler) (yerel sınırlandırıcılar) /&gt;</programlisting>
 <para
 ><userinput
 >String</userinput
@@ -1651,7 +1651,7 @@
 <para
 >Belirli bir listeden bir anahtar sözcüğü algılar.</para>
 <programlisting
->&lt;anahtar sözcük String=&quot;(liste ado)&quot; (ortak öznitelikler) (yerel sınırlandırıcılar) /&gt;</programlisting>
+>&lt;keyword String=&quot;(liste adı)&quot; (ortak öznitelikler) (yerel sınırlandırıcılar) /&gt;</programlisting>
 <para
 ><userinput
 >String</userinput
@@ -1659,13 +1659,13 @@
 <para
 >Vurgulama sistemi, anahtar sözcük kurallarını oldukça eniyilenmiş bir biçimde işler. Bu, eşleştirilecek tüm anahtar sözcüklerin, örtük biçimde (varsayılan sınırlandırıcılar) veya <emphasis
 >keywords</emphasis
-> etiketinin <emphasis
+> künyesinin <emphasis
 >additionalDeliminator</emphasis
-> özelliğiyle açıkça belirtilmiş bir biçimde tanımlı sınırlandırıcılarla eşleştirilmiş olmasını bir gereklilik kılar.</para>
+> özelliğiyle açıkça belirtilmiş bir biçimde tanımlı sınırlandırıcılarla çevrelenmiş olmasını bir gereklilik kılar.</para>
 <para
 >Eşleştirilecek bir anahtar sözcükte sınırlandırıcı bir karakter varsa bu ilgili karakter <emphasis
 >keywords</emphasis
-> etiketinin <emphasis
+> künyesinin <emphasis
 >weakDeliminator</emphasis
 > özelliğine eklenmelidir. Sonrasında bu karakter tüm <emphasis
 >keyword</emphasis
@@ -1716,7 +1716,7 @@
 >HlCOct</term>
 <listitem>
 <para
->Bir sekizlik noktalı sayı temsilini algılar (şu düzenli ifade gibi: <userinput
+>Bir sekizlik sayı temsilini algılar (şu düzenli ifade gibi: <userinput
 >\b0[0-7]+</userinput
 >).</para>
 <para
@@ -1826,7 +1826,7 @@
 <para
 >Satırın sonundaki belirli bir karakterle eşleşir.</para>
 <programlisting
->&lt;LineContinue (ortak öznitelik) [char="\"] /&gt;</programlisting>
+>&lt;LineContinue (ortak öznitelikler) [char="\"] /&gt;</programlisting>
 <para
 ><userinput
 >char</userinput
@@ -1871,7 +1871,7 @@
 >includeAttrib</userinput
 > özniteliği <emphasis
 >true</emphasis
-> ise hedef özniteliği kaynağın olanına değiştirin. Bu; örneğin dahil edilen bağlamla eşleşen metnin ana bilgisayar bağlamından farklı bir vurgu olması durumunda yorum yapma işleminin gerçekleştirilmesi için gereklidir. </para>
+> ise hedef özniteliği kaynağınkiyle değiştirir. Bu; örneğin içerilen bağlamla eşleşen metnin onu içeren bağlamdan farklı bir vurgu olması durumunda yorum yapma işleminin gerçekleştirilmesi için gereklidir. </para>
 </listitem>
 </varlistentry>
 
@@ -1888,7 +1888,7 @@
 <para
 >Bu kuralın belirli bir özniteliği yoktur.</para>
 <para
->İleride birkaç boşluk olabileceğini biliyorsanız; örneğin, girintili çizgilerin başında bu kuralı kullanın. Bu kural, birden fazla kuralı sınamak ve eşleşme olmaması nedeniyle birer birer atlamak yerine, tüm boşlukları tek kerede atlayacaktır.</para>
+>İleride birkaç boşluk olabileceğini biliyorsanız bu kuralı kullanın; örneğin, girintili satırların başında. Bu kural, birden fazla kuralı sınamak ve eşleşme olmaması nedeniyle birer birer atlamak yerine, tüm boşlukları tek kerede atlayacaktır.</para>
 </listitem>
 </varlistentry>
 
@@ -1964,7 +1964,7 @@
 >*/</userinput
 > dizgesiyle karşılaştığınızda bağlamı değiştirmek istediğinizi; ancak bu dizgeyi bir sonraki bağlamda işlemeniz gerektiğini varsayalım. Aşağıdaki kural eşleşecektir ve <userinput
 >lookAhead</userinput
-> özelliği, vurgulayıcının eşleşen dizgeyi bir sonraki bağlam için tutmasını sağlar. <programlisting
+> özniteliği, vurgulayıcının eşleşen dizgeyi bir sonraki bağlam için tutmasını sağlar. <programlisting
 >&lt;StringDetect attribute=&quot;Comment&quot; context=&quot;#pop&quot; String=&quot;*/&quot; lookAhead=&quot;true&quot; /&gt;</programlisting>
 </para>
 </listitem>
@@ -1996,15 +1996,15 @@
 >validatehl.sh mySyntax.xml</command
 > komutunu kullanarak tüm &XML; dosyalarını doğrulayabilirsiniz. <filename
 >validatehl.sh</filename
-> dosyası, her ikisi de <ulink url="https://commits.kde.org/syntax-highlighting?path=data/schema"
->Söz Dizimi Vurgulama</ulink
-> deposunda bulunabilen <filename
+> dosyası <filename
 >language.xsd</filename
-> dosyalarını kullanır. </para>
+> dosyasını kullanır; her ikisi de <ulink url="https://commits.kde.org/syntax-highlighting?path=data/schema"
+>Söz Dizimi Vurgulama deposunda</ulink
+> bulunabilir. </para>
 </listitem>
 <listitem>
 <para
->Karmaşık düzenli ifadeleri pek sık yineliyorsanız <emphasis
+>Karmaşık düzenli ifadeleri çok sık yineliyorsanız <emphasis
 >ENTITIES</emphasis
 > kullanabilirsiniz. Örnek:</para>
 <programlisting
@@ -2115,7 +2115,7 @@
 ><para
 >Metin düzenleme uygulamasının renkleri; örneğin, sarma çubuğu haritası, menüler, sekme çubuğu, pencere rengi vb. &kate; veya &kdevelop; gibi &kde; uygulamalarında, bu renkler <userinput
 >&kde; &plasma; global renk şemalarında</userinput
-> tanımlıdır. Bu alana, &systemsettings; içindeki <ulink url="help:/kcontrol/colors/"
+> tanımlıdır. Bunlara, &systemsettings; içindeki <ulink url="help:/kcontrol/colors/"
 ><quote
 >Renkler</quote
 > modülünde</ulink
@@ -2169,7 +2169,7 @@
 >söz dizimi vurgulaması</link
 > işletkesi, <userinput
 >renk temalarını sağlayan ve yöneten</userinput
-> çatıdır. Bu, &kde; &frameworks;’ün bir parçasıdır ve <ulink url="https://apps.kde.org/en/kate"
+> kitaplıktır. Bu, &kde; &frameworks;’ün bir parçasıdır ve <ulink url="https://apps.kde.org/en/kate"
 >&kate;</ulink
 >, <ulink url="https://apps.kde.org/en/kwrite"
 >&kwrite;</ulink
@@ -2184,11 +2184,11 @@
 ><imagedata format="PNG" fileref="kf5-ksyntaxhighlighting.png"/></imageobject>
 <textobject
 ><phrase
->Metin düzenleyicilerinde &kde; &frameworks; 5 kitaplıkları.</phrase
+>Metin düzenleyicilerinin &kde; &frameworks; 5 kitaplıklarına bağımlılığı.</phrase
 ></textobject>
 <caption
 ><para
->Metin düzenleyicilerinde &kde; &frameworks; 5 kitaplıkları.</para>
+>Metin düzenleyicilerinin &kde; &frameworks; kitaplıklarına bağımlılığı.</para>
 </caption>
 </mediaobject>
 
@@ -2224,7 +2224,7 @@
 <para
 >&kate; veya &kdevelop; gibi &kde; metin düzenleyicilerinde kullanılan KSyntaxHighlighting renk temaları, 10 Ekim 2020 tarihinde yayımlanan <ulink url="https://kate-editor.org/post/2020/2020-09-13-kate-color-themes-5.75/"
 >&kde; &frameworks; 5.75</ulink
-> sürümüyle kullanılmaya başlanmıştır. Öncesinde, &kate;’in kendi renk şemaları (KConfig tabanlı şema yapılandırması) kullanılıyordu; artık bunlar kullanılmıyor. Yine de, eski &kate; şemalarını KSyntaxHighlighting renk şemalarına dönüştürmek olanaklıdır. <ulink url="https://invent.kde.org/frameworks/syntax-highlighting"
+> sürümüyle kullanılmaya başlanmıştır. Öncesinde, &kate;’in kendi renk şemaları (KConfig tabanlı şema yapılandırması) kullanılıyordu; artık bunlar kullanılmıyor. Yine de, eski &kate; şemalarını KSyntaxHighlighting renk temalarına dönüştürmek olanaklıdır. <ulink url="https://invent.kde.org/frameworks/syntax-highlighting"
 >KSyntaxHighlighting deposunda</ulink
 >, bu iş için kullanılan <userinput
 >utils/kateschema_to_theme_converter.py</userinput
@@ -2291,15 +2291,15 @@
 > olarak kullanılır. </para>
 
 <para
->&Windows;’ta bu dosyalar genelde <filename
+>&Windows;’ta bu dosyalar <filename
+>%USERPROFILE%&#92;AppData&#92;Local&#92;org.kde.syntax-highlighting&#92;themes</filename
+> konumundadır. <replaceable
+>%USERPROFILE%</replaceable
+>, genelde <filename
 >C:&#92;Users&#92;<replaceable
 >user-name</replaceable
 ></filename
-> <filename
->%USERPROFILE%&#92;AppData&#92;Local&#92;org.kde.syntax-highlighting&#92;themes</filename
-> olarak genişleyen <replaceable
->%USERPROFILE%</replaceable
-> konumundadır.</para>
+> olarak genişler.</para>
 
 <para
 >Özet olarak, çoğu yapılandırmada özel tema dizinleri aşağıdaki gibidir:</para>
@@ -2391,7 +2391,7 @@
 ><para
 >Adına <quote
 >nesneler</quote
-> dediğimiz ve <userinput
+> dediğimiz, virgüllerle ayrılan ve <userinput
 >{ }</userinput
 > ile gruplanan anahtar/değer çiftleri koleksiyonları.</para
 ></listitem>
@@ -2399,7 +2399,7 @@
 ><para
 >Adına <quote
 >dizi</quote
-> dediğimiz ve <userinput
+> dediğimiz, virgüllerle ayrılan ve <userinput
 >[ ]</userinput
 > ile gruplanan sıralı değerler listeleri.</para
 ></listitem
@@ -2415,7 +2415,7 @@
 >nesne</quote
 > ve <quote
 >dizi</quote
-> ögeleri kullanılacaktır. &JSON; dosyalarıyla ilk tanışmanız ise onları anlamanın en kolay yolu aşağıdaki örneklere bakmaktır. </para>
+> terimleri kullanılacaktır. &JSON; dosyalarıyla ilk tanışmanız ise onları anlamanın en kolay yolu aşağıdaki örneklere bakmaktır. </para>
 
 </sect3>
 
@@ -2441,7 +2441,7 @@
 ><para
 ><userinput
 >editor-colors</userinput
->: Zorunlu. It is mandatory. Değer; arka plan, simge kenarlığı ve metin dekorasyonu gibi metin düzenleme alanının renklerine sahip bir nesnedir.</para>
+>: Zorunlu. Değer; arka plan, simge kenarlığı ve metin dekorasyonu gibi metin düzenleme alanının renklerine sahip bir nesnedir.</para>
 <para
 >Ayrıntılı bilgi için <xref linkend="color-themes-editor-colors"/> bölümüne bakın.</para>
 </listitem>
@@ -2461,7 +2461,7 @@
 > veya <emphasis
 >yatık</emphasis
 > olup olmadığını tanımlar. Metin stillerine <link linkend="kate-highlight-default-styles"
->&XML; söz dizimi vurgulama dosyalarından</link
+>söz dizimi tanımı &XML; dosyalarının özniteliklerinden</link
 > başvurulabilir.</para>
 <para
 >Ayrıntılı bilgi için <xref linkend="color-themes-text-styles"/> bölümüne bakın.</para>
@@ -2471,7 +2471,7 @@
 ><para
 ><userinput
 >custom-styles</userinput
->: İsteğe bağlı. Belirli söz dizimi vurgulama tanımlarının öznitelikleri için metin stillerini tanımları. Örneğin, <userinput
+>: İsteğe bağlı. Belirli söz dizimi vurgulama tanımlarının öznitelikleri için metin stillerini tanımlar. Örneğin, <userinput
 >Python</userinput
 > veya <userinput
 >Markdown</userinput
@@ -2486,7 +2486,7 @@
 <para
 >&JSON; dili yorumları desteklemez. Ancak, yorumlar yazmak için kök nesnede isteğe bağlı <userinput
 >_comments</userinput
-> anahtarını kullanabilirsiniz. Bu örneğin, önceden var olan bir temayı uyarlıyorsanız özgün deponun URL’sini buraya koyabilirsiniz. En pratik yolu, dizgeler içeren diziler kullanmaktır. </para>
+> anahtarını kullanabilirsiniz. Örneğin, önceden var olan bir temayı uyarlıyorsanız özgün deponun URL’sini buraya koyabilirsiniz. En pratik yolu, dizgeler içeren diziler kullanmaktır. </para>
 
 <para
 >Aşağıda <quote
@@ -2586,7 +2586,7 @@
 <para
 ><userinput
 >metadata</userinput
-> anahtarının &JSON; nesnesi, tema üzerine aşağıdaki ilgili bilgiyi içerir. Bu nesnedeki anahtarlar aşağıdaki gibidir: <itemizedlist>
+> anahtarının &JSON; nesnesi, tema üzerine ilgili bilgileri içerir. Bu nesnedeki anahtarlar aşağıdaki gibidir: <itemizedlist>
 <listitem
 ><para
 ><userinput
@@ -2599,7 +2599,7 @@
 <listitem
 ><para
 ><userinput
->revizyon</userinput
+>revision</userinput
 >: Tema dosyasının geçerli revizyonunu belirten bir <emphasis
 >tam sayı</emphasis
 >’dır. Bir renk teması dosyasını güncellediğinizde bu sayıyı artırdığınızdan emin olun. Bu zorunludur.</para
@@ -2626,10 +2626,10 @@
 ><para
 ><userinput
 >copyright</userinput
->: Temanın telif hakkını, standart <ulink url="https://spdx.dev/"
+>: Temanın yazarlarını, standart <ulink url="https://spdx.dev/"
 >SPDX lisans iletişim biçiminden alınan</ulink
 > <userinput
->SPDX-License-Identifier</userinput
+>SPDX-FileCopyrightText</userinput
 > tanımlayıcısını kullanarak belirten bir <emphasis
 >dizgeler</emphasis
 > <emphasis
@@ -2679,7 +2679,7 @@
 >, ilgili <userinput
 >editor-colors</userinput
 > anahtarının, her bir anahtarın metin düzenleyicisinin renk özniteliğine başvurduğu bir <emphasis
->object</emphasis
+>nesne</emphasis
 > değeri vardır. Burada, <userinput
 >tüm anahtarlar zorunludur</userinput
 >, değerleri ise <quote
@@ -2704,7 +2704,7 @@
 >kalın</emphasis
 > ile, <link linkend="color-themes-gui"
 >grafik arayüzde</link
-> kullanılan adlar parantez içinde gösterilirler. </para>
+> kullanılan adlar ayraç içinde gösterilirler. </para>
 
 <variablelist>
 
@@ -2785,7 +2785,7 @@
 ><userinput
 >SearchHighlight</userinput
 > (<guilabel
->Arama Vurgusu</guilabel
+>Arama Vurgulaması</guilabel
 >)</term>
 <listitem
 ><para
@@ -2806,7 +2806,7 @@
 ><userinput
 >ReplaceHighlight</userinput
 > (<guilabel
->Değiştirme Vurgusu</guilabel
+>Değiştirme Vurgulaması</guilabel
 >)</term>
 <listitem
 ><para
@@ -2905,7 +2905,7 @@
 >)</term>
 <listitem
 ><para
->Bu renk, dikey olarak hizalandığında devingen olarak kaydırılan çizgilerin soluna bir desen çizmek ve durgun sözcük kaydırma imleyicisi için kullanılır.</para>
+>Bu renk, dikey olarak hizalandığında devingen olarak kaydırılan satırların soluna bir desen çizmek ve durağan sözcük kaydırma imleyicisi için kullanılır.</para>
 <mediaobject>
 <imageobject
 ><imagedata format="PNG" fileref="editor-colors-WordWrapMarker.png"/></imageobject>
@@ -2949,7 +2949,7 @@
 >)</term>
 <listitem
 ><para
->Bu renk, değiştirilmiş ancak henüz kaydedilmemiş bir belgenin sol tarafındaki satırları vurgulamak için kullanılır. Daha fazla bilgi için <xref linkend="kate-part-line-modification"/> bölümüne bakın.</para
+>Bu renk, değiştirilmiş; ancak henüz kaydedilmemiş satırları belgenin sol tarafında vurgulamak için kullanılır. Daha fazla bilgi için <xref linkend="kate-part-line-modification"/> bölümüne bakın.</para
 ></listitem>
 </varlistentry>
 
@@ -2962,7 +2962,7 @@
 >)</term>
 <listitem
 ><para
->Bu renk, bu oturumda değiştirilen ve kaydedilen belgenin sol tarafındaki satırları vurgulamak için kullanılır. Daha fazla bilgi için <xref linkend="kate-part-line-modification"/> bölümüne bakın.</para>
+>Bu renk, bu oturumda değiştirilip kaydedilen satırları belgenin sol tarafında vurgulamak için kullanılır. Daha fazla bilgi için <xref linkend="kate-part-line-modification"/> bölümüne bakın.</para>
 <mediaobject>
 <imageobject
 ><imagedata format="PNG" fileref="editor-colors-ModifiedLines.png"/></imageobject>
@@ -2991,7 +2991,7 @@
 ><userinput
 >SpellChecking</userinput
 > (<guilabel
->Yazım Yanlışı Satırı</guilabel
+>Yazım Hatası Çizgisi</guilabel
 >)</term>
 <listitem
 ><para
@@ -3016,7 +3016,7 @@
 >)</term>
 <listitem
 ><para
->Bu renk, etkinleştirildiğinde beyaz alan göstergelerini çizmek için kullanılır.</para>
+>Bu renk, etkinleştirildiğinde boşluk göstergelerini çizmek için kullanılır.</para>
 <mediaobject>
 <imageobject
 ><imagedata format="PNG" fileref="editor-colors-TabMarker.png"/></imageobject>
@@ -3033,7 +3033,7 @@
 ><userinput
 >IndentationLine</userinput
 > (<guilabel
->Girintileme Satırı</guilabel
+>Girintileme Çizgisi</guilabel
 >)</term>
 <listitem
 ><para
@@ -3093,7 +3093,7 @@
 >)</term>
 <listitem
 ><para
->Bu renk, yer imlerini belirtmek için kullanılır. Bu rengin arka plana göre %​22 (ve geçerli çizgi için %​33) matlığa sahip olduğunu unutmayın.</para>
+>Bu renk, yer imlerini belirtmek için kullanılır. Bu rengin arka plana göre %​22 (ve geçerli satır için %​33) matlığa sahip olduğunu unutmayın. Daha fazla bilgi için <xref linkend="kate-part-bookmarks"/> bölümüne bakın.</para>
 <mediaobject>
 <imageobject
 ><imagedata format="PNG" fileref="editor-colors-MarkBookmark.png"/></imageobject>
@@ -3114,7 +3114,7 @@
 >)</term>
 <listitem
 ><para
->Bu renk, &kate; Hata Ayıklayıcı Eklentisi tarafından etkin bir kesme noktasını belirtmek için kullanılır. Bu rengin arka planının mat olduğuna dikkat edin. Daha fazla bilgi için <ulink url="help:/kate/kate-application-plugin-debugger.html"
+>Bu renk, &kate; Hata Ayıklayıcı Eklentisi tarafından etkin bir kesme noktasını belirtmek için kullanılır. Bu rengin arka plana göre bir matlığı olduğuna dikkat edin. Daha fazla bilgi için <ulink url="help:/kate/kate-application-plugin-debugger.html"
 >&kate; Hata Ayıklayıcı Eklentisi</ulink
 > belgelendirmesine bakın.</para
 ></listitem>
@@ -3129,7 +3129,7 @@
 >)</term>
 <listitem
 ><para
->Bu renk, &kate; Hata Ayıklayıcı Eklentisi tarafından hata ayıklama sırasında ulaştığınız bir kesme noktasını belirtmek için kullanılır. Bu rengin arka planının mat olduğuna dikkat edin. Daha fazla bilgi için <ulink url="help:/kate/kate-application-plugin-debugger.html"
+>Bu renk, &kate; Hata Ayıklayıcı Eklentisi tarafından hata ayıklama sırasında ulaştığınız bir kesme noktasını belirtmek için kullanılır. Bu rengin arka plana göre bir matlığı olduğuna dikkat edin. Daha fazla bilgi için <ulink url="help:/kate/kate-application-plugin-debugger.html"
 >&kate; Hata Ayıklayıcı Eklentisi</ulink
 > belgelendirmesine bakın.</para
 ></listitem>
@@ -3144,7 +3144,7 @@
 >)</term>
 <listitem
 ><para
->Bu renk, &kate; Hata Ayıklayıcı Eklentisi tarafından etkin olmayan bir kesme noktasını belirtmek için kullanılır. Bu rengin arka planının mat olduğuna dikkat edin. Daha fazla bilgi için <ulink url="help:/kate/kate-application-plugin-debugger.html"
+>Bu renk, &kate; Hata Ayıklayıcı Eklentisi tarafından etkin olmayan bir kesme noktasını belirtmek için kullanılır. Bu rengin arka plana göre bir matlığı olduğuna dikkat edin. Daha fazla bilgi için <ulink url="help:/kate/kate-application-plugin-debugger.html"
 >&kate; Hata Ayıklayıcı Eklentisi</ulink
 > belgelendirmesine bakın.</para
 ></listitem>
@@ -3159,7 +3159,7 @@
 >)</term>
 <listitem
 ><para
->Bu renk, şu anda yürütülen satırdaki GDB eklentisi tarafından kullanılır. Bu rengin arka planının mat olduğuna dikkat edin. Daha fazla bilgi için <ulink url="help:/kate/kate-application-plugin-debugger.html"
+>Bu renk, &kate; Hata Ayıklayıcı Eklentisi tarafından şu anda yürütülmekte olan satırı belirtmek için kullanılır. Bu rengin arka plana göre bir matlığı olduğuna dikkat edin. Daha fazla bilgi için <ulink url="help:/kate/kate-application-plugin-debugger.html"
 >&kate; Hata Ayıklayıcı Eklentisi</ulink
 > belgelendirmesine bakın.</para
 ></listitem>
@@ -3174,7 +3174,7 @@
 >)</term>
 <listitem
 ><para
->Bu renk, yapı eklentisi tarafından derleyici uyarısına neden olan bir satırı belirtmek için kullanılır. Bu rengin arka planının mat olduğuna dikkat edin. Daha fazla bilgi için <ulink url="help:/kate/kate-application-plugin-build.html"
+>Bu renk, yapı eklentisi tarafından derleyici uyarısına neden olan bir satırı belirtmek için kullanılır. Bu rengin arka plana göre bir matlığı olduğuna dikkat edin. Daha fazla bilgi için <ulink url="help:/kate/kate-application-plugin-build.html"
 >yapı eklentisi belgelendirmesine</ulink
 > bakın.</para
 ></listitem>
@@ -3189,7 +3189,7 @@
 >)</term>
 <listitem
 ><para
->Bu renk, yapı eklentisi tarafından derleyici hatasına neden olan bir satırı belirtmek için kullanılır. Bu rengin arka planının mat olduğuna dikkat edin. Daha fazla bilgi için <ulink url="help:/kate/kate-application-plugin-build.html"
+>Bu renk, yapı eklentisi tarafından derleyici hatasına neden olan bir satırı belirtmek için kullanılır. Bu rengin arka plana göre bir matlığı olduğuna dikkat edin. Daha fazla bilgi için <ulink url="help:/kate/kate-application-plugin-build.html"
 >yapı eklentisi belgelendirmesine</ulink
 > bakın.</para
 ></listitem>
@@ -3331,12 +3331,12 @@
 >, ilgili <userinput
 >text-styles</userinput
 > anahtarının değeri bir <emphasis
->object</emphasis
->’e sahiptir; burada her anahtar, söz dizimi vurgulama tanımlarında kullanılanlara eşdeğer olan bir <emphasis
+>nesnedir</emphasis
+>; burada her anahtar, söz dizimi vurgulama tanımlarında kullanılanlara eşdeğer olan bir <emphasis
 >varsayılan metin stilinin</emphasis
-> adına karşılık gelir. Burada, zorunlu olan <userinput
->kullanılabilir tüm metin stili anahtarları</userinput
-> aşağıda listelenmiştir. </para>
+> adına karşılık gelir. Burada, <userinput
+>kullanılabilir tüm metin stili anahtarları zorunludur</userinput
+>; bunlar aşağıda listelenmiştir. </para>
 
 <programlisting
 >"text-styles": {
@@ -3437,14 +3437,14 @@
 <para
 ><userinput
 >background-color</userinput
->: Metnin arka planının belirler; örneğin, yorumlardaki uyarılar için kullanılır. Değer, onaltılık renk koduna sahip bir <emphasis
+>: Metnin arka planını belirler; örneğin, yorumlardaki uyarılar için kullanılır. Değer, onaltılık renk koduna sahip bir <emphasis
 >dizgedir</emphasis
 >. Bu anahtar isteğe bağlıdır ve varsayılan olarak bir arka plan yoktur.</para>
 
 <para
 ><userinput
 >selected-background-color</userinput
->: Metnin seçiliyken arka planının belirler. Değer, onaltılık renk koduna sahip bir <emphasis
+>: Metnin seçiliyken arka planını belirler. Değer, onaltılık renk koduna sahip bir <emphasis
 >dizgedir</emphasis
 >. Bu anahtar isteğe bağlıdır ve varsayılan olarak bir arka plan yoktur.</para>
 
@@ -3468,7 +3468,7 @@
 >kalın</emphasis
 > ile, <link linkend="color-themes-gui"
 >grafik arayüzde</link
-> kullanılan adlar ise farklılarsa parantez içinde gösterilirler.</para>
+> kullanılan adlar ise farklılarsa ayraç içinde gösterilirler.</para>
 
 <variablelist>
 <varlistentry>
@@ -3549,7 +3549,7 @@
 <para
 ><userinput
 >Extension</userinput
->: İyi bilinen uzantılar; örneğin, &Qt; sınıfları, C++ işlevleri/makroları vb. için metin stili.</para>
+>: İyi bilinen uzantılar; örneğin, &Qt; sınıfları, C++ ve Python’daki işlevler/makrolar veya boost için metin stili.</para>
 
 <para
 ><userinput
@@ -3604,7 +3604,7 @@
 >BaseN</userinput
 > (<guilabel
 >N Tabanlı Tam Sayı</guilabel
->): 10’dan başka bir tabanlı sayılar için metin stili.</para>
+>): 10’dan başka tabanlı sayılar için metin stili.</para>
 
 <para
 ><userinput
@@ -3670,11 +3670,11 @@
 >VerbatimString</userinput
 > (<guilabel
 >Gerçek Dizge</guilabel
->): Gerçek veya ham dizgeler için metin stili; örneğin, Perl, CoffeeScript belgelerindeki gibi <userinput
+>): Gerçek veya ham dizgeler için metin stili; örneğin, Perl, CoffeeScript ve kabuklardaki <userinput
 >'ham \ters eğik çizgi'</userinput
-> veya Python veya HERE belgelerindeki <userinput
+>, Python’daki <userinput
 >r'\ham'</userinput
-> gibi dizgeler.</para>
+> veya HERE belgeleri.</para>
 
 <para
 ><userinput
@@ -3687,7 +3687,7 @@
 ><userinput
 >Import</userinput
 > (<guilabel
->Import’lar, Modüller, Include’lar</guilabel
+>İçe Aktarmalar, Modüller, İçermeler</guilabel
 >): Include’lar, import’lar, modüller veya &latex; paketleri için metin stili.</para>
 </listitem>
 </varlistentry>
@@ -3842,7 +3842,7 @@
 >bir önceki bölümde</link
 > tanımlanmıştır. Bu değerlerin her biri isteğe bağlıdır; eğer yoklarsa <userinput
 >text-styles</userinput
-> içinde tanımlı stil kümesi değerlendirilir. </para>
+> içinde ayarlanan stil göz önüne alınır. </para>
 
 <para
 >Örneğin bu kod parçasında, <quote
@@ -3883,7 +3883,7 @@
 
 <listitem>
 <para
->Bu metin stillerinin, &XML; dosyalarını vurgulayan söz diziminde tanımlanan öznitelik adlarıyla ilişkili olduğunu dikkate almalısınız. Bir XML dosyası güncellenirse ve bazı nitelikler yeniden adlandırılırsa veya kaldırılırsa temada tanımlanan özel stil artık geçerli olmayacaktır.</para>
+>Bu metin stillerinin, söz dizimi vurgulama &XML; dosyalarında tanımlanan öznitelik adlarıyla ilişkili olduğunu dikkate almalısınız. Bir XML dosyası güncellenirse ve bazı öznitelikler yeniden adlandırılırsa veya kaldırılırsa temada tanımlanan özel stil artık geçerli olmayacaktır.</para>
 </listitem>
 
 <listitem>
@@ -3905,7 +3905,7 @@
 ><guilabel
 >Vurgulama Metin Stilleri</guilabel
 ></userinput
-> sekmesinde yapılandırılabilir. Varsayılan olarak düzenleyici, geçerli belgenin vurgulamasını önceden seçer. Pek çok vurgunun, stil listesindeki gruplar tarafından temsil edilen diğer vurguları içerdiğini fark edeceksiniz. Örneğin, öne çıkanların çoğu <quote
+> sekmesinde yapılandırılabilir. Varsayılan olarak düzenleyici, geçerli belgenin vurgulamasını önceden seçer. Pek çok vurgunun, stil listesindeki gruplar tarafından temsil edilen diğer vurguları içerdiğini fark edeceksiniz. Örneğin, çoğu vurgu <quote
 >Alert</quote
 > vurgusunu içe aktarır ve birçok kaynak kodu biçimi de <quote
 >Doxygen</quote
@@ -3957,7 +3957,7 @@
 <para
 >Bu <link linkend="config-dialog"
 >iletişim kutusunda</link
->, sahip olduğunuz tüm temalardaki tüm renkleri düzenleyebilir, yeni temalar oluşuturabilir/kopyalayabilir, onları silebilir, onları <link linkend="color-themes-json"
+>, sahip olduğunuz tüm temalardaki tüm renkleri düzenleyebilir, yeni temalar oluşturabilir/kopyalayabilir, onları silebilir, onları <link linkend="color-themes-json"
 >&JSON; biçimindeki</link
 > bir <userinput
 >.theme</userinput
@@ -3999,7 +3999,7 @@
 ><guimenu
 >Ayarlar</guimenu
 ><guisubmenu
->Renk Teması</guisubmenu
+>Renk Şeması</guisubmenu
 ></menuchoice
 > menüsünden bireysel olarak değiştirebilirsiniz. </para>
 </tip>
@@ -4035,7 +4035,7 @@
 >.theme</userinput
 > uzantısıyla <guibutton
 >Dışa Aktar</guibutton
-> düğmesini kullanarak dışa aktarabilirsiniz. Bu, dosyayı kaydetmek için bir iletişim kutusu açacaktır. Başka dış bir <link linkend="color-themes-json"
+> düğmesini kullanarak dışa aktarabilirsiniz. Bu, dosyayı kaydetmek için bir iletişim kutusu açacaktır. Dış bir <link linkend="color-themes-json"
 >&JSON; dosyasından</link
 > bir renk teması eklemek için <guibutton
 >İçe Aktar</guibutton
@@ -4082,7 +4082,7 @@
 >Renkler</title>
 
 <para
->Burada, metin düzenleme alanının renkleri düzenlenirken görebilirsiniz. Bunlar, <xref linkend="color-themes-editor-colors"/> bölümünde ayrıntılı olarak açıklanmıştır.</para>
+>Burada, metin düzenleme alanının renkleri ayarlanır. Bunlar, <xref linkend="color-themes-editor-colors"/> bölümünde ayrıntılı olarak açıklanmıştır.</para>
 
 </sect4>
 
@@ -4105,16 +4105,16 @@
 <sect4 id="prefcolors-highlighting-text-styles">
 
 <title
->Metin Vurgulama Stilleri</title>
+>Vurgulama Metin Stilleri</title>
 
 <para
 >Burada, belirli bir vurgu tanımı tarafından kullanılan metin stillerini düzenleyebilirsiniz. Düzenleyici, geçerli belgenizin kullandığı vurguyu önceden seçer. Farklı bir vurgu üzerinde çalışmak için stil listesinin üzerindeki <guilabel
->Vurgula</guilabel
+>Vurgulama</guilabel
 > çoklu kutusundan birini seçin. </para>
 <para
 >Stil listesindeki ad, öge için yapılandırılan stili kullanır ve bir stili yapılandırırken size anında bir ön izleme sağlar. </para>
 <para
->Her stil, ortak özelliklerin yanı sıra ön plan ve arka plan renklerini de seçmenize olanak tanır. Bir arka plan rengini kaldırmak için bağlam menüsünü kullanmak üzere sağ tıklayın. Ayrıca bir stilin, öge için kullanılan varsayılan stile eşit olup olmadığını görebilir ve değilse bunu buna ayarlayabilirsiniz.</para>
+>Her stil, ortak özelliklerin yanı sıra ön plan ve arka plan renklerini de seçmenize olanak tanır. Bir arka plan rengini kaldırmak için bağlam menüsünü kullanmak üzere sağ tıklayın. Ayrıca bir stilin, öge için kullanılan varsayılan stile eşit olup olmadığını görebilir ve değilse onu varsayılan stile ayarlayabilirsiniz.</para>
 <para
 >Pek çok vurgunun, stil listesindeki gruplar tarafından temsil edilen diğer vurguları içerdiğini fark edeceksiniz. Örneğin, çoğu vurgu, Uyarı vurgusunu içe aktarır ve birçok kaynak kodu biçimi, Doxygen vurgusunu içe aktarır. Bu gruplardaki renkleri düzenlemek, yalnızca düzenlenen vurgu biçiminde kullanıldığında stilleri etkiler. </para>
 
@@ -4145,7 +4145,7 @@
 <para
 ><userinput
 >Kontrast</userinput
-> uygulamasını from <ulink url="https://apps.kde.org/en/kontrast"
+> uygulamasını <ulink url="https://apps.kde.org/en/kontrast"
 >&kde; uygulamaları web sitesinden</ulink
 > veya <ulink url="https://flathub.org/apps/details/org.kde.kontrast"
 >Flathub’daki Flatpak paketiyle</ulink
@@ -4161,7 +4161,7 @@
 <para
 ><ulink url="https://invent.kde.org/frameworks/syntax-highlighting/-/blob/master/utils/theme_contrast_checker.py?ref_type=heads"
 >Syntax Highlighting deposundaki</ulink
-> bir Python betiği, bir temadaki tüm renkleri ve tüm arka planlardaki karşıtlığı ayarlamanıza olanak tanır.</para>
+> bir Python betiği, bir temadaki tüm renkleri ve yapılandırılan çeşitli arka planlarla olan karşıtlığı görselleştirmenize olanak tanır.</para>
 
 </sect3>
 
@@ -4173,7 +4173,7 @@
 <para
 >KSyntaxHighlighting, <ulink url="https://kate-editor.org/syntax/"
 >300’den fazla söz dizimi vurgulama tanımı</ulink
-> içerir, bu nedenle yeni temanızın tüm söz dizimi vurgulama tanımlarında iyi göründüğünden emin olmanız idealdir. Yerleşik renk temaları, tüm söz dizimi vurgulama tanımlarının doğru bir şekilde görüntülenmesini sağlamak için takip edilmesi önerilen (ancak zorunlu olmayan) aşağıdaki benzerliklere sahiptir:</para>
+> içerir, bu nedenle yeni temanızın tüm söz dizimi vurgulama tanımlarında iyi göründüğünden emin olmanız idealdir. Yerleşik renk temaları, tüm söz dizimi vurgulama tanımlarının doğru bir şekilde görüntülenmesini sağlamak için izlenmesi önerilen (ancak zorunlu olmayan) aşağıdaki benzerliklere sahiptir:</para>
 
 <itemizedlist>
 <listitem
@@ -4239,9 +4239,9 @@
 >&javascript; ile betik yazımı</title>
 
 <para
->&kappname; düzenleyici bileşeni, betik yazımı ile kolaylıkla genişletilebilir. Bunun içn kullanılan dil ECMAScript’tir (genellikle &javascript; olarak bilinir). &kappname; iki tür betiği destekler: Girintileme ve komut satırı betikleri. Komut satırı betiklerine benzer bir işlevsellik ayrıca <ulink url="help:/kate/kate-application-plugin-snippets.html"
+>&kappname; düzenleyici bileşeni, betik yazımı ile kolaylıkla genişletilebilir. Bunun için kullanılan dil ECMAScript’tir (genellikle &javascript; olarak bilinir). &kappname; iki tür betiği destekler: Girintileme ve komut satırı betikleri. Komut satırı betiklerine benzer bir işlevsellik ayrıca <ulink url="help:/kate/kate-application-plugin-snippets.html"
 >parçacıklar eklentisinde</ulink
-> sunulmaktadır. Bu eklenti, özellikle küçük özelleştirilmiş betikler için daha iyi bir başlangıç noktası sağlayabilir. </para>
+> sunulmaktadır. </para>
 
 <sect2 id="dev-scripting-indentation">
 <title
@@ -4261,21 +4261,21 @@
 >javascript.js</filename
 >. Burada, <envar
 >XDG_DATA_HOME</envar
-> çevre değişkeni genellikle <filename
+> ortam değişkeni genellikle <filename
 >~/.local</filename
 > veya <filename
 >~/.local/share</filename
 > olarak genişletilir. </para>
 <para
->&Windows;’ta bu dosyalar genelde <filename
+>&Windows;’ta bu dosyalar <filename
+>%USERPROFILE%\AppData\Local\katepart5\script\indentation</filename
+> konumundadır. <replaceable
+>%USERPROFILE%</replaceable
+>, genelde <filename
 >C:\\Users\\<replaceable
 >user</replaceable
 ></filename
-> olarak genişleyen <filename
->%USERPROFILE%\AppData\Local\katepart5\script\indentation</filename
->. <replaceable
->%USERPROFILE%</replaceable
-> konumundadır.</para>
+> olarak genişler.</para>
 
 <sect3 id="dev-scripting-indentation-header">
 <title
@@ -4324,7 +4324,7 @@ var katescript = {
 ><para
 ><literal
 >revision</literal
-> [zorunlu]: Betiğin revizyonu. Komut dosyasında her değişiklik yapıldığında bu sayının artırılması gerekir. </para
+> [zorunlu]: Betiğin revizyonu. Betikte her değişiklik yapıldığında bu sayının artırılması gerekir. </para
 ></listitem>
 <listitem
 ><para
@@ -4370,18 +4370,20 @@ var katescript = {
 >Girintileyici Kaynak Kodu</title>
 <para
 >Üst bilgiyi belirledikten sonra bu bölüm girintileme betiği oluşturma işleminin nasıl çalıştığını açıklamaktadır. Gövdenin temel iskeleti şöyle görünür: <programlisting>
-// zorunlu katepart js kitaplıkları; &eg;, Range require ("range.js"); kullanıyorsanız range.js
+// gerekli katepart js kitaplıkları; &eg;, Range kullanıyorsanız range.js
+require ("range.js");
 
 triggerCharacters = "{}/:;";
 function indent(line, indentWidth, ch)
 {
-    // triggerCharacters global değişkeninde belirtilen her bir yeni satır (ch == ’\n’) ve tüm karakterler için çağrılır. <menuchoice
+    // her yeni satır (ch == '\n') ve triggerCharacters global değişkeninde
+    // belirtilen tüm karakterler için çağrılır. <menuchoice
 ><guimenu
 >Araçlar</guimenu
 ><guimenuitem
 >Girintilemeyi Biçimlendir</guimenuitem
-></menuchoice
->, ch değişkeni boştur; demeli, ch == ’’.
+></menuchoice>
+    // çağrılırken ch değişkeni boştur; demeli, ch == ''.
     //
     // Ayrıca bakınız: Betik Yazımı API’si
     return -2;
@@ -4407,7 +4409,7 @@ function indent(line, indentWidth, ch)
 ><literal
 >ch</literal
 >: Ya bir yeni satır karakteri (<literal
->ch == ’\n’</literal
+>ch == '\n'</literal
 >) ya <literal
 >triggerCharacters</literal
 > içinde belirtilen tetikleyici karakter ya da kullanıcı <menuchoice
@@ -4424,19 +4426,19 @@ function indent(line, indentWidth, ch)
 > işlevinin döndürdüğü değer, satırın nasıl girintileneceğini belirtir. Dönüş değeri basit bir tam sayıysa aşağıdaki gibi değerlendirilir:<itemizedlist
 ><listitem
 ><para
->return value <literal
+>dönüş değeri <literal
 >-2</literal
 >: Bir şey yapma</para
 ></listitem
 ><listitem
 ><para
->return value <literal
+>dönüş değeri <literal
 >-1</literal
 >: Girintilemeyi tut (önceki boş olmayan satırları arar)</para
 ></listitem
 ><listitem
 ><para
->return value <literal
+>dönüş değeri <literal
 > 0</literal
 >: &gt;=0 sayıları, boşluk türünden girintileme derinliğini belirtir</para
 ></listitem
@@ -4451,12 +4453,12 @@ function indent(line, indentWidth, ch)
 ></itemizedlist
 >Bu durumda ilk öge, yukarıdaki gibi özel değerlerle aynı anlama gelen girintileme derinliğidir. Ancak ikinci öge, <quote
 >hizalama</quote
-> sütununu temsil eden mutlak bir değerdir. Bu değer girinti değerinden yüksekse, fark, ilk parametrenin girintisinden sonra eklenecek boşluk sayısını temsil eder. Aksi halde ikinci sayı dikkate alınmaz. Girintileme için sekmelerin ve boşlukların kullanılmasına genellikle <quote
+> sütununu temsil eden mutlak bir değerdir. Bu değer girinti değerinden yüksekse, fark, ilk parametrenin girintisinden sonra eklenecek boşluk sayısını temsil eder. Aksi hâlde ikinci sayı dikkate alınmaz. Girintileme için sekmelerin ve boşlukların kullanılmasına genellikle <quote
 >karma kip</quote
 > adı verilir. </para>
 
 <para
->Aşağıdaki örneğe ele alın: Girintileme için sekmelerin kullanıldığını ve sekme genişliğinin 4 olduğunu varsayalım. Burada, &lt;tab&gt; bir sekmeyi ve '.' bir boşluğu temsil eder: <programlisting>
+>Aşağıdaki örneği ele alın: Girintileme için sekmelerin kullanıldığını ve sekme genişliğinin 4 olduğunu varsayalım. Burada, &lt;tab&gt; bir sekmeyi ve '.' bir boşluğu temsil eder: <programlisting>
 1: &lt;tab&gt;&lt;tab&gt;foobar("merhaba",
 2: &lt;tab&gt;&lt;tab&gt;......."dünya");
 </programlisting
@@ -4471,15 +4473,15 @@ function indent(line, indentWidth, ch)
 >/katepart5/script/indentation</filename
 > konumunda bulunabilir.</para>
 <para
->&Windows;’ta bu dosyalar genelde <filename
+>&Windows;’ta bu dosyalar <filename
+>%USERPROFILE%\AppData\Local\katepart5\script\indentation</filename
+> konumundadır. <replaceable
+>%USERPROFILE%</replaceable
+>, genelde <filename
 >C:\\Users\\<replaceable
 >user</replaceable
 ></filename
-> olarak genişleyen <filename
->%USERPROFILE%\AppData\Local\katepart5\script\indentation</filename
->. <replaceable
->%USERPROFILE%</replaceable
-> konumundadır. </para>
+> olarak genişler. </para>
 
 <para
 >Bir girintileyici geliştirmek, değişikliklerin uygun şekilde davranıp davranmadığını görmek için betiklerin yeniden yüklenmesini gerektirir. Uygulamayı yeniden başlatmak yerine komut satırına geçin ve <command
@@ -4487,9 +4489,9 @@ function indent(line, indentWidth, ch)
 > komutunu çağırın. </para>
 
 <para
->Eğer yararlı betikler geliştiriyorsanız lütfen onları &kappname; projesine katkıda bulunmayın düşünün. Katkılarınızı <ulink url="https://invent.kde.org/frameworks/ktexteditor"
->GitLab sayfamıza</ulink
-> gönderin. </para>
+>Yararlı betikler geliştiriyorsanız lütfen <ulink url="https://invent.kde.org/frameworks/ktexteditor"
+>GitLab projemize</ulink
+> bir birleştirme isteği göndererek &kappname; projesine katkıda bulunmayı düşünün. </para>
 
 </sect3>
 </sect2>
@@ -4506,11 +4508,11 @@ function indent(line, indentWidth, ch)
 </note>
 
 <para
->Herkesin gereksinimlerini karşılamak güç olsa da, &kappname;, <link linkend="advanced-editing-tools-commandline"
+>Herkesin gereksinimlerini karşılamak güç olduğundan, &kappname;, <link linkend="advanced-editing-tools-commandline"
 >yerleşik komut satırı</link
 > ile tez metin manipülasyonunu sağlamak için küçük yardımcı araçlar sağlar. Örneğin, <command
 >sort</command
-> komutu bir betik olarak uygulanmıştır. Bu bölüm, &kappname; uygulamasını olabildiğince genişletmek için nasıl <filename
+> komutu bir betik olarak uygulanmıştır. Bu bölüm, &kappname; uygulamasını istenen yardımcı betiklerle genişletmek için nasıl <filename
 >*.js</filename
 > dosyaları oluşturulacağını açıklar. </para>
 
@@ -4525,29 +4527,27 @@ function indent(line, indentWidth, ch)
 >izlencelerim.js</filename
 >. Burada, <envar
 >XDG_DATA_HOME</envar
-> çevre değişkeni genellikle <filename
+> ortam değişkeni genellikle <filename
 >~/.local</filename
 > veya <filename
 >~/.local/share</filename
 > olarak genişletilir.</para>
 <para
->&Windows;’ta bu dosyalar genelde <filename
+>&Windows;’ta bu dosyalar <filename
+>%USERPROFILE%\AppData\Local\katepart5\script\commands</filename
+> konumundadır. <replaceable
+>%USERPROFILE%</replaceable
+>, genelde <filename
 >C:\\Users\\<replaceable
 >user</replaceable
 ></filename
-> olarak genişleyen <filename
->%USERPROFILE%\AppData\Local\katepart5\script\commands</filename
->. <replaceable
->%USERPROFILE%</replaceable
-> konumundadır. </para>
+> olarak genişler. </para>
 
 <sect3 id="dev-scripting-command-line-header">
 <title
 >Komut Satırı Betik Üst Bilgisi</title>
 <para
-><filename
->javascript.js</filename
-> dosyasının üst bilgisi, aşağıdaki gibi belgenin başına &JSON; olarak gömülür: <programlisting>
+>Her bir komut satırı betiğinin üst bilgisi, aşağıdaki gibi betiğin başına &JSON; olarak gömülür: <programlisting>
 var katescript = {
     "author": "Örnek Ad &lt;örnek.ad@bir.adres.org&gt;",
     "license": "LGPLv2+",
@@ -4580,13 +4580,13 @@ var katescript = {
 ><para
 ><literal
 >license</literal
-> [isteğe bağlı]: Lisansın kısa adı; örneğin, BSD License veya LGPLv3.</para
+> [isteğe bağlı]: Lisansın kısa adı; örneğin, BSD License veya LGPLv2.</para
 ></listitem>
 <listitem
 ><para
 ><literal
 >revision</literal
-> [zorunlu]: Betiğin revizyonu. Komut dosyasında her değişiklik yapıldığında bu sayının artırılması gerekir.</para
+> [zorunlu]: Betiğin revizyonu. Betikte her değişiklik yapıldığında bu sayının artırılması gerekir.</para
 ></listitem>
 <listitem
 ><para
@@ -4624,16 +4624,17 @@ var katescript = {
 >Betik Kaynak Kodu</title>
 
 <para
->Üst bilgide belirtilen tüm işlevlerin betikte uygulanması gerekir. Örneğin, yukarıdaki örnekteki komut dosyasının <command
+>Üst bilgide belirtilen tüm işlevlerin betikte uygulanması gerekir. Örneğin, yukarıdaki örnekteki betik dosyasının <command
 >sort</command
 > ve <command
 >moveLinesDown</command
 > işlevlerini uygulaması gerekir. Tüm işlevler aşağıdaki söz dizimine sahiptir: <programlisting
->// zorunlu katepart js kitaplıkları; &eg;, Range require ("range.js"); kullanıyorsanız range.js
+>// gerekli katepart js kitaplıkları; &eg;, Range kullanıyorsanız range.js
+require ("range.js");
 
-function &lt;name&gt;(arg1, arg2, …)
+function &lt;name&gt;(arg1, arg2, ...)
 {
-    // … uygulama, ayrıca bakınız: Betik Yazımı API’si
+    // ... uygulama, ayrıca bakınız: Betik Yazımı API’si
 }
 </programlisting>
 </para>
@@ -4643,7 +4644,7 @@ function &lt;name&gt;(arg1, arg2, …)
 >arg1</parameter
 >, <parameter
 >arg2</parameter
->, vb. olarak geçirilirler. Her bir komut için belgelendirmek sağlamak istiyorsanız yalnızca '<function
+>, vb. olarak geçirilirler. Her bir komut için belgelendirme sağlamak istiyorsanız yalnızca '<function
 >help</function
 >' işlevini aşağıdaki gibi uygulayın: <programlisting>
 function help(cmd)
@@ -4674,7 +4675,7 @@ function help(cmd)
 <title
 >Kısayolları Bağıntılamak</title>
 <para
->Betiklerin uygulama menüsünden erişilebilir olmasını sağlamak ve kısayollar atamak için betiğin uygun bir betik başlığı sağlaması gerekir. Yukarıdaki örnekte, betik üst bilgisindeki aşağıdaki bölüm nedeniyle menüde hem <literal
+>Betiklerin uygulama menüsünden erişilebilir olmasını sağlamak ve kısayollar atamak için betiğin uygun bir betik üst bilgisi sağlaması gerekir. Yukarıdaki örnekte, betik üst bilgisindeki aşağıdaki bölüm nedeniyle menüde hem <literal
 >sort</literal
 > hem de <literal
 >moveLinesDown</literal
@@ -4734,7 +4735,7 @@ var katescript = {
 ><literal
 >shortcut</literal
 > [isteğe bağlı]: Burada verilen kısayol, varsayılan kısayoldur. Örnek: <literal
->Kontrol+Seçenek+T</literal
+>Ctrl+Alt+t</literal
 >. Daha fazla ayrıntı için <ulink url="https://doc.qt.io/qt-5/qt.html#Key-enum"
 >&Qt; belgelendirmesine</ulink
 > bakın.</para
@@ -4743,7 +4744,7 @@ var katescript = {
 ><para
 ><literal
 >interactive</literal
-> [isteğe bağlı]: Betiğin komut satırında kullanıcı girdisi bekleyip beklemediği. Bunu, <literal
+> [isteğe bağlı]: Betik, komut satırında kullanıcı girdisine gereksinim duyuyorsa bunu <literal
 >true</literal
 > olarak ayarlayın.</para
 ></listitem>
@@ -4751,9 +4752,9 @@ var katescript = {
 </para>
 
 <para
->Eğer yararlı betikler geliştiriyorsanız lütfen onları &kappname; projesine katkıda bulunmayın düşünün. Katkılarınızı <ulink url="https://invent.kde.org/frameworks/ktexteditor"
->GitLab sayfamıza</ulink
-> gönderin. </para>
+>Yararlı betikler geliştiriyorsanız lütfen <ulink url="https://invent.kde.org/frameworks/ktexteditor"
+>GitLab projemize</ulink
+> bir birleştirme isteği göndererek &kappname; projesine katkıda bulunmayı düşünün. </para>
 
 </sect4>
 </sect3>
@@ -4772,12 +4773,12 @@ var katescript = {
 >$<envar
 >XDG_DATA_DIRS</envar
 >/katepart5/libraries</filename
-> içindeki kitaplık dosyaları tarafından sağlanırlar. <classname
+> içindeki kitaplık dosyaları tarafından sağlanırlar. Bunları, <classname
 >Document</classname
 > veya <classname
 >View</classname
-> işlevlerinden bazılarını kullanması gereken bu API’yi betiğinizde kullanmak istiyorsanız şunu kullanarak gerekli kitaplığı içerin: <programlisting
->// zorunlu katepart js kitaplıkları; &eg;, Range require ("range.js"); kullanıyorsanız range.js
+> işlevlerinden bazılarını kullanması gereken betiğinizde kullanmak istiyorsanız şunu kullanarak gerekli kitaplığı içerin: <programlisting
+>// gerekli katepart js kitaplıkları; &eg;, Range kullanıyorsanız range.js
 require ("range.js");
 </programlisting>
 </para>
@@ -4794,15 +4795,15 @@ require ("range.js");
 </para>
 
 <para
->&Windows;’ta bu dosyalar genelde <filename
+>&Windows;’ta bu dosyalar <filename
+>%USERPROFILE%\AppData\Local\katepart5\libraries</filename
+> konumundadır. <replaceable
+>%USERPROFILE%</replaceable
+>, genelde <filename
 >C:\\Users\\<replaceable
 >user</replaceable
 ></filename
-> olarak genişleyen <filename
->%USERPROFILE%\AppData\Local\katepart5\libraries</filename
->. <replaceable
->%USERPROFILE%</replaceable
-> konumundadır.</para>
+> olarak genişler.</para>
 
 <para
 ><classname
@@ -4828,7 +4829,7 @@ require ("range.js");
 <para
 >&kappname; bir metin düzenleyici olduğundan, tüm betik oluşturma API’si olabildiğince imleçlere ve erimlere dayanır. İmleç, belgedeki bir metin konumunu temsil eden basit bir <literal
 >(satır, sütun)</literal
-> demettir. Erim, metni başlangıç imleç konumundan bitiş imleç konumuna kadar yayar. API sonraki bölümlerde ayrıntılı olarak açıklanmaktadır. </para>
+> demettir. Erim, metni başlangıç imleç konumundan bitiş imleç konumuna kadar kapsar. API sonraki bölümlerde ayrıntılı olarak açıklanmaktadır. </para>
 
 <sect4 id="dev-scripting-api-cursors">
 <title
@@ -4891,7 +4892,7 @@ require ("range.js");
 ></term>
 <listitem
 ><para
->Yapıcıyı kopyala. <replaceable
+>Kopya yapıcısı. <replaceable
 >diğer</replaceable
 > imlecinin bir kopyasını döndürür. </para>
 <para
@@ -5015,8 +5016,8 @@ require ("range.js");
 <listitem
 ><para
 >bu imleç <replaceable
->other</replaceable
-> imlecinden önce geliyorsa <literal
+>diğer</replaceable
+> imlecinden sonra geliyorsa <literal
 >+1</literal
 > döndürür.</para
 ></listitem>
@@ -5158,11 +5159,11 @@ require ("range.js");
 >başlangıçSatırı</replaceable
 >, <replaceable
 >başlangıçSütunu</replaceable
->) değerlerini (<replaceable
+>) konumundan (<replaceable
 >bitişSatırı</replaceable
 >, <replaceable
 >bitişSütunu</replaceable
->) olarak döndürür. </para
+>) konumuna kadar olan erimi döndürür. </para
 ></listitem>
 </varlistentry>
 
@@ -5179,7 +5180,7 @@ require ("range.js");
 ></term>
 <listitem
 ><para
->Yapıcıyı kopyala. <replaceable
+>Kopya yapıcısı. <replaceable
 >diğer</replaceable
 > eriminin bir kopyasını döndürür. </para
 ></listitem>
@@ -5232,7 +5233,7 @@ require ("range.js");
 ></term>
 <listitem
 ><para
->Hem başlangıç hem bitiş imleçleri eşitse <literal
+>Hem başlangıç hem bitiş imleçleri geçerliyse <literal
 >true</literal
 >, aksi takdirde <literal
 >false</literal
@@ -5390,7 +5391,7 @@ require ("range.js");
 ><replaceable
 >satır</replaceable
 >, <literal
->[başlangıç.satır, bitiş.satır)</literal
+>[başlangıç.satır, bitiş.satır]</literal
 > aralığındaysa <literal
 >true</literal
 >, aksi takdirde <literal
@@ -5415,7 +5416,7 @@ require ("range.js");
 ><replaceable
 >sütun</replaceable
 >, <literal
->[başlangıç.sütun, bitiş.sütun)</literal
+>[başlangıç.sütun, bitiş.sütun]</literal
 > aralığındaysa <literal
 >true</literal
 >, aksi takdirde <literal
@@ -5477,7 +5478,7 @@ require ("range.js");
 ><para
 >Erimi, <quote
 ><literal
->Cursor(satır, sütun)</literal
+>Range(Cursor(satır, sütun), Cursor(satır, sütun))</literal
 ></quote
 > biçiminde bir dizge olarak döndürür. </para
 ></listitem>
@@ -5596,7 +5597,7 @@ require ("range.js");
 > gibi davranırlar. </para>
 
 <para
->Çeviri işlevleri, sarılmış dizgeleri &kde;’nin çeviri sistemi aracılığıyla uygulamada kullanılan dile çevirir. Resmî &kappname; kaynaklarında geliştirilen komut dosyalarındaki dizgeler otomatik olarak çıkarılır ve çevrilebilir. Başka bir deyişle, bir &kappname; geliştiricisi olarak ileti çıkarma ve çeviri ile uğraşmanıza gerek yoktur. Bununla birlikte, çevirinin yalnızca &kde; altyapısı içinde çalıştığını, yani &kde; dışında geliştirilen 3. taraf betiklerdeki yeni dizgelerin çevrilmediğini de belirtmek gerekir. Bu nedenle, doğru çevirinin olabilmesi için lütfen betiklerinizle &kate;’e katkıda bulunmayı düşünün. </para>
+>Çeviri işlevleri, sarılmış dizgeleri &kde;’nin çeviri sistemi aracılığıyla uygulamada kullanılan dile çevirir. Resmî &kappname; kaynaklarında geliştirilen betiklerdeki dizgeler kendiliğinden çıkarılır ve çevrilebilir. Başka bir deyişle, bir &kappname; geliştiricisi olarak ileti çıkarma ve çeviri ile uğraşmanıza gerek yoktur. Bununla birlikte, çevirinin yalnızca &kde; altyapısı içinde çalıştığını, yani &kde; dışında geliştirilen 3. taraf betiklerdeki yeni dizgelerin çevrilmediğini de belirtmek gerekir. Bu nedenle, doğru çevirinin olabilmesi için lütfen betiklerinizle &kate;’e katkıda bulunmayı düşünün. </para>
 
 <variablelist
 ><varlistentry>
@@ -5763,9 +5764,9 @@ require ("range.js");
 ></term>
 <listitem>
 <para
-><userinput
+>Bir seçim varsa onu, yoksa ve <userinput
 >[ ] Metin seçilmeden çağrılırsa geçerli satırı kes/kopyala</userinput
-> ayarlıysa bir seçim varken seçimi kopyala, aksi takdirde geçerli satırı kopyala.</para>
+> seçeneği ayarlıysa geçerli satırı kopyala.</para>
 <para
 >Eklendiği sürüm: &kde-frameworks; 5.79</para>
 </listitem>
@@ -5782,9 +5783,9 @@ require ("range.js");
 ></term>
 <listitem>
 <para
-><userinput
+>Bir seçim varsa onu, yoksa ve <userinput
 >[ ] Metin seçilmeden çağrılırsa geçerli satırı kes/kopyala</userinput
-> ayarlıysa bir seçim varken seçimi kes, aksi takdirde geçerli satırı kes.</para>
+> seçeneği ayarlıysa geçerli satırı kes.</para>
 <para
 >Eklendiği sürüm: &kde-frameworks; 5.79</para>
 </listitem>
@@ -5857,7 +5858,7 @@ void view.setCursorPosition(<parameter
 ></term>
 <listitem
 ><para
->Geçerli sekme genişliğine bağlı olarak her sekmenin karşılık gelen boşluk miktarını saydığı sanal imleç konumunu döndürür. </para
+>Her sekmenin, geçerli sekme genişliğine karşılık gelen boşluk sayısı kadar sayıldığı sanal imleç konumunu döndürür. </para
 ></listitem>
 </varlistentry>
 
@@ -6030,7 +6031,7 @@ void view.setVirtualCursorPosition(<parameter
 ><para
 >Geçerli girintileme ayarlarına göre <replaceable
 >erim</replaceable
->’i düzgünce yeniden girintile. </para>
+> içindeki satırları düzgünce yeniden girintile. </para>
 </listitem>
 </varlistentry>
 
@@ -6050,11 +6051,11 @@ void view.setVirtualCursorPosition(<parameter
 ></term>
 <listitem
 ><para
->Düzenli ifade <replaceable
->dizgi</replaceable
-> verdiği sütundaki <replaceable
+><replaceable
 >erim</replaceable
->’deki satırları hizalar. Boş bir <replaceable
+> içindeki satırları, <replaceable
+>dizgi</replaceable
+> düzenli ifadesinin verdiği sütunda hizalar. Boş bir <replaceable
 >dizgi</replaceable
 > ile varsayılan olarak ilk boş olmayan karaktere hizalanır. Dizginin bir yakalaması varsa yakalanan eşleşmeye girintili olacaktır. </para>
 <para
@@ -6066,7 +6067,7 @@ void view.setVirtualCursorPosition(<parameter
 >view.alignOn(document.documentRange(), '-');</literal
 >, tümünü aynı sütunda hizalamak için her satırın ilk <literal
 >-</literal
-> satırından önce boşluk ekler.</para>
+> karakterinden önce boşluk ekler.</para>
 <para
 ><literal
 >view.alignOn(document.documentRange(), ':\\s+(.)');</literal
@@ -6182,7 +6183,7 @@ void view.setVirtualCursorPosition(<parameter
 ></term>
 <listitem
 ><para
->Kaydedilmemiş metin ara bellekleri için belgenin dosya adını veya boş bir dizgeyi döndürür. </para
+>Belgenin dosya adını veya kaydedilmemiş metin ara bellekleri için boş bir dizge döndürür. </para
 ></listitem>
 </varlistentry>
 
@@ -6251,7 +6252,7 @@ void view.setVirtualCursorPosition(<parameter
 ></term>
 <listitem
 ><para
->Belgedeki belirli konumda kullanılan vurgulama kipini döndürür. </para
+>Belgedeki verilen konumda kullanılan vurgulama kipini döndürür. </para
 ></listitem>
 </varlistentry>
 
@@ -6263,7 +6264,7 @@ void view.setVirtualCursorPosition(<parameter
 ></term>
 <listitem
 ><para
->Bu belgeye gömülü bir dizi vurgulama kipini döndürür. </para
+>Bu belgeye gömülü vurgulama kiplerinin bir dizisini döndürür. </para
 ></listitem>
 </varlistentry>
 
@@ -6339,7 +6340,7 @@ String document.text(<parameter
 ></term>
 <listitem
 ><para
->Verilen erimdeki metni döndürür. Kaynak kodunun daha iyi okunabilmesi için imleç ve aralık tabanlı sürümün kullanılması önerilir. </para
+>Verilen erimdeki metni döndürür. Kaynak kodunun daha iyi okunabilmesi için imleç ve erim tabanlı sürümün kullanılması önerilir. </para
 ></listitem>
 </varlistentry>
 
@@ -6668,7 +6669,7 @@ bool document.truncate(<parameter
 ><para
 >Verilen satırı verilen sütun veya imleç konumunda keser. Başarı durumunda <literal
 >true</literal
->, verilen satır belge aralığının parçası değilse <literal
+>, verilen satır belge eriminin parçası değilse <literal
 >false</literal
 > döndürür. </para
 ></listitem>
@@ -6704,7 +6705,7 @@ bool document.insertText(<parameter
 ></term>
 <listitem
 ><para
->Verilen imleç konumunda <replaceable
+>Verilen imleç konumuna <replaceable
 >metin</replaceable
 > metnini ekler. Başarı durumunda <literal
 >true</literal
@@ -6778,7 +6779,7 @@ bool document.removeText(<parameter
 ></term>
 <listitem
 ><para
->Verilen satırda metin ekler. Başarı durumunda <literal
+>Verilen satıra metin ekler. Başarı durumunda <literal
 >true</literal
 >, belge salt okunur kipteyse veya satır belge eriminde değilse <literal
 >false</literal
@@ -6860,7 +6861,7 @@ bool document.wrapLine(<parameter
 >başlangıçSatırı</replaceable
 > konumundan <replaceable
 >bitişSatırı</replaceable
-> konumuna kadar olan satırları birbirine katar. İki birbirini izleyen metin satırı her zaman bir boşluk ile ayrılır. </para
+> konumuna kadar olan satırları birbirine katar. Birbirini izleyen iki metin satırı her zaman bir boşluk ile ayrılır. </para
 ></listitem>
 </varlistentry>
 
@@ -6914,7 +6915,7 @@ bool document.wrapLine(<parameter
 <listitem
 ><para
 ><replaceable
->line</replaceable
+>satır</replaceable
 > değiştirildi ve belge kaydedildiyse <literal
 >true</literal
 > döndürür. Böylece, satırda şu anda kaydedilmeyen bir veri kalmamış olur. </para>
@@ -6937,7 +6938,7 @@ bool document.wrapLine(<parameter
 <listitem
 ><para
 ><replaceable
->line</replaceable
+>satır</replaceable
 > içinde şu anda kaydedilmemiş veri varsa veya daha önce değiştirildiyse <literal
 >true</literal
 > döndürür. </para>
@@ -6964,9 +6965,9 @@ bool document.wrapLine(<parameter
 <listitem
 ><para
 ><replaceable
->line</replaceable
+>başlangıçSatırı</replaceable
 > konumundan başlayan sonraki dokunulmuş satırı arar. Arama, <replaceable
->down</replaceable
+>aşağı</replaceable
 > içinde belirtilen yöne göre aşağı veya yukarı doğru yapılır. </para>
 <para
 >Eklendiği sürüm: &kde; 5.0 </para
@@ -7148,7 +7149,7 @@ int document.nextNonSpaceColumn(<parameter
 ></term>
 <listitem
 ><para
->Verilen imleç konumundan başlayıp geriye doğru arama yaparak sonraki boş olmayan satırı döndürür. </para
+>Verilen satırdan başlayıp geriye doğru arama yaparak sonraki boş olmayan satırı döndürür. </para
 ></listitem>
 </varlistentry>
 
@@ -7165,7 +7166,7 @@ int document.nextNonSpaceColumn(<parameter
 ></term>
 <listitem
 ><para
->Verilen imleç konumundan başlayıp ileriye doğru arama yaparak sonraki boş olmayan satırı döndürür. </para
+>Verilen satırdan başlayıp ileriye doğru arama yaparak sonraki boş olmayan satırı döndürür. </para
 ></listitem>
 </varlistentry>
 
@@ -7422,7 +7423,7 @@ bool document.isAttribute(<parameter
 <listitem
 ><para
 >Verilen imleç konumundaki öznitelik <replaceable
->attribute</replaceable
+>öznitelik</replaceable
 > ile eşitse <literal
 >true</literal
 >, aksi takdirde <literal
@@ -7681,7 +7682,7 @@ Cursor document.anchor(<parameter
 ></term>
 <listitem
 ><para
->Verilen imleçten başlayarak verilen karakteri geriye doğru arar. Örnek olarak, eğer “(” karakter olarak iletilirse bu işlev “(” açılışının konumunu döndürecektir. Bu başvuru sayımı, yani diğer “(…)” yok sayılır. </para
+>Verilen imleçten başlayarak verilen karakteri geriye doğru arar. Örnek olarak, eğer “(” karakter olarak iletilirse bu işlev “(” açılışının konumunu döndürecektir. Bunda başvuru sayımı yapılır; yani diğer “(…)” çiftleri yok sayılır. </para
 ></listitem>
 </varlistentry>
 
@@ -7725,9 +7726,9 @@ Cursor document.rfind(<parameter
 ><para
 >Verilen metni uygun <replaceable
 >öznitelik</replaceable
-> ile geriye doğru arayarak bulun. Argüman <replaceable
->özniteliği</replaceable
->, <literal
+> ile geriye doğru arayarak bulun. <replaceable
+>öznitelik</replaceable
+> argümanı, <literal
 >-1</literal
 > olarak ayarlanmışsa yok sayılır. Metin bulunamadığında döndürülen imleç geçersizdir. </para
 ></listitem>
@@ -7781,7 +7782,7 @@ bool document.isCode(<parameter
 ></term>
 <listitem
 ><para
->Verilen imleç konumundaki öznitelik aşağıdaki stillerin tümüne eşit değilse <literal
+>Verilen imleç konumundaki öznitelik aşağıdaki stillerin hiçbirine eşit değilse <literal
 >true</literal
 > değerini döndürür: <literal
 >dsComment</literal
@@ -7980,9 +7981,9 @@ bool document.isOthers(<parameter
 >değişiklik</replaceable
 > sekme kadar veya <replaceable
 >değişiklik</replaceable
-> kez girintiler. <literal
+> × <literal
 >tabSize</literal
-> boşlukları kullanıcı tercihlerine bağlıdır. <replaceable
+> boşluk kadar girintiler; hangisinin kullanılacağı kullanıcı tercihlerine bağlıdır. <replaceable
 >değişiklik</replaceable
 > parametresi negatif olabilir. </para
 ></listitem>

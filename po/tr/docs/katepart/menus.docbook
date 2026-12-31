@@ -536,7 +536,7 @@
 <para
 >Arama dizginizin karakterlerini girmeye başladığınızda arama hemen başlar. Metinde bir eşleşme varsa bu vurgulanır ve giriş alanının arka plan rengi açık yeşile döner. Arama dizgisi metindeki herhangi bir dizgeyle eşleşmiyorsa bu durum giriş alanının açık kırmızı arka plan rengiyle gösterilir.</para>
 <para
->Belgedeki önceki veya sonraki eşleşmeye atlamak için <inlinemediaobject
+>Belgedeki sonraki veya önceki eşleşmeye atlamak için <inlinemediaobject
 ><imageobject
 ><imagedata fileref="arrow-up-double-22.png" format="PNG"/></imageobject
 ></inlinemediaobject
@@ -581,7 +581,7 @@
 ></term>
  <listitem>
 <para
->Bu, artımlı arama çubuğunu çağırmadan ve imleç konumundan başlayarak belgede ileriye doğru arama yapmadan, varsa son bulma işlemini yineler. </para>
+>Bu, artımlı arama çubuğunu çağırmadan, varsa son bulma işlemini imleç konumundan başlayıp belgede ileriye doğru arayarak yineler. </para>
 </listitem>
 </varlistentry>
 
@@ -604,7 +604,7 @@
 ></term>
 <listitem>
 <para
->Bu, artımlı arama çubuğunu çağırmadan ve belgede ileri yerine geriye doğru arama yapmadan, varsa son bulma işlemini yineler. </para>
+>Bu, artımlı arama çubuğunu çağırmadan, varsa son bulma işlemini belgede ileri yerine geriye doğru arayarak yineler. </para>
 </listitem>
 </varlistentry>
 
@@ -691,7 +691,7 @@
 >Ekle…</guibutton
 > düğmesi etkinleştirilir ve ara ve değiştir dizgilerine önceden tanımlanan listelerden kaçış dizileri veya düzenli ifade ögeleri eklemenize olanak tanır.</para>
 <para
->Belgedeki önceki veya sonraki eşleşmeye atlamak için <inlinemediaobject
+>Belgedeki sonraki veya önceki eşleşmeye atlamak için <inlinemediaobject
 ><imageobject
 ><imagedata fileref="arrow-up-double-22.png" format="PNG"/></imageobject
 ></inlinemediaobject
@@ -705,7 +705,7 @@
 >Değiştir</guilabel
 > etiketli metin kutusuna değiştirilecek metni girin ve yalnızca vurgulanan metni değiştirmek için <guibutton
 >Değiştir</guibutton
-> düğmesini veya tüm belgedeki arama metnini değiştirmek için <guibutton
+> düğmesine veya tüm belgedeki arama metnini değiştirmek için <guibutton
 >Tümünü Değiştir</guibutton
 > düğmesine tıklayın. </para>
 <para
@@ -798,7 +798,7 @@
 ></term>
 <listitem>
 <para
->Seçim kipine geçer. Seçim kipi, <guilabel
+>Seçim kipini açar/kapatır. Seçim kipi, <guilabel
 >BLOK</guilabel
 > olduğunda, durum çubuğu <guilabel
 >[BLOK]</guilabel
@@ -874,7 +874,7 @@ depends on the <link linkend="pref-edit-indent"
 ></term>
 <listitem
 ><para
->Bu imlecin konumlandığı satırın veya seçili satırların bir satır üstüne bir boşluk ekler.</para>
+>Bu, metin imlecinin bulunduğu satırın veya seçili satırların başına bir boşluk ekler.</para>
 </listitem>
 </varlistentry>
 
@@ -890,7 +890,7 @@ depends on the <link linkend="pref-edit-indent"
 > <guimenu
 >Seçim</guimenu
 > <guimenuitem
->Yorumları Kaldır</guimenuitem
+>Yorumu Kaldır</guimenuitem
 > </menuchoice
 ></term>
 <listitem
@@ -932,12 +932,12 @@ depends on the <link linkend="pref-edit-indent"
 > <guimenu
 >Seçim</guimenu
 > <guimenuitem
->Büyük Harfe Çevir</guimenuitem
+>Baş Harfleri Büyük Yap</guimenuitem
 > </menuchoice
 ></term>
 <listitem
 ><para
->Seçili metni veya geçerli sözcüğü BÜYÜK harfle yazın.</para
+>Seçili metindeki sözcüklerin veya geçerli sözcüğün baş harfini büyük yapın.</para
 ></listitem>
 </varlistentry>
 
@@ -994,7 +994,7 @@ depends on the <link linkend="pref-edit-indent"
 ></term>
 <listitem>
 <para
->Bu, geçerli seçime veya imlecin geçerli olarak bulunduğu satıra ilişkin girintilemeyi temizler. Girintilemeyi temizlemek, seçili metninizin tamamının seçtiğiniz girintileme kipinin izlemesini sağlar.</para>
+>Bu, geçerli seçime veya imlecin o anda bulunduğu satıra ilişkin girintilemeyi temizler. Girintilemeyi temizlemek, seçili metninizin tamamının seçtiğiniz girintileme kipini izlemesini sağlar.</para>
 </listitem>
 </varlistentry>
 
@@ -1036,11 +1036,11 @@ depends on the <link linkend="pref-edit-indent"
 <para
 >“<userinput
 >-</userinput
->”, tümünü aynı sütuna hizalamak için her satırdaki ilk “-” öncesi boşluklar ekleyecektir.</para>
+>”, tümünü aynı sütuna hizalamak için her satırdaki ilk “-” öncesine boşluklar ekleyecektir.</para>
 <para
 >“<userinput
->alignon:\\s+(.)</userinput
->”, tümünü aynı sütuna hizalamak için bir iki nokta öncesi oluşan ilk boş olmayan karakter öncesi boşluklar ekleyecektir.</para>
+>alignon :\\s+(.)</userinput
+>”, tümünü aynı sütuna hizalamak için iki noktadan sonra gelen ilk boş olmayan karakterin öncesine boşluklar ekleyecektir.</para>
 </listitem>
 </varlistentry>
 
@@ -1191,7 +1191,7 @@ depends on the <link linkend="pref-edit-indent"
 > <guimenu
 >Görünüm</guimenu
 > <guimenuitem
->Yazı Tipini Büyüt</guimenuitem
+>Yazı Tipi Puntosunu Artır</guimenuitem
 > </menuchoice
 ></term>
 <listitem
@@ -1212,7 +1212,7 @@ depends on the <link linkend="pref-edit-indent"
 > <guimenu
 >Görünüm</guimenu
 > <guimenuitem
->Yazı Tipini Küçült</guimenuitem
+>Yazı Tipi Puntosunu Azalt</guimenuitem
 > </menuchoice
 ></term>
 <listitem
@@ -1305,7 +1305,7 @@ depends on the <link linkend="pref-edit-indent"
 ></term>
 <listitem>
 <para
->Bu bir aç/kapat anahtarıdır. İşaretli olarak ayarlamak, simge kenarlığının etkin düzenleyicinin sol tarafında görünmesini sağlar (veya bunun tersi de geçerlidir). Simge kenarlığı, işaretli satırların düzenleyicideki konumlarını gösterir.</para>
+>Bu bir aç/kapat anahtarıdır. İşaretli olarak ayarlamak, simge kenarlığının etkin düzenleyicinin sol tarafında görünmesini sağlar (veya bunun tersi de geçerlidir). Simge kenarlığı, imli satırların düzenleyicideki konumlarını gösterir.</para>
 </listitem>
 </varlistentry>
 
@@ -1345,7 +1345,7 @@ depends on the <link linkend="pref-edit-indent"
 ></term>
 <listitem>
 <para
->Bu seçenek işaretlenirse görünüm dikey sarma çubuğunda imler gösterilir. İmler, <link linkend="view-show-icon-border"
+>Bu seçenek işaretlenirse görünüm, dikey sarma çubuğunda imler gösterir. İmler, <link linkend="view-show-icon-border"
 >Simge Kenarlığı</link
 > üzerindeki imlerle eşdeğerdir.</para>
 </listitem>
@@ -1456,7 +1456,7 @@ depends on the <link linkend="pref-edit-indent"
 ></term>
 <listitem
 ><para
->Belgedeki tüm üst düzey bölgeleri daraltın. Tüm üst düzey bölgeleri genişletmek için sağdaki işaret üçgenine tıklayın.</para
+>Belgedeki en üst düzey bölgelerin tümünü daraltın. Bunları genişletmek için sağı gösteren üçgene tıklayın.</para
 ></listitem>
 </varlistentry>
 
@@ -1479,7 +1479,7 @@ depends on the <link linkend="pref-edit-indent"
 ></term>
 <listitem
 ><para
->Belgedeki tüm üst düzey bölgeleri genişletin.</para
+>Belgedeki tüm en üst düzey bölgeleri genişletin.</para
 ></listitem>
 </varlistentry>
 </variablelist>
@@ -1496,7 +1496,7 @@ depends on the <link linkend="pref-edit-indent"
 ></term>
 <listitem
 ><para
->Yazdırılamayacak alanların çevresindeki sınırlayıcı kutuyu gösterin/gizleyin.</para
+>Yazdırılamaz boşlukların çevresindeki sınırlayıcı kutuyu gösterin/gizleyin.</para
 ></listitem>
 </varlistentry>
 
@@ -1527,7 +1527,7 @@ depends on the <link linkend="pref-edit-indent"
 ></term>
 <listitem>
 <para
->Bu, imlecin belgedeki belirli bir satıra (numarayla belirtilen) atlaması için kullanılan, pencerenin alt kısmındaki satıra git çubuğunu açar. Satır numarası doğrudan metin kutusuna girilebilir veya metin kutusunun yan tarafındaki yukarı veya aşağı ok döndürme denetim tıklanarak grafiksel olarak değiştirilebilir. Küçük yukarı ok satır numarasını artıracak, aşağı ok ise azaltacaktır. Çubuğun sol tarafında simge bulunan düğmeye tıklayarak çubuğu kapatın. </para>
+>Bu, imlecin belgedeki belirli bir satıra (numarayla belirtilen) atlaması için kullanılan, pencerenin alt kısmındaki satıra git çubuğunu açar. Satır numarası doğrudan metin kutusuna girilebilir veya metin kutusunun yan tarafındaki yukarı veya aşağı ok döndürme denetimlerine tıklanarak grafiksel olarak değiştirilebilir. Küçük yukarı ok satır numarasını artıracak, aşağı ok ise azaltacaktır. Çubuğun sol tarafında simge bulunan düğmeye tıklayarak çubuğu kapatın. </para>
 </listitem>
 </varlistentry>
 
@@ -1666,7 +1666,7 @@ depends on the <link linkend="pref-edit-indent"
 ></term>
 <listitem>
 <para
->Burada açıklanan girişlerin altında, etkin belgedeki her yer imi için bir giriş kullanılabilir olacaktır. Metin, imli satırın ilk birkaç sözcüğü olacaktır. İmleci o satırın başına taşımak için bir öge seçin. Düzenleyici, bu satırı görünür kılmak için gerektiği kadar kaydıracaktır.</para>
+>Burada açıklanan girişlerin altında, etkin belgedeki her yer imi için bir giriş kullanılabilir olacaktır. Metin, imli satırın ilk birkaç sözcüğü olacaktır. İmleci o satırın başına taşımak için bir öge seçin. Düzenleyici, bu satırı görünür kılmak için gerektiği kadar saracaktır.</para>
 </listitem>
 </varlistentry>
 
@@ -1727,7 +1727,7 @@ depends on the <link linkend="pref-edit-indent"
 ></term>
 <listitem
 ><para
->Bu, imleci yukarıdaki yer iminin bulunduğu ilk satırın başına taşır. Menü ögesi metni, satır numarasını ve satırdaki ilk metin parçasını içerecektir. Bu öge yalnızca imlecin üzerindeki satırda bir yer imi bulunduğunda kullanılabilir.</para
+>Bu, imleci yukarıda yer imi bulunan ilk satırın başına taşır. Menü ögesi metni, satır numarasını ve satırdaki ilk metin parçasını içerecektir. Bu öge yalnızca imlecin üstündeki bir satırda bir yer imi bulunduğunda kullanılabilir.</para
 ></listitem>
 </varlistentry>
 
@@ -1748,7 +1748,7 @@ depends on the <link linkend="pref-edit-indent"
 ></term>
 <listitem
 ><para
->Bu, imleci yukarıdaki yer iminin bulunduğu ilk satırın başına taşır. Menü ögesi metni, satır numarasını ve satırdaki ilk metin parçasını içerecektir. Bu öge yalnızca imlecin altındaki satırda bir yer imi bulunduğunda kullanılabilir.</para
+>Bu, imleci yer imi bulunan sonraki satırın başına taşır. Menü ögesi metni, satır numarasını ve satırdaki ilk metin parçasını içerecektir. Bu öge yalnızca imlecin altındaki bir satırda bir yer imi bulunduğunda kullanılabilir.</para
 ></listitem>
 </varlistentry>
 
@@ -1860,7 +1860,7 @@ depends on the <link linkend="pref-edit-indent"
 ></term>
 <listitem>
 <para
->Bu eylemi işaretleyerek Unicode ile kodlanan belgelere açıkça bir bayt sırası imi ekleyebilirsiniz. Bayt sırası imi (BOM), bir metin dosyasının ve akışının son haneliliğini (bayt sırasını) sinyalleyen bir Unicode karakterdir; daha fazla bilgi için <ulink url="https://en.wikipedia.org/wiki/Byte_order_mark"
+>Bu eylemi işaretleyerek Unicode ile kodlanan belgelere açıkça bir bayt sırası imi ekleyebilirsiniz. Bayt sırası imi (BOM), bir metin dosyasının ve akışının bayt sıralamasını sinyalleyen bir Unicode karakterdir; daha fazla bilgi için <ulink url="https://en.wikipedia.org/wiki/Byte_order_mark"
 >Bayt Sırası İmi</ulink
 > sayfasına bakın.</para>
 </listitem>
@@ -1946,7 +1946,7 @@ depends on the <link linkend="pref-edit-indent"
 ><menuchoice
 ><shortcut
 > <keycombo action="simul"
->&Alt;&Shift;&Up;</keycombo
+>&Alt;&Shift;&Down;</keycombo
 > </shortcut
 > <guimenu
 >Araçlar</guimenu
@@ -1996,7 +1996,7 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 > <guisubmenu
 >Betikler</guisubmenu
 > <guisubmenu
->Editing</guisubmenu
+>Düzenleme</guisubmenu
 > <guimenuitem
 >Seçili Metni Sırala</guimenuitem
 > </menuchoice
@@ -2035,7 +2035,7 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 ><menuchoice
 ><shortcut
 > <keycombo action="simul"
->&Ctrl;&Shift;&Down;</keycombo
+>&Ctrl;&Shift;&Up;</keycombo
 > </shortcut
 > <guimenu
 >Araçlar</guimenu
@@ -2081,7 +2081,7 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 ><menuchoice
 ><shortcut
 > <keycombo action="simul"
->&Ctrl;&Alt;&Down;</keycombo
+>&Ctrl;&Alt;&Up;</keycombo
 > </shortcut
 > <guimenu
 >Araçlar</guimenu
@@ -2170,7 +2170,7 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 ></term>
 <listitem
 ><para
->Seçili metni bir çift açılış ve kapanış &HTML; veya &XML; etiketlerine dönüştürür. Örneğin, <userinput
+>Seçili metni bir çift açılış ve kapanış &HTML; veya &XML; künyelerine dönüştürür. Örneğin, <userinput
 >div</userinput
 > seçiliyse bu öge onu <computeroutput
 >&lt;div&gt;&lt;/div&gt;</computeroutput
@@ -2188,14 +2188,14 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 > <guisubmenu
 >Emmet</guisubmenu
 > <guimenuitem
->Etiketle Sar</guimenuitem
+>Künyeyle Sar</guimenuitem
 > </menuchoice
 ></term>
 <listitem
 ><para
 >Seçili metni <link linkend="dev-scripting-command-line"
 >komut satırında</link
-> sağlanan etiketle çevreler. </para
+> sağlanan künyeyle çevreler. </para
 ></listitem>
 </varlistentry>
 
@@ -2209,12 +2209,12 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 > <guisubmenu
 >Emmet</guisubmenu
 > <guimenuitem
->İmleci Eşleşen Etikete Taşı</guimenuitem
+>İmleci Eşleşen Künyeye Taşı</guimenuitem
 > </menuchoice
 ></term>
 <listitem
 ><para
->İmleç açık bir &HTML;/&XML; etiketinin içindeyse bu öge onu kapatma etiketine taşır. İmleç kapatma etiketinin içindeyse onu bu kez de açma etiketinin içine taşır. </para
+>İmleç bir açılış &HTML;/&XML; künyesinin içindeyse bu öge onu kapanış künyesine taşır. İmleç kapanış künyesinin içindeyse onu bu kez açılış künyesine taşır. </para
 ></listitem>
 </varlistentry>
 
@@ -2228,12 +2228,12 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 > <guisubmenu
 >Emmet</guisubmenu
 > <guimenuitem
->&HTML;/&XML; Etiket İçeriğini İçe Doğru Seç</guimenuitem
+>&HTML;/&XML; Künye İçeriğini İçe Doğru Seç</guimenuitem
 > </menuchoice
 ></term>
 <listitem
 ><para
->İmleç bir &HTML;/&XML; etiketlerinin içindeyse bu seçenek seçimi bu &HTML;/&XML; etiketlerinin içeriğini de etiketlerin kendisini seçmeden içerir. </para
+>İmleç bir &HTML;/&XML; künye çiftinin içindeyse bu seçenek, seçimi bu &HTML;/&XML; künyelerinin içeriğini kapsayacak, ancak künyelerin kendisini kapsamayacak biçimde değiştirir. </para
 ></listitem>
 </varlistentry>
 
@@ -2247,12 +2247,12 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 > <guisubmenu
 >Emmet</guisubmenu
 > <guimenuitem
->&HTML;/&XML; Etiket İçeriğini Dışa Doğru Seç</guimenuitem
+>&HTML;/&XML; Künye İçeriğini Dışa Doğru Seç</guimenuitem
 > </menuchoice
 ></term>
 <listitem
 ><para
->İmleç bir &HTML;/&XML; etiketlerinin içindeyse bu seçenek seçimi bu &HTML;/&XML; etiketlerinin içeriğini de etiketlerin kendisini seçmeden içerir. </para
+>İmleç bir &HTML;/&XML; künye çiftinin içindeyse bu öge, seçimi bu &HTML;/&XML; künyelerinin içeriğini künyelerin kendisiyle birlikte kapsayacak biçimde değiştirir. </para
 ></listitem>
 </varlistentry>
 
@@ -2273,7 +2273,7 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 ><para
 >Seçili kısım bir yorum değilse bu öge onları &HTML;/&XML; yorumları içine alır (örneğin, <computeroutput
 >&lt;!-- seçili metin --&gt;</computeroutput
->). Seçili kısım bir yorumsa yorum etiketleri kaldırılır. </para
+>). Seçili kısım bir yorumsa yorum künyeleri kaldırılır. </para
 ></listitem>
 </varlistentry>
 
@@ -2289,12 +2289,12 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 ><guisubmenu
 >Emmet</guisubmenu
 > <guimenuitem
->İmleç Altındaki Etiketi Sil</guimenuitem
+>İmleç Altındaki Künyeyi Sil</guimenuitem
 > </menuchoice
 ></term>
 <listitem
 ><para
->İmleç bir &HTML;/&XML; etiketi içindeyse bu öge tüm etiketi siler. </para
+>İmleç bir &HTML;/&XML; künyesinin içindeyse bu öge tüm künyeyi siler. </para
 ></listitem>
 </varlistentry>
 
@@ -2313,7 +2313,7 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 ></term>
 <listitem
 ><para
->Bu öge bir sayıysa o anda seçili olan metinden 1 çıkarır. Örneğin, <userinput
+>Bu öge, o anda seçili olan metin bir sayıysa ondan 1 çıkarır. Örneğin, <userinput
 >5</userinput
 > seçiliyse <computeroutput
 >4</computeroutput
@@ -2336,7 +2336,7 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 ></term>
 <listitem
 ><para
->Bu öge bir sayıysa o anda seçili olan metinden 10 çıkarır. Örneğin, <userinput
+>Bu öge, o anda seçili olan metin bir sayıysa ondan 10 çıkarır. Örneğin, <userinput
 >15</userinput
 > seçiliyse <computeroutput
 >5</computeroutput
@@ -2359,10 +2359,10 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 ></term>
 <listitem
 ><para
->Bu öge bir sayıysa o anda seçili olan metinden 0,1 çıkarır. Örneğin, <userinput
->4,5</userinput
+>Bu öge, o anda seçili olan metin bir sayıysa ondan 0,1 çıkarır. Örneğin, <userinput
+>4.5</userinput
 > seçiliyse <computeroutput
->4,4</computeroutput
+>4.4</computeroutput
 > olur. </para
 ></listitem>
 </varlistentry>
@@ -2382,7 +2382,7 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 ></term>
 <listitem
 ><para
->Bu öge bir sayıysa o anda seçili olan metne 1 ekler. Örneğin, <userinput
+>Bu öge, o anda seçili olan metin bir sayıysa ona 1 ekler. Örneğin, <userinput
 >5</userinput
 > seçiliyse <computeroutput
 >6</computeroutput
@@ -2405,7 +2405,7 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 ></term>
 <listitem
 ><para
->Bu öge bir sayıysa o anda seçili olan metne 10 ekler. Örneğin, <userinput
+>Bu öge, o anda seçili olan metin bir sayıysa ona 10 ekler. Örneğin, <userinput
 >5</userinput
 > seçiliyse <computeroutput
 >15</computeroutput
@@ -2428,10 +2428,10 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 ></term>
 <listitem
 ><para
->Bu öge bir sayıysa o anda seçili olan metne 0,1 ekler. Örneğin, <userinput
->4,5</userinput
+>Bu öge, o anda seçili olan metin bir sayıysa ona 0,1 ekler. Örneğin, <userinput
+>4.5</userinput
 > seçiliyse <computeroutput
->4,6</computeroutput
+>4.6</computeroutput
 > olur. </para
 ></listitem>
 </varlistentry>
@@ -2513,7 +2513,7 @@ A bit experimental right now, therefore I suggest to keep the FIXME for now and 
 >8</keycap
 ></keycombo
 >) şu anda girilen sözcüğü, imlecin önünden veya arkasından benzer sözcükleri arayarak tamamlamaya çalışır. <guimenuitem
->Kabuk Tamamlama</guimenuitem
+>Kabuk Tamamlaması</guimenuitem
 >, eşleşen girdilerle bir tamamlama kutusu açar.</para>
 </listitem>
 </varlistentry>
@@ -2618,7 +2618,7 @@ Move / merge the following into kdelibs/doc/sonnet/index.docbook and replace it 
 ><para
 >Bu düğmeye basmak, <guilabel
 >Bilinmeyen sözcük</guilabel
->’ü denetleyicinin sözlüğüne ekler. Bu, denetleyicinin ileride bu sözcüğü her zaman doğru olacağını varsayacağınız anlamına gelir.</para
+>’ü denetleyicinin sözlüğüne ekler. Bu, denetleyicinin ileride bu sözcüğü her zaman doğru yazılmış sayacağı anlamına gelir.</para
 ></listitem>
 </varlistentry>
 
@@ -2670,7 +2670,7 @@ Move / merge the following into kdelibs/doc/sonnet/index.docbook and replace it 
 ></term>
 <listitem
 ><para
->Bu düğmeyi etkinleştirmek, denetçinin herhangi bir değişiklik yapmadan sürdürmesini sağlar.</para
+>Bu düğmeyi etkinleştirmek, denetleyicinin herhangi bir değişiklik yapmadan ilerlemesini sağlar.</para
 ></listitem>
 </varlistentry>
 

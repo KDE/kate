@@ -145,7 +145,7 @@
 >kwrite</command
 > <option
 ><replaceable
->ftp://ftp.kde.org/pub/kde/BENİOKU</replaceable>
+>ftp://ftp.kde.org/pub/kde/README</replaceable>
 </option
 ></userinput
 >
@@ -280,7 +280,7 @@
 ></term>
 <listitem
 ><para
->Belgeyi açtıktan sonra belirtilen satıra gidin. </para
+>Belgeyi açtıktan sonra belirtilen satıra gider. </para
 ></listitem>
 </varlistentry>
 
@@ -299,7 +299,7 @@
 ></term>
 <listitem
 ><para
->Belgeyi açtıktan sonra belirtilen sütuna gidin. </para
+>Belgeyi açtıktan sonra belirtilen sütuna gider. </para
 ></listitem>
 </varlistentry>
 
@@ -316,7 +316,7 @@
 ></term>
 <listitem
 ><para
->&kwrite;’ın belgeyi standart girdi’den okumasını sağlar. Bu, çoğu komut satırı programında bulunan <option
+>&kwrite;’ın belgeyi standart girdiden okumasını sağlar. Bu, çoğu komut satırı programında bulunan <option
 >-</option
 > seçeneğine benzerdir ve komut çıktısını &kwrite;’a veriyolu yapmanıza olanak tanır.</para
 ></listitem>

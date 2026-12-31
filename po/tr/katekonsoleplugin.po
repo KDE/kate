@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: applications-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-13 00:48+0000\n"
-"PO-Revision-Date: 2026-12-29 17:34+0300\n"
+"PO-Revision-Date: 2026-12-30 15:37+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -186,7 +186,7 @@ msgstr "Uzantıyı &kaldır"
 #: kateconsole.cpp:727
 #, kde-format
 msgid "Prefix:"
-msgstr "Önek:"
+msgstr "Ön ek:"
 
 #: kateconsole.cpp:735
 #, kde-format

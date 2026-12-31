@@ -37,7 +37,7 @@
 <title
 >Düzenleyici Bileşeni Yapılandırması</title>
 <para
->Bu grup, &kappname; uygulamasının düzenleyici bileşeni ile ilgili tüm sayfaları içerir. Buradaki ayarların çoğu varsayılanlardır; bunlar, <link linkend="pref-open-save-modes-filetypes"
+>Bu grup, &kappname; uygulamasının düzenleyici bileşeni ile ilgili tüm sayfaları içerir. Buradaki ayarların çoğu öntanımlılardır; bunlar, <link linkend="pref-open-save-modes-filetypes"
 >bir dosya türü tanımlayarak</link
 >, <link linkend="config-variables"
 >Belge Değişkenleri</link
@@ -54,11 +54,11 @@
 <varlistentry>
 <term
 ><guilabel
->Düzenleyici yazı tipi</guilabel
+>Düzenleyici yazıtipi</guilabel
 ></term>
 <listitem>
 <para
->Burada düzenleyici metninin yazı tipini seçebilirsiniz. Sisteminizde bulunan herhangi bir yazı tipi arasından seçim yapabilir ve varsayılan bir boyut belirleyebilirsiniz. İletişim kutusunun altında örnek bir metin görüntülenir, böylece seçimlerinizin etkisini görebilirsiniz. </para>
+>Burada düzenleyici metninin yazıtipini seçebilirsiniz. Sisteminizde bulunan herhangi bir yazıtipi arasından seçim yapabilir ve öntanımlı bir boyut belirleyebilirsiniz. İletişim kutusunun altında örnek bir metin görüntülenir, böylece seçimlerinizin etkisini görebilirsiniz. </para>
 <para
 >Yazı tipi seçimi üzerine daha fazla bilgi almak için <emphasis
 >&kde; Temelleri</emphasis
@@ -117,7 +117,7 @@
 ></term>
 <listitem
 ><para
->Görünür gösterge işaretçisinin boyutunu değiştirmek için sürgüyü kullanın.</para
+>Görünür gösterge imleyicisinin boyutunu değiştirmek için sürgüyü kullanın.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -127,7 +127,7 @@
 ></term>
 <listitem
 ><para
->Düzenleyici işaretlendiğinde, metinde bir sekmenin varlığını belirtmek için bir &raquo; sembolü görüntüleyecektir.</para
+>İşaretlendiğinde düzenleyici, metinde bir sekmenin varlığını belirtmek için bir &raquo; sembolü görüntüleyecektir.</para
 ></listitem>
 </varlistentry>
 
@@ -152,7 +152,7 @@
 <varlistentry>
 <term
 ><guilabel
->Eşleşen açık ayraç ön izlemesini göster </guilabel
+>Eşleşen açık ayraç önizlemesini göster </guilabel
 ></term>
 <listitem
 ><para
@@ -162,7 +162,7 @@
 <varlistentry>
 <term
 ><guilabel
->İmleç çift halinde başka bir ayraca hareket ettiğinde eşleşen ayraç yanıp söner </guilabel
+>İmleç, çiftin diğer ayracına geçtiğinde eşleşen ayracı yakıp söndür </guilabel
 ></term>
 <listitem
 ><para
@@ -189,11 +189,11 @@
 <varlistentry>
 <term
 ><guilabel
->Girintileme satırlarını göster </guilabel
+>Girintileme çizgilerini göster </guilabel
 ></term>
 <listitem
 ><para
->Bu işaretlenirse düzenleyici, girintili çizgileri tanımlamaya yardımcı olmak için dikey çizgiler görüntüleyecektir.</para
+>Bu işaretlenirse düzenleyici, girintili satırları belirlemeye yardımcı olmak için dikey çizgiler görüntüleyecektir.</para
 ></listitem>
 </varlistentry>
 
@@ -212,7 +212,7 @@
 ></term>
 <listitem
 ><para
->Belgedeki ve durum çubuğundaki geçerli seçimdeki sözcük ve karakter sayısını görüntüler. Bu seçenek aynı zamanda durum çubuğu bağlam menüsünde de kullanılabilir.</para
+>Belgedeki ve geçerli seçimdeki sözcük ve karakter sayısını durum çubuğunda görüntüler. Bu seçenek aynı zamanda durum çubuğu bağlam menüsünde de kullanılabilir.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -248,7 +248,7 @@
 ></term>
 <listitem>
 <para
->Bu seçenek işaretlenirse metin satırları ekrandaki görünüm sınırında sarılır.</para>
+>Bu seçenek işaretlenirse metin satırları ekrandaki görünüm sınırında kaydırılır.</para>
 <para>
 <variablelist>
 <varlistentry>
@@ -300,7 +300,7 @@
 ></term>
 <listitem
 ><para
->Ek olarak bu, ekranın en büyük genişliğini yüzde olarak ayarlamanıza olanak tanır; bundan sonra devingen olarak kaydırılan satırlar artık dikey olarak hizalanmayacaktır. Örneğin, %​50’de, girinti düzeyleri ekran genişliğinin %​50’sinden daha derin olan satırlara sonraki sarılmış çizgilere dikey hizalama uygulanmayacaktır.</para
+>Ek olarak bu, ekranın en büyük genişliğini yüzde olarak ayarlamanıza olanak tanır; bundan sonra devingen olarak kaydırılan satırlar artık dikey olarak hizalanmayacaktır. Örneğin, %​50’de, girinti düzeyleri ekran genişliğinin %​50’sinden daha derin olan satırlara sonraki kaydırılmış satırlara dikey hizalama uygulanmayacaktır.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -310,7 +310,7 @@
 ></term>
 <listitem
 ><para
->Bu değer, yazı tipinin varsayılan satır yüksekliğiyle çarpılacaktır. 1,0 değeri, varsayılan yüksekliğin kullanılacağı anlamına gelir.</para
+>Bu değer, yazıtipinin öntanımlı satır yüksekliğiyle çarpılacaktır. 1,0 değeri, öntanımlı yüksekliğin kullanılacağı anlamına gelir.</para
 ></listitem
 ></varlistentry>
 </variablelist>
@@ -341,11 +341,11 @@
 <varlistentry>
 <term
 ><guilabel
->Üzerine gelindiğinde katlanmış kodun ön izlemesini göster </guilabel
+>Üzerine gelindiğinde katlanmış kodun önizlemesini göster </guilabel
 ></term>
 <listitem
 ><para
->İşaretlenirse katlanmış bir bölgenin üzerine gelindiğinde, katlanmış metnin bir ön izlemesi açılır pencerede gösterilir.</para
+>İşaretlenirse katlanmış bir bölgenin üzerine gelindiğinde, katlanmış metnin bir önizlemesi açılır pencerede gösterilir.</para
 ></listitem>
 </varlistentry>
 </variablelist>
@@ -405,7 +405,7 @@
 ></term>
 <listitem
 ><para
->Bu işaretlenirse satır değişikliği işaretleri görünür olacaktır. Daha fazla bilgi için <xref linkend="kate-part-line-modification"/> bölümüne bakın. </para
+>Bu işaretlenirse satır değişikliği imleyicileri görünür olacaktır. Daha fazla bilgi için <xref linkend="kate-part-line-modification"/> bölümüne bakın. </para
 ></listitem>
 </varlistentry>
 </variablelist>
@@ -428,17 +428,17 @@
 ></term>
 <listitem
 ><para
->Bu seçenek işaretlenirse her yeni görünümde dikey sarma çubuğu üzerinde işaretler gösterilir. Örneğin, bu imler yer imlerini gösterir.</para
+>Bu seçenek işaretlenirse geçerli görünümde dikey sarma çubuğu üzerinde imler gösterilir. Örneğin, bu imler yer imlerini gösterir.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
 <term
 ><guilabel
->Sarma çubuğu üzerine gelindiğinde ön izleme göster</guilabel
+>Sarma çubuğu üzerine gelindiğinde önizleme göster</guilabel
 ></term>
 <listitem
 ><para
->Bu seçenek işaretlenirse ve sarma çubuğu üzerinde fare imleciyle gezinirseniz imleç konumu çevresinde geçerli belgenin birkaç satırının yer aldığı küçük bir metin ön izlemesi görüntülenecektir. Bu, belgenin başka bir bölümüne tez geçiş yapmanızı sağlar.</para>
+>Bu seçenek işaretlenirse ve sarma çubuğu üzerinde fare imleciyle gezinirseniz imleç konumu çevresinde geçerli belgenin birkaç satırının yer aldığı küçük bir metin önizlemesi görüntülenecektir. Bu, belgenin başka bir bölümüne tez geçiş yapmanızı sağlar.</para>
 </listitem>
 </varlistentry>
 </variablelist>
@@ -469,7 +469,7 @@
 <varlistentry>
 <term
 ><guilabel
->Küçük harita genişliği</guilabel
+>Mini harita genişliği</guilabel
 ></term>
 <listitem
 ><para
@@ -483,7 +483,7 @@
 ></term>
 <listitem
 ><para
->Sarma çubuğunu yalnızca gerektiğinde açın, kapatın veya gösterin. Ekranda görüntülenen belgenin satır numarası aralığını görüntülemek için mavi dikdörtgenin üzerinde &LMB; ile tıklayın. Belgede kendiliğinden kaydırma yapmak için &LMB;’ni mavi dikdörtgenin dışında basılı tutun. </para
+>Sarma çubuğunu açın, kapatın veya yalnızca gerektiğinde gösterin. Ekranda görüntülenen belgenin satır numarası aralığını görüntülemek için mavi dikdörtgenin üzerinde &LMB; ile tıklayın. Belgede kendiliğinden sarma yapmak için &LMB;’ni mavi dikdörtgenin dışında basılı tutun. </para
 ></listitem>
 </varlistentry>
 </variablelist>
@@ -534,12 +534,12 @@
 <para
 >İletişim kutusunun bu bölümü, sahip olduğunuz herhangi bir renk temasındaki tüm renkleri yapılandırmanıza ve yeni temalar oluşturmanıza, var olan temaları silmenize veya yalnızca <guilabel
 >Sistem renk şemasını izle</guilabel
->’menize olanak tanır. Her şemada renkler ve normal ve vurgulanan metin stilleri için ayarlar bulunur. </para>
+>’menize olanak tanır. Her şemada renkler ve normal ve vurgulanan metin biçemleri için ayarlar bulunur. </para>
 
 <para
 >&kappname; sizin için o anda etkin olan temayı önceden seçecektir, eğer farklı bir tema üzerinde çalışmak istiyorsanız <guilabel
 >Tema seç</guilabel
-> çoklu kutusundan bunu seçerek başlayın. <guibutton
+> birleşik giriş kutusundan bunu seçerek başlayın. <guibutton
 >Kopyala</guibutton
 > ve <guibutton
 >Sil</guibutton
@@ -593,7 +593,7 @@
 > <guimenuitem
 >Düzenleyiciyi Yapılandır…</guimenuitem
 ></menuchoice
-> menüsündeki Düzenleme sekmesinde tanımlandığı üzere sözcük kaydırma sütununda dikey bir çizgi çizilecektir. Lütfen sözcük kaydırma işaretçisinin yalnızca eş aralıklı bir yazı tipi kullanıyorsanız çizileceğini unutmayın.</para>
+> menüsündeki Düzenleme sekmesinde tanımlandığı üzere sözcük kaydırma sütununda dikey bir çizgi çizilecektir. Lütfen sözcük kaydırma imleyicisinin yalnızca eş aralıklı bir yazı tipi kullanıyorsanız çizileceğini unutmayın.</para>
 </listitem>
 </varlistentry>
 <varlistentry>
@@ -614,7 +614,7 @@
 <varlistentry>
 <term
 ><guilabel
->Varsayılan giriş kipi</guilabel
+>Öntanımlı giriş kipi</guilabel
 ></term
 > <listitem
 ><para
@@ -652,13 +652,13 @@
 <varlistentry>
 <term
 ><guilabel
->Kapsanan karakterler</guilabel
+>Kapsayan karakterler</guilabel
 ></term
 > <listitem>
 <para
->İlgili açılır listeyi kullanarak kapsanan karakterleri seçmek olanaklıdır.</para>
+>İlgili açılır listeyi kullanarak kapsayan karakterleri seçmek olanaklıdır.</para>
 <para
->Metin seçildiğinde bu karakterlerden birinin girilmesi seçili metni kaydırır.</para>
+>Metin seçildiğinde bu karakterlerden birinin girilmesi seçili metni çevreler.</para>
 </listitem>
 </varlistentry>
 
@@ -676,7 +676,7 @@
 ></term
 > <listitem>
 <para
->Bu seçenek, seçili metnin düzenleyici penceresinin içine sürükleyip bırakılmasını sağlar.</para
+>Bu seçenek, seçili metnin düzenleyici penceresinin içinde sürükleyip bırakılmasını sağlar.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -726,7 +726,7 @@
 ></term>
 <listitem>
 <para
->Seçildiğinde Baş düğmesine basmak, imlecin boşlukları atlamasına ve satır metninin başına gitmesini sağlar.</para>
+>Seçildiğinde Baş düğmesine basmak, imlecin boşlukları atlamasını ve satır metninin başına gitmesini sağlar.</para>
 </listitem>
 </varlistentry>
 <varlistentry>
@@ -736,7 +736,7 @@
 ></term>
 <listitem>
 <para
->Bu seçenek, kullanıcı &PgUp; veya &PgDn; düğmesine bastığında imlecin davranışını değiştirir. Seçili değilse işlem sonucunda yeni metin görünür hale geldikçe metin imleci &kappname;’deki görünür metin içindeki göreceli konumunu koruyacaktır. Dolayısıyla, işlem gerçekleştiğinde imleç görünür metnin ortasındaysa orada kalacaktır (başlangıç veya sona ulaşma durumu hariç). Bu seçenek seçiliyken ilk düğme basımı, imlecin yeni bir metin sayfası görüntülendikçe ya yukarı ya da aşağı gitmesine neden olur.</para>
+>Bu seçenek, kullanıcı &PgUp; veya &PgDn; düğmesine bastığında imlecin davranışını değiştirir. Seçili değilse işlem sonucunda yeni metin görünür hale geldikçe metin imleci &kappname;’deki görünür metin içindeki göreceli konumunu koruyacaktır. Dolayısıyla, işlem gerçekleştiğinde imleç görünür metnin ortasındaysa orada kalacaktır (başlangıç veya sona ulaşma durumu hariç). Bu seçenek seçiliyken ilk düğme basımı, imlecin yeni bir metin sayfası görüntülendikçe görünür metnin en üstüne veya en altına gitmesine neden olur.</para>
 </listitem>
 </varlistentry>
 <varlistentry>
@@ -754,7 +754,7 @@
 >&Ctrl;<keycap
 >Sağ Ok</keycap
 ></keycombo
-> kısayollarını kullandığında görülen davranışı değiştirir. Seçili değilse metin imleci tam sözcüklerin üzerinden atlar. Bu seçenek seçildiğinde, imleç deve hörgücü tümseklerinde kesintiye uğrayarak atlar.</para>
+> kısayollarını kullandığında görülen davranışı değiştirir. Seçili değilse metin imleci tam sözcüklerin üzerinden atlar. Bu seçenek seçildiğinde, imleç deve biçimi sözcüklerin büyük harflerinde durur.</para>
 </listitem>
 </varlistentry>
 <varlistentry>
@@ -805,7 +805,7 @@
 ></term
 > <listitem>
 <para
->Bu seçenek belgenin sonunu geçmenizi sağlar. Bu, belgenin altını dikey olarak ortalamak veya geçerli görünümün üstüne yerleştirmek için kullanılabilir.</para
+>Bu seçenek belgenin sonunun ötesine sarmanızı sağlar. Bu, belgenin altını dikey olarak ortalamak veya geçerli görünümün üstüne yerleştirmek için kullanılabilir.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -848,11 +848,11 @@
 <varlistentry>
 <term
 ><guilabel
->Varsayılan girintileme kipi:</guilabel
+>Öntanımlı girintileme kipi:</guilabel
 ></term>
 <listitem>
 <para
->Varsayılan olarak kullanmak istediğiniz girintileme kipini seçin. Burada, <userinput
+>Öntanımlı olarak kullanmak istediğiniz girintileme kipini seçin. Burada, <userinput
 >Yok</userinput
 > veya <userinput
 >Normal</userinput
@@ -888,7 +888,7 @@
 <para
 >Bu etkinleştirildiğinde düzenleyici; metindeki konuma ve <option
 >tab-width</option
-> ayarına göre, &Tab; ddüğmesine basıldığında veya <link linkend="kate-part-autoindent"
+> ayarına göre, &Tab; düğmesine basıldığında veya <link linkend="kate-part-autoindent"
 >kendiliğinden girintileme</link
 > kullanıldığında, hesaplanan sayıda boşluk ekler.</para>
 </listitem>
@@ -972,7 +972,7 @@
 <varlistentry>
 <term
 ><guilabel
->Baştaki boşlukta Geri tuşu kullanımı, girintiyi azaltır</guilabel
+>Baştaki boşlukta Geri Sil düğmesi girintiyi azaltır</guilabel
 ></term>
 <listitem>
 <para
@@ -1091,14 +1091,14 @@
 ></term>
 <listitem
 ><para
->Metin yazarken sözcük tamamlama, önceden yazılmış olan metinden başlayarak belgedeki sözcükleri arar. Bu seçenek, sözcük tamamlamayı etkin hale getirmek ve bir tamamlama kutusu açmak için gereken en az karakter sayısını yapılandırır.</para
+>Metin yazarken sözcük tamamlama, belgede, önceden yazılmış olan metinle başlayan sözcükleri arar. Bu seçenek, sözcük tamamlamayı etkin hale getirmek ve bir tamamlama kutusu açmak için gereken en az karakter sayısını yapılandırır.</para
 ></listitem>
 </varlistentry>
 
 <varlistentry>
 <term
 ><guilabel
->Tamamlandığında son boşlukları kaldır</guilabel
+>Tamamlandığında sözcüğün kalanını kaldır</guilabel
 ></term>
 <listitem
 ><para
@@ -1158,7 +1158,7 @@
 <varlistentry>
 <term
 ><guilabel
->Göreceli satı numaralarını göster </guilabel
+>Göreceli satır numaralarını göster </guilabel
 ></term>
 <listitem
 ><para
@@ -1239,7 +1239,7 @@ Remove selected Add new mapping Import from vimrc file-->
 <para
 >Kendiliğinden algılamayı devre dışı bırakmak için açılır kutudan bir öge seçin veya tüm kodlamalar için kendiliğinden algılamayı etkinleştirmek üzere <guilabel
 >Evrensel</guilabel
->’i kullanın. Ancak bu büyük olasılıkla yalnızca UTF-8/UTF-16’yı algılayabileceğinden, bir bölge seçmek daha iyi sonuçlar için özel buluşsal yöntemi kullanın. Yukarıda standart olarak seçili kodlama, aç/kaydet iletişim kutusunda belirtilen kodlama veya komut satırında belirtilen kodlama dosyanın içeriğiyle eşleşmiyorsa bu algılama çalıştırılacaktır.</para>
+>’i kullanın. Ancak bu büyük olasılıkla yalnızca UTF-8/UTF-16’yı algılayabileceğinden, bir bölge seçmek daha iyi sonuçlar için özel buluşsal yöntemler kullanır. Yukarıda standart olarak seçili kodlama, aç/kaydet iletişim kutusunda belirtilen kodlama veya komut satırında belirtilen kodlama dosyanın içeriğiyle eşleşmiyorsa bu algılama çalıştırılacaktır.</para>
 </listitem>
 </varlistentry>
 
@@ -1250,7 +1250,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ></term>
 <listitem>
 <para
->Bu, yukarıda standart olarak seçilen kodlamanın, aç/kaydet iletişim kutusunda belirtilen kodlamanın veya komut satırında belirtilen kodlamanın dosyanın içeriğiyle eşleşmemesi durumunda, dosyaları açarken denenecek yedek kodlamayı tanımlar. Bu kullanılmadan önce, dosyanın başlangıcında bir bayt sırası işareti aranarak kullanılacak kodlamanın belirlenmesi için bir girişimde bulunulacaktır: eğer bir tane bulunursa doğru Unicode kodlama seçilecektir; aksi takdirde, her iki başarısız geri dönüş kodlaması da denenecekse kodlama algılaması çalıştırılacaktır.</para>
+>Bu, yukarıda standart olarak seçilen kodlamanın, aç/kaydet iletişim kutusunda belirtilen kodlamanın veya komut satırında belirtilen kodlamanın dosyanın içeriğiyle eşleşmemesi durumunda, dosyaları açarken denenecek yedek kodlamayı tanımlar. Bu kullanılmadan önce, dosyanın başlangıcında bir bayt sırası imi aranarak kullanılacak kodlamanın belirlenmesi için bir girişimde bulunulacaktır: eğer bir tane bulunursa doğru Unicode kodlama seçilecektir; aksi takdirde kodlama algılaması çalıştırılacak, her ikisi de başarısız olursa yedek kodlama denenecektir.</para>
 </listitem>
 </varlistentry>
 
@@ -1271,7 +1271,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ></term>
 <listitem>
 <para
->Düzenleyicinin satır türünü kendiliğinden algılamasını istiyorsanız bunu işaretleyin. İlk bulunan satır sonu türü, tüm dosya için kullanılacaktır.</para>
+>Düzenleyicinin satır sonu türünü kendiliğinden algılamasını istiyorsanız bunu işaretleyin. İlk bulunan satır sonu türü, tüm dosya için kullanılacaktır.</para>
 </listitem>
 </varlistentry>
 
@@ -1282,7 +1282,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ></term>
 <listitem>
 <para
->Bayt sırası imi, Unicode ile kodlanmış belgelerin başında özel bir dizidir. Düzenleyicilerin metin belgelerini doğru Unicode kodlamayla açmalarına yardımcı olur. Bayt sırası imi, görüntülenen belgede görünür değildir. Daha fazla bilgi için <ulink url="https://en.wikipedia.org/wiki/Byte_order_mark"
+>Bayt sırası imi, Unicode ile kodlanmış belgelerin başında özel bir dizidir. Düzenleyicilerin metin belgelerini doğru Unicode kodlamayla açmalarına yardımcı olur. Daha fazla bilgi için <ulink url="https://en.wikipedia.org/wiki/Byte_order_mark"
 >Bayt Sırası İmi</ulink
 > adresine bakın.</para>
 </listitem>
@@ -1321,7 +1321,7 @@ Remove selected Add new mapping Import from vimrc file-->
 <listitem>
 <para
 >Düzenleyici, dosyayı kaydederken metin satırlarının sonundaki fazladan boşlukları kendiliğinden kaldıracaktır. Bu işlevi devre dışı bırakmak için <guilabel
->Hiçbir zaman</guilabel
+>Asla</guilabel
 >, bunu yalnızca belgeyi son kaydettiğinizden bu yana değiştirdiğiniz satırlarda yapmak için <guilabel
 >Değiştirilen satırlarda</guilabel
 > veya belgenin tümünden koşulsuz olarak kaldırmak için <guilabel
@@ -1333,11 +1333,11 @@ Remove selected Add new mapping Import from vimrc file-->
 <varlistentry>
 <term
 ><guilabel
->Kaydederken dosyanın sonuna yeni satır iliştir</guilabel
+>Kaydederken dosyanın sonuna yenisatır iliştir</guilabel
 ></term>
 <listitem>
 <para
->Dosyayı kaydettikten sonra eğer yoksa düzenleyici, dosyanın sonuna kendiliğinden yeni bir satır ekleyecektir.</para>
+>Dosyayı kaydederken, hâlihazırda yoksa düzenleyici, dosyanın sonuna kendiliğinden yeni bir satır ekleyecektir.</para>
 </listitem>
 </varlistentry>
 
@@ -1392,13 +1392,13 @@ Remove selected Add new mapping Import from vimrc file-->
 <varlistentry>
 <term
 ><guilabel
->Kaydetmek için bir yedek dosyası yaz</guilabel
+>Kaydederken şunlar için yedek dosyası yaz</guilabel
 ></term>
 <listitem
 ><para
->Kaydı yedeklemek, &kappname; uygulamasının diskteki dosyayı (dosyanın önceden kaydedilen sürümünü) yeni değişiklikleri kaydetmeden önce &lt;önek&gt;&lt;dosya-adı&gt;&lt;sonek&gt; olarak kaydetmesini sağlar. Yedekleme dosyası, kaydederken bir şeyler ters giderse veya daha sonra dosyanın önceki sürümünü kurtarmak isterseniz çalışmanızı kurtarmanıza yardımcı olabilir. Sonek varsayılan olarak <emphasis role="bold"
+>Kaydı yedeklemek, &kappname; uygulamasının diskteki dosyayı (dosyanın önceden kaydedilen sürümünü) yeni değişiklikleri kaydetmeden önce &lt;önek&gt;&lt;dosya-adı&gt;&lt;sonek&gt; olarak kaydetmesini sağlar. Yedekleme dosyası, kaydederken bir şeyler ters giderse veya daha sonra dosyanın önceki sürümünü kurtarmak isterseniz çalışmanızı kurtarmanıza yardımcı olabilir. Sonek öntanımlı olarak <emphasis role="bold"
 >~</emphasis
-> yapılır ve önek varsayılan olarak boştur. </para>
+> yapılır ve önek öntanımlı olarak boştur. </para>
 <variablelist>
 <varlistentry>
 <term
@@ -1454,7 +1454,7 @@ Remove selected Add new mapping Import from vimrc file-->
 >’yı seçerek takas dosyalarının eşzamanlamasını devre dışı bırakabilir; ancak bu daha çok veri kaybına neden olur.</para>
 <para
 >Takas dosyası etkinleştirildiğinde, <guilabel
->Etkin, Varsayılan Dizinde Depola</guilabel
+>Etkin, Öntanımlı Dizinde Depola</guilabel
 > ve <guilabel
 >Etkin, Özel Dizinde Depola</guilabel
 > adındaki iki kip arasından seçim yapılabilir. </para>
@@ -1467,7 +1467,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ></term>
 <listitem
 ><para
->Varsayılan olarak takas dosyaları, dosyayla aynı klasöre kaydedilir. Takas dosyası kipi için <guilabel
+>Öntanımlı olarak takas dosyaları, dosyayla aynı klasöre kaydedilir. Takas dosyası kipi için <guilabel
 >Etkin, Özel Dizinde Depola</guilabel
 > seçildiğinde, takas dosyaları belirtilen klasörde oluşturulur. Bu, gereksiz ağ trafiğini önlemek amacıyla ağ dosya sistemleri için kullanışlıdır.</para>
 </listitem>
@@ -1494,7 +1494,7 @@ Remove selected Add new mapping Import from vimrc file-->
 <title
 >Kipler ve Dosya Türleri</title>
 <para
->Bu sayfa, belirtilen &MIME; türlerindeki belgeler için varsayılan yapılandırmayı geçersiz kılmanıza olanak tanır. Düzenleyici bir belge yüklediğinde, bunun tanımlanmış dosya türlerinden biri için dosya maskeleri veya &MIME; türleriyle eşleşip eşleşmediğini deneyecek ve eğer öyleyse tanımlanan değişkenleri uygulayacaktır. Daha fazla dosya türü eşleşirse en yüksek önceliğe sahip olan kullanılır. </para>
+>Bu sayfa, belirtilen &MIME; türlerindeki belgeler için öntanımlı yapılandırmayı geçersiz kılmanıza olanak tanır. Düzenleyici bir belge yüklediğinde, bunun tanımlanmış dosya türlerinden biri için dosya maskeleri veya &MIME; türleriyle eşleşip eşleşmediğini deneyecek ve eğer öyleyse tanımlanan değişkenleri uygulayacaktır. Daha fazla dosya türü eşleşirse en yüksek önceliğe sahip olan kullanılır. </para>
 <variablelist>
 <varlistentry>
 <term
@@ -1666,7 +1666,7 @@ Remove selected Add new mapping Import from vimrc file-->
 <para
 >&kappname; değişkenleri, &Emacs; ve Vi kip satırlarına benzer biçimde &kappname;’in belge değişkenlerini uygulamasıdır. Katepart’ta satırlar aşağıdaki biçime sahiptir: <userinput
 >kate: DEĞİŞKEN-ADI DEĞER; [ DEĞİŞKEN-ADI DEĞER; … ]</userinput
->. Satırlar dosya yorum içeren bir biçimdeyse elbette yorumda yer almalıdır. Değişken adları tek sözcüklerden oluşur (boşluk yoktur) ve sonraki noktalı virgülden sonraki her şey değerdir. Noktalı virgül gereklidir.</para>
+>. Satırlar dosya yorum içeren bir biçimdeyse elbette bir yorumun içinde yer alabilir. Değişken adları tek sözcüklerden oluşur (boşluk yoktur) ve sonraki noktalı virgüle kadar olan her şey değerdir. Noktalı virgül gereklidir.</para>
 
 <para
 >İşte bir C++, &Java; veya &javascript; dosyası için girintileme ayarlarını zorlayan örnek bir değişken satırı: <programlisting
@@ -1717,7 +1717,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ></listitem
 > <listitem
 ><para
->"Dosya Türü" yapılandırması.</para
+>“Dosya Türü” yapılandırması.</para
 ></listitem
 > <listitem
 ><para
@@ -1734,10 +1734,10 @@ Remove selected Add new mapping Import from vimrc file-->
 >Komut satırından veya uygulama menüsünden ayarlanan ayarlar.</para
 ></listitem
 > </itemizedlist
-> Gördüğünüz üzere, belge değişkenleri yalnzca çalışma zamanında yapılan değişikliklerle geçersiz kılınabilirler. Bir belge kaydedildiğinde, belge değişkenleri yeniden okunur ve komut satırından veya menü ögelerinden yapılan değişikliklerin üzerine yazılır.</para>
+> Gördüğünüz üzere, belge değişkenleri yalnızca çalışma zamanında yapılan değişikliklerle geçersiz kılınabilirler. Bir belge kaydedildiğinde, belge değişkenleri yeniden okunur ve komut satırından veya menü ögelerinden yapılan değişikliklerin üzerine yazılır.</para>
 
 <para
->Aşağıda listelenmeyen herhangi bir değişken belgede depolanır ve bunları kendi amaçları doğrultusunda kullanabilen eklentiler gibi diğer nesneler tarafından sorgulanabilirler. Örneğin, değişken girinti kipi, yapılandırması için belge değişkenlerini kullanır.</para>
+>Aşağıda listelenmeyen herhangi bir değişken belgede depolanır ve bunları kendi amaçları doğrultusunda kullanabilen eklentiler gibi diğer nesneler tarafından sorgulanabilir. Örneğin, değişken tabanlı girintileme kipi, yapılandırması için belge değişkenlerini kullanır.</para>
 
 <para
 >Burada listelenen değişkenler, &kappname; 5.38 sürümünü belgelemektedir. Gelecekte daha fazla değişken eklenebilir. Değişkenler için aşağıdaki geçerli ifadelerle birlikte 3 olası değer türü vardır: <itemizedlist>
@@ -1790,7 +1790,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ></term>
 <listitem
 ><para
->Kendiliğinden hizalama satırlarının sayısını ayarlayın.</para
+>Kendiliğinden ortalama satırlarının sayısını ayarlayın.</para
 ></listitem>
 </varlistentry>
 
@@ -1905,7 +1905,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ></term>
 <listitem
 ><para
->Yazım denetimi için kullanılan varsayılan sözlüğü ayarlar.</para>
+>Yazım denetimi için kullanılan öntanımlı sözlüğü ayarlar.</para>
 <para
 >&kate; 3.4 (&kde; 4.4) sürümünden beri</para
 ></listitem>
@@ -1977,7 +1977,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ></term>
 <listitem
 ><para
->Düzenleyici kenarlığında katlama ön izlemesini etkinleştirin.</para
+>Düzenleyici kenarlığında katlama önizlemesini etkinleştirin.</para
 ></listitem>
 </varlistentry>
 
@@ -1992,7 +1992,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ></term>
 <listitem
 ><para
->Belgenin yazı tipi boyutunu punto türünden ayarlayın.</para
+>Belgenin yazıtipi boyutunu punto türünden ayarlayın.</para
 ></listitem>
 </varlistentry>
 
@@ -2007,7 +2007,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ></term>
 <listitem
 ><para
->Belgenin yazı tipini ayarlayın. Değer, geçerli bir yazı tipi adı olmalıdır; örneğin, <userinput
+>Belgenin yazıtipini ayarlayın. Değer, geçerli bir yazıtipi adı olmalıdır; örneğin, <userinput
 >courier</userinput
 >.</para
 ></listitem>
@@ -2269,7 +2269,7 @@ Remove selected Add new mapping Import from vimrc file-->
 >+</userinput
 > veya <userinput
 >1</userinput
->: Yalnızca değiştirilen satırlardaki sondaki boşlukları kaldırın. Değiştirilen çizgiler, satır değişiklik sistemi tarafından işaretlenir.</para
+>: Yalnızca değiştirilen satırlardaki sondaki boşlukları kaldırın. Değiştirilen satırlar, satır değişiklik sistemi tarafından imlenir.</para
 ></listitem>
 <listitem
 ><para
@@ -2311,7 +2311,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ></term>
 <listitem
 ><para
->Sarma çubuğu ön izlemesini gösterin.</para
+>Sarma çubuğu önizlemesini gösterin.</para
 ></listitem>
 </varlistentry>
 
@@ -2342,7 +2342,7 @@ Remove selected Add new mapping Import from vimrc file-->
 <listitem
 ><para
 >Seçim rengini ayarlayın. Değer, geçerli bir renkle değerlendirilebilecek bir şey olmalıdır; örneğin, <userinput
-># ff0000</userinput
+>#ff0000</userinput
 >.</para
 ></listitem>
 </varlistentry>
@@ -2374,7 +2374,7 @@ Remove selected Add new mapping Import from vimrc file-->
 <listitem
 ><para
 ><link linkend="pref-edit-cursor-selection"
->Akıllı ana klasör dolaşımını</link
+>Akıllı satır başı dolaşımını</link
 > açın veya kapatın.</para
 ></listitem>
 </varlistentry>
@@ -2422,7 +2422,7 @@ Remove selected Add new mapping Import from vimrc file-->
 ><para
 >Anımsanacak geri alma eylemi sayısını ayarlayın.</para>
 <para
->Not: &kde;4 üzerindeki &kate; 3 sürümünden beri kullanılmıyor. Bu değer yok sayılır. Geri alma eyleminin en yüksek sayısı sınırsızdır.</para
+>Not: &kde;4 üzerindeki &kate; 3 sürümünden beri kullanılmıyor. Bu değişken yok sayılır. Geri alma eyleminin en yüksek sayısı sınırsızdır.</para
 ></listitem>
 </varlistentry>
 
@@ -2488,7 +2488,7 @@ Remove selected Add new mapping Import from vimrc file-->
 <para
 >&kappname;, her zaman yerel dosyalar için bir <filename
 >.kateconfig</filename
-> dosyası arar (uzak dosyalarda aramaz). Ek olarak, aşağıdaki biçimde özel karakter araması için seçenekler ayarlamak da olanaklıdır (dosya uzantıları):</para>
+> dosyası arar (uzak dosyalarda aramaz). Ek olarak, aşağıdaki biçimde joker karakterlerine (dosya uzantılarına) göre seçenekler ayarlamak da olanaklıdır:</para>
 
 <programlisting
 >kate: tab-width 4; indent-width 4; replace-tabs on;
@@ -2499,10 +2499,10 @@ kate-wildcard(Makefile): replace-tabs off;
 <para
 >Bu örnekte, tüm dosyalar 4 boşluktan oluşan sekme genişliği kullanır, girinti genişliği 4 boşluktur ve sekmeler genişletilerek boşluklarla değiştirilir. Ancak tüm <filename class="extension"
 >*.xml</filename
-> dosyaları için girinti genişliği 2 boşluktur. Makefile dosyaları sekmeler kullanır; örneğin, sekmeler boşluklarla değiştirilmez.</para>
+> dosyaları için girinti genişliği 2 boşluktur. Makefile dosyaları sekmeler kullanır; yani sekmeler boşluklarla değiştirilmez.</para>
 
 <para
->Joker karakterleri noktalı virgülle ayrılır; ayrıca birden fazla dosya uzantısını aşağıdaki gibi de belirtebilirsiniz: </para>
+>Joker karakterleri noktalı virgülle ayrılır; yani birden fazla dosya uzantısını aşağıdaki gibi de belirtebilirsiniz: </para>
 
 <programlisting
 >kate-wildcard(*.json;*.xml): indent-width 2;</programlisting>

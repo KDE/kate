@@ -32,7 +32,7 @@
 <para
 >Vi kipinin amacı, Vim’in tam yerini almak ve Vim’in tüm özelliklerini desteklemek değildir. Amacı, metin düzenlemenin <quote
 >Vim yöntemini</quote
-> - ve öğrenilen Vim alışkanlıklarını — içsel düzenleyici olarak &kappname; metin düzenleyicisini kullanan programlar için kullanılabilir hale getirmektir.</para>
+> —ve öğrenilen Vim alışkanlıklarını— içsel düzenleyici olarak &kappname; metin düzenleyicisini kullanan programlar için kullanılabilir hale getirmektir.</para>
 
 <para
 >Vi kipi, programla güzel bir şekilde bütünleşmeyi ve Vim’in davranışından mantıklı olduğu yerde sapmayı amaçlamaktadır. Örneğin, <userinput
@@ -52,8 +52,8 @@
 ><guimenuitem
 >Vi Giriş Kipi</guimenuitem
 ></menuchoice
-> bölümüne gidin. Bu sekmede Vi Giriş Kipi için seçenekler koyabilir ve düğme eşlemlerini düzenleyebilirsiniz. Vi Giriş Kipi, aynı zamanda <guimenu
->Edit</guimenu
+> bölümüne gidin. Bu sekmede Vi Giriş Kipi için seçenekleri ayarlayabilir ve bu kipteki düğme eşlemlerini tanımlayıp düzenleyebilirsiniz. Vi Giriş Kipi, aynı zamanda <guimenu
+>Düzen</guimenu
 > menüsündeki <guimenuitem
 >Vi Giriş Kipi</guimenuitem
 > ögesinden de açılabilir/kapatılabilir. (Varsayılan kısayol düğmesi: <keycombo action="simul"
@@ -66,7 +66,7 @@
 
 <note>
 <para
->Birçok Vi Kipi klavye kısayolu, çoğu &kde; uygulamasını aksine BÜYÜK/küçük harf duyarlıdır. Bu; örneğin, <userinput
+>Birçok Vi Kipi klavye kısayolu, çoğu &kde; klavye kısayolunun aksine BÜYÜK/küçük harf duyarlıdır. Bu; örneğin, <userinput
 >y</userinput
 > ve <userinput
 >Y</userinput
@@ -78,7 +78,7 @@
 >Y</keycap
 > düğmesine basın. <userinput
 >Y</userinput
-> (tüm satırı kopyala) komutunu girmek içinse <keycombo action="simul"
+> (satırın sonuna kadar kopyala) komutunu girmek içinse <keycombo action="simul"
 >&Shift;<keycap
 >Y</keycap
 ></keycombo
@@ -137,7 +137,7 @@
 >&Ctrl;<keycap
 >R</keycap
 ></keycombo
-> kısayolu varsayılan olarak &kappname;’in değiştir işlevi için ayrılmıştır (ara ve değiştir). Varsayılan olarak Vi kipi, &kappname;’in kısayollarını geçersiz kılmaz (bu, <menuchoice
+> kısayolu varsayılan olarak &kappname;’in değiştir işlevi için ayrılmış olmasıdır (ara ve değiştir). Varsayılan olarak Vi kipi, &kappname;’in kısayollarını geçersiz kılmaz (bu, <menuchoice
 ><guimenu
 >Ayarlar</guimenu
 ><guimenuitem
@@ -148,7 +148,7 @@
 >Vi Giriş Kipi</guimenuitem
 ></menuchoice
 > bölümünde yapılandırılabilir), bundan dolayı bir yinele eyleminin <quote
->düzenli</quote
+>olağan</quote
 > bir düğme basımı olarak kullanılabilir olması gereklidir. Ek olarak, Vim’deki <userinput
 >U</userinput
 > komutu, &kappname;’in içsel geri al sistemiyle düzgün bir biçimde tümleşmez, o yüzden desteklemek kolay değildir.</para>
@@ -174,12 +174,12 @@
 >:print</command
 ></userinput
 > gibi komutlar yalnızca Vi kipinde değil <quote
->düzenli</quote
+>olağan</quote
 > &kappname; kullanıcıları için de kullanılabilirdir; bu demektir ki <userinput
 ><command
 >:print</command
 ></userinput
-> komutu Vim’in davranışını taklit etmek yerine yazdırma iletişim kutusunu açar.</para>
+> komutu Vim’in davranışını taklit etmek yerine en az şaşırtma ilkesini izleyerek yazdırma iletişim kutusunu açar.</para>
 </listitem>
 <listitem>
 <para
@@ -256,7 +256,7 @@
 <para
 ><emphasis
 >Normal Kip</emphasis
->, bir belgede gezinmek veya belgeyi düzenlemek için komutlar girmenize olanak tanır ve varsayılan kiptir. &Esc; düğmesine basarak başka herhangi bir kipten bu kipe geri dönebilirsiniz. </para
+>, bir belgede gezinmek veya belgeyi düzenlemek için komutlar girmenize olanak tanır ve öntanımlı kiptir. &Esc; düğmesine basarak başka herhangi bir kipten bu kipe geri dönebilirsiniz. </para
 ></listitem>
 <listitem>
 <para
@@ -308,7 +308,7 @@
 >&kate; yer imleri</link
 > birbirleriyle tümleşiktir. Vi Kipi’nde bir im oluşturulduğunda, onunla eşleşen bir &kate; yer imi de oluşturulur ve <guimenu
 >Yer İmleri</guimenu
-> menüsünde görünür. Tam tersi olarak bir &kate; yer imi de oluşturulduğunda eşleşen bir Vi imi, 0. sütünda yerini alır.</para>
+> menüsünde görünür. Tam tersi olarak bir &kate; yer imi de oluşturulduğunda eşleşen bir Vi imi, 0. sütunda yerini alır.</para>
 </listitem>
 
 </itemizedlist>
@@ -738,7 +738,7 @@
 ></entry>
 <entry
 ><para
->İmleç girintilendikten sonra yapıştır</para
+>İmleçten sonra girintili yapıştır</para
 ></entry>
 </row>
 <row
@@ -750,7 +750,7 @@
 ></entry>
 <entry
 ><para
->İmleç girintilendikten önce yapıştır</para
+>İmleçten önce girintili yapıştır</para
 ></entry>
 </row>
 <row
@@ -942,7 +942,7 @@
 ><para
 ><keycombo action="simul"
 >&Ctrl;<keycap
->F</keycap
+>B</keycap
 ></keycombo
 ></para
 ></entry>
@@ -1351,7 +1351,7 @@
 ></entry>
 <entry
 ><para
->İmlecin sağına gitmek için ardına bir karakter ekle</para
+>İmlecin sağındaki bir karaktere gitmek için ardına o karakteri ekle</para
 ></entry>
 </row>
 <row
@@ -1363,7 +1363,7 @@
 ></entry>
 <entry
 ><para
->İmlecin soluna gitmek için ardına bir karakter ekle</para
+>İmlecin solundaki bir karaktere gitmek için ardına o karakteri ekle</para
 ></entry>
 </row>
 <row
@@ -1375,7 +1375,7 @@
 ></entry>
 <entry
 ><para
->İmleci önceki karaktere yerleştirerek imlecin sağına gitmek için ardına bir karakter ekle</para
+>İmlecin sağındaki bir karakterin öncesine gitmek için ardına o karakteri ekle; imleç, o karakterden bir öncekine yerleştirilir</para
 ></entry>
 </row>
 <row
@@ -1387,7 +1387,7 @@
 ></entry>
 <entry
 ><para
->İmleci önceki karaktere yerleştirerek imlecin soluna gitmek için ardına bir karakter ekle</para
+>İmlecin solundaki bir karakterin öncesine gitmek için ardına o karakteri ekle; imleç, o karakterden bir öncekine yerleştirilir</para
 ></entry>
 </row>
 <row
@@ -1519,7 +1519,7 @@
 ></entry>
 <entry
 ><para
->Bu sütuna gitmek için ardına bir sütun numarası ekle</para
+>O sütuna gitmek için ardına bir sütun numarası ekle</para
 ></entry>
 </row>
 <row
@@ -1579,7 +1579,7 @@
 ></entry>
 <entry
 ><para
->Sonraki açılış braketi</para
+>Sonraki açılış ayracı</para
 ></entry>
 </row>
 <row
@@ -1815,7 +1815,7 @@
 <entry
 ><para
 >Önceki tek tırnaktan (<userinput
->"</userinput
+>'</userinput
 >) sonraki tek tırnağa, tırnak işaretleri içerilir</para
 ></entry>
 </row>
@@ -1829,7 +1829,7 @@
 <entry
 ><para
 >Önceki tek tırnaktan (<userinput
->"</userinput
+>'</userinput
 >) sonraki tek tırnağa, tırnak işaretleri içerilmez</para
 ></entry>
 </row>
@@ -2207,7 +2207,7 @@
 >Virgül Metin Nesnesi</title>
 
 <para
->Bu nesne Vim’de yoktur. Virgül Metin Nesnesi, C benzeri dillerdeki ve diğer virgülle ayrılmış listelerdeki parametre listelerini değiştirmeyi kolaylaştırır. Temel olarak iki virgül veya virgül ile parantez arasındaki alandır. Çizimde gösterilen satırda, bu metin nesnesinin yayılabileceği üç erim vurgulanmıştır.</para>
+>Bu nesne Vim’de yoktur. Virgül Metin Nesnesi, C benzeri dillerdeki ve diğer virgülle ayrılmış listelerdeki parametre listelerini değiştirmeyi kolaylaştırır. Temel olarak iki virgül veya virgül ile ayraç arasındaki alandır. Çizimde gösterilen satırda, bu metin nesnesinin yayılabileceği üç erim vurgulanmıştır.</para>
 
 <screenshot id="screenshot-resources">
 <screeninfo
@@ -2229,7 +2229,7 @@
 >içteki virgülü değiştir</quote
 >), <replaceable
 >double arg2</replaceable
-> ögesini siler ve imleci iki virgülün arasına yerleştirir ve Ekle Kipi’ne geçer. Bir işlevin parametrelerini değiştirmenin pek kolay bir yoludur.</para
+> ögesini siler ve imleci iki virgülün arasına yerleştirir ve Ekle Kipi’ne geçer. Bir işlevin parametrelerini değiştirmenin çok kolay bir yoludur.</para
 ></caption>
 </mediaobject>
 </screenshot>

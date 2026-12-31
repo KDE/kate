@@ -130,9 +130,9 @@
 <para
 >&katepart;, birçok &Qt; ve &kde; uygulaması için tam özellikli bir düzenleyici bileşendir. &katepart;, bir metin düzenleyicisinden fazlasıdır; bir programcı düzenleyicisi olarak tasarlanmıştır ve daha güçlü düzenleyicilere en azından kısımsal bir alternatif olarak düşünülebilir. &katepart;’ın temel özelliklerinden biri, söz dizimi renklendirmesidir ve bu özellik birçok programlama dili için özelleştirilmiştir: C/C++, &Java;, Python, Perl, Bash, Modula 2, &HTML; ve Ada. </para>
 <para
->&kwrite;, &katepart; temelli yalın bir metin düzenleyicisidir. Pencere başına o anda bir dosyayı düzenlemenizi sağlayan tek bir belge arabirimi (<acronym
+>&kwrite;, &katepart; temelli yalın bir metin düzenleyicisidir. Pencere başına o anda bir dosyayı düzenlemenizi sağlayan tek bir belge arayüzü (<acronym
 >SDI</acronym
->) vardır. &kwrite;, &katepart;’ın çok basit bir uygulamasıdır ve kendi belgelendirmesini gerektirmemektedir. &katepart;’ın nasıl kullanılacağını biliyorsanız &kwrite;’ı da kullanabilirsiniz. </para>
+>) vardır. &kwrite;, &katepart;’ın çok basit bir uygulamasıdır ve kendi belgelendirmesini gerektirmemektedir. &kwrite;’ın nasıl kullanılacağını biliyorsanız &katepart;’ı her yerde kullanabilirsiniz. </para>
 </chapter>
 
 &fundamentals-chapter;
@@ -152,7 +152,7 @@
 >Emeği Geçenler ve Lisans</title>
 
 <para
->&katepart; ve &kwrite; Telif hakkı 2001–2014 &kate; takımı.</para>
+>&katepart; ve &kwrite; Telif hakkı 2001–2022 &kate; takımı.</para>
 
 <para
 >Özgün &kwrite; temellidir, Telif hakkı 2000 Jochen Wilhelmy <email

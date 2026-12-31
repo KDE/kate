@@ -42,7 +42,7 @@
 <sect1 id="advanced-editing-tools-comment">
 
 <title
->Yorum/Yorumları Kaldır</title>
+>Yorum/Yorumu Kaldır</title>
 
 <para
 ><guimenu
@@ -50,7 +50,7 @@
 > menüsünde bulunan <guimenuitem
 >Yorum</guimenuitem
 > ve <guimenuitem
->Yorumları Kaldır</guimenuitem
+>Yorumu Kaldır</guimenuitem
 > komutları, düzenlediğiniz metnin biçimi izin veriyorsa seçime veya seçili metin yoksa geçerli satıra yorum imleyicileri eklemenize veya kaldırmanıza olanak tanır.</para>
 
 <para
@@ -63,12 +63,12 @@
 >Tek satır imleyicisi kullanılabiliyorsa iç içe geçmiş yorumlarla ilgili sorunların önlenmesine yardımcı olduğundan, uygun olduğu yerde tek satırlara yorum yapılması tercih edilir.</para>
 
 <para
->Yorum imleyicilerini kaldırırken yorumsuz metin seçilmemelidir. Bir seçimden çok satırlı yorum imleyicilerini kaldırırken, yorum işaretçilerinin dışındaki tüm boşluklar dikkate alınmaz.</para>
+>Yorum imleyicilerini kaldırırken yorumsuz metin seçilmemelidir. Bir seçimden çok satırlı yorum imleyicilerini kaldırırken, yorum imleyicilerinin dışındaki tüm boşluklar dikkate alınmaz.</para>
 
 <para
 ><indexterm
 ><primary
->yoruma</primary
+>yorum</primary
 ></indexterm
 > Yorum imleyicileri yerleştirmek için <menuchoice
 ><guimenu
@@ -76,7 +76,7 @@
 ><guimenuitem
 >Yorum</guimenuitem
 ></menuchoice
-> menü ögesini veya ilgili klavye kısayolu dizisini kullanın; varsayılan kısayol: <keycombo action="simul"
+> menü ögesini veya ilgili klavye kısayolu dizisini kullanın; öntanımlı kısayol: <keycombo action="simul"
 >&Ctrl;<keycap
 >D</keycap
 ></keycombo
@@ -91,7 +91,7 @@
 ><guimenu
 >Araçlar</guimenu
 ><guimenuitem
->Yorumları Kaldır</guimenuitem
+>Yorumu Kaldır</guimenuitem
 ></menuchoice
 > menü ögesini veya ilgili klavye kısayolu dizisini kullanın; varsayılan kısayol: <keycombo action="simul"
 >&Ctrl;&Shift;<keycap
@@ -106,7 +106,7 @@
 >Düzenleyici Bileşeni Komut Satırı</title>
 
 <para
->&kappname; uygulamasını düzenleyici bileşeninde içsel bir komut satırı vardır; bu bileşen, minimal bir grafik arayüzden çeşitli eylemleri gerçekleştirmenize olanak tanır. Komut satırı, düzenleyici alanının alt kısmında bulunan bir metin girişi alanıdır; onu göstermek için <menuchoice
+>&kappname; uygulamasının düzenleyici bileşeninde içsel bir komut satırı vardır; bu bileşen, minimal bir grafik arayüzden çeşitli eylemleri gerçekleştirmenize olanak tanır. Komut satırı, düzenleyici alanının alt kısmında bulunan bir metin girişi alanıdır; onu göstermek için <menuchoice
 ><guimenu
 >Görünüm</guimenu
 ><guimenuitem
@@ -119,25 +119,25 @@
 >) kullanın. Düzenleyici, aşağıda belgelendiği gibi bir dizi komut sağlar ve eklentiler tarafından ek komutlar verilebilir.</para>
 
 <para
->Bir komutu yürütmek için komutu yazın ve ardından Dönüş düğmesine basın. Komut satırı başarılı olup olmadığını gösterecek ve büyük olasılıkla bir ileti görüntüleyecektir. Komut satırına <keycap
+>Bir komutu yürütmek için komutu yazın ve ardından Dönüş düğmesine basın. Komut satırı başarılı olup olmadığını gösterecek ve varsa bir ileti görüntüleyecektir. Komut satırına <keycap
 >F7</keycap
 > düğmesine basarak girdiyseniz birkaç saniye sonra kendiliğinden gizlenir. İletiyi temizlemek ve yeni bir komut girmek için yeniden <keycap
 >F7</keycap
 > düğmesine basın.</para>
 
 <para
->Komut satırında yerleşik bir yardım sistemi bulunur; Başlamak için <command
+>Komut satırında yerleşik bir yardım sistemi bulunur; başlamak için <command
 >help</command
 > komutunu verin. Kullanılabilir tüm komutların bir listesini görmek için <command
 >help list</command
-> komutunu verin; Belirli bir komutun yardımını görüntülemek için <command
+> komutunu verin; belirli bir komutun yardımını görüntülemek için <command
 >help <replaceable
 >komut</replaceable
 ></command
 > girişini yapın.</para>
 
 <para
->Komut satırının yerleşik bir geçmişi vardır, böylece önceden yazdığınız komutları yeniden kullanabilirsiniz. Geçmişe gitmek için &Up; ve &Down; düğmelerini kullanın. Geçmiş komutları gösterirken, komutun argüman kısmı seçilerek argümanların üzerine kolayca yazmanıza olanak sağlanır.</para>
+>Komut satırının yerleşik bir geçmişi vardır, böylece önceden yazdığınız komutları yeniden kullanabilirsiniz. Geçmişte dolaşmak için &Up; ve &Down; düğmelerini kullanın. Geçmiş komutları gösterirken, komutun argüman kısmı seçilerek argümanların üzerine kolayca yazmanıza olanak sağlanır.</para>
 
 <sect2 id="advanced-editing-tools-commandline-commands">
 <title
@@ -162,7 +162,7 @@
 >false</userinput
 >, <userinput
 >1</userinput
-> or <userinput
+> veya <userinput
 >0</userinput
 >.</para
 ></listitem>
@@ -170,7 +170,7 @@
 
 <varlistentry>
 <term
->TAMSAYI</term>
+>TAM SAYI</term>
 <listitem
 ><para
 >Bir tam sayı.</para
@@ -195,7 +195,7 @@
 >Düzenleyiciyi Yapılandırmak için Komutlar</title>
 
 <para
->Bu komutlar düzenleyici bileşeni tarafından sağlanır ve etkin belgeyi ve yalnızca görüntülemeyi yapılandırmanıza olanak tanır. Girinti gibi varsayılan ayarlardan farklı bir ayar kullanmak istiyorsanız bu kullanışlıdır. </para>
+>Bu komutlar düzenleyici bileşeni tarafından sağlanır ve yalnızca etkin belgeyi ve görünümü yapılandırmanıza olanak tanır. Girinti gibi varsayılan ayarlardan farklı bir ayar kullanmak istiyorsanız bu kullanışlıdır. </para>
 
 <variablelist>
 
@@ -205,7 +205,7 @@
 ><command
 >set-tab-width</command
 ><arg choice="req"
->TAMSAYI genişlik</arg
+>TAM SAYI genişlik</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -222,7 +222,7 @@
 ><command
 >set-indent-width</command
 ><arg choice="req"
->TAMSAYI genişlik</arg
+>TAM SAYI genişlik</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -239,7 +239,7 @@
 ><command
 >set-word-wrap-column</command
 ><arg choice="req"
->TAMSAYI genişlik</arg
+>TAM SAYI genişlik</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -276,7 +276,7 @@
 ></term>
 <listitem
 ><para
->Katlama imleyicileri yüzeyinin görünürlüğünü ayarlar.</para
+>Katlama imleyicileri bölmesinin görünürlüğünü ayarlar.</para
 ></listitem>
 </varlistentry>
 
@@ -291,7 +291,7 @@
 ></term>
 <listitem
 ><para
->Satır numaraları yüzeyinin görünürlüğünü ayarlar.</para
+>Satır numaraları bölmesinin görünürlüğünü ayarlar.</para
 ></listitem>
 </varlistentry>
 
@@ -351,7 +351,7 @@
 ></term>
 <listitem
 ><para
->Etkinleştirilirse girintileme dikey noktalı bir satırla görselleştirilir.</para
+>Etkinleştirilirse girintileme noktalı, dikey bir çizgiyle görselleştirilir.</para
 ></listitem>
 </varlistentry>
 
@@ -429,14 +429,14 @@
 <term
 ><cmdsynopsis
 ><command
->set-replace-tabs-save</command
+>set-remove-trailing-space-save</command
 ><arg choice="req"
 >BOOLE etkinleştir</arg
 ></cmdsynopsis
 ></term>
 <listitem
 ><para
->Etkinleştirildiğinde, belge kaydedildiğinde her satırın sondaki boşluk kaldırılacaktır.</para
+>Etkinleştirildiğinde, belge kaydedildiğinde her satırın sonundaki boşluklar kaldırılacaktır.</para
 ></listitem>
 </varlistentry>
 
@@ -713,7 +713,7 @@
 ></term>
 <listitem
 ><para
->Düzenli ifade araması yapın. Ayarlıysa N değiştirme dizgesindeki yakalamaları temsil etmek üzere bir numara olması için <userinput
+>Düzenli ifade araması yapın. Ayarlıysa değiştirme dizgesindeki yakalamaları temsil etmek için, N bir sayı olmak üzere, <userinput
 >\N</userinput
 > kullanabilirsiniz.</para
 ></listitem>
@@ -832,7 +832,7 @@
 >MMMM</literal
 ></entry
 ><entry
->Uzun yerelleştirilmiş ay adı (&eg;, “Ocak”‥“Şubat”).</entry
+>Uzun yerelleştirilmiş ay adı (&eg;, “Ocak”‥“Aralık”).</entry
 ></row>
 <row
 ><entry
@@ -840,7 +840,7 @@
 >MMM</literal
 ></entry
 ><entry
->Kısa yerelleştirilmiş ay adı (&eg;, “Oca”‥“Şub”).</entry
+>Kısa yerelleştirilmiş ay adı (&eg;, “Oca”‥“Ara”).</entry
 ></row>
 <row
 ><entry
@@ -872,7 +872,7 @@
 >hh</literal
 ></entry
 ><entry
->Başında sıfır olarak saat (00‥23 veya ÖÖ/ÖS görüntüleniyorsa 01‥02).</entry
+>Başında sıfır olarak saat (00‥23 veya ÖÖ/ÖS görüntüleniyorsa 01‥12).</entry
 ></row>
 <row
 ><entry
@@ -936,7 +936,7 @@
 >ap</literal
 ></entry
 ><entry
->ÖÖ/ÖS görüntüsünü kullanın. AP, "AM" veya "PM" olarak değiştirilir.</entry
+>öö/ös görüntüsünü kullanın. ap, “öö” veya “ös” ile değiştirilir.</entry
 ></row>
 </tbody>
 </tgroup>
@@ -994,9 +994,9 @@
 <term>
 <indexterm
 ><primary
->sed stilinde değiştirme</primary>
+>sed biçeminde değiştirme</primary>
 <secondary
->sed stilinde arama</secondary
+>sed biçeminde arama</secondary
 ></indexterm
 ><command
 >s///[ig]</command
@@ -1006,27 +1006,27 @@
 
 <listitem>
 <para
->Bu komut, geçerli satırda veya tüm dosyada sed benzeri arama/değiştirme işlemi yapar (<command
+>Bu komut, geçerli satırda veya tüm dosyada (<command
 >%s///</command
->).</para>
+>) sed benzeri arama/değiştirme işlemi yapar.</para>
 
 <para
->Kısacası metinde, birinci ve ikinci eğik çizgi arasındaki normal ifade olan <emphasis
+>Kısacası metinde, birinci ve ikinci eğik çizgi arasındaki düzenli ifade olan <emphasis
 >arama dizgisi</emphasis
 > ile eşleşen metin aranır ve bir eşleşme bulunduğunda metnin eşleşen kısmı, ikinci ve son eğik çizgi arasındaki ifadeyle değiştirilir. Arama dizgisindeki parantezler <emphasis
 >geriye başvurular</emphasis
-> oluşturur; yani komut, parantez içinde eşleşen dizgenin hangi bölümünün anımsanacağını bilir; bu dizgeler, ilk parantez kümesi için <userinput
+> oluşturur; yani komut, dizgenin hangi bölümünün parantezlerle eşleştiğini anımsar; bu dizgeler, ilk parantez kümesi için <userinput
 >\1</userinput
 >, ikinci parantez kümesi için <userinput
 >\2</userinput
 > olarak anılan değiştirme dizgisinde yeniden kullanılabilir.</para>
 
 <para
->Bir gerçek karakter aramak için <literal
+>Gerçek bir <literal
 >(</literal
 > veya <literal
 >)</literal
-> onu bir ters eğik çizgi karakteriyle <emphasis
+> karakterini aramak için onu bir ters eğik çizgi karakteriyle <emphasis
 >kaçırmalısınız</emphasis
 >: <userinput
 >\(\)</userinput
@@ -1091,7 +1091,7 @@
 >geriye başvuruların</emphasis
 > yanı sıra <emphasis
 >karakter sınıfının</emphasis
-> kullanımı kullanılmaktadır (bunun ne olduğunu bilmiyorsanız lütfen aşağıda belirtilen ilgili belgelere bakın).</para>
+> kullanımı gösterilmektedir (bunun ne olduğunu bilmiyorsanız lütfen aşağıda belirtilen ilgili belgelere bakın).</para>
 
 <para
 >Aşağıdaki gibi bir satırınız olduğunu düşünün: <programlisting
@@ -1102,10 +1102,10 @@
 >address of</quote
 > argümanları için <constant
 >const</constant
-> anahtar sözcüğünü kullanmaya karar verdiniz. Ayrıca, her sözcük arasında yalnızca 1 boşluk karakteri olacak şekilde beyaz alanı basitleştirmek istediniz.</para>
+> anahtar sözcüğünü kullanmaya karar verdiniz. Ayrıca, her sözcük arasında yalnızca 1 boşluk karakteri olacak şekilde boşlukları yalınlaştırmak istediniz.</para>
 
 <para
->Düzenleme Komut iletişim kutusunu açın ve <userinput
+>Düzenleme Komutu iletişim kutusunu açın ve <userinput
 >s/\s+(\w+)\s+(&amp;)/ const \1 \2/g</userinput
 > yazarak <guibutton
 >Tamam</guibutton
@@ -1142,7 +1142,7 @@
 >int</quote
 > idi, böylece <literal
 >\w</literal
-> karakter sınıfını ve <literal
+> karakter sınıfı ve <literal
 >+</literal
 > niceleyicisi bize çok yararlı oldu.</para>
 
@@ -1251,7 +1251,7 @@
 ></term>
 <listitem
 ><para
->Seçili metnin veya tüm belgenin sonundaki gereksiz boşluğu kaldırın.</para
+>Seçili metindeki veya tüm belgedeki satır sonu boşluklarını kaldırın.</para
 ></listitem>
 </varlistentry>
 
@@ -1264,7 +1264,7 @@
 ></term>
 <listitem
 ><para
->Seçili metnin ya da tüm belgenin başındaki boşlukları kaldırın.</para
+>Seçili metindeki veya tüm belgedeki satır başı boşluklarını kaldırın.</para
 ></listitem>
 </varlistentry>
 
@@ -1296,7 +1296,7 @@
 ></term>
 <listitem
 ><para
->Seçili metinden veya tüm belgeden boş boşlukları kaldırın.</para
+>Seçili metinden veya tüm belgeden tüm boşlukları kaldırın.</para
 ></listitem>
 </varlistentry>
 
@@ -1309,9 +1309,9 @@
 ></term>
 <listitem>
 <para
->Bu komut, seçilen bloktaki veya belgenin tamamındaki satırları, argüman olarak verilen normal bir ifadeyle verilen sütunda hizalar.</para>
+>Bu komut, seçilen bloktaki veya belgenin tamamındaki satırları, argüman olarak verilen düzenli bir ifadeyle verilen sütunda hizalar.</para>
 <para
->Boş bir dizgi verirseniz varsayılan olarak ilk boş olmayan karaktere hizalanır.</para>
+>Boş bir dizgi verirseniz öntanımlı olarak ilk boş olmayan karaktere hizalanır.</para>
 <para
 >Dizginin bir yakalaması varsa yakalanan eşleşmeye girintili olacaktır.</para>
 <para
@@ -1321,11 +1321,11 @@
 <para
 ><userinput
 >alignon -</userinput
->, tümünü aynı sütunda hizalamak için her bir satırın önündeki “-” öncesinde boşluklar ekler.</para>
+>, tümünü aynı sütunda hizalamak için her bir satırdaki ilk “-” öncesine boşluklar ekler.</para>
 <para
 ><userinput
 >alignon :\\s+(.)</userinput
->, tümünü aynı sütunda hizalamak için bir noktalı virgülden sonra oluşan ilk boş olmayan karakterin öncesine boşluklar ekler.</para>
+>, tümünü aynı sütunda hizalamak için iki noktadan sonra gelen ilk boş olmayan karakterin öncesine boşluklar ekler.</para>
 </listitem>
 </varlistentry>
 
@@ -1463,7 +1463,7 @@
 ></term>
 <listitem
 ><para
->Seçili satırları geçerli seçim üzerine çoğaltın.</para>
+>Seçili satırları geçerli seçimin üstüne çoğaltın.</para>
 </listitem>
 </varlistentry>
 
@@ -1496,7 +1496,7 @@
 ><command
 >goto</command
 ><arg choice="req"
->TAMSAYI satır</arg
+>TAM SAYI satır</arg
 ></cmdsynopsis
 ></term>
 <listitem
@@ -1541,7 +1541,7 @@
 ><guimenuitem
 >Sonrakini Bul</guimenuitem
 ></menuchoice
-> ile bulunabilir (varsayılan kısayol: <keycap
+> ile bulunabilir (öntanımlı kısayol: <keycap
 >F3</keycap
 >).</para>
 <para
@@ -1591,7 +1591,7 @@
 ></term>
 <listitem
 ><para
->Düzenli ifade araması yapın. Ayarlıysa N değiştirme dizgesindeki yakalamaları temsil etmek üzere bir numara olması için <userinput
+>Düzenli ifade araması yapın. Ayarlıysa değiştirme dizgesindeki yakalamaları temsil etmek için, N bir sayı olmak üzere, <userinput
 >\N</userinput
 > kullanabilirsiniz.</para
 ></listitem>
@@ -1637,7 +1637,7 @@
 ><para
 >Bu komut, <quote
 >yazdıkça</quote
-> aramayı sağlar. Aramanın davranışını bir sütun ve seçenekleri ekleyerek yapılandırabilirsiniz; şöyledir: <userinput
+> aramayı sağlar. Aramanın davranışını iki nokta üst üste ve ardından bir veya daha fazla seçenek ekleyerek yapılandırabilirsiniz; şöyledir: <userinput
 >ifind:seçenekler dizgi</userinput
 >. İzin verilen seçenekler: <variablelist>
 <varlistentry>
@@ -1920,7 +1920,7 @@
 ><guimenu
 >Görünüm</guimenu
 ><guimenuitem
->Katlama İmleyicilerini Göster</guimenuitem
+>Katlama İmlerini Göster</guimenuitem
 ></menuchoice
 > menü ögesini kullanarak katlama imleyicilerini etkinleştirin. Ekranın sol tarafındaki Katlama İmleyicileri Bölmesi, belirli bir bölgedeki olası işlemi belirtmek için üçgen sembolleriyle katlanabilir bölgelerin grafiksel bir görünümünü görüntüler: Yukarıdan aşağıya bir üçgen, bölgenin genişletildiği anlamına gelir; tıklandığında bölge daraltılır ve bunun yerine sağa işaret eden bir üçgen görüntülenir.</para>
 <!--FIXME change Three to Four when Unfold Toplevel Nodes action is back-->
@@ -1930,14 +1930,14 @@
 > bakın. </para>
 
 <para
->Katlanmış çizgiler, bir dosya kapatıldığında anımsanır, böylece dosyayı yeniden açtığınızda katlanmış düğümler hâlâ katlanmış olacaktır. Bu aynı zamanda yeniden yükleme işlemleri için de geçerlidir.</para>
+>Katlanmış satırlar, bir dosya kapatıldığında anımsanır, böylece dosyayı yeniden açtığınızda katlanmış düğümler hâlâ katlanmış olacaktır. Bu aynı zamanda yeniden yükleme işlemleri için de geçerlidir.</para>
 
 <para
 >Kod katlama özelliğini kullanmak istemiyorsanız düzenleyici yapılandırmasının <link linkend="appearance"
 >Görünüş</link
 > bölümündeki <guilabel
 >Katlama imleyicilerini göster</guilabel
-> seçeneğini kullanabilirsiniz.</para>
+> seçeneğini devre dışı bırakabilirsiniz.</para>
 
 </sect1>
 

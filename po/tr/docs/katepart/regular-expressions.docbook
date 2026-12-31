@@ -47,8 +47,8 @@ ancak umarım yeterli ve kapsamlı bir giriş içerir. Bu belgede,
 Bu düzenli ifade biçimi, ne perl düzenli ifadeleriyle ne de
 <command
 >grep</command
-> ile kullanılabilir düzenli ifadelerle
-doğrudan uyumlu değildir.</synopsis>
+> gibi araçların düzenli ifadeleriyle
+uyumludur.</synopsis>
 
 <sect1>
 
@@ -58,7 +58,7 @@ doğrudan uyumlu değildir.</synopsis>
 <para
 ><emphasis
 >Düzenli İfadeler</emphasis
->, bize bir metin dizgesinin kimi olası içeriğini küçük bir yazılım parçası tarafından anlaşılacak şekilde tanımlamanın bir yolunu sağlar, böylece bir metnin eşleşip eşleşmediğini görebilir ve bazı gelişmiş durumlarda belirli parçaları veya eşleşen metni kaydedebiliriz.</para>
+>, bize bir metin dizisinin kimi olası içeriğini küçük bir yazılım parçası tarafından anlaşılacak şekilde tanımlamanın bir yolunu sağlar, böylece bir metnin eşleşip eşleşmediğini görebilir ve bazı gelişmiş durumlarda belirli parçaları veya eşleşen metni kaydedebiliriz.</para>
 
 <para
 >Örnek: Bir metni, içinde <quote
@@ -88,12 +88,12 @@ doğrudan uyumlu değildir.</synopsis>
 >Düzenli İfadeler sayesinde bu görev tek bir aramayla ve daha büyük bir doğrulukla gerçekleştirilebilir.</para>
 
 <para
->Bunu başarmak için Düzenli İfadeler, eşleşecek bir dizgenin genelleştirilmesini ayrıntılı olarak ifade etmeye yönelik kuralları tanımlar. Sözcüğü tam anlamıyla şu şekilde ifade edebiliriz: <quote
+>Bunu başarmak için Düzenli İfadeler, eşleşecek bir dizgenin genelleştirilmesini ayrıntılı olarak ifade etmeye yönelik kuralları tanımlar. Örneğimizi sözcüklerle şu şekilde ifade edebiliriz: <quote
 >Ya <quote
 >Henrik</quote
 > ya da <quote
 >Pernille</quote
-> ile başlayan bir satır (büyük olasılıkla öncesinde bir sekme karakteri veya 4 adet boşluk olabilir), sonrasında bir boşluk ve <quote
+> ile başlayan bir satır (öncesinde en çok 4 boşluk veya sekme karakteri olabilir), sonrasında bir boşluk ve <quote
 >sa</quote
 > ve sonrasında ya <quote
 >ys</quote
@@ -131,7 +131,7 @@ doğrudan uyumlu değildir.</synopsis>
 <para
 >İfadeyi başlatan şapka (<literal
 >^</literal
->) bir savdır ve yalnızca aşağıdaki eşleşen dizge bir satırın başındaysa doğrudur.</para>
+>) bir savdır ve yalnızca ardından gelen eşleşen dizge bir satırın başındaysa doğrudur.</para>
 
 <para
 ><literal
@@ -160,8 +160,8 @@ doğrudan uyumlu değildir.</synopsis>
 ><literal
 >{0,4}</literal
 > dizgesi, <quote
->öncekinin 0’dan 4’e kadar herhangi bir yer</quote
-> olan bir niceleyicidir.</para>
+>öncekinden 0 ile 4 arasında herhangi bir sayıda</quote
+> anlamına gelen bir niceleyicidir.</para>
 
 <para
 ><emphasis
@@ -289,7 +289,7 @@ doğrudan uyumlu değildir.</synopsis>
 
 <para
 >Elbette <quote
->herhangi bir şeyin dışındaki her şeyle</quote
+>şunun dışındaki her şeyle</quote
 > eşleşen bir <quote
 >negatif</quote
 > sınıf oluşturmak olanaklıdır. Bunu yapmak için sınıfın başına bir şapka (<literal
@@ -307,7 +307,7 @@ doğrudan uyumlu değildir.</synopsis>
 >c</quote
 > <emphasis
 >dışındaki</emphasis
-> herhangi bir karakterler eşleşir.</para>
+> herhangi bir karakterle eşleşir.</para>
 
 <para
 >Gerçek karakterlerin yanı sıra bazı kısaltmalar da tanımlanmış olup bu da işimizi biraz daha kolaylaştırmaktadır: <variablelist>
@@ -341,7 +341,7 @@ doğrudan uyumlu değildir.</synopsis>
 ></term>
 <listitem
 ><para
->Bu, &ASCII; satır besleme karakteriyle (LF, 0x0A, Unix yeni satır) eşleşir.</para
+>Bu, &ASCII; satır besleme karakteriyle (LF, 0x0A, Unix yenisatır) eşleşir.</para
 ></listitem>
 </varlistentry>
 
@@ -385,7 +385,7 @@ doğrudan uyumlu değildir.</synopsis>
 
 <listitem
 ><para
->Bu, onaltılık hhhh Unicode karakteriyle eşleşir (0x0000 ve 0xFFFF arasında). \0ooo (&ie;, \zero ooo), ooo sekizlik &ASCII;/Latin-1 karakteriyle eşleşir (0 ve 0377).</para
+>Bu, on altılık hhhh Unicode karakteriyle eşleşir (0x0000 ve 0xFFFF arasında). \0ooo (&ie;, \zero ooo), ooo sekizlik &ASCII;/Latin-1 karakteriyle eşleşir (0 ve 0377 arasında).</para
 ></listitem>
 </varlistentry>
 
@@ -396,7 +396,7 @@ doğrudan uyumlu değildir.</synopsis>
 > (nokta)</term>
 <listitem
 ><para
->Bu, herhangi bir karakterle eşleşir (yeni satır içerilir).</para
+>Bu, herhangi bir karakterle eşleşir (yenisatır içerilir).</para
 ></listitem>
 </varlistentry>
 
@@ -478,7 +478,7 @@ doğrudan uyumlu değildir.</synopsis>
 ></term>
 <listitem
 ><para
->Bu, sözcük karakteri olmayan herhangi bir karakterler eşleşir; bu durumda bu harfler, sayılar ve alt çizgi dışındaki her şey olabilir. <literal
+>Bu, sözcük karakteri olmayan herhangi bir karakterle eşleşir; bu durumda bu harfler, sayılar ve alt çizgi dışındaki her şey olabilir. <literal
 >[^a-zA-Z0-9_]</literal
 > veya <literal
 >[^\w]</literal
@@ -493,9 +493,9 @@ doğrudan uyumlu değildir.</synopsis>
 
 <para
 ><emphasis
->Sınıfların POSIX biçimine simgelemi</emphasis
+>Sınıfların POSIX simgelemi</emphasis
 >, <userinput
->[:&lt;class name&gt;:]</userinput
+>[:&lt;sınıf adı&gt;:]</userinput
 > de ayrıca desteklenir. Örneğin, <userinput
 >[:digit:]</userinput
 >, <userinput
@@ -540,7 +540,7 @@ doğrudan uyumlu değildir.</synopsis>
 > (şapka)</term>
 <listitem
 ><para
->İlk karakter ise negatif sınıfı belirtir. Sınıfın ilk karakteri ise sözcüğün tam anlamıyla eşleşecek biçimde kaçırılmalıdır.</para
+>İlk karakter ise negatif sınıfı belirtir. Sınıfın ilk karakteri ise düz karakter olarak eşleşmesi için kaçırılmalıdır.</para
 ></listitem>
 </varlistentry>
 <varlistentry>
@@ -641,11 +641,11 @@ doğrudan uyumlu değildir.</synopsis>
 > grubu kullanın.</para>
 
 <para
->Örneğin, aynı sözcüğün virgülle ve büyük olasılıkla bir miktar boşlukla ayrılmış iki örneğini bulmak istiyorsanız <userinput
+>Örneğin, aynı sözcüğün virgülle ve belki bir miktar boşlukla ayrılmış iki örneğini bulmak istiyorsanız <userinput
 >(\w+),\s*\1</userinput
 > yazabilirsiniz. <literal
 >\w+</literal
-> alt dizgisi bir sözcük karakterleri parçası bulur ve ifadenin tümü onlardan sonra bir virgül, 0 veya birden çok boşluk ve aynı miktarda sözcük karakteri geliyorsa eşleşir. (<literal
+> alt dizgisi bir sözcük karakterleri parçası bulur ve ifadenin tümü onlardan sonra bir virgül, 0 veya birden çok boşluk ve aynı sözcük karakterleri parçası geliyorsa eşleşir. (<literal
 >\1</literal
 > dizgesi, <emphasis
 >paranteze alınmış ilk alt dizgiye</emphasis
@@ -653,15 +653,15 @@ doğrudan uyumlu değildir.</synopsis>
 
 <note>
 <para
-><userinput
+>Ardından başka rakamlar geldiğinde <userinput
 >\1</userinput
-> kullanımı ile ilgili anlatım bozukluklarını önlemek için ardına birkaç rakam koyun (&eg; <userinput
+> kullanımının yol açabileceği belirsizliği önlemek için (&eg; <userinput
 >\12</userinput
->, 12. alt dizgi veya <userinput
+>, 12. alt dizgi de olabilir, ardından <userinput
 >2</userinput
-> içeren ilk alt dizgi olabilir); birden çok rakamlı alt dizgiler için biz <userinput
+> gelen ilk alt dizgi de) birden çok rakamlı alt dizgilerde <userinput
 >\{12}</userinput
-> kullanıyoruz.</para>
+> söz dizimini kullanıyoruz.</para>
 <para
 >Örnekler:</para>
 <itemizedlist>
@@ -670,7 +670,7 @@ doğrudan uyumlu değildir.</synopsis>
 ><userinput
 >\{12}1</userinput
 >, <quote
->12 alt dizgisini kullan</quote
+>12. alt dizgiyi kullan</quote
 > anlamına gelir</para
 ></listitem>
 <listitem
@@ -695,10 +695,10 @@ doğrudan uyumlu değildir.</synopsis>
 
 <sect3 id="lookahead-assertions">
 <title
->İleri Savlar</title>
+>İleriye Bakış Savları</title>
 
 <para
->Bir ileri sav, ya <literal
+>Bir ileriye bakış savı, ya <literal
 >?=</literal
 > ya da <literal
 >?!</literal
@@ -729,17 +729,17 @@ doğrudan uyumlu değildir.</synopsis>
 
 <sect3 id="lookbehind-assertions">
 <title
->Arkaya Savlar</title>
+>Geriye Bakış Savları</title>
 
 <para
->Bir arkaya sav, ya <literal
+>Bir geriye bakış savı, ya <literal
 >?&lt;=</literal
 > ya da <literal
 >?&lt;!</literal
 > ile başlayan bir alt dizgidir.</para>
 
 <para
->Arka sav, ileri sav ile aynı etkiye sahiptir; ancak geriye doğru çalışır. Örneğin, <quote
+>Geriye bakış, ileriye bakış ile aynı etkiye sahiptir; ancak geriye doğru çalışır. Örneğin, <quote
 >fruit</quote
 > düz dizgesiyle yalnızca önünde <quote
 >grape</quote
@@ -898,7 +898,7 @@ doğrudan uyumlu değildir.</synopsis>
 >{</literal
 > ve <literal
 >}</literal
->) ve genellikle <literal
+>) ve genel olarak <literal
 >{[en-az-oluş][,[en-çok-oluş]]}</literal
 > biçimindedirler </para>
 
@@ -1016,7 +1016,7 @@ doğrudan uyumlu değildir.</synopsis>
 >Açgözlülük</title>
 
 <para
->En çok değere sahip olmayan niceleyiciler kullanılırken, düzenli ifadeler aranan dizgenin olabildiğince büyük bölümüyle eşleşmeye varsayılandır, buna genellikle <emphasis
+>En çok değere sahip olmayan niceleyiciler kullanılırken, düzenli ifadeler aranan dizgenin olabildiğince büyük bölümüyle varsayılan olarak eşleşir; buna genellikle <emphasis
 >açgözlü</emphasis
 > davranış denir.</para>
 
@@ -1025,7 +1025,7 @@ doğrudan uyumlu değildir.</synopsis>
 >açgözlülüğü kapatmanın</quote
 > yollarını sağlar; ancak grafiksel bir ortamda bu özelliğe erişmenizi sağlamak arayüzün sorumluluğundadır. Örneğin, düzenli ifade araması sağlayan bir arama iletişim kutusunda <quote
 >En az eşleşme</quote
-> etiketli bir onay kutusu bulunabilir ve ayrıca açgözlülüğün varsayılan davranış olup olmadığının belirtilmesi gerekir.</para>
+> etiketli bir onay kutusu bulunabilir ve ayrıca açgözlülüğün öntanımlı davranış olup olmadığının belirtilmesi gerekir.</para>
 
 </sect2>
 
@@ -1124,10 +1124,10 @@ doğrudan uyumlu değildir.</synopsis>
 <para
 >Bir savın eşleşecek bir karaktere gereksinimi yoktur; olası bir eşleşmeyi onaylamadan önce çevreyi araştırır. Örneğin, <emphasis
 >sözcük sınırı</emphasis
-> savı, konumunda bir sözcüğün karşısında sözcük olmayan bir karakter bulmaya çalışmaz, bunun yerine bir sözcük karakterinin bulunmadığından emin olur. Bu, hiçbir karakterin olmadığı durumda iddianın eşleşebileceği anlamına gelir; örneğin aranan bir dizgenin sonunda.</para>
+> savı, konumunda bir sözcüğün karşısında sözcük olmayan bir karakter bulmaya çalışmaz, bunun yerine bir sözcük karakterinin bulunmadığından emin olur. Bu, hiçbir karakterin olmadığı durumda savın eşleşebileceği anlamına gelir; yani aranan bir dizgenin sonunda.</para>
 
 <para
->Bazı savların aslında eşleşecek bir dizgisi vardır; ancak dizge eşleşmesinin parçası, tam ifade eşleşmesinin sonucunun bir parçası olmayacaktır.</para>
+>Bazı savların aslında eşleşecek bir dizgisi vardır; ancak dizgenin bununla eşleşen bölümü, tam ifade eşleşmesinin sonucunun bir parçası olmayacaktır.</para>
 
 <para
 >Burada belgelenen düzenli ifadeler aşağıdaki savları destekler: <variablelist>
@@ -1225,12 +1225,12 @@ doğrudan uyumlu değildir.</synopsis>
 <term
 ><userinput
 >(?=DİZGİ)</userinput
-> (pozitif ileri bakış)</term>
+> (pozitif ileriye bakış)</term>
 <listitem
 ><para
->İleriye bakan bir sav, dizgenin olası bir eşleşmeyi takip eden kısmına bakar. Olası eşleşmeyi takip eden metin savın <emphasis
+>Bir ileriye bakış savı, dizgenin olası bir eşleşmeyi izleyen kısmına bakar. Olası eşleşmeyi izleyen metin savın <emphasis
 >DİZGİ</emphasis
->’siyle eşleşmezse pozitif bakış dizgenin eşleşmesini engeller; ancak bununla eşleşen metin sonuçta içerilmez.</para>
+>’siyle eşleşmezse pozitif ileriye bakış dizgenin eşleşmesini engeller; ancak bununla eşleşen metin sonuçta içerilmez.</para>
 <para
 ><userinput
 >handy(?=\w)</userinput
@@ -1248,13 +1248,13 @@ doğrudan uyumlu değildir.</synopsis>
 <term
 ><userinput
 >(?!DİZGİ)</userinput
-> (negatif ileri bakış)</term>
+> (negatif ileriye bakış)</term>
 
 <listitem
 ><para
->Negatif bakış, aranan dizgenin aşağıdaki bölümünün <emphasis
+>Negatif ileriye bakış, aranan dizgenin izleyen bölümü <emphasis
 >DİZGİ</emphasis
-> ile eşleşmesi durumunda olası bir eşleşmenin onaylanmasını önler.</para>
+> ile eşleşiyorsa olası bir eşleşmenin onaylanmasını önler.</para>
 <para
 ><userinput
 >const \w+\b(?!\s*&amp;)</userinput
@@ -1268,7 +1268,7 @@ doğrudan uyumlu değildir.</synopsis>
 >const QString</quote
 > ile eşleşmez; çünkü <quote
 >&amp;</quote
-> negatif ileriye bakan sav dizgisi ile eşleşir.</para>
+> negatif ileriye bakış savının dizgisi ile eşleşir.</para>
 </listitem>
 </varlistentry>
 
@@ -1276,26 +1276,26 @@ doğrudan uyumlu değildir.</synopsis>
 <term
 ><userinput
 >(?&lt;=DİZGİ)</userinput
-> (pozitif geri bakış)</term>
+> (pozitif geriye bakış)</term>
 <listitem
 ><para
->Arkaya bakma, ileriye bakmayla aynı etkiye sahiptir; ancak geriye doğru çalışır. Geriye doğru bir bakış, dizgenin olası bir eşleşmeden önceki kısmına bakar. Pozitif geriye bakış, yalnızca savın <emphasis
+>Geriye bakış, ileriye bakış ile aynı etkiye sahiptir; ancak geriye doğru çalışır. Geriye bakış, dizgenin olası bir eşleşmeden önceki kısmına bakar. Pozitif geriye bakış, bir dizgeyle yalnızca öncesinde savın <emphasis
 >DİZGİ</emphasis
->’sinden önce geliyorsa bir dizgeyle eşleşir; ancak bununla eşleşen metin sonuçta içerilmez.</para>
+>’si varsa eşleşir; ancak bununla eşleşen metin sonuçta içerilmez.</para>
 <para
 ><userinput
 >(?&lt;=cup)cake</userinput
-> ifadesi,<quote
+> ifadesi, <quote
 >cake</quote
-> ile yalnızca önünde <quote
+> ile yalnızca öncesinde <quote
 >cup</quote
-> geliyorsa eşleşir (<quote
+> varsa eşleşir (<quote
 >cupcake</quote
-> gibi; ancak <quote
+> içinde eşleşir; ancak <quote
 >cheesecake</quote
-> veya tek başına <quote
+> içinde veya tek başına <quote
 >cake</quote
-> değilse).</para>
+> ile eşleşmez).</para>
 </listitem>
 </varlistentry>
 
@@ -1303,12 +1303,12 @@ doğrudan uyumlu değildir.</synopsis>
 <term
 ><userinput
 >(?&lt;!DİZGİ)</userinput
-> (negatif geri bakış)</term>
+> (negatif geriye bakış)</term>
 <listitem
 ><para
 >Negatif geriye bakış, aranan dizgenin önceki kısmı <emphasis
 >DİZGİ</emphasis
-> ile eşleşmiyorsa olası bir eşleşmenin onaylanmasını önler.</para>
+> ile eşleşiyorsa olası bir eşleşmenin onaylanmasını önler.</para>
 <para
 ><userinput
 >(?&lt;![\w\.])[0-9]+</userinput

@@ -131,7 +131,7 @@
 <title
 >Genel</title>
 <para
->Bu bölüm, &kate; için bir kaç global seçenek içerir</para>
+>Bu bölüm, &kate; için birkaç global seçenek içerir</para>
 
 <variablelist>
 
@@ -172,11 +172,11 @@
 >Hata</guimenuitem
 > (hata durumunda), <guimenuitem
 >Uyarı</guimenuitem
-> (uyarı durumunda veya yukarıdakinde), <guimenuitem
+> (uyarı ve üstü durumlarda), <guimenuitem
 >Bilgi</guimenuitem
-> (bilgi varken veya yukarıdakinde) ve <guimenuitem
+> (bilgi ve üstü durumlarda) ve <guimenuitem
 >Günlük</guimenuitem
-> (günlük durumunda veya yukarıdakinde) seçenekleri kullanılabilirdir.</para>
+> (günlük ve üstü durumlarda) seçenekleri kullanılabilirdir.</para>
 </listitem>
 </varlistentry>
 
@@ -188,7 +188,7 @@
 ></term>
 <listitem
 ><para
->Etkinleştirildiğinde &kate;, ana pencere giriş odağını aldığında uygulamanın dışından değiştirilen tüm dosyalar hakkında kalıcı bir iletişim kutusuyla sizi bilgilendirecektir. Değiştirilen birkaç dosyayla aynı anda ilgilenebileceksiniz; değiştirilenleri yeniden yükleyebilir, kaydedebilir veya gruplar halinde dosyaları atabilirsiniz.</para>
+>Etkinleştirildiğinde &kate;, ana pencere giriş odağını aldığında uygulamanın dışından değiştirilen tüm dosyalar hakkında kapatılana dek pencereyi engelleyen bir iletişim kutusuyla sizi bilgilendirecektir. Değiştirilen birkaç dosyayla aynı anda ilgilenebileceksiniz; değiştirilen dosyaları gruplar hâlinde yeniden yükleyebilir, kaydedebilir veya gözden çıkarabilirsiniz.</para>
 <para
 >Etkinleştirilmemişse &kate;, yalnızca o dosyanın görünümü odaklandığında, değiştirilen her dosya için ne yapmanız gerektiğini ayrı ayrı soracaktır.</para>
 </listitem>
@@ -218,7 +218,7 @@
 ><para
 ><link linkend="view-quick-open"
 >Tez Aç</link
-> aracı için liste kipini ayarlayın. Dosyalar hem adları hem de yollarıyla eşleştirilebilir.</para
+> aracı için liste kipini ayarlayın. Dosyalar adlarıyla veya yollarıyla eşleştirilebilir.</para
 ></listitem>
 </varlistentry>
 
@@ -345,11 +345,11 @@
 <term
 ><anchor id="config-general-elide-tab-text"/>
 <guilabel
->Sekme metnini yuvarla</guilabel
+>Sekme metnini kısalt</guilabel
 ></term>
 <listitem
 ><para
->İşaretlendiğinde, sekme metni pek uzunsa yuvarlanabilir.</para
+>İşaretlendiğinde, sekme metni pek uzunsa kısaltılabilir.</para
 ></listitem>
 </varlistentry>
 </variablelist>
@@ -378,8 +378,8 @@
 >Fare geri düğmesi eylemini <guimenuitem
 >Önceki sekme</guimenuitem
 > ve <guimenuitem
->Geri geçmiş</guimenuitem
-> düğmeleri arasında seçmeye izin verir.</para
+>Geçmişte geri</guimenuitem
+> ögeleri arasında seçmeye izin verir.</para
 ></listitem>
 </varlistentry>
 
@@ -394,8 +394,8 @@
 >Fare ileri düğmesi eylemini <guimenuitem
 >Sonraki sekme</guimenuitem
 > ve <guimenuitem
->İleri geçmiş</guimenuitem
-> düğmeleri arasında seçmeye izin verir.</para
+>Geçmişte ileri</guimenuitem
+> ögeleri arasında seçmeye izin verir.</para
 ></listitem>
 </varlistentry>
 </variablelist>
@@ -404,21 +404,6 @@
 </varlistentry
 ><!-- /mouse group -->
 </variablelist>
-</sect2>
-
-<sect2 id="config-dialog-context-menu">
-<title
->Bağlam Menüleri</title>
-
-<para
->Bu sayfada &kate; bağlam menülerinin girdileri menüye göre gruplandırılmış olarak listelenir: Düzenleyicinin bağlam menüsü, sekmeler ve ilgili eklentiler etkinleştirilmişse <guilabel
->Belgeler</guilabel
-> ve <guilabel
->Projeler</guilabel
-> araç görünümleri olarak gruplanır. Bağlam menüsünden gizlemek için bir girdinin işaretini kaldırın. Gizli girdiler ana menüde ve kısayolları aracılığıyla kullanılabilir durumda kalır.</para>
-
-<para
->Düzenleyicinin bağlam menüsündeki girdiler, eklentiler tarafından eklenenleri içerir; yalnızca geçerli pencerede var olan girişler listelenir. Şu anda devre dışı bırakılan eklentilerin girdilerinin ayarları korunur.</para>
 </sect2>
 
 <sect2 id="config-dialog-sessions">
@@ -441,8 +426,8 @@
 <listitem>
 <para
 >&kate;’in başlangıçta nasıl davranmasını istediğinizi seçin. Bu ayar, <link linkend="command-line-options"
->command line</link
-> seçenekleri verilerek geçersiz kılınabilir.</para>
+>komut satırında</link
+> ne yapılacağı belirtilerek geçersiz kılınabilir.</para>
 <variablelist>
 <varlistentry>
 <term
@@ -471,7 +456,7 @@
 ></term>
 <listitem
 ><para
->&kate;, tercih ettiğiniz oturumu seçmenizi veya kaydedilmemişse varsayılan oturumu yüklemenizi sağlayan küçük bir iletişim kutusu görüntüleyecektir. Bu, varsayılan davranıştır. Çok sayıda farklı oturumu sık sık kullanıyorsanız yararlıdır.</para
+>&kate;, tercih ettiğiniz oturumu seçmenizi veya kaydedilmemişse öntanımlı oturumu yüklemenizi sağlayan küçük bir iletişim kutusu görüntüleyecektir. Bu, öntanımlı davranıştır. Çok sayıda farklı oturumu sık sık kullanıyorsanız yararlıdır.</para
 ></listitem>
 </varlistentry>
 </variablelist>
@@ -489,7 +474,7 @@
 <para
 >&kate;’in kapatma sırasında nasıl davranmasını istediğinizi seçin. &kate;’in neyi <guilabel
 >Kendiliğinden kaydet ve geri yükle</guilabel
-> yapmasını tanımlamak olanaklıdır.</para>
+> yapacağını tanımlamak olanaklıdır.</para>
 <variablelist>
 <varlistentry>
 <term
@@ -568,7 +553,7 @@
 <term
 ><anchor id="config-sessions-delete-meta-information-after"/>
 <guilabel
->Kullanılmayan üst bilgiyi sil</guilabel
+>Kullanılmayan üst bilgiyi şu süreden sonra sil</guilabel
 ></term>
 <listitem
 ><para
@@ -578,7 +563,7 @@
 
 </variablelist>
 <para
->Oturum verilerinde yapılan herhangi bir değişiklik (açık dosyalar ve etkinse pencere/yapılandırma) her zaman kaydedilecektir.</para>
+>Oturum verilerinde yapılan herhangi bir değişiklik (açık dosyalar ve etkinse pencere yapılandırması) her zaman kaydedilecektir.</para>
 
 </sect2>
 
@@ -587,7 +572,7 @@
 >Eklentiler</title>
 
 <para
->Bu sayfa, &kate; uygulamasında kurulu eklentilerin bir listesini sağlar. Her eklenti, adı ve kısa bir açıklamasıyla temsil edilir. Temsil ettiği eklentiyi etkinleştirmek için onay kutusunu bir ögeyle işaretleyebilirsiniz. </para>
+>Bu sayfa, &kate; uygulamasında kurulu eklentilerin bir listesini sağlar. Her eklenti, adı ve kısa bir açıklamasıyla temsil edilir. Bir eklentiyi etkinleştirmek için onu temsil eden ögenin onay kutusunu işaretleyebilirsiniz. </para>
 
 <para
 >Bir eklenti yapılandırma seçenekleri sağlıyorsa bunlara erişebileceğiniz bir bölüm bu sayfanın alt ögesi olarak görünecektir.</para>

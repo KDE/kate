@@ -43,7 +43,7 @@
 >Söz Dizimi Vurgulamalarıyla Çalışmak</title>
 
 <para
->Söz dizimi vurgulama tanımlarını eklemek veya düzenlemek hakkında bilgi için &katepart; El Kitabı’da Geliştirme bölümünün <ulink url="help:/katepart/highlight.html"
+>Söz dizimi vurgulama tanımlarını eklemek veya düzenlemek hakkında bilgi için &katepart; El Kitabı’nın Geliştirme bölümünün <ulink url="help:/katepart/highlight.html"
 >Söz Dizimi Vurgulamalarıyla Çalışmak</ulink
 > bölümüne bakın.</para>
 
@@ -54,7 +54,7 @@
 > &javascript; ile Betik Yazımı</title>
 
 <para
->&javascript; ile betik yazımı hakkında bilgi için <ulink url="help:/katepart/highlight.html"
+>&javascript; ile betik yazımı hakkında bilgi için <ulink url="help:/katepart/dev-scripting.html"
 >&katepart; El Kitabı</ulink
 >’nın &javascript; ile betik yazımı bölümüne bakın.</para>
 
@@ -67,7 +67,7 @@
 <para
 ><link linkend="kate-application-plugins"
 >&kate; Uygulama Eklentileri</link
->, düşleyebileceğiniz herhangi bir biçimde &kate; düzenleyicisinin işlevselliğini genişletir, &kate;’in yazıldığı programlama dili olan C++ programlama dilini kullanarak yazılmıştır.</para>
+>, &kate; düzenleyicisinin işlevselliğini düşleyebileceğiniz her biçimde genişletir ve &kate;’in yazıldığı programlama dili olan C++ ile yazılır.</para>
 
 <para
 >Başlamak için &kate; web sitesindeki <ulink url="https://kate-editor.org/2004/01/06/writing-a-kate-plugin/"

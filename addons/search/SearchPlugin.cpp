@@ -328,6 +328,16 @@ KatePluginSearchView::KatePluginSearchView(KTextEditor::Plugin *plugin, KTextEdi
     layout->setContentsMargins(0, 0, 0, 0);
     layout->setSpacing(0);
 
+    m_ui.searchGridLayout->setSpacing(searchUi->style()->pixelMetric(QStyle::PM_LayoutHorizontalSpacing));
+    m_ui.searchGridLayout->setContentsMargins(searchUi->style()->pixelMetric(QStyle::PM_LayoutLeftMargin),
+                                              searchUi->style()->pixelMetric(QStyle::PM_LayoutTopMargin),
+                                              searchUi->style()->pixelMetric(QStyle::PM_LayoutRightMargin),
+                                              searchUi->style()->pixelMetric(QStyle::PM_LayoutBottomMargin));
+    m_ui.folderOptionsGrid->setContentsMargins(searchUi->style()->pixelMetric(QStyle::PM_LayoutLeftMargin),
+                                               0,
+                                               searchUi->style()->pixelMetric(QStyle::PM_LayoutRightMargin),
+                                               searchUi->style()->pixelMetric(QStyle::PM_LayoutBottomMargin));
+
     container->setFocusProxy(m_ui.searchCombo);
     connect(container, &ContainerWidget::nextFocus, this, &KatePluginSearchView::nextFocus);
 
@@ -2271,60 +2281,48 @@ void KatePluginSearchView::onResize(const QSize &size)
         m_isVerticalLayout = true;
 
         // Search row 1
-        m_ui.gridLayout->addWidget(m_ui.searchCombo, 0, 0, 1, 4);
+        m_ui.searchGridLayout->addWidget(m_ui.searchCombo, 0, 0, 1, 4);
         // Search row 2
-        m_ui.gridLayout->addWidget(m_ui.searchButton, 1, 0);
-        m_ui.gridLayout->addWidget(m_ui.stopAndNext, 1, 1);
-        m_ui.gridLayout->addWidget(m_ui.searchOptionsLayoutW, 1, 2);
-        m_ui.gridLayout->addWidget(m_ui.newTabButton, 1, 3);
+        m_ui.searchGridLayout->addWidget(m_ui.searchButton, 1, 0);
+        m_ui.searchGridLayout->addWidget(m_ui.stopAndNext, 1, 1);
+        m_ui.searchGridLayout->addWidget(m_ui.searchOptionsLayoutW, 1, 2);
+        m_ui.searchGridLayout->addWidget(m_ui.newTabButton, 1, 3);
 
         // Replace row 1
-        m_ui.gridLayout->addWidget(m_ui.replaceCombo, 2, 0, 1, 4);
+        m_ui.searchGridLayout->addWidget(m_ui.replaceCombo, 2, 0, 1, 4);
 
         // Replace row 2
-        m_ui.gridLayout->addWidget(m_ui.replaceButton, 3, 0);
-        m_ui.gridLayout->addWidget(m_ui.replaceCheckedBtn, 3, 1);
-        m_ui.gridLayout->addWidget(m_ui.searchPlaceCombo, 3, 2);
-        m_ui.gridLayout->addWidget(m_ui.displayOptions, 3, 3);
+        m_ui.searchGridLayout->addWidget(m_ui.replaceButton, 3, 0);
+        m_ui.searchGridLayout->addWidget(m_ui.replaceCheckedBtn, 3, 1);
+        m_ui.searchGridLayout->addWidget(m_ui.searchPlaceCombo, 3, 2);
+        m_ui.searchGridLayout->addWidget(m_ui.displayOptions, 3, 3);
 
-        // Folder options row 1
-        m_ui.gridLayout->addWidget(m_ui.folderOptions, 4, 0, 1, 4);
-
-        // Results
-        m_ui.gridLayout->addWidget(m_ui.resultWidget, 5, 0, 1, 4);
-
-        m_ui.gridLayout->setColumnStretch(0, 0);
-        m_ui.gridLayout->setColumnStretch(2, 1);
-        m_ui.gridLayout->setRowStretch(3, 0);
-        m_ui.gridLayout->setRowStretch(5, 1);
+        m_ui.searchGridLayout->setColumnStretch(0, 0);
+        m_ui.searchGridLayout->setColumnStretch(2, 1);
+        m_ui.searchGridLayout->setRowStretch(3, 0);
+        m_ui.searchGridLayout->setRowStretch(5, 1);
 
     } else if (m_isVerticalLayout && !vertical) {
         // Change layout to horizontal (top/bottom)
         m_isVerticalLayout = false;
         // Top row
-        m_ui.gridLayout->addWidget(m_ui.searchCombo, 0, 0);
-        m_ui.gridLayout->addWidget(m_ui.searchButton, 0, 1);
-        m_ui.gridLayout->addWidget(m_ui.stopAndNext, 0, 2);
-        m_ui.gridLayout->addWidget(m_ui.searchOptionsLayoutW, 0, 3);
-        m_ui.gridLayout->addWidget(m_ui.newTabButton, 0, 4);
+        m_ui.searchGridLayout->addWidget(m_ui.searchCombo, 0, 0);
+        m_ui.searchGridLayout->addWidget(m_ui.searchButton, 0, 1);
+        m_ui.searchGridLayout->addWidget(m_ui.stopAndNext, 0, 2);
+        m_ui.searchGridLayout->addWidget(m_ui.searchOptionsLayoutW, 0, 3);
+        m_ui.searchGridLayout->addWidget(m_ui.newTabButton, 0, 4);
 
         // Second row
-        m_ui.gridLayout->addWidget(m_ui.replaceCombo, 1, 0);
-        m_ui.gridLayout->addWidget(m_ui.replaceButton, 1, 1);
-        m_ui.gridLayout->addWidget(m_ui.replaceCheckedBtn, 1, 2);
-        m_ui.gridLayout->addWidget(m_ui.searchPlaceCombo, 1, 3);
-        m_ui.gridLayout->addWidget(m_ui.displayOptions, 1, 4);
+        m_ui.searchGridLayout->addWidget(m_ui.replaceCombo, 1, 0);
+        m_ui.searchGridLayout->addWidget(m_ui.replaceButton, 1, 1);
+        m_ui.searchGridLayout->addWidget(m_ui.replaceCheckedBtn, 1, 2);
+        m_ui.searchGridLayout->addWidget(m_ui.searchPlaceCombo, 1, 3);
+        m_ui.searchGridLayout->addWidget(m_ui.displayOptions, 1, 4);
 
-        // Third row
-        m_ui.gridLayout->addWidget(m_ui.folderOptions, 2, 0, 1, 5);
-
-        // Results
-        m_ui.gridLayout->addWidget(m_ui.resultWidget, 3, 0, 1, 5);
-
-        m_ui.gridLayout->setColumnStretch(0, 1);
-        m_ui.gridLayout->setColumnStretch(2, 0);
-        m_ui.gridLayout->setRowStretch(3, 1);
-        m_ui.gridLayout->setRowStretch(5, 0);
+        m_ui.searchGridLayout->setColumnStretch(0, 1);
+        m_ui.searchGridLayout->setColumnStretch(2, 0);
+        m_ui.searchGridLayout->setRowStretch(3, 1);
+        m_ui.searchGridLayout->setRowStretch(5, 0);
     }
 }
 

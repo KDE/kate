@@ -1423,21 +1423,21 @@ Remove selected Add new mapping Import from vimrc file-->
 <varlistentry>
 <term
 ><guilabel
->Yedek dosyaları için önek</guilabel
+>Yedek dosyaları için ön ek</guilabel
 ></term>
 <listitem>
 <para
->Yedek dosyası adlarına iliştirilecek öneki girin.</para>
+>Yedek dosyası adlarına iliştirilecek ön eki girin.</para>
 </listitem>
 </varlistentry>
 <varlistentry>
 <term
 ><guilabel
->Yedek dosyaları için sonek</guilabel
+>Yedek dosyaları için son ek</guilabel
 ></term>
 <listitem>
 <para
->Yedek dosyası adlarına iliştirilecek soneki girin.</para>
+>Yedek dosyası adlarına iliştirilecek son eki girin.</para>
 </listitem>
 </varlistentry>
 <varlistentry>

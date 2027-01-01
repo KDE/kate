@@ -450,7 +450,7 @@
 <para
 ><userinput
 >Document:FileBaseName</userinput
->: Geçerli belgenin yolu ve soneki olmadan dosya tabanı adı</para>
+>: Geçerli belgenin yolu ve son eki olmadan dosya tabanı adı</para>
 <para
 ><userinput
 >Document:FileExtension</userinput
@@ -1227,7 +1227,7 @@
 >%d</guilabel
 > ve geçerli dosyanın taban adı için <guilabel
 >%n</guilabel
-> (soneksiz dosya adı).</para
+> (son eksiz dosya adı).</para
 ></listitem>
 </varlistentry>
 
@@ -4770,7 +4770,7 @@ exec myserver
 >Yürütme ortamı ayarı</title>
 
 <para
->Yukarıdaki Python virtualenv örneği, normal ana bilgisayar ortamından farklı ve ayrı bir şekilde çalışan bir “yürütme ortamı”nın yalnızca bir örneğidir. Bu, farklı değişken ayarları (örneğin virtualenv), bir (s)chroot kurulumu (yeni kök olarak başka bir dizine geçme), bir kapsayıcı (örneğin podman, docker) veya başka bir ana bilgisayara SSH oturumu ile elde edilebilir. Her durumda, “diğer ortam” bir “yürütme öneki” ile tanımlanır. Yani, bir program, sonuna amaçlanan çağrı eklenen bir “önek” (bir program ve argümanlar) aracılığıyla diğer ortamda çağrılabilir/çalıştırılabilir. Örneğin, <literal
+>Yukarıdaki Python virtualenv örneği, normal ana bilgisayar ortamından farklı ve ayrı bir şekilde çalışan bir “yürütme ortamı”nın yalnızca bir örneğidir. Bu, farklı değişken ayarları (örneğin virtualenv), bir (s)chroot kurulumu (yeni kök olarak başka bir dizine geçme), bir kapsayıcı (örneğin podman, docker) veya başka bir ana bilgisayara SSH oturumu ile elde edilebilir. Her durumda, “diğer ortam” bir “yürütme ön eki” ile tanımlanır. Yani, bir program, sonuna amaçlanan çağrı eklenen bir “ön ek” (bir program ve argümanlar) aracılığıyla diğer ortamda çağrılabilir/çalıştırılabilir. Örneğin, <literal
 >podman exec -i kapsayıcı-adı</literal
 > veya <literal
 >ssh kullanıcı@makine</literal
@@ -4831,13 +4831,13 @@ exec myserver
 >lspclient</literal
 > bölümünde (eşleşen <literal
 >hostname</literal
-> belirten) başka bir nesne aranır ve eşleşen bir nesne birleştirme için temel olarak kullanılır. Sonuç olarak, bir LSP sunucusunun (C ve Python için) komut satırı belirtilen (değişkenle değiştirilmiş) öneke eklenir ve bu nedenle verilen kapsayıcı içinde başlatılır. Elbette, kapsayıcının düzgün bir şekilde başlatılmış durumda ve uygun LSP sunucularıyla donatılmış olması gerekir. <literal
+> belirten) başka bir nesne aranır ve eşleşen bir nesne birleştirme için temel olarak kullanılır. Sonuç olarak, bir LSP sunucusunun (C ve Python için) komut satırı belirtilen (değişkenle değiştirilmiş) ön eke eklenir ve bu nedenle verilen kapsayıcı içinde başlatılır. Elbette, kapsayıcının düzgün bir şekilde başlatılmış durumda ve uygun LSP sunucularıyla donatılmış olması gerekir. <literal
 >lspclient</literal
 > içindeki <literal
 >global</literal
 > bölümünü kullanmak cazip gelebilir. Bu da işe yarayabilir; ancak o zaman <emphasis
 >tüm</emphasis
-> LSP sunucuları, örneğin Markdown, Bash betiği veya JSON için olanlar da dâhil olmak üzere, bu önekle başlatılacaktır. Büyük olasılıkla, olağan ana bilgisayar bunları (kullanımdaysa) yine de sağlayacaktır. Dolayısıyla, her zaman olduğu gibi, bu sizin özel kurulumunuza bağlıdır. </para>
+> LSP sunucuları, örneğin Markdown, Bash betiği veya JSON için olanlar da dâhil olmak üzere, bu ön ekle başlatılacaktır. Büyük olasılıkla, olağan ana bilgisayar bunları (kullanımdaysa) yine de sağlayacaktır. Dolayısıyla, her zaman olduğu gibi, bu sizin özel kurulumunuza bağlıdır. </para>
 
 <para
 >Ancak, LSP sunucusu artık düzenleyici tarafından görülen ve kullanılan (yerel) yollardan farklı (uzak) yollar gözlemleyebilir. Belirtilen <literal
@@ -4938,7 +4938,7 @@ $ socat 'exec:podman exec -i kapsayıcı-adı /usr/lib/openssh/sftp-server'
 # …
 $ fusermount -u /bir-yer/kapsayıcı-adı
 </screen
-> Uzak kök dizininin ana bilgisayar dosya sistemine bu şekilde bağlanmasının, (her şeyi kendiliğinden düzenleyen çok zeki bir önek başlatıcısı olmadığı sürece) <literal
+> Uzak kök dizininin ana bilgisayar dosya sistemine bu şekilde bağlanmasının, (her şeyi kendiliğinden düzenleyen çok zeki bir ön ek başlatıcısı olmadığı sürece) <literal
 >pathMappings</literal
 > bölümünde elle ve açıkça belirtilmesinin olası olduğunu unutmayın. </para>
 
@@ -5663,7 +5663,7 @@ when finished.</para
 ></term>
 <listitem
 ><para
->Kod tamamlama kullanılırken kullanılan önek.</para
+>Kod tamamlama kullanılırken kullanılan ön ek.</para
 ></listitem>
 </varlistentry>
 

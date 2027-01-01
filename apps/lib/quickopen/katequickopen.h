@@ -11,6 +11,8 @@
 
 #include <QPointer>
 
+#include "kateprivate_export.h"
+
 class KateMainWindow;
 class QuickOpenLineEdit;
 
@@ -24,7 +26,7 @@ enum KateQuickOpenModelList : int;
 
 class QuickOpenFilterProxyModel;
 
-class KateQuickOpen : public QFrame
+class KATE_PRIVATE_EXPORT KateQuickOpen : public QFrame
 {
 public:
     KateQuickOpen(KateMainWindow *mainWindow);

@@ -55,7 +55,7 @@ enum DiffStyle {
     Raw
 };
 
-class DiffEditor : public QPlainTextEdit
+class KATE_PRIVATE_EXPORT DiffEditor : public QPlainTextEdit
 {
     Q_OBJECT
     friend class LineNumArea;
@@ -88,7 +88,7 @@ public:
     /**
      * The context menu for the text cursor position, the caller owns it.
      */
-    KATE_PRIVATE_EXPORT QMenu *createContextMenu();
+    QMenu *createContextMenu();
     bool isHunkFolded(int blockNumber);
     const LineHighlight *highlightingForLine(int line);
 

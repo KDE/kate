@@ -1041,10 +1041,9 @@ msgid "Cannot open directory '%1' as a diff."
 msgstr ""
 
 #: lib/kateapp.cpp:648
-#, fuzzy, kde-format
-#| msgid "File \"%1\" could not be moved to \"%2\""
+#, kde-format
 msgid "The diff file '%1' could not be opened: %2"
-msgstr "文件“%1”无法移动到“%2”"
+msgstr ""
 
 #: lib/kateapp.cpp:748
 #, kde-format

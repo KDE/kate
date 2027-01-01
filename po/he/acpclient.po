@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 01:06+0000\n"
-"PO-Revision-Date: 2026-12-24 08:51+0200\n"
+"PO-Revision-Date: 2026-12-31 08:53+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -282,7 +282,7 @@ msgstr "עצירה"
 #: acpclientchat.ui:289
 #, kde-format
 msgid "Stop the agent working on the current prompt"
-msgstr ""
+msgstr "לעצור את הסוכן שעובד על הבקשה הנוכחית"
 
 #: acpclientchatwidget.cpp:211 acpclientchatwidget.cpp:288
 #: acpclientchatwidget.cpp:1518
@@ -351,12 +351,12 @@ msgstr "הפעלה חודשה: %1"
 #: acpclientchatwidget.cpp:1410
 #, kde-format
 msgid "The agent rejected the prompt"
-msgstr ""
+msgstr "הסוכן דחה את הבקשה"
 
 #: acpclientchatwidget.cpp:1410
 #, kde-format
 msgid "The agent rejected the prompt: %1"
-msgstr ""
+msgstr "הסוכן דחה את הבקשה: %1"
 
 #: acpclientchatwidget.cpp:1492
 #, kde-format
@@ -399,7 +399,7 @@ msgstr "סוכן"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the agent mode, for example build or plan"
-msgstr ""
+msgstr "נא לבחור את מצב הסוכן, למשל בנייה או תכנון"
 
 #: acpclientchatwidget.cpp:2243
 #, kde-format
@@ -427,7 +427,7 @@ msgstr "שיחת ACP: הפעלה %1"
 #, kde-format
 msgctxt "@action:button add the message to the queue"
 msgid "Queue"
-msgstr ""
+msgstr "תור"
 
 #: acpclientchatwidget.cpp:2501
 #, kde-format
@@ -439,7 +439,7 @@ msgstr "שליחה"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Queue message, it is sent when the agent is done (Ctrl+Enter)"
-msgstr ""
+msgstr "הוספת הודעה לתור, היא תישלח כשהסוכן יסיים (Ctrl+Enter)"
 
 #: acpclientchatwidget.cpp:2503
 #, kde-format
@@ -451,19 +451,19 @@ msgstr "שליחת הודעה (Ctrl+Enter)"
 #, kde-format
 msgctxt "@info the agent was asked to stop"
 msgid "⏳ Stopping…"
-msgstr ""
+msgstr "⏳ נעצר…"
 
 #: acpclientchatwidget.cpp:2514
 #, kde-format
 msgctxt "@info the agent is working on a prompt"
 msgid "⏳ Working…"
-msgstr ""
+msgstr "⏳ חושב…"
 
 #: acpclientchatwidget.cpp:2516
 #, kde-format
 msgctxt "@info the agent is idle and waits for a prompt"
 msgid "✓ Ready"
-msgstr ""
+msgstr "✓ מוכן"
 
 #: acpclientchatwidget.cpp:2521
 #, kde-format
@@ -512,7 +512,7 @@ msgstr "פרוטוקול לקוח סוכן"
 #, kde-format
 msgctxt "@info"
 msgid "ACP: %1"
-msgstr ""
+msgstr "ACP: %1"
 
 #: acpclientpluginview.cpp:84
 #, kde-format
@@ -538,7 +538,7 @@ msgstr "שיחה"
 #: acpclientserver.cpp:52
 #, kde-format
 msgid "Stopping agent process"
-msgstr ""
+msgstr "תהליך הסוכן נעצר"
 
 #: acpclientserver.cpp:56
 #, kde-format
@@ -553,7 +553,7 @@ msgstr ""
 #: acpclientserver.cpp:121
 #, kde-format
 msgid "Starting agent: %1"
-msgstr ""
+msgstr "הסוכן מתחיל: %1"
 
 #: acpclientserver.cpp:160
 #, fuzzy, kde-format

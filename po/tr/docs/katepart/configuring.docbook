@@ -1396,9 +1396,9 @@ Remove selected Add new mapping Import from vimrc file-->
 ></term>
 <listitem
 ><para
->Kaydı yedeklemek, &kappname; uygulamasının diskteki dosyayı (dosyanın önceden kaydedilen sürümünü) yeni değişiklikleri kaydetmeden önce &lt;önek&gt;&lt;dosya-adı&gt;&lt;sonek&gt; olarak kaydetmesini sağlar. Yedekleme dosyası, kaydederken bir şeyler ters giderse veya daha sonra dosyanın önceki sürümünü kurtarmak isterseniz çalışmanızı kurtarmanıza yardımcı olabilir. Sonek varsayılan olarak <emphasis role="bold"
+>Kaydı yedeklemek, &kappname; uygulamasının diskteki dosyayı (dosyanın önceden kaydedilen sürümünü) yeni değişiklikleri kaydetmeden önce &lt;ön-ek&gt;&lt;dosya-adı&gt;&lt;son-ek&gt; olarak kaydetmesini sağlar. Yedekleme dosyası, kaydederken bir şeyler ters giderse veya daha sonra dosyanın önceki sürümünü kurtarmak isterseniz çalışmanızı kurtarmanıza yardımcı olabilir. Son ek varsayılan olarak <emphasis role="bold"
 >~</emphasis
-> yapılır ve önek varsayılan olarak boştur. </para>
+> yapılır ve ön ek varsayılan olarak boştur. </para>
 <variablelist>
 <varlistentry>
 <term
@@ -1423,21 +1423,21 @@ Remove selected Add new mapping Import from vimrc file-->
 <varlistentry>
 <term
 ><guilabel
->Yedek dosyaları için önek</guilabel
+>Yedek dosyaları için ön ek</guilabel
 ></term>
 <listitem>
 <para
->Yedek dosyası adlarına iliştirilecek öneki girin.</para>
+>Yedek dosyası adlarına iliştirilecek ön eki girin.</para>
 </listitem>
 </varlistentry>
 <varlistentry>
 <term
 ><guilabel
->Yedek dosyaları için sonek</guilabel
+>Yedek dosyaları için son ek</guilabel
 ></term>
 <listitem>
 <para
->Yedek dosyası adlarına iliştirilecek soneki girin.</para>
+>Yedek dosyası adlarına iliştirilecek son eki girin.</para>
 </listitem>
 </varlistentry>
 <varlistentry>

@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:17+0000\n"
-"PO-Revision-Date: 2026-12-10 09:35+0400\n"
+"PO-Revision-Date: 2026-12-31 10:11+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -147,7 +147,7 @@ msgstr "المستندات والعناوين التي يفتحها التّطب
 #: kate/main.cpp:221
 #, kde-format
 msgid "Open the specified diff/patch files in the diff viewer"
-msgstr ""
+msgstr "افتح ملفات الفروق/الرقع المحددة في عارض الفروق"
 
 #: kate/main.cpp:225 kwrite/main.cpp:123
 #, kde-format
@@ -1066,13 +1066,12 @@ msgstr "لا يمكن فتح المجلدات إلا عند تمكين ملحق 
 #: lib/kateapp.cpp:642
 #, kde-format
 msgid "Cannot open directory '%1' as a diff."
-msgstr ""
+msgstr "تعذّر فتح المجلد '%1' كفرق."
 
 #: lib/kateapp.cpp:648
-#, fuzzy, kde-format
-#| msgid "File \"%1\" could not be moved to \"%2\""
+#, kde-format
 msgid "The diff file '%1' could not be opened: %2"
-msgstr "تعذّر نقل الملفّ \"%1\" إلى \"%2\""
+msgstr "تعذّر فتح ملف الفروق '%1': %2"
 
 #: lib/kateapp.cpp:748
 #, kde-format

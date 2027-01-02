@@ -22,7 +22,7 @@ msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:17+0000\n"
-"PO-Revision-Date: 2026-12-06 08:40+0200\n"
+"PO-Revision-Date: 2026-12-30 07:44+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -165,6 +165,8 @@ msgstr ""
 #, kde-format
 msgid "Open the specified diff/patch files in the diff viewer"
 msgstr ""
+"Открыть указанные файлы различий (diff или patch) в средстве просмотра "
+"различий"
 
 #: kate/main.cpp:225 kwrite/main.cpp:123
 #, kde-format
@@ -1084,13 +1086,12 @@ msgstr "Для открытия папок требуется включить �
 #: lib/kateapp.cpp:642
 #, kde-format
 msgid "Cannot open directory '%1' as a diff."
-msgstr ""
+msgstr "Невозможно открыть папку «%1» как файл различий."
 
 #: lib/kateapp.cpp:648
-#, fuzzy, kde-format
-#| msgid "File \"%1\" could not be moved to \"%2\""
+#, kde-format
 msgid "The diff file '%1' could not be opened: %2"
-msgstr "Не удалось переместить файл «%1» в «%2»"
+msgstr "Не удалось открыть файл различий «%1»: %2"
 
 #: lib/kateapp.cpp:748
 #, kde-format

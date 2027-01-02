@@ -1,14 +1,14 @@
 # Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the kate package.
 #
-# SPDX-FileCopyrightText: 2026 Yaron Shahrabani <sh.yaron@gmail.com>
+# SPDX-FileCopyrightText: 2026-2027 Yaron Shahrabani <sh.yaron@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 01:06+0000\n"
-"PO-Revision-Date: 2026-12-31 08:53+0200\n"
-"Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
+"PO-Revision-Date: 2027-01-01 14:52+0200\n"
+"Last-Translator: Yaron Shahrabani <sh-yaron@ubuntu.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
@@ -321,10 +321,10 @@ msgstr "אני"
 msgctxt "@action:button"
 msgid "Load earlier message (%1 hidden)"
 msgid_plural "Load earlier messages (%1 hidden)"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "טעינת הודעה קודמת (אחת מוסתרת)"
+msgstr[1] "טעינת הודעות קודמות (שתיים מוסתרות)"
+msgstr[2] "טעינת הודעות קודמות (%1 מוסתרות)"
+msgstr[3] "טעינת הודעות קודמות (%1 מוסתרות)"
 
 #: acpclientchatwidget.cpp:1227 acpclientchatwidget.cpp:1601
 #: acpclientchatwidget.cpp:1603 acpclientchatwidget.cpp:1606
@@ -411,7 +411,7 @@ msgstr "מודל"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the model used by the agent"
-msgstr ""
+msgstr "נא לבחור את המודל לסוכן"
 
 #: acpclientchatwidget.cpp:2358
 #, kde-format
@@ -543,12 +543,12 @@ msgstr "תהליך הסוכן נעצר"
 #: acpclientserver.cpp:56
 #, kde-format
 msgid "Agent process did not terminate, killing it"
-msgstr ""
+msgstr "תהליך הסוכן לא חוסל, הוא יושמד"
 
 #: acpclientserver.cpp:113
 #, kde-format
 msgid "Agent started with process id %1"
-msgstr ""
+msgstr "הסוכן הופעל עם מזהה התהליך %1"
 
 #: acpclientserver.cpp:121
 #, kde-format
@@ -556,15 +556,14 @@ msgid "Starting agent: %1"
 msgstr "הסוכן מתחיל: %1"
 
 #: acpclientserver.cpp:160
-#, fuzzy, kde-format
-#| msgid "Failed to read server configuration: %1"
+#, kde-format
 msgid "Failed to parse initialize response"
-msgstr "קריאת הגדרות השרת נכשלה: %1"
+msgstr "פיענוח תגובת ההזנקה נכשל"
 
 #: acpclientserver.cpp:168
 #, kde-format
 msgid "Failed to send initialize request"
-msgstr ""
+msgstr "שליחת בקשת ההזנקה נכשלה."
 
 #: acpclientserver.cpp:272
 #, kde-format
@@ -574,17 +573,17 @@ msgstr "הפעלת הסוכן נכשלה: %1"
 #: acpclientserver.cpp:274
 #, kde-format
 msgid "Agent process error: %1"
-msgstr ""
+msgstr "שגיאת תהליך הסוכן: %1"
 
 #: acpclientserver.cpp:297
 #, kde-format
 msgid "Agent process crashed"
-msgstr ""
+msgstr "תהליך הסוכן קרס"
 
 #: acpclientserver.cpp:299
 #, kde-format
 msgid "Agent process exited with code %1"
-msgstr ""
+msgstr "תהליך הסוכן יצא עם הקוד %1"
 
 #: acpclientservermanager.cpp:53
 #, kde-format
@@ -614,7 +613,7 @@ msgstr "אין שרת ACP פעיל זמינים"
 #: acpclientservermanager.cpp:428
 #, kde-format
 msgid "Failed to send prompt to agent"
-msgstr ""
+msgstr "שליחת הבקשה לסוכן נכשלה"
 
 #: acpclientservermanager.cpp:695
 #, kde-format
@@ -641,22 +640,22 @@ msgstr "מחיקת ההפעלה נכשלה: %1"
 msgctxt "@action:button size of a text block"
 msgid "%1 line"
 msgid_plural "%1 lines"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "שורה"
+msgstr[1] "שתי שורות"
+msgstr[2] "%1 שורות"
+msgstr[3] "%1 שורות"
 
 #: acpcollapsibletextwidget.cpp:237
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click to collapse the text"
-msgstr ""
+msgstr "לחיצה לצמצום הטקסט"
 
 #: acpcollapsibletextwidget.cpp:237
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click to show the whole text"
-msgstr ""
+msgstr "לחיצה תציג את הטקסט במלואו"
 
 #: acpcollapsibletextwidget.cpp:264
 #, kde-format
@@ -673,10 +672,10 @@ msgstr[3] ""
 msgctxt "@action:button"
 msgid "… %1 more character …"
 msgid_plural "… %1 more characters …"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "… עוד תו …"
+msgstr[1] "… עוד שני תווים …"
+msgstr[2] "… עוד %1 תווים …"
+msgstr[3] "… עוד %1 תווים …"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, ACPConfigWidget)
 #: acpconfigwidget.ui:14
@@ -724,7 +723,7 @@ msgstr "לסרב להכול"
 #: acpconfigwidget.ui:107
 #, kde-format
 msgid "Log ACP messages to the output view"
-msgstr ""
+msgstr "תיעוד הודעות ACP לתצוגת הפלט"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, logMessagesCheckBox)
 #: acpconfigwidget.ui:110
@@ -738,13 +737,13 @@ msgstr ""
 #: acpconfigwidget.ui:117
 #, kde-format
 msgid "Pretty print the logged JSON"
-msgstr ""
+msgstr "הדפסת ה־JSON שתועד בצורה נוחה"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, prettyPrintLogCheckBox)
 #: acpconfigwidget.ui:120
 #, kde-format
 msgid "Log messages indented over several lines instead of on a single line."
-msgstr ""
+msgstr "הודעות היומן מוזחות על פני כמה שורות במקום בשורה אחת."
 
 #: acpserverlistwidget.cpp:39
 #, kde-format
